@@ -4,7 +4,7 @@ Street ranges and precinct outlines for every California county, built from each
 
 ## California
 
-- [All counties](ca/gis-data.md): where each county's precincts and addresses come from, with a page for each county listing its sources and every precinct.
+- [All counties](ca/index.md): where each county's precincts and addresses come from, with a page for each county listing its sources and every precinct.
 - [Sources](ca/sources.md): how the files are built, and what a county can share to make them better.
 
 ## Get the files

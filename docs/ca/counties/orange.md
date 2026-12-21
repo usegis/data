@@ -2044,4 +2044,4 @@ Orange County, California, has 2,032 precincts:
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../index.md) · [Privacy](../../privacy.md)

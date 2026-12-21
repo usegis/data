@@ -732,4 +732,4 @@ Kings County, California, has 720 precincts:
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../index.md) · [Privacy](../../privacy.md)

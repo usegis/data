@@ -33,7 +33,7 @@ sources stand in for it:
 
 ## Street ranges
 
-[GIS data by county](gis-data.md) lists what each county publishes and which way it's built.
+[GIS data by county](index.md) lists what each county publishes and which way it's built.
 
 - **Attributed addresses:** the most accurate source, each site address with the precinct the county itself
   assigns it. Each side of a street starts as TIGER's possible numbers, and the county's addresses

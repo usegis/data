@@ -71,4 +71,4 @@ Trinity County, California, has 59 precincts:
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../index.md) · [Privacy](../../privacy.md)

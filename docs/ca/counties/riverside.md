@@ -3969,4 +3969,4 @@ Riverside County, California, has 3,957 precincts:
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../index.md) · [Privacy](../../privacy.md)

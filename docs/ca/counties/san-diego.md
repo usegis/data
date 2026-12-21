@@ -7265,4 +7265,4 @@ San Diego County, California, has 7,253 precincts:
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../index.md) · [Privacy](../../privacy.md)
