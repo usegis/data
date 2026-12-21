@@ -67,8 +67,6 @@ In this table, stacked layers <img src="../icons/layer-blue.svg" alt="Layer, cur
 
 <img src="../icons/swatch-green.svg" alt="" height="12"> Addresses attributed with precincts, the best data.<br><img src="../icons/swatch-blue.svg" alt="" height="12"> Current county precincts or address points.<br><img src="../icons/swatch-orange.svg" alt="" height="12"> Any older or partial data, such as a dated map, a patched map, or parcels in place of address points.
 
-<a href="https://usegis.org/"><img src="../icons/usegis.svg" alt="UseGIS" height="58"></a>
-
 ---
 
 [Sources](sources.md) · [Privacy](../privacy.md)
