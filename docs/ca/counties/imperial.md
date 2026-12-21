@@ -1,29 +1,13 @@
-# Imperial County
+# Imperial County, California
 
-These files show which voting precinct each Imperial County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Imperial County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** Imperial County's public [precinct map](https://services7.arcgis.com/RomaVqqozKczDNgd/arcgis/rest/services/ElectionGeography_public_15dd531d79d148a29be12ba72c150cc2/FeatureServer/1), as of October 2026.
+- **Parcels:** the county's public [parcels with site addresses](https://services7.arcgis.com/RomaVqqozKczDNgd/arcgis/rest/services/Parcels_Oct_2023/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both come from the county's public layers: its current precinct layer and its parcels with site addresses, from October
-2023. Homes built since then fall back on Census address ranges, so newer parcels would help.
-
-- **County GIS:** https://services7.arcgis.com (IMPERIALCOUNTY)
-- **Precinct map:** [map layer](https://services7.arcgis.com/RomaVqqozKczDNgd/arcgis/rest/services/ElectionGeography_public_15dd531d79d148a29be12ba72c150cc2/FeatureServer/1) (10/26)
-- **Parcels:** [map layer](https://services7.arcgis.com/RomaVqqozKczDNgd/arcgis/rest/services/Parcels_Oct_2023/FeatureServer/0)
-
-How well it matches: 99.9% of the county's parcel addresses (62,968 of 62,982); the parcels are from 2023, so newer
-homes fall back on road ranges.
-
-## Download
-
-Imperial's files are [`ca-13.zip`](https://github.com/usegis/data/releases/latest/download/ca-13.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Imperial County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Imperial County has 290 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Imperial County, California, has 290 precincts:
 
 - [121004](https://lookup.usegis.org/#13-121004): Calexico, near W Second St and Grant St
 - [121005](https://lookup.usegis.org/#13-121005): Calexico, near Emerson Ave and Sheridan St
@@ -318,4 +302,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-13.zip) · [Privacy](../../privacy.md)

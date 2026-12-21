@@ -1,30 +1,14 @@
-# El Dorado County
+# El Dorado County, California
 
-These files show which voting precinct each El Dorado County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for El Dorado County, California, to match 100% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** El Dorado County's public [precinct map](https://services.arcgis.com/UHg8l1wC48WQyDSO/arcgis/rest/services/Precincts/FeatureServer/0), as of August 2026.
+- **Street guide:** a street guide from the county's Precinct Planning office, November 2026, used but not posted.
+- **Parcels:** the county's public [parcels with site addresses](https://services.arcgis.com/UHg8l1wC48WQyDSO/arcgis/rest/services/Parcels/FeatureServer/1) (filling in).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the county's public layer. Each address's precinct comes from the street guide the county sent,
-November 2026, which the lookup uses but doesn't post; the county's public parcels fill in addresses it doesn't list.
-Every address in the street guide comes back in its own precinct.
-
-- **County GIS:** https://services.arcgis.com (ELDORADOCOUNTY)
-- **Precinct map:** [map layer](https://services.arcgis.com/UHg8l1wC48WQyDSO/arcgis/rest/services/Precincts/FeatureServer/0) (8/26)
-- **Street guide:** a file from the county (Precinct Planning), November 2026; used to build the lookup, not posted
-- **Parcels:** [map layer](https://services.arcgis.com/UHg8l1wC48WQyDSO/arcgis/rest/services/Parcels/FeatureServer/1) (filling in)
-
-How well it matches: 100%, against the county's own precinct for each address (96,646).
-
-## Download
-
-El Dorado's files are [`ca-09.zip`](https://github.com/usegis/data/releases/latest/download/ca-09.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting El Dorado County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-El Dorado County has 450 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+El Dorado County, California, has 450 precincts:
 
 - [1037501](https://lookup.usegis.org/#09-1037501): Cameron Park, near Silver Springs Pkwy
 - [1187501](https://lookup.usegis.org/#09-1187501): El Dorado Hills, near Encina Dr and Shoreline Pointe
@@ -479,4 +463,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-09.zip) · [Privacy](../../privacy.md)

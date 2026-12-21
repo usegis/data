@@ -1,28 +1,13 @@
-# San Bernardino County
+# San Bernardino County, California
 
-These files show which voting precinct each San Bernardino County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for San Bernardino County, California, to match 99.9% of public addresses to a precinct
+using these sources:
 
-## Where the data comes from
+- **Precinct map:** San Bernardino County's public [precinct map](https://services.arcgis.com/aA3snZwJfFkVyDuP/ArcGIS/rest/services/ROV_Precincts/FeatureServer/0), as of September 2026.
+- **Addresses:** the county's public [address points](https://maps.sbcounty.gov/gis/rest/services/AddressDataManagement/SBC_Site_Addresses/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://maps.sbcounty.gov, https://services.arcgis.com (sbcounty)
-- **Precinct map:** [map layer](https://services.arcgis.com/aA3snZwJfFkVyDuP/ArcGIS/rest/services/ROV_Precincts/FeatureServer/0) (9/26)
-- **Addresses:** [map layer](https://maps.sbcounty.gov/gis/rest/services/AddressDataManagement/SBC_Site_Addresses/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points (661,791 of 662,000).
-
-## Download
-
-San Bernardino's files are [`ca-36.zip`](https://github.com/usegis/data/releases/latest/download/ca-36.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting San Bernardino County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-San Bernardino County has 1,708 precincts. Each links to the precinct on the map and is described by the town and
-streets it covers, from the Census street map (TIGER 2026).
+San Bernardino County, California, has 1,708 precincts:
 
 - [1](https://lookup.usegis.org/#36-1): Circle Dr
 - [2](https://lookup.usegis.org/#36-2): Hst US Rte 66
@@ -1735,4 +1720,4 @@ streets it covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-36.zip) · [Privacy](../../privacy.md)

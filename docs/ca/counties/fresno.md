@@ -1,28 +1,13 @@
-# Fresno County
+# Fresno County, California
 
-These files show which voting precinct each Fresno County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Fresno County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Fresno County's public [precinct map](https://services3.arcgis.com/ibgDyuD2DLBge82s/arcgis/rest/services/ELECTIONS_PRECINCT_VW/FeatureServer/15), as of December 2026.
+- **Addresses:** the county's public [address points](https://services3.arcgis.com/ibgDyuD2DLBge82s/arcgis/rest/services/REGIONAL_ADDRESS_VW/FeatureServer/1).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://services3.arcgis.com (cofgisonline)
-- **Precinct map:** [map layer](https://services3.arcgis.com/ibgDyuD2DLBge82s/arcgis/rest/services/ELECTIONS_PRECINCT_VW/FeatureServer/15) (12/26)
-- **Addresses:** [map layer](https://services3.arcgis.com/ibgDyuD2DLBge82s/arcgis/rest/services/REGIONAL_ADDRESS_VW/FeatureServer/1)
-
-How well it matches: 99.9% of the county's address points (301,232 of 301,249).
-
-## Download
-
-Fresno's files are [`ca-10.zip`](https://github.com/usegis/data/releases/latest/download/ca-10.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Fresno County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Fresno County has 2,296 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Fresno County, California, has 2,296 precincts:
 
 - [1](https://lookup.usegis.org/#10-1): Fresno, near Martin Luther King Blvd and Martin Luther King Jr Blvd
 - [2-A](https://lookup.usegis.org/#10-2-A): Fresno, near W Annadale Ave
@@ -2323,4 +2308,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-10.zip) · [Privacy](../../privacy.md)

@@ -1,28 +1,13 @@
-# Alameda County
+# Alameda County, California
 
-These files show which voting precinct each Alameda County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Alameda County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Alameda County's public [precinct map](https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Voter_Precincts/FeatureServer/0), as of October 2026.
+- **Addresses:** the county's public [address points](https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Address_Points/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://services5.arcgis.com
-- **Precinct map:** [map layer](https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Voter_Precincts/FeatureServer/0) (10/26)
-- **Addresses:** [map layer](https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Address_Points/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points (469,529 of 469,557).
-
-## Download
-
-Alameda's files are [`ca-01.zip`](https://github.com/usegis/data/releases/latest/download/ca-01.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Alameda County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Alameda County has 1,790 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Alameda County, California, has 1,790 precincts:
 
 - [200100](https://lookup.usegis.org/#01-200100): Berkeley, near Vistamont Ave and Woodmont Ave
 - [200200](https://lookup.usegis.org/#01-200200): Berkeley, near Park Hills Rd and Woodside Rd
@@ -1817,4 +1802,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-01.zip) · [Privacy](../../privacy.md)

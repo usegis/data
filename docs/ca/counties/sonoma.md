@@ -1,28 +1,13 @@
-# Sonoma County
+# Sonoma County, California
 
-These files show which voting precinct each Sonoma County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Sonoma County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Sonoma County's public [precinct map](https://socogis.sonomacounty.ca.gov/map/rest/services/rovpublic/Precincts/FeatureServer/0).
+- **Addresses:** the county's public [address points](https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Addresses_Public/MapServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://socogis.sonomacounty.ca.gov
-- **Precinct map:** [map layer](https://socogis.sonomacounty.ca.gov/map/rest/services/rovpublic/Precincts/FeatureServer/0) (no date)
-- **Addresses:** [map layer](https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Addresses_Public/MapServer/0)
-
-How well it matches: 99.9% of the county's address points (194,027 of 194,035).
-
-## Download
-
-Sonoma's files are [`ca-49.zip`](https://github.com/usegis/data/releases/latest/download/ca-49.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Sonoma County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Sonoma County has 1,416 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Sonoma County, California, has 1,416 precincts:
 
 - [100001](https://lookup.usegis.org/#49-100001): Deer Trail Ct, Twin Pillar Way and Deer Trail Rd
 - [100002](https://lookup.usegis.org/#49-100002): Along Jaylee Dr
@@ -1443,4 +1428,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-49.zip) · [Privacy](../../privacy.md)

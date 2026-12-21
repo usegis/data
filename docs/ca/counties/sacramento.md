@@ -1,28 +1,13 @@
-# Sacramento County
+# Sacramento County, California
 
-These files show which voting precinct each Sacramento County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Sacramento County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** Sacramento County's public [precinct map](https://services1.arcgis.com/5NARefyPVtAeuJPU/ArcGIS/rest/services/VoterRegistrationPrecincts/FeatureServer/2), as of August 2026.
+- **Addresses:** the county's public [address points](https://services1.arcgis.com/5NARefyPVtAeuJPU/ArcGIS/rest/services/Address/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://services1.arcgis.com (sacramentocounty)
-- **Precinct map:** [map layer](https://services1.arcgis.com/5NARefyPVtAeuJPU/ArcGIS/rest/services/VoterRegistrationPrecincts/FeatureServer/2) (8/26)
-- **Addresses:** [map layer](https://services1.arcgis.com/5NARefyPVtAeuJPU/ArcGIS/rest/services/Address/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points.
-
-## Download
-
-Sacramento's files are [`ca-34.zip`](https://github.com/usegis/data/releases/latest/download/ca-34.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Sacramento County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Sacramento County has 1,468 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Sacramento County, California, has 1,468 precincts:
 
 - [11267](https://lookup.usegis.org/#34-11267): Garden Hwy, Pritchard Ave and Pritchard Lake Rd
 - [11332](https://lookup.usegis.org/#34-11332): Along State Hwy 70 and State Hwy 99
@@ -1495,4 +1480,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-34.zip) · [Privacy](../../privacy.md)

@@ -1,30 +1,14 @@
-# Plumas County
+# Plumas County, California
 
-These files show which voting precinct each Plumas County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Plumas County, California, to match 100% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** a precinct map from the county's GIS Coordinator, February 2026, used but not posted.
+- **Street guide:** a street guide from the county's Elections office, December 2026, used but not posted.
+- **Addresses:** the county's public [address points](https://plumascounty.us/DocumentCenter/View/8506), as of July 2026.
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is a file from the county, February 2026, which the lookup uses but doesn't post. The street ranges
-come from the Elections office's street extract, December 2026, which lists each address with its precinct; the county's
-free address point download, July 2026, and the map fill in streets the extract doesn't list. A precinct layer would
-keep the lookup current after each redraw without a new file.
-
-- **Precinct map:** a file from the county (GIS Coordinator), February 2026; used to build the lookup, not posted
-- **Street guide:** a file from the county (Elections, `SGMJ001`), December 2026; used to build the lookup, not posted
-- **Addresses:** [web page](https://plumascounty.us/DocumentCenter/View/8506) (`Address_Points_7_14_26.kml`, 7/26)
-
-How well it matches: 100%, against the county's own precinct for each address (11,742).
-
-## Download
-
-Plumas's files are [`ca-32.zip`](https://github.com/usegis/data/releases/latest/download/ca-32.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Plumas County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Plumas County has 176 precincts. Each links to the precinct on the map, with its name from the county in bold, and is
-described by the town and streets it covers, from the Census street map (TIGER 2026).
+Plumas County, California, has 176 precincts:
 
 - [10100](https://lookup.usegis.org/#32-10100): **Red Clover Valley**, NFS Rd 24N08Y, Dixie Valley Rd and Squaw Valley Rd
 - [10108](https://lookup.usegis.org/#32-10108): **Upper Squaw Valley**, 26N50, 28N01 and 26N29
@@ -205,4 +189,4 @@ described by the town and streets it covers, from the Census street map (TIGER 2
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-32.zip) · [Privacy](../../privacy.md)

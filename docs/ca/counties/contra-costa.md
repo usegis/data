@@ -1,28 +1,13 @@
-# Contra Costa County
+# Contra Costa County, California
 
-These files show which voting precinct each Contra Costa County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Contra Costa County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** Contra Costa County's public [precinct map](https://services3.arcgis.com/42Dx6OWonqK9LoEE/arcgis/rest/services/Precinct_Boundary/FeatureServer/0), as of July 2026.
+- **Addresses:** the county's public [address points](https://gis.cccounty.us/Downloads/General%20County%20Data/CCC_DOIT_AddressData.zip), as of October 2025.
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the county's public layer. The addresses are the county's address point download, October 2025; the
-same points are on the county's map server, but behind a sign-in, so the lookup can't read them there.
-
-- **County GIS:** https://gis.cccounty.us, https://services3.arcgis.com
-- **Precinct map:** [map layer](https://services3.arcgis.com/42Dx6OWonqK9LoEE/arcgis/rest/services/Precinct_Boundary/FeatureServer/0) (7/26)
-- **Addresses:** [download](https://gis.cccounty.us/Downloads/General%20County%20Data/CCC_DOIT_AddressData.zip) (10/25)
-
-How well it matches: 99.9% of the county's address points.
-
-## Download
-
-Contra Costa's files are [`ca-07.zip`](https://github.com/usegis/data/releases/latest/download/ca-07.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Contra Costa County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Contra Costa County has 991 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Contra Costa County, California, has 991 precincts:
 
 - [ALHA101](https://lookup.usegis.org/#07-ALHA101): Alhambra Valley, near Oak Bridge Ln and Chelsea Dr
 - [ALHA102](https://lookup.usegis.org/#07-ALHA102): Alhambra Valley, near Brookwood Dr
@@ -1018,4 +1003,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-07.zip) · [Privacy](../../privacy.md)

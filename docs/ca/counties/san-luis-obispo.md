@@ -1,28 +1,13 @@
-# San Luis Obispo County
+# San Luis Obispo County, California
 
-These files show which voting precinct each San Luis Obispo County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for San Luis Obispo County, California, to match 99.9% of public addresses to a precinct
+using these sources:
 
-## Where the data comes from
+- **Precinct map:** San Luis Obispo County's public [precinct map](https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/94).
+- **Addresses:** the county's public [address points](https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://gis.slocounty.ca.gov
-- **Precinct map:** [map layer](https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/94) (no date)
-- **Addresses:** [map layer](https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/0)
-
-How well it matches: 99.9% of the county's address points (110,756 of 110,762).
-
-## Download
-
-San Luis Obispo's files are [`ca-40.zip`](https://github.com/usegis/data/releases/latest/download/ca-40.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting San Luis Obispo County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-San Luis Obispo County has 411 precincts. Each links to the precinct on the map and is described by the town and streets
-it covers, from the Census street map (TIGER 2026).
+San Luis Obispo County, California, has 411 precincts:
 
 - [1051001](https://lookup.usegis.org/#40-1051001): El Paso de Robles (Paso Robles), near Dry Creek Rd and Dallons Dr
 - [1051002](https://lookup.usegis.org/#40-1051002): El Paso de Robles (Paso Robles), near Spring St and 28th St
@@ -438,4 +423,4 @@ it covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-40.zip) · [Privacy](../../privacy.md)

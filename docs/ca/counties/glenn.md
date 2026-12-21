@@ -1,28 +1,13 @@
-# Glenn County
+# Glenn County, California
 
-These files show which voting precinct each Glenn County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Glenn County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Glenn County's public [precinct map](https://services3.arcgis.com/GUHJKBhKMcD5JjTe/arcgis/rest/services/Precincts_2_19_26/FeatureServer/0), as of February 2026.
+- **Parcels:** the county's public [parcels with site addresses](https://services3.arcgis.com/GUHJKBhKMcD5JjTe/arcgis/rest/services/Zoning_Finder/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both come from the county's public layers: its precinct layer and its parcels with site addresses, from November 2023.
-Homes built since then fall back on Census address ranges, so newer parcels would help.
-
-- **County GIS:** https://services3.arcgis.com (countyofglenn)
-- **Precinct map:** [map layer](https://services3.arcgis.com/GUHJKBhKMcD5JjTe/arcgis/rest/services/Precincts_2_19_26/FeatureServer/0) (2/26)
-- **Parcels:** [map layer](https://services3.arcgis.com/GUHJKBhKMcD5JjTe/arcgis/rest/services/Zoning_Finder/FeatureServer/0)
-
-How well it matches: 99.9% of the county's parcel addresses (9,269 of 9,277).
-
-## Download
-
-Glenn's files are [`ca-11.zip`](https://github.com/usegis/data/releases/latest/download/ca-11.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Glenn County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Glenn County has 112 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Glenn County, California, has 112 precincts:
 
 - [10040](https://lookup.usegis.org/#11-10040): Orland, near Trinity St and W Monterey St
 - [10051](https://lookup.usegis.org/#11-10051): Along Roosevelt Ave and Hwy 99W
@@ -139,4 +124,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-11.zip) · [Privacy](../../privacy.md)

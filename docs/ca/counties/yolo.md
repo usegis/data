@@ -1,28 +1,13 @@
-# Yolo County
+# Yolo County, California
 
-These files show which voting precinct each Yolo County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Yolo County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Yolo County's public [precinct map](https://gis.yolocounty.gov/ext/rest/services/Public/Elections___Public/FeatureServer/3), as of August 2026.
+- **Addresses:** the county's public [address points](https://gis.yolocounty.gov/ext/rest/services/Public/Addresses/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://gis.yolocounty.gov
-- **Precinct map:** [map layer](https://gis.yolocounty.gov/ext/rest/services/Public/Elections___Public/FeatureServer/3) (8/26)
-- **Addresses:** [map layer](https://gis.yolocounty.gov/ext/rest/services/Public/Addresses/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points (68,021 of 68,034).
-
-## Download
-
-Yolo's files are [`ca-57.zip`](https://github.com/usegis/data/releases/latest/download/ca-57.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Yolo County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Yolo County has 420 precincts. Each links to the precinct on the map and is described by the town and streets it covers,
-from the Census street map (TIGER 2026).
+Yolo County, California, has 420 precincts:
 
 - [140014](https://lookup.usegis.org/#57-140014): West Sacramento, near Northport Dr and W Capitol Ave
 - [140015](https://lookup.usegis.org/#57-140015): West Sacramento, near Sutter Ave and Houston St
@@ -447,4 +432,4 @@ from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-57.zip) · [Privacy](../../privacy.md)

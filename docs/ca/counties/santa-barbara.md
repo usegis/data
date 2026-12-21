@@ -1,28 +1,13 @@
-# Santa Barbara County
+# Santa Barbara County, California
 
-These files show which voting precinct each Santa Barbara County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Santa Barbara County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** Santa Barbara County's public [precinct map](https://www.countyofsb.org/acr-elections-maps), as of October 2026 (Box folder).
+- **Addresses:** the county's public [address points](https://services.arcgis.com/KkJhFbLnXVqahKz2/arcgis/rest/services/Address_Points/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the Elections Department's download for each election, October 2026, saved by hand. The addresses
-are the county's public address points.
-
-- **County GIS:** https://services.arcgis.com (COSB-ent)
-- **Precinct map:** [web page](https://www.countyofsb.org/acr-elections-maps) (Box folder, `RegPrecincts_202610.zip`, 10/26)
-- **Addresses:** [map layer](https://services.arcgis.com/KkJhFbLnXVqahKz2/arcgis/rest/services/Address_Points/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points (115,177 of 115,215).
-
-## Download
-
-Santa Barbara's files are [`ca-42.zip`](https://github.com/usegis/data/releases/latest/download/ca-42.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Santa Barbara County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Santa Barbara County has 722 precincts. Each links to the precinct on the map and is described by the town and streets
-it covers, from the Census street map (TIGER 2026).
+Santa Barbara County, California, has 722 precincts:
 
 - [10-0400](https://lookup.usegis.org/#42-10-0400): Rincon Point Rd and Rincon Point Ln
 - [10-0406](https://lookup.usegis.org/#42-10-0406): Rincon Hill Rd, Cam Carreta and Highway 150
@@ -749,4 +734,4 @@ it covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-42.zip) · [Privacy](../../privacy.md)

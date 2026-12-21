@@ -1,32 +1,14 @@
-# Mendocino County
+# Mendocino County, California
 
-These files show which voting precinct each Mendocino County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Mendocino County, California, to match 99.88% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** Mendocino County's public [precinct map](https://services5.arcgis.com/8y4r60VTvWj2wnDH/arcgis/rest/services/Voter_Precincts_2026_view/FeatureServer/0), as of September 2026.
+- **Street guide:** a street guide from the county's Elections office, December 2026, used but not posted.
+- **Addresses:** a list of addresses from the county's GIS Coordinator, November 2026, used but not posted.
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the county's public layer. The street ranges come from the Elections office's street detail report,
-which lists each street range with its precinct; address points the county sent, November 2026, fill in streets the
-report doesn't list. The lookup doesn't post either file. The same points as a public layer, and a new report after each
-redraw, would keep the lookup current.
-
-- **County GIS:** https://services5.arcgis.com (mendocino-county)
-- **Precinct map:** [map layer](https://services5.arcgis.com/8y4r60VTvWj2wnDH/arcgis/rest/services/Voter_Precincts_2026_view/FeatureServer/0) (9/26)
-- **Street guide:** a file from the county (Elections, street detail report), December 2026; used to build the lookup, not posted
-- **Addresses:** a file from the county (GIS Coordinator), November 2026; used to build the lookup, not posted
-
-How well it matches: 99.88%, against the Elections office's street detail report (38,450 of 38,495 address points on its
-streets).
-
-## Download
-
-Mendocino's files are [`ca-23.zip`](https://github.com/usegis/data/releases/latest/download/ca-23.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Mendocino County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Mendocino County has 417 precincts. Each links to the precinct on the map, with its name from the county in bold, and is
-described by the town and streets it covers, from the Census street map (TIGER 2026).
+Mendocino County, California, has 417 precincts:
 
 - [110010](https://lookup.usegis.org/#23-110010): **Calpella**, Calpella, near Durable Mill Rd and Marina Dr
 - [110011](https://lookup.usegis.org/#23-110011): **Central Avenue**, Calpella, near Central Ave and Frontage Rd
@@ -448,4 +430,4 @@ described by the town and streets it covers, from the Census street map (TIGER 2
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-23.zip) · [Privacy](../../privacy.md)

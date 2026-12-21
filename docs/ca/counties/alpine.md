@@ -1,33 +1,15 @@
-# Alpine County
+# Alpine County, California
 
-These files show which voting precinct each Alpine County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Alpine County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c003/mprec_003_p26_v01.geojson.zip).
+- **Precinct map:** available from the county on request.
+- **Parcels:** the county's public [parcels with site addresses](https://services1.arcgis.com/9z9tEfqo0TExR9C8/arcgis/rest/services/AlpineCountyParcels_Viewer/FeatureServer/0).
+- **Road ranges:** the county's public [road map](https://services1.arcgis.com/9z9tEfqo0TExR9C8/arcgis/rest/services/CountyStreets911_22_23/FeatureServer/1).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the Statewide Database's for the June 2026 primary, made from the precinct information the county
-sends the Statewide Database, since the county doesn't publish its own. The Statewide Database adjusts its precinct
-shapes to fit Census blocks, so its lines can differ from the county's own along precinct edges. The addresses are site
-addresses on the county's public parcel layer, each parcel's middle standing in for the home. A precinct layer next to
-the parcels would let the lookup use the county's own lines.
-
-- **Statewide Database precinct map:** [download](https://statewidedatabase.org/pub/data/P26/c003/mprec_003_p26_v01.geojson.zip)
-- **County GIS:** https://services1.arcgis.com (AlpineCounty)
-- **Precinct map:** available from the county on request
-- **Parcels:** [map layer](https://services1.arcgis.com/9z9tEfqo0TExR9C8/arcgis/rest/services/AlpineCountyParcels_Viewer/FeatureServer/0)
-- **Road ranges:** [map layer](https://services1.arcgis.com/9z9tEfqo0TExR9C8/arcgis/rest/services/CountyStreets911_22_23/FeatureServer/1)
-
-How well it matches: 99.9% of the county's parcel addresses (all 1,299); on SWDB's map.
-
-## Download
-
-Alpine's files are [`ca-02.zip`](https://github.com/usegis/data/releases/latest/download/ca-02.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Alpine County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Alpine County has 5 precincts. Each links to the precinct on the map and is described by the town and streets it covers,
-from the Census street map (TIGER 2026).
+Alpine County, California, has 5 precincts:
 
 - [1](https://lookup.usegis.org/#02-1): Markleeville, near Lp Canyon Rd and Upper Sunset Lake
 - [2](https://lookup.usegis.org/#02-2): Alpine Village, near Blue Lakes Rd and Lost Lakes
@@ -37,4 +19,4 @@ from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-02.zip) · [Privacy](../../privacy.md)

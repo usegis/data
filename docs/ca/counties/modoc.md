@@ -1,31 +1,14 @@
-# Modoc County
+# Modoc County, California
 
-These files show which voting precinct each Modoc County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Modoc County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Modoc County's public [precinct map](https://services6.arcgis.com/MIuDOWgDqUpHjCEg/arcgis/rest/services/Voting_Precincts___10_14_25_WFL1/FeatureServer/13), as of October 2025.
+- **Addresses:** a list of addresses from the county's Assessor's Office, November 2026, used but not posted.
+- **Parcels:** a parcel file from the county's Assessor's Office, June 2010, used but not posted.
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the county's public layer. The addresses are the site addresses the Assessor's Office sent, November
-2026, placed on its 2010 parcel map, which it sent in December 2026. The lookup uses both but doesn't post them. About
-99.9% of the addresses with a house number are found. A parcel number the 2010 map doesn't have takes the precinct of
-the Assessor's block around it, when that block is all in one precinct.
-
-- **County GIS:** https://services6.arcgis.com (modocca)
-- **Precinct map:** [map layer](https://services6.arcgis.com/MIuDOWgDqUpHjCEg/arcgis/rest/services/Voting_Precincts___10_14_25_WFL1/FeatureServer/13) (10/25)
-- **Addresses:** a file from the county (Assessor's Office), November 2026; used to build the lookup, not posted
-- **Parcels:** a file from the county (Assessor's Office), June 2010; used to build the lookup, not posted
-
-How well it matches: 99.9% of the county's site addresses (4,497 of 4,503).
-
-## Download
-
-Modoc's files are [`ca-25.zip`](https://github.com/usegis/data/releases/latest/download/ca-25.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Modoc County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Modoc County has 23 precincts. Each links to the precinct on the map and is described by the town and streets it covers,
-from the Census street map (TIGER 2026).
+Modoc County, California, has 23 precincts:
 
 - [2001](https://lookup.usegis.org/#25-2001): Fort Bidwell, near Twin Lakes and Fee Reservoir
 - [4001](https://lookup.usegis.org/#25-4001): Lake City, near Co Rd 15A and Co Rd 15
@@ -53,4 +36,4 @@ from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-25.zip) · [Privacy](../../privacy.md)

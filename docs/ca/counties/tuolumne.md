@@ -1,29 +1,14 @@
-# Tuolumne County
+# Tuolumne County, California
 
-These files show which voting precinct each Tuolumne County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Tuolumne County, California, to match 99.8% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** Tuolumne County's public [precinct map](https://www.tuolumnecounty.ca.gov/DocumentCenter/View/3080), as of September 2022.
+- **Parcels:** the county's public [parcels with site addresses](https://services3.arcgis.com/afQpMaliVrwHS7Ud/arcgis/rest/services/Parcels_WithSiteAddress/FeatureServer/2).
+- **Road ranges:** the county's public [road map](https://services3.arcgis.com/afQpMaliVrwHS7Ud/arcgis/rest/services/Road_Operational_Status_and_Closures_2023_VIEW/FeatureServer/1).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the county's September 2022 download, which the county's GIS staff confirmed is current. The
-addresses are site addresses on the county's public parcel layer, with its road layer filling in.
-
-- **County GIS:** https://services3.arcgis.com (Tuolumne)
-- **Precinct map:** [web page](https://www.tuolumnecounty.ca.gov/DocumentCenter/View/3080) (9/22)
-- **Parcels:** [map layer](https://services3.arcgis.com/afQpMaliVrwHS7Ud/arcgis/rest/services/Parcels_WithSiteAddress/FeatureServer/2)
-- **Road ranges:** [map layer](https://services3.arcgis.com/afQpMaliVrwHS7Ud/arcgis/rest/services/Road_Operational_Status_and_Closures_2023_VIEW/FeatureServer/1)
-
-How well it matches: 99.8% of the county's parcel addresses (31,146).
-
-## Download
-
-Tuolumne's files are [`ca-55.zip`](https://github.com/usegis/data/releases/latest/download/ca-55.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Tuolumne County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Tuolumne County has 226 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Tuolumne County, California, has 226 precincts:
 
 - [100101](https://lookup.usegis.org/#55-100101): Phoenix Lake, near Stanton Cir and Lake Vista Dr
 - [100103](https://lookup.usegis.org/#55-100103): Phoenix Lake, near Apple Hill Dr and Oneto Dr
@@ -254,4 +239,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-55.zip) · [Privacy](../../privacy.md)

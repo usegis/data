@@ -1,28 +1,13 @@
-# Stanislaus County
+# Stanislaus County, California
 
-These files show which voting precinct each Stanislaus County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Stanislaus County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** a precinct map from the county, July 2026, used but not posted.
+- **Addresses:** the county's public [address points](https://services.arcgis.com/EeYBJFxLdUojipYa/arcgis/rest/services/Addresses_AGOL/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is a file from the county, July 2026, which the lookup uses but doesn't post. The addresses are the
-county's public address points.
-
-- **County GIS:** https://services.arcgis.com (stancounty-gis)
-- **Precinct map:** a file from the county, July 2026; used to build the lookup, not posted
-- **Addresses:** [map layer](https://services.arcgis.com/EeYBJFxLdUojipYa/arcgis/rest/services/Addresses_AGOL/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points (170,890 of 170,925).
-
-## Download
-
-Stanislaus's files are [`ca-50.zip`](https://github.com/usegis/data/releases/latest/download/ca-50.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Stanislaus County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Stanislaus County has 1,321 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Stanislaus County, California, has 1,321 precincts:
 
 - [1090021](https://lookup.usegis.org/#50-1090021): Hickory Ave
 - [1090031](https://lookup.usegis.org/#50-1090031): Grayson, near Mary St and Martha St
@@ -1348,4 +1333,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-50.zip) · [Privacy](../../privacy.md)

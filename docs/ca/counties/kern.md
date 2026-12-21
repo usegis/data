@@ -1,36 +1,18 @@
-# Kern County
+# Kern County, California
 
-These files show which voting precinct each Kern County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Kern County, California, to put about 96% of addresses in the right precinct, an
+estimate, using these sources:
 
-## Where the data comes from
+- **Precinct map:** Kern County's public [precinct map](https://services5.arcgis.com/Y8jwjGUWbRjuqpG5/arcgis/rest/services/Precinct_Boundaries_gdb/FeatureServer/0), as of December 2026.
+- **Addresses:** Bakersfield's public [address points](https://gis.bakersfieldcity.us/webmaps/rest/services/General/Addresses/MapServer/0).
+- **Parcels:** Ridgecrest's public [parcels with site addresses](https://services7.arcgis.com/CIKEHhFZvmGqSSdD/arcgis/rest/services/Ridgecrest_Parcels/FeatureServer/0).
+- **Parcels:** Shafter's public [parcels with site addresses](https://services1.arcgis.com/4usxdjWKL0Lq9x6D/arcgis/rest/services/Shafter_Parcels_2026/FeatureServer/0).
+- **Parcels:** Delano's public [parcels with site addresses](https://services3.arcgis.com/DBTMLM7aNO6MIQcc/arcgis/rest/services/delano_tax_parcels_smartgov_2025/FeatureServer/1).
+- **Parcels:** the county's public [parcels with site addresses](https://services5.arcgis.com/Ocbw5yCqFWsnoj5b/arcgis/rest/services/2026FinalParcels/FeatureServer/0) (Tehachapi, Arvin).
+- **Road ranges:** the county's public [road map](https://services5.arcgis.com/Y8jwjGUWbRjuqpG5/arcgis/rest/services/Centerline_Roads/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the county's public layer. Kern has no countywide public address layer, so the addresses are pieced
-together: Bakersfield's address points, parcels from Ridgecrest, Shafter, Delano, Tehachapi and Arvin, and the county's
-road ranges for everything else. About 79% of voters are in precincts with real addresses; road ranges are rougher, so
-the lookup is about 96% right overall. Site addresses on the county's own parcel layer would cover the whole county.
-
-- **County GIS:** https://services5.arcgis.com
-- **Precinct map:** [map layer](https://services5.arcgis.com/Y8jwjGUWbRjuqpG5/arcgis/rest/services/Precinct_Boundaries_gdb/FeatureServer/0) (12/26)
-- **Addresses:** [map layer](https://gis.bakersfieldcity.us/webmaps/rest/services/General/Addresses/MapServer/0) (Bakersfield)
-- **Parcels:** [map layer](https://services7.arcgis.com/CIKEHhFZvmGqSSdD/arcgis/rest/services/Ridgecrest_Parcels/FeatureServer/0) (Ridgecrest)
-- **Parcels:** [map layer](https://services1.arcgis.com/4usxdjWKL0Lq9x6D/arcgis/rest/services/Shafter_Parcels_2026/FeatureServer/0) (Shafter)
-- **Parcels:** [map layer](https://services3.arcgis.com/DBTMLM7aNO6MIQcc/arcgis/rest/services/delano_tax_parcels_smartgov_2025/FeatureServer/1) (Delano)
-- **Parcels:** [map layer](https://services5.arcgis.com/Ocbw5yCqFWsnoj5b/arcgis/rest/services/2026FinalParcels/FeatureServer/0) (Tehachapi, Arvin)
-- **Road ranges:** [map layer](https://services5.arcgis.com/Y8jwjGUWbRjuqpG5/arcgis/rest/services/Centerline_Roads/FeatureServer/0)
-
-How well it matches: ~96%, an estimate: about 79% of voters are in precincts with real addresses (99.98%); the rest have
-only road ranges, about 72% right in the towns checked before their parcels.
-
-## Download
-
-Kern's files are [`ca-15.zip`](https://github.com/usegis/data/releases/latest/download/ca-15.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Kern County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Kern County has 1,827 precincts. Each links to the precinct on the map, with its name from the county in bold, and is
-described by the town and streets it covers, from the Census street map (TIGER 2026).
+Kern County, California, has 1,827 precincts:
 
 - [10010](https://lookup.usegis.org/#15-10010): **Abbott 1**, Redrock Inyokern Rd, Red Rock Canyon Rd and Highway 14
 - [10015](https://lookup.usegis.org/#15-10015): **Adele**, Pyramid Rd, Eastmont Rd and Highway 178
@@ -1862,4 +1844,4 @@ described by the town and streets it covers, from the Census street map (TIGER 2
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-15.zip) · [Privacy](../../privacy.md)

@@ -1,30 +1,14 @@
-# Santa Cruz County
+# Santa Cruz County, California
 
-These files show which voting precinct each Santa Cruz County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Santa Cruz County, California, to match 100% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** Santa Cruz County's public [precinct map](https://services1.arcgis.com/jJfZghspGKh8J9Jm/arcgis/rest/services/Precincts/FeatureServer/4), as of June 2026.
+- **Street guide:** a street guide from the county's Elections Department, December 2026, used but not posted.
+- **Addresses:** the county's public [address points](https://services1.arcgis.com/jJfZghspGKh8J9Jm/arcgis/rest/services/Address_Point/FeatureServer/1).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the county's public layer. Each address's precinct comes from the street guide the county sent,
-December 2026, which the lookup uses but doesn't post; the county's public address points fill in addresses the guide
-doesn't list. A few precincts are newer than the map layer, so they answer without a map until the layer adds them.
-
-- **County GIS:** https://services1.arcgis.com
-- **Precinct map:** [map layer](https://services1.arcgis.com/jJfZghspGKh8J9Jm/arcgis/rest/services/Precincts/FeatureServer/4) (6/26)
-- **Street guide:** a file from the county (Elections Department, `SGMJ001`), December 2026; used to build the lookup, not posted
-- **Addresses:** [map layer](https://services1.arcgis.com/jJfZghspGKh8J9Jm/arcgis/rest/services/Address_Point/FeatureServer/1)
-
-How well it matches: 100%, against the county's own precinct for each residence (81,629).
-
-## Download
-
-Santa Cruz's files are [`ca-44.zip`](https://github.com/usegis/data/releases/latest/download/ca-44.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Santa Cruz County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Santa Cruz County has 637 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Santa Cruz County, California, has 637 precincts:
 
 - [10020](https://lookup.usegis.org/#44-10020): Twin Lakes, near Schwans Lagoon and 9th Ave
 - [10040](https://lookup.usegis.org/#44-10040): Twin Lakes, near 14th Ave and Geoffroy Dr
@@ -666,4 +650,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-44.zip) · [Privacy](../../privacy.md)

@@ -1,29 +1,14 @@
-# Tehama County
+# Tehama County, California
 
-These files show which voting precinct each Tehama County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Tehama County, California, to match 100% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Tehama County's public [precinct map](https://services2.arcgis.com/3iNbxbY9zhyxPvde/arcgis/rest/services/Precinct_Blocks_2025_By_Registered_Voters/FeatureServer/0), as of September 2025.
+- **Street guide:** the county's public [street guide](https://services2.arcgis.com/3iNbxbY9zhyxPvde/arcgis/rest/services/Tehama_Voter_Registration_Precincts_2025_UMWjJf/FeatureServer/0).
+- **Parcels:** the county's public [parcels with site addresses](https://services2.arcgis.com/3iNbxbY9zhyxPvde/arcgis/rest/services/Tehama_County_Parcels_Public_2025_11_04/FeatureServer/0) (filling in).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The county publishes every address with its precinct as a public layer, September 2025, next to its 2025 precinct map,
-so the lookup gives the county's own answer for each address; 2026 parcels fill in addresses added since.
-
-- **County GIS:** https://services2.arcgis.com (tehama, the Transportation Commission)
-- **Precinct map:** [map layer](https://services2.arcgis.com/3iNbxbY9zhyxPvde/arcgis/rest/services/Precinct_Blocks_2025_By_Registered_Voters/FeatureServer/0) (9/25)
-- **Street guide:** [map layer](https://services2.arcgis.com/3iNbxbY9zhyxPvde/arcgis/rest/services/Tehama_Voter_Registration_Precincts_2025_UMWjJf/FeatureServer/0)
-- **Parcels:** [map layer](https://services2.arcgis.com/3iNbxbY9zhyxPvde/arcgis/rest/services/Tehama_County_Parcels_Public_2025_11_04/FeatureServer/0) (filling in)
-
-How well it matches: 100%, against the county's own precinct for each address (20,532 of 20,537).
-
-## Download
-
-Tehama's files are [`ca-52.zip`](https://github.com/usegis/data/releases/latest/download/ca-52.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Tehama County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Tehama County has 69 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Tehama County, California, has 69 precincts:
 
 - [10030](https://lookup.usegis.org/#52-10030): Evergreen Rd, Allen Dr and Luce and Griswold Rd
 - [10040](https://lookup.usegis.org/#52-10040): Matlock Loop Rd, Blue Tent Creek and Oak Hollow Dr
@@ -97,4 +82,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-52.zip) · [Privacy](../../privacy.md)

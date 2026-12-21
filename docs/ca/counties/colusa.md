@@ -1,30 +1,13 @@
-# Colusa County
+# Colusa County, California
 
-These files show which voting precinct each Colusa County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Colusa County, California, to match 99.7% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** a precinct map from the county's Clerk office, December 2022, used but not posted.
+- **Parcels:** the county's public [parcels with site addresses](https://services5.arcgis.com/RHVBVx0fVmUtvfJV/arcgis/rest/services/Colusa_County_Tax_Parcels/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is a file from the county, December 2022, which the lookup uses but doesn't post. It has the same
-precincts as the Statewide Database's June 2026 map, so it's current. The addresses are site addresses on Public Works'
-public parcel layer, each parcel's middle standing in for the home. A precinct layer next to the parcels would keep the
-lookup current after each redraw without a new file.
-
-- **County GIS:** https://services5.arcgis.com
-- **Precinct map:** a file from the county (Clerk), December 2022; used to build the lookup, not posted
-- **Parcels:** [map layer](https://services5.arcgis.com/RHVBVx0fVmUtvfJV/arcgis/rest/services/Colusa_County_Tax_Parcels/FeatureServer/0)
-
-How well it matches: 99.7% of the county's parcel addresses (7,240 of 7,259).
-
-## Download
-
-Colusa's files are [`ca-06.zip`](https://github.com/usegis/data/releases/latest/download/ca-06.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Colusa County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Colusa County has 60 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Colusa County, California, has 60 precincts:
 
 - [105-1](https://lookup.usegis.org/#06-105-1): College City and Arbuckle, near Jackson St and College St
 - [105-2](https://lookup.usegis.org/#06-105-2): Arbuckle, near Hall St and Magnolia St
@@ -89,4 +72,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-06.zip) · [Privacy](../../privacy.md)

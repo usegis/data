@@ -1,31 +1,14 @@
-# Sierra County
+# Sierra County, California
 
-These files show which voting precinct each Sierra County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Sierra County, California, to match 99.3% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** a precinct map from the county's Clerk-Recorder office, January 2022, used but not posted.
+- **Addresses:** a list of addresses from the county's Planning office, November 2026, used but not posted.
+- **Parcels:** a parcel file from the county, January 2022, used but not posted.
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is a file from the county, January 2022, which the lookup uses but doesn't post. It has the same
-precincts as the Statewide Database's June 2026 map, so it's current. The addresses are the county's own: the situs list
-from the Master Street Address Guide that Planning sent, November 2026, placed on the parcels Elections sent, neither of
-them posted. Every address the lookup answers comes back in its parcel's precinct. A download of the situs list on the
-county's GIS page would keep the lookup current without a new file.
-
-- **Precinct map:** a file from the county (Clerk-Recorder), January 2022; used to build the lookup, not posted
-- **Addresses:** a file from the county (Planning), November 2026; used to build the lookup, not posted
-- **Parcels:** a file from the county (Elections' parcels), January 2022; used to build the lookup, not posted
-
-How well it matches: 99.3% of the county's site addresses (2,674 of 2,694).
-
-## Download
-
-Sierra's files are [`ca-46.zip`](https://github.com/usegis/data/releases/latest/download/ca-46.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Sierra County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Sierra County has 19 precincts. Each links to the precinct on the map, with its name from the county in bold, and is
-described by the town and streets it covers, from the Census street map (TIGER 2026).
+Sierra County, California, has 19 precincts:
 
 - [101](https://lookup.usegis.org/#46-101): **Downieville**, Downieville, near Spencer Lakes and Lavezzola Rd
 - [102](https://lookup.usegis.org/#46-102): **Goodyears Bar**, Goodyears Bar, near 25 National Forest Rd and Pilot Lake
@@ -49,4 +32,4 @@ described by the town and streets it covers, from the Census street map (TIGER 2
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-46.zip) · [Privacy](../../privacy.md)

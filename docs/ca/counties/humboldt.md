@@ -1,35 +1,15 @@
-# Humboldt County
+# Humboldt County, California
 
-These files show which voting precinct each Humboldt County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Humboldt County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c023/mprec_023_p26_v01.geojson.zip).
+- **Precinct map:** [precinct map](https://humboldtgov.org/DocumentCenter/View/587) (Election Precincts shapefile, the 2017 special election's, not used); [precinct map](https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Jurisdiction_Boundaries_Public/MapServer/18) (the same precincts as a layer, patched with SWDB's changes).
+- **Addresses:** the county's public [address points](https://humboldtgov.org/DocumentCenter/View/568) (LIS database, site addresses by parcel number).
+- **Parcels:** the county's public [parcels with site addresses](https://humboldtgov.org/DocumentCenter/View/562), as of October 2026 (shapefile).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the county's own Election Precincts layer, which has the 2017 special election's precincts, with
-pieces of the Statewide Database's map for the June 2026 primary where the Statewide Database's lines changed after
-November 2022, where a 2017 precinct is no longer in use, and where no 2017 precinct reaches. The Statewide Database
-adjusts its precinct shapes to fit Census blocks, so its lines can differ from the county's own along precinct edges;
-everywhere else the lookup uses the county's lines. The addresses come from the county's parcel and site address
-downloads. The current precincts in the same layer would let the lookup use the county's own lines everywhere.
-
-- **Statewide Database precinct map:** [download](https://statewidedatabase.org/pub/data/P26/c023/mprec_023_p26_v01.geojson.zip)
-- **County GIS:** https://cty-gis-web.co.humboldt.ca.us
-- **Precinct map:** [web page](https://humboldtgov.org/DocumentCenter/View/587) (Election Precincts shapefile, the 2017 special election's, not used); [map layer](https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Jurisdiction_Boundaries_Public/MapServer/18) (the same precincts as a layer, patched with SWDB's changes)
-- **Addresses:** [web page](https://humboldtgov.org/DocumentCenter/View/568) (LIS database, site addresses by parcel number, `lis3_Mod_20261102`)
-- **Parcels:** [web page](https://humboldtgov.org/DocumentCenter/View/562) (shapefile, `apnhum153sp`, 10/26)
-
-How well it matches: 99.9% of the county's parcel addresses (52,402 of 52,411); on the county's layer, patched with
-SWDB's map.
-
-## Download
-
-Humboldt's files are [`ca-12.zip`](https://github.com/usegis/data/releases/latest/download/ca-12.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Humboldt County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Humboldt County has 336 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Humboldt County, California, has 336 precincts:
 
 - [1CS-1](https://lookup.usegis.org/#12-1CS-1): Cutten, near Hemlock St and Fern St
 - [1CS-2](https://lookup.usegis.org/#12-1CS-2): Cutten, near Cypress St and Excelsior Rd
@@ -370,4 +350,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-12.zip) · [Privacy](../../privacy.md)

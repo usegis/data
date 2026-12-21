@@ -1,29 +1,14 @@
-# Nevada County
+# Nevada County, California
 
-These files show which voting precinct each Nevada County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Nevada County, California, to match 99.8% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Nevada County's public [precinct map](https://services1.arcgis.com/UvqJJ6GFv4u5BZQj/arcgis/rest/services/Voter_Precincts_PUBLIC/FeatureServer/0), as of August 2026.
+- **Parcels:** the county's public [parcels with site addresses](https://maps.nevadacountyca.gov/arcgis/rest/services/web_public/Open_Data_Layers_Nevada_County/FeatureServer/100).
+- **Road ranges:** the county's public [road map](https://maps.nevadacountyca.gov/arcgis/rest/services/web_public/Open_Data_Layers_Nevada_County/FeatureServer/1200).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both come from the county's public layers: its precinct layer and its parcels with site addresses, each parcel's middle
-standing in for the home, with its road layer filling in.
-
-- **County GIS:** https://maps.nevadacountyca.gov, https://services1.arcgis.com (nevcounty)
-- **Precinct map:** [map layer](https://services1.arcgis.com/UvqJJ6GFv4u5BZQj/arcgis/rest/services/Voter_Precincts_PUBLIC/FeatureServer/0) (8/26)
-- **Parcels:** [map layer](https://maps.nevadacountyca.gov/arcgis/rest/services/web_public/Open_Data_Layers_Nevada_County/FeatureServer/100)
-- **Road ranges:** [map layer](https://maps.nevadacountyca.gov/arcgis/rest/services/web_public/Open_Data_Layers_Nevada_County/FeatureServer/1200)
-
-How well it matches: 99.8% of the county's parcel addresses (61,753).
-
-## Download
-
-Nevada's files are [`ca-29.zip`](https://github.com/usegis/data/releases/latest/download/ca-29.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Nevada County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Nevada County has 464 precincts. Each links to the precinct on the map, with its name from the county in bold, and is
-described by the town and streets it covers, from the Census street map (TIGER 2026).
+Nevada County, California, has 464 precincts:
 
 - [100](https://lookup.usegis.org/#29-100): **PEARDALE**, Wild Life Ln and Mulberry Ln
 - [101](https://lookup.usegis.org/#29-101): **MARTIN**, Sontag Rd, Greenhorn Picnic Ground Access Rd and Greenhorn Access Rd
@@ -492,4 +477,4 @@ described by the town and streets it covers, from the Census street map (TIGER 2
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-29.zip) · [Privacy](../../privacy.md)

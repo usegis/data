@@ -1,34 +1,12 @@
-# Lassen County
+# Lassen County, California
 
-These files show which voting precinct each Lassen County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Lassen County, California, to put about 79% of addresses in the right precinct, an
+estimate, using these sources:
 
-## Where the data comes from
+- **Precinct map:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c035/mprec_035_p26_v01.geojson.zip).
+- **Addresses:** none; Census TIGER address ranges stand in.
 
-The precinct map is the Statewide Database's for the June 2026 primary, made from the precinct information the county
-sends the Statewide Database. The Statewide Database adjusts its precinct shapes to fit Census blocks, so its lines can
-differ from the county's own along precinct edges. Lassen publishes no addresses, so the lookup reads Census address
-ranges, filled in from the county's rural house numbers, which follow map coordinates. Checked against a parcel vendor's
-copy, that's about 79% right. Address points, parcels with site addresses, or the street guide would raise that to
-nearly 100%.
-
-- **Statewide Database precinct map:** [download](https://statewidedatabase.org/pub/data/P26/c035/mprec_035_p26_v01.geojson.zip)
-- **County GIS:** ArcGIS Online (lassencogis), nothing public for precincts or addresses
-- **Precinct map:** Not published
-- **Addresses:** none; Census TIGER address ranges stand in
-
-How well it matches: ~79%, an estimate: Census ranges, filled in from the county's rural house numbers, which follow UTM
-coordinates; against a parcel vendor's copy, 79.4% right, 1.6% wrong, the rest unanswered.
-
-## Download
-
-Lassen's files are [`ca-18.zip`](https://github.com/usegis/data/releases/latest/download/ca-18.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Lassen County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Lassen County has 57 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Lassen County, California, has 57 precincts:
 
 - [110](https://lookup.usegis.org/#18-110): Westwood and Spaulding, near Champs Flat Rd and Hidden Lakes
 - [111](https://lookup.usegis.org/#18-111): Westwood, near Elm St and Fir St
@@ -90,4 +68,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-18.zip) · [Privacy](../../privacy.md)

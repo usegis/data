@@ -1,28 +1,13 @@
-# Inyo County
+# Inyo County, California
 
-These files show which voting precinct each Inyo County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Inyo County, California, to match 100% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Inyo County's public [precinct map](https://gis.inyo.gov/server/rest/services/Election_Precincts/FeatureServer/1).
+- **Street guide:** the county's public [street guide](https://gis.inyo.gov/server/rest/services/AttributedAddresses/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The county publishes every address with its precinct as a public layer, next to its precinct map, so the lookup gives
-the county's own answer for each address. This is the simplest setup there is, and a model for other small counties.
-
-- **County GIS:** https://gis.inyo.gov
-- **Precinct map:** [map layer](https://gis.inyo.gov/server/rest/services/Election_Precincts/FeatureServer/1) (no date)
-- **Street guide:** [map layer](https://gis.inyo.gov/server/rest/services/AttributedAddresses/FeatureServer/0)
-
-How well it matches: 100%, against the county's own precinct for each address (11,061).
-
-## Download
-
-Inyo's files are [`ca-14.zip`](https://github.com/usegis/data/releases/latest/download/ca-14.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Inyo County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Inyo County has 100 precincts. Each links to the precinct on the map and is described by the town and streets it covers,
-from the Census street map (TIGER 2026).
+Inyo County, California, has 100 precincts:
 
 - [1001](https://lookup.usegis.org/#14-1001): Churchill Mine Rd, Silver Canyon Rd and Laws Poleta Rd
 - [1002](https://lookup.usegis.org/#14-1002): Joe Smith Rd, Silver Cyn Rd and Highway 6
@@ -127,4 +112,4 @@ from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-14.zip) · [Privacy](../../privacy.md)

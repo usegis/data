@@ -1,28 +1,13 @@
-# San Benito County
+# San Benito County, California
 
-These files show which voting precinct each San Benito County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for San Benito County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** San Benito County's public [precinct map](https://services2.arcgis.com/NjMFCzThTMQy3AJa/arcgis/rest/services/San_Benito_County_Base_Precincts_2026/FeatureServer/2), as of June 2026.
+- **Street guide:** the county's public [street guide](https://services2.arcgis.com/NjMFCzThTMQy3AJa/arcgis/rest/services/ArcOnline_Addresses/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The county publishes every address with its precinct as a public layer, next to its precinct map, so the lookup gives
-the county's own answer for each address.
-
-- **County GIS:** https://services2.arcgis.com (COSB)
-- **Precinct map:** [map layer](https://services2.arcgis.com/NjMFCzThTMQy3AJa/arcgis/rest/services/San_Benito_County_Base_Precincts_2026/FeatureServer/2) (6/26)
-- **Street guide:** [map layer](https://services2.arcgis.com/NjMFCzThTMQy3AJa/arcgis/rest/services/ArcOnline_Addresses/FeatureServer/0)
-
-How well it matches: 99.9%, against the county's own precinct for each address (21,667 of 21,687).
-
-## Download
-
-San Benito's files are [`ca-35.zip`](https://github.com/usegis/data/releases/latest/download/ca-35.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting San Benito County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-San Benito County has 193 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+San Benito County, California, has 193 precincts:
 
 - [1053110](https://lookup.usegis.org/#35-1053110): Hollister, near El Toro Dr and Hillcrest Rd
 - [1053520](https://lookup.usegis.org/#35-1053520): El Toro Dr
@@ -220,4 +205,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-35.zip) · [Privacy](../../privacy.md)

@@ -1,28 +1,13 @@
-# Del Norte County
+# Del Norte County, California
 
-These files show which voting precinct each Del Norte County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Del Norte County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** Del Norte County's public [precinct map](https://services3.arcgis.com/IkUDY1vRIUWiVvcz/arcgis/rest/services/Precincts2021/FeatureServer/0), as of May 2022.
+- **Parcels:** the county's public [parcels with site addresses](https://services3.arcgis.com/IkUDY1vRIUWiVvcz/arcgis/rest/services/Parcels_20241125/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both come from the county's public layers: its precinct layer and its parcels with site addresses, each parcel's middle
-standing in for the home.
-
-- **County GIS:** https://services3.arcgis.com
-- **Precinct map:** [map layer](https://services3.arcgis.com/IkUDY1vRIUWiVvcz/arcgis/rest/services/Precincts2021/FeatureServer/0) (5/22)
-- **Parcels:** [map layer](https://services3.arcgis.com/IkUDY1vRIUWiVvcz/arcgis/rest/services/Parcels_20241125/FeatureServer/0)
-
-How well it matches: 99.9% of the county's parcel addresses (all 12,511).
-
-## Download
-
-Del Norte's files are [`ca-08.zip`](https://github.com/usegis/data/releases/latest/download/ca-08.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Del Norte County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Del Norte County has 19 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Del Norte County, California, has 19 precincts:
 
 - [10](https://lookup.usegis.org/#08-10): Crescent City, near Front St and 5th St
 - [20](https://lookup.usegis.org/#08-20): Crescent City, near El Dorado St and Del Norte St
@@ -46,4 +31,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-08.zip) · [Privacy](../../privacy.md)

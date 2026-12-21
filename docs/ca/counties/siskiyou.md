@@ -1,36 +1,15 @@
-# Siskiyou County
+# Siskiyou County, California
 
-These files show which voting precinct each Siskiyou County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Siskiyou County, California, to match 99.81% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c093/mprec_093_p26_v01.geojson.zip).
+- **Precinct map:** the county's public [precinct map](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/ElectionPrecincts2022/FeatureServer/108) (June 2022, patched with SWDB's pieces).
+- **Street guide:** a street guide from the county's Registrar office, December 2026, used but not posted.
+- **Addresses:** the county's public [address points](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Siskiyou_County_Public_Address_Points/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the county's own Election Precincts 2022 layer, with pieces of the Statewide Database's map for the
-June 2026 primary in three precincts that map doesn't have, 1028 (Panther Meadows), 1030 (Edgewood 1) and 3028
-(Haystack), which hold almost no addresses. The Statewide Database adjusts its precinct shapes to fit Census blocks, so
-its lines can differ from the county's own along precinct edges. The street ranges come from the Registrar's street
-guide, which lists each street range with its precinct; the county's public address points and the map fill in streets
-the guide doesn't list. The layer shows Dunsmuir and Weed as areas with no precinct number. Where the street guide puts
-most of a Census block's addresses in another precinct, the outline follows the guide, which is how Dunsmuir's 2101 and
-2102 and Weed's 3111 and 3112 are drawn. Those numbers in the layer would let it stand on its own.
-
-- **Statewide Database precinct map:** [download](https://statewidedatabase.org/pub/data/P26/c093/mprec_093_p26_v01.geojson.zip)
-- **County GIS:** https://services3.arcgis.com (siskiyou)
-- **Precinct map:** [map layer](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/ElectionPrecincts2022/FeatureServer/108) (June 2022, patched with SWDB's pieces)
-- **Street guide:** a file from the county (Registrar, street guide), December 2026; used to build the lookup, not posted
-- **Addresses:** [map layer](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Siskiyou_County_Public_Address_Points/FeatureServer/0)
-
-How well it matches: 99.81%, against the Registrar's street guide (20,008 of 20,046 address points on its streets).
-
-## Download
-
-Siskiyou's files are [`ca-47.zip`](https://github.com/usegis/data/releases/latest/download/ca-47.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Siskiyou County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Siskiyou County has 85 precincts. Each links to the precinct on the map, with its name from the county in bold, and is
-described by the town and streets it covers, from the Census street map (TIGER 2026).
+Siskiyou County, California, has 85 precincts:
 
 - [1001](https://lookup.usegis.org/#47-1001): **Bogus**, Ager Beswick Rd, Copco Lake and Patricia Ave
 - [1002](https://lookup.usegis.org/#47-1002): **Montague 2**, Airport Willow Creek Rd, Muttoon Gulch and Paradise Craggy Mountain Rd
@@ -120,4 +99,4 @@ described by the town and streets it covers, from the Census street map (TIGER 2
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-47.zip) · [Privacy](../../privacy.md)

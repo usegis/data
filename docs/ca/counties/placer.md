@@ -1,28 +1,13 @@
-# Placer County
+# Placer County, California
 
-These files show which voting precinct each Placer County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Placer County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** a precinct map from the county's Elections office, September 2026, used but not posted.
+- **Addresses:** the county's public [address points](https://services3.arcgis.com/KkgpUIloCxkczPwY/arcgis/rest/services/Placer_County_Address_Points/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is a file from the county, September 2026, which the lookup uses but doesn't post; the county's March
-2026 map was a public layer. The addresses are the county's public address points.
-
-- **County GIS:** https://services3.arcgis.com (woolpertinc)
-- **Precinct map:** a file from the county (Elections), September 2026; used to build the lookup, not posted
-- **Addresses:** [map layer](https://services3.arcgis.com/KkgpUIloCxkczPwY/arcgis/rest/services/Placer_County_Address_Points/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points (178,053 of 178,080).
-
-## Download
-
-Placer's files are [`ca-31.zip`](https://github.com/usegis/data/releases/latest/download/ca-31.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Placer County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Placer County has 881 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Placer County, California, has 881 precincts:
 
 - [131101](https://lookup.usegis.org/#31-131101): Browning St, Lowell St and Locust Rd
 - [131102](https://lookup.usegis.org/#31-131102): Colburn St, El Verano Rd and El Modena Ave
@@ -908,4 +893,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-31.zip) · [Privacy](../../privacy.md)

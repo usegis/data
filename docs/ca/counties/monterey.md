@@ -1,28 +1,13 @@
-# Monterey County
+# Monterey County, California
 
-These files show which voting precinct each Monterey County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Monterey County, California, to match 100% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Monterey County's public [precinct map](https://www.countyofmonterey.gov/government/departments-a-h/elections/candidates/voter-data-and-gis-shape-files/), as of August 2026.
+- **Street guide:** the county's public [street guide](https://www.countyofmonterey.gov/government/departments-a-h/elections/candidates/voter-data-and-gis-shape-files/), as of August 2026.
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both come from the Elections Department's downloads, August 2026: the precinct shapefile and the street guide, each
-address with its precinct. So the lookup gives the county's own answer for each address. The files are saved by hand
-each election, since the site turns away scripts.
-
-- **Precinct map:** [web page](https://www.countyofmonterey.gov/government/departments-a-h/elections/candidates/voter-data-and-gis-shape-files/) (`2026-11-03 Precincts.zip`, 8/26)
-- **Street guide:** [web page](https://www.countyofmonterey.gov/government/departments-a-h/elections/candidates/voter-data-and-gis-shape-files/) (`SGMJ001 Street Data.zip`, 8/26)
-
-How well it matches: 100%, against the county's own precinct for each address (116,262 of 116,263).
-
-## Download
-
-Monterey's files are [`ca-27.zip`](https://github.com/usegis/data/releases/latest/download/ca-27.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Monterey County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Monterey County has 457 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Monterey County, California, has 457 precincts:
 
 - [1S10011](https://lookup.usegis.org/#27-1S10011): Salinas, near Alamo Way and Gardner Ave
 - [1S10012](https://lookup.usegis.org/#27-1S10012): Salinas, near Acosta Plz and Pacific Ave
@@ -484,4 +469,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-27.zip) · [Privacy](../../privacy.md)

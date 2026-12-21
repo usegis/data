@@ -1,28 +1,13 @@
-# San Francisco County
+# San Francisco County, California
 
-These files show which voting precinct each San Francisco County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for San Francisco County, California, to match 100% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** San Francisco County's public [precinct map](https://sfelections.org/tools/election_data/datasets.php), as of December 2025.
+- **Street guide:** the county's public [street guide](https://sfelections.org/tools/election_data/datasets.php), as of October 2026.
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both come from the Department of Elections' downloads: the precinct shapefile and the street guide, each address with
-its precinct. So the lookup gives the county's own answer for each address. The files are saved by hand each election,
-since the site turns away scripts.
-
-- **Precinct map:** [web page](https://sfelections.org/tools/election_data/datasets.php) (`SF_DOE_PREC_2025_12_10_pg.zip`, 12/25)
-- **Street guide:** [web page](https://sfelections.org/tools/election_data/datasets.php) (`SGMJ001_StreetExtract`, 10/26)
-
-How well it matches: 100%, against the county's own precinct for each address (223,562 of 223,565).
-
-## Download
-
-San Francisco's files are [`ca-38.zip`](https://github.com/usegis/data/releases/latest/download/ca-38.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting San Francisco County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-San Francisco County has 512 precincts. Each links to the precinct on the map and is described by the town and streets
-it covers, from the Census street map (TIGER 2026).
+San Francisco County, California, has 512 precincts:
 
 - [1101](https://lookup.usegis.org/#38-1101): San Francisco, near Beverly St and Monticello St
 - [1102](https://lookup.usegis.org/#38-1102): San Francisco, near Randolph St and Ralston St
@@ -539,4 +524,4 @@ it covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-38.zip) · [Privacy](../../privacy.md)

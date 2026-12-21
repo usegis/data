@@ -1,32 +1,15 @@
-# Yuba County
+# Yuba County, California
 
-These files show which voting precinct each Yuba County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Yuba County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Yuba County's public [precinct map](https://services5.arcgis.com/THtdW72WxYCCmIVL/arcgis/rest/services/ConsolidatedVotingPrecinct_082026/FeatureServer/0) (consolidated precincts only).
+- **Precinct map:** the county's public [precinct map](https://gis.yuba.org/arcgis/rest/services/Public_MapService_MIL1/MapServer) (not current).
+- **Addresses:** the county's public [address points](https://gis.yuba.org/arcgis/rest/services/Addressing/Addressing_public/FeatureServer/0).
+- **Precinct map:** a precinct map from the county, August 2026, used but not posted.
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is a file from the county, August 2026, from a records request, which the lookup uses but doesn't post.
-The county publishes its consolidated precincts, which group several registration precincts for an election, but not the
-registration precincts themselves; a registration precinct layer next to them would keep the lookup current after each
-redraw without a new file. The addresses are the county's public address points.
-
-- **County GIS:** https://gis.yuba.org, https://services5.arcgis.com
-- **Precinct map:** [map layer](https://services5.arcgis.com/THtdW72WxYCCmIVL/arcgis/rest/services/ConsolidatedVotingPrecinct_082026/FeatureServer/0) (consolidated precincts only)
-- **Precinct map:** [map layer](https://gis.yuba.org/arcgis/rest/services/Public_MapService_MIL1/MapServer) (`Precinct` layer, not current)
-- **Addresses:** [map layer](https://gis.yuba.org/arcgis/rest/services/Addressing/Addressing_public/FeatureServer/0)
-- **Precinct map:** a file from the county, August 2026; used to build the lookup, not posted
-
-How well it matches: 99.9% of the county's address points (33,834 of 33,835).
-
-## Download
-
-Yuba's files are [`ca-58.zip`](https://github.com/usegis/data/releases/latest/download/ca-58.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Yuba County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Yuba County has 77 precincts. Each links to the precinct on the map and is described by the town and streets it covers,
-from the Census street map (TIGER 2026).
+Yuba County, California, has 77 precincts:
 
 - [1001](https://lookup.usegis.org/#58-1001): Linda, near Moss Glen Loop and Cobbler Ln
 - [1002](https://lookup.usegis.org/#58-1002): Linda, near Pond View Dr and Rupert Ave
@@ -108,4 +91,4 @@ from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-58.zip) · [Privacy](../../privacy.md)

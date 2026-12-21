@@ -1,28 +1,13 @@
-# Mono County
+# Mono County, California
 
-These files show which voting precinct each Mono County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Mono County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Mono County's public [precinct map](https://gis.mono.ca.gov/webgis/rest/services/OpenData/Districts/MapServer/22), as of June 2024.
+- **Addresses:** the county's public [address points](https://gis.mono.ca.gov/webgis/rest/services/OpenData/e911/MapServer/2).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://gis.mono.ca.gov
-- **Precinct map:** [map layer](https://gis.mono.ca.gov/webgis/rest/services/OpenData/Districts/MapServer/22) (6/24)
-- **Addresses:** [map layer](https://gis.mono.ca.gov/webgis/rest/services/OpenData/e911/MapServer/2)
-
-How well it matches: 99.9% of the county's address points (9,150 of 9,152).
-
-## Download
-
-Mono's files are [`ca-26.zip`](https://github.com/usegis/data/releases/latest/download/ca-26.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Mono County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Mono County has 12 precincts. Each links to the precinct on the map and is described by the town and streets it covers,
-from the Census street map (TIGER 2026).
+Mono County, California, has 12 precincts:
 
 - [1](https://lookup.usegis.org/#26-1): Coleville and Topaz, near Mill Canyon Rd and Topaz Lake
 - [3](https://lookup.usegis.org/#26-3): Bridgeport and Twin Lakes, near Twin Lakes Rd and Twin Lakes
@@ -39,4 +24,4 @@ from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-26.zip) · [Privacy](../../privacy.md)

@@ -1,28 +1,13 @@
-# Riverside County
+# Riverside County, California
 
-These files show which voting precinct each Riverside County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Riverside County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** Riverside County's public [precinct map](https://services1.arcgis.com/pWmBUdSlVpXStHU6/arcgis/rest/services/Regular_Precincts_from_Feb_2/FeatureServer/0), as of June 2026.
+- **Addresses:** the county's public [address points](https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/General/MapServer/10).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both come from the county's public layers: precincts as of February 2026, and its address points. When November's lines
-are in the same layer, the lookup will follow on its own.
-
-- **County GIS:** https://gis.countyofriverside.us, https://services1.arcgis.com (CountyofRiverside)
-- **Precinct map:** [map layer](https://services1.arcgis.com/pWmBUdSlVpXStHU6/arcgis/rest/services/Regular_Precincts_from_Feb_2/FeatureServer/0) (6/26)
-- **Addresses:** [map layer](https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/General/MapServer/10)
-
-How well it matches: 99.9% of the county's address points (757,650 of 757,698).
-
-## Download
-
-Riverside's files are [`ca-33.zip`](https://github.com/usegis/data/releases/latest/download/ca-33.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Riverside County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Riverside County has 3,957 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Riverside County, California, has 3,957 precincts:
 
 - [101100](https://lookup.usegis.org/#33-101100): Jurupa Valley, near Summer Blossom St and Woodrose St
 - [101101](https://lookup.usegis.org/#33-101101): Jurupa Valley, near Reagan Rd and De Anza Plz
@@ -3984,4 +3969,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-33.zip) · [Privacy](../../privacy.md)

@@ -1,29 +1,13 @@
-# Kings County
+# Kings County, California
 
-These files show which voting precinct each Kings County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Kings County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** a precinct map from the county, December 2026, used but not posted.
+- **Addresses:** the county's public [address points](https://services3.arcgis.com/24gLq1DBBzDfd0cZ/arcgis/rest/services/Elections_Address/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is a file from the county, December 2026, which the lookup uses but doesn't post. The addresses are the
-Elections Department's public address layer. A precinct layer next to those addresses would keep the lookup current
-after each redraw without a new file.
-
-- **County GIS:** https://services3.arcgis.com
-- **Precinct map:** a file from the county, December 2026; used to build the lookup, not posted
-- **Addresses:** [map layer](https://services3.arcgis.com/24gLq1DBBzDfd0cZ/arcgis/rest/services/Elections_Address/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points (43,684 of 43,688).
-
-## Download
-
-Kings's files are [`ca-16.zip`](https://github.com/usegis/data/releases/latest/download/ca-16.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Kings County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Kings County has 720 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Kings County, California, has 720 precincts:
 
 - [12001](https://lookup.usegis.org/#16-12001): Lemoore, near Fox St and Fox Dr
 - [12002](https://lookup.usegis.org/#16-12002): Lemoore, near Devon Dr and Cantebury Dr
@@ -748,4 +732,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-16.zip) · [Privacy](../../privacy.md)

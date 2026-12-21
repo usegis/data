@@ -1,30 +1,14 @@
-# Santa Clara County
+# Santa Clara County, California
 
-These files show which voting precinct each Santa Clara County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Santa Clara County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** a precinct map from the county, November 2026, used but not posted.
+- **Addresses:** the county's public [address points](https://maps.santaclaracounty.gov/server/rest/services/opendata/SCCGISHUB/MapServer/8) (2020).
+- **Parcels:** the county's public [parcels with site addresses](https://data.sccgov.org/Government/Parcels/ubcd-cewv/about_data) (filling in).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is a file from the county, November 2026, which the lookup uses but doesn't post. The addresses are the
-county's public address points, from 2020, with FY2026 parcels filling in homes built since. Current address points
-would cover new homes directly.
-
-- **County GIS:** https://maps.santaclaracounty.gov
-- **Precinct map:** a file from the county, November 2026; used to build the lookup, not posted
-- **Addresses:** [map layer](https://maps.santaclaracounty.gov/server/rest/services/opendata/SCCGISHUB/MapServer/8) (2020)
-- **Parcels:** [web page](https://data.sccgov.org/Government/Parcels/ubcd-cewv/about_data) (filling in)
-
-How well it matches: 99.9% of the county's 2020 address points and FY2026 parcel addresses (468,128 of 468,348).
-
-## Download
-
-Santa Clara's files are [`ca-43.zip`](https://github.com/usegis/data/releases/latest/download/ca-43.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Santa Clara County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Santa Clara County has 2,515 precincts. Each links to the precinct on the map and is described by the town and streets
-it covers, from the Census street map (TIGER 2026).
+Santa Clara County, California, has 2,515 precincts:
 
 - [2001](https://lookup.usegis.org/#43-2001): Palo Alto, near Lambert Ave and Fernando Ave
 - [2002](https://lookup.usegis.org/#43-2002): Palo Alto, near Urban Ln and Encina Ave
@@ -2544,4 +2528,4 @@ it covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-43.zip) · [Privacy](../../privacy.md)

@@ -1,28 +1,13 @@
-# Solano County
+# Solano County, California
 
-These files show which voting precinct each Solano County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Solano County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Solano County's public [precinct map](https://services8.arcgis.com/yZMpWjUY470LlO5I/arcgis/rest/services/current_election_precincts/FeatureServer/0), as of October 2026.
+- **Addresses:** the county's public [address points](https://services2.arcgis.com/SCn6czzcqKAFwdGU/arcgis/rest/services/Address_Points/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://services8.arcgis.com (solano-county), https://services2.arcgis.com (DoITGIS)
-- **Precinct map:** [map layer](https://services8.arcgis.com/yZMpWjUY470LlO5I/arcgis/rest/services/current_election_precincts/FeatureServer/0) (10/26)
-- **Addresses:** [map layer](https://services2.arcgis.com/SCn6czzcqKAFwdGU/arcgis/rest/services/Address_Points/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points (151,059 of 151,137).
-
-## Download
-
-Solano's files are [`ca-48.zip`](https://github.com/usegis/data/releases/latest/download/ca-48.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Solano County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Solano County has 681 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Solano County, California, has 681 precincts:
 
 - [17005](https://lookup.usegis.org/#48-17005): Vallejo, near Coloma Way and River Pines Way
 - [17010](https://lookup.usegis.org/#48-17010): Vallejo, near Obrien Cir and Jack London Dr
@@ -708,4 +693,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-48.zip) · [Privacy](../../privacy.md)

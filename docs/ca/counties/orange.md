@@ -1,28 +1,13 @@
-# Orange County
+# Orange County, California
 
-These files show which voting precinct each Orange County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Orange County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Orange County's public [precinct map](https://ocvote.gov/bin/maps/shapefiles/zip/Precincts_KMZ/OC_Precinct_2026_GE.zip), as of August 2026.
+- **Addresses:** the county's public [address points](https://services7.arcgis.com/vhU7TaevMOAtV9Qd/arcgis/rest/services/OC_Addresses_20260811/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the Registrar's download, August 2026, saved by hand each election. The addresses are the Sheriff's
-public address points. A precinct layer would keep the lookup current without a new download.
-
-- **County GIS:** https://www.ocgis.com, https://services7.arcgis.com (the Sheriff)
-- **Precinct map:** [download](https://ocvote.gov/bin/maps/shapefiles/zip/Precincts_KMZ/OC_Precinct_2026_GE.zip) (8/26)
-- **Addresses:** [map layer](https://services7.arcgis.com/vhU7TaevMOAtV9Qd/arcgis/rest/services/OC_Addresses_20260811/FeatureServer/0)
-
-How well it matches: 99.9% of the Sheriff's address points (851,303 of 851,402).
-
-## Download
-
-Orange's files are [`ca-30.zip`](https://github.com/usegis/data/releases/latest/download/ca-30.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Orange County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Orange County has 2,032 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Orange County, California, has 2,032 precincts:
 
 - [2001](https://lookup.usegis.org/#30-2001): Anaheim, near Raymond Basin and N Patt St
 - [2002](https://lookup.usegis.org/#30-2002): Anaheim, near E Miraloma Way and N Sunshine Way
@@ -2059,4 +2044,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-30.zip) · [Privacy](../../privacy.md)

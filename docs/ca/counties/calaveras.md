@@ -1,28 +1,13 @@
-# Calaveras County
+# Calaveras County, California
 
-These files show which voting precinct each Calaveras County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Calaveras County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** Calaveras County's public [precinct map](https://gisportal.calaverascounty.gov/server/rest/services/Hosted/ELECTIONS_PRECINCTS_PUBLIC/FeatureServer/2), as of June 2024.
+- **Addresses:** the county's public [address points](https://gisportal.calaverascounty.gov/server/rest/services/Hosted/ADDRESSING_POINTS_PUBLIC/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://gisportal.calaverascounty.gov
-- **Precinct map:** [map layer](https://gisportal.calaverascounty.gov/server/rest/services/Hosted/ELECTIONS_PRECINCTS_PUBLIC/FeatureServer/2) (6/24)
-- **Addresses:** [map layer](https://gisportal.calaverascounty.gov/server/rest/services/Hosted/ADDRESSING_POINTS_PUBLIC/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points (38,286 of 38,321).
-
-## Download
-
-Calaveras's files are [`ca-05.zip`](https://github.com/usegis/data/releases/latest/download/ca-05.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Calaveras County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Calaveras County has 29 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Calaveras County, California, has 29 precincts:
 
 - [110](https://lookup.usegis.org/#05-110): San Andreas, near Pope St and Sunset St
 - [120](https://lookup.usegis.org/#05-120): San Andreas, near Pool Station Rd and Gourley Reservoir
@@ -56,4 +41,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-05.zip) · [Privacy](../../privacy.md)

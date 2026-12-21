@@ -1,28 +1,13 @@
-# Tulare County
+# Tulare County, California
 
-These files show which voting precinct each Tulare County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Tulare County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** a precinct map from the county, October 2026, used but not posted.
+- **Addresses:** the county's public [address points](https://services2.arcgis.com/bYBANhmQGwSSLC0l/ArcGIS/rest/services/SiteStructureAddressPoints/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is a file from the county, October 2026, from a records request, which the lookup uses but doesn't
-post. The addresses are the county's public address points.
-
-- **County GIS:** https://services2.arcgis.com (TulareCounty)
-- **Precinct map:** a file from the county, October 2026; used to build the lookup, not posted
-- **Addresses:** [map layer](https://services2.arcgis.com/bYBANhmQGwSSLC0l/ArcGIS/rest/services/SiteStructureAddressPoints/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points (144,567 of 144,587).
-
-## Download
-
-Tulare's files are [`ca-54.zip`](https://github.com/usegis/data/releases/latest/download/ca-54.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Tulare County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Tulare County has 2,098 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Tulare County, California, has 2,098 precincts:
 
 - [1021001](https://lookup.usegis.org/#54-1021001): Exeter, near Mary Ct
 - [1021002](https://lookup.usegis.org/#54-1021002): Exeter, near Patricia Ave and Janet Dr
@@ -2125,4 +2110,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-54.zip) · [Privacy](../../privacy.md)

@@ -1,31 +1,14 @@
-# Lake County
+# Lake County, California
 
-These files show which voting precinct each Lake County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Lake County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Lake County's public [precinct map](https://gis.lakecountyca.gov/server/rest/services/Districts/Districts/MapServer/1) (2025, names only; numbers from Elections).
+- **Parcels:** the county's public [parcels with site addresses](https://gis.lakecountyca.gov/server/rest/services/Parcels/MapServer/0).
+- **Road ranges:** the county's public [road map](https://gis.lakecountyca.gov/server/rest/services/Elections/Roads/MapServer/1).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the county's own 2025 precinct layer, which names each precinct. The numbers come from a list
-Elections sent in December 2026, which has a number for every name on the layer. The addresses are site addresses on the
-county's public parcel layer, with its road layer filling in. Numbers on the county's precinct layer would keep the
-lookup current without a separate list.
-
-- **County GIS:** https://gis.lakecountyca.gov
-- **Precinct map:** [map layer](https://gis.lakecountyca.gov/server/rest/services/Districts/Districts/MapServer/1) (2025, names only; numbers from Elections)
-- **Parcels:** [map layer](https://gis.lakecountyca.gov/server/rest/services/Parcels/MapServer/0)
-- **Road ranges:** [map layer](https://gis.lakecountyca.gov/server/rest/services/Elections/Roads/MapServer/1)
-
-How well it matches: 99.9% of the county's parcel addresses (63,219 of 63,229).
-
-## Download
-
-Lake's files are [`ca-17.zip`](https://github.com/usegis/data/releases/latest/download/ca-17.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Lake County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Lake County has 81 precincts. Each links to the precinct on the map, with its name from the county in bold, and is
-described by the town and streets it covers, from the Census street map (TIGER 2026).
+Lake County, California, has 81 precincts:
 
 - [101](https://lookup.usegis.org/#17-101): **CL Old Hwy**, Clearlake, near Lakeside Dr and Huron Ave
 - [103](https://lookup.usegis.org/#17-103): **CL Village**, Clearlake and Lower Lake, near Lakeview Way and Highlands Harbor Rd
@@ -111,4 +94,4 @@ described by the town and streets it covers, from the Census street map (TIGER 2
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-17.zip) · [Privacy](../../privacy.md)

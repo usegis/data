@@ -1,32 +1,15 @@
-# San Joaquin County
+# San Joaquin County, California
 
-These files show which voting precinct each San Joaquin County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for San Joaquin County, California, to match 99.9% of public addresses to a precinct using
+these sources:
 
-## Where the data comes from
+- **Precinct map:** San Joaquin County's public [precinct map](https://services2.arcgis.com/GQhSReJEO6f7tsvy/arcgis/rest/services/Precincts_24G_JV/FeatureServer/16), as of September 2026.
+- **Addresses:** the county's public [address points](https://sjmap.org/server/rest/services/Apps/DistrictViewerSvc/MapServer/1).
+- **Parcels:** the county's public [parcels with site addresses](https://san-joaquin-county-public-works-sjc-gis.hub.arcgis.com/api/download/v1/items/03f97b03d2614a6b8505dd16962a0922/geojson?layers=0) (filling in).
+- **Road ranges:** the county's public [road map](https://sjmap.org/gisdata/Streets.zip).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The precinct map is the county's public layer. The addresses are pieced together: the District Viewer's address points,
-Public Works' parcels with site addresses, and the county's street ranges. Stockton's 2020 address points, not used to
-build, agree with the lookup on 99.59% of the addresses it answers.
-
-- **County GIS:** https://sjmap.org, https://services2.arcgis.com (sjc-gis)
-- **Precinct map:** [map layer](https://services2.arcgis.com/GQhSReJEO6f7tsvy/arcgis/rest/services/Precincts_24G_JV/FeatureServer/16) (9/26)
-- **Addresses:** [map layer](https://sjmap.org/server/rest/services/Apps/DistrictViewerSvc/MapServer/1)
-- **Parcels:** [web page](https://san-joaquin-county-public-works-sjc-gis.hub.arcgis.com/api/download/v1/items/03f97b03d2614a6b8505dd16962a0922/geojson?layers=0) (filling in)
-- **Road ranges:** [download](https://sjmap.org/gisdata/Streets.zip)
-
-How well it matches: 99.9% of the county's address points and parcel addresses (254,347 of 254,371); Stockton's 2020
-points, not used to build, are an independent check: 99.59% right where answered.
-
-## Download
-
-San Joaquin's files are [`ca-39.zip`](https://github.com/usegis/data/releases/latest/download/ca-39.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting San Joaquin County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-San Joaquin County has 1,176 precincts. Each links to the precinct on the map and is described by the town and streets
-it covers, from the Census street map (TIGER 2026).
+San Joaquin County, California, has 1,176 precincts:
 
 - [10101](https://lookup.usegis.org/#39-10101): Stockton, near Port Trinity Cir and Hawaii Ave
 - [10102](https://lookup.usegis.org/#39-10102): Stockton, near W 2nd St and Moss Garden Ave
@@ -1207,4 +1190,4 @@ it covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-39.zip) · [Privacy](../../privacy.md)

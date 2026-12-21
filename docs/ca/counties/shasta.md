@@ -1,28 +1,13 @@
-# Shasta County
+# Shasta County, California
 
-These files show which voting precinct each Shasta County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Shasta County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Shasta County's public [precinct map](https://gis.shastacounty.gov/arcgis/rest/services/Internet/November_2026_General_Election/FeatureServer/8).
+- **Addresses:** the county's public [address points](https://gis.shastacounty.gov/arcgis/rest/services/OpenData/Address_Points/FeatureServer/1).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://gis.shastacounty.gov
-- **Precinct map:** [map layer](https://gis.shastacounty.gov/arcgis/rest/services/Internet/November_2026_General_Election/FeatureServer/8) (no date)
-- **Addresses:** [map layer](https://gis.shastacounty.gov/arcgis/rest/services/OpenData/Address_Points/FeatureServer/1)
-
-How well it matches: 99.9% of the county's address points (all 78,294).
-
-## Download
-
-Shasta's files are [`ca-45.zip`](https://github.com/usegis/data/releases/latest/download/ca-45.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Shasta County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Shasta County has 276 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Shasta County, California, has 276 precincts:
 
 - [120390](https://lookup.usegis.org/#45-120390): Redding, near Lowden Ln and Hartnell Ave
 - [120400](https://lookup.usegis.org/#45-120400): Redding, near Irwin Rd and Reservoir Ln
@@ -303,4 +288,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-45.zip) · [Privacy](../../privacy.md)

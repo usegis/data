@@ -1,28 +1,13 @@
-# Marin County
+# Marin County, California
 
-These files show which voting precinct each Marin County address is in. Try them in the [precinct
-lookup](https://lookup.usegis.org/).
+Street ranges are generated for Marin County, California, to match 99.9% of public addresses to a precinct using these
+sources:
 
-## Where the data comes from
+- **Precinct map:** Marin County's public [precinct map](https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/Subprecincts/FeatureServer/7), as of September 2026.
+- **Addresses:** the county's public [address points](https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/SITUS_ADDRESS_POINT/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
-time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
-
-- **County GIS:** https://services6.arcgis.com (marincounty)
-- **Precinct map:** [map layer](https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/Subprecincts/FeatureServer/7) (9/26)
-- **Addresses:** [map layer](https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/SITUS_ADDRESS_POINT/FeatureServer/0)
-
-How well it matches: 99.9% of the county's address points (91,598 of 91,605).
-
-## Download
-
-Marin's files are [`ca-21.zip`](https://github.com/usegis/data/releases/latest/download/ca-21.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Marin County, and the zip includes the county's disclaimer.
-
-## Precincts
-
-Marin County has 262 precincts. Each links to the precinct on the map and is described by the town and streets it
-covers, from the Census street map (TIGER 2026).
+Marin County, California, has 262 precincts:
 
 - [10903](https://lookup.usegis.org/#21-10903): San Rafael, near Bamboo Ter and Butternut Dr
 - [10905](https://lookup.usegis.org/#21-10905): San Rafael, near Surrey Ln and Forest Ln
@@ -289,4 +274,4 @@ covers, from the Census street map (TIGER 2026).
 
 ---
 
-[All counties](../gis-data.md) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-21.zip) · [Privacy](../../privacy.md)
