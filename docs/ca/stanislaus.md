@@ -9,1327 +9,1327 @@ these sources:
 
 Stanislaus County, California, has 1,321 precincts:
 
-- [1090021](https://lookup.usegis.org/#50-1090021): Hickory Ave
-- [1090031](https://lookup.usegis.org/#50-1090031): Grayson, near Mary St and Martha St
-- [1090061](https://lookup.usegis.org/#50-1090061): Sequoia Ave
-- [1120011](https://lookup.usegis.org/#50-1120011): Shoemake Ave
-- [1150021](https://lookup.usegis.org/#50-1150021): Tim Bell Rd
-- [1180011](https://lookup.usegis.org/#50-1180011): W Main St, W Linwood Ave and S Morgan Rd
-- [1200031](https://lookup.usegis.org/#50-1200031): Dorsey Rd, 28 Mile Rd and Woodward Reservoir
-- [1200041](https://lookup.usegis.org/#50-1200041): Orange Blossom, along Orange Blossom Rd
-- [1310021](https://lookup.usegis.org/#50-1310021): Along Hazeldean Rd
-- [1310022](https://lookup.usegis.org/#50-1310022): Near State Hwy 132
-- [10100100](https://lookup.usegis.org/#50-10100100): Modesto, near S Riverside Dr and Doherty Ave
-- [10100200](https://lookup.usegis.org/#50-10100200): Santa Rita Ave, S Santa Rosa Ave and N Santa Rosa Ave
-- [10100300](https://lookup.usegis.org/#50-10100300): Airport and Modesto, near Lapham Dr and Mono Dr
-- [10100400](https://lookup.usegis.org/#50-10100400): Modesto, near Spenker Ave and Daly Ave
-- [10100500](https://lookup.usegis.org/#50-10100500): Airport and Modesto, near Oregon Dr and Tenaya Dr
-- [10100601](https://lookup.usegis.org/#50-10100601): Airport and Modesto, near Angle Ln and Kerr Ave
-- [10100602](https://lookup.usegis.org/#50-10100602): Airport and Modesto, near S Conejo Ave
-- [10200102](https://lookup.usegis.org/#50-10200102): S 7th St and Blankenburg Ave
-- [10200103](https://lookup.usegis.org/#50-10200103): Zeff Rd
-- [10200104](https://lookup.usegis.org/#50-10200104): Zeff Rd
-- [10200200](https://lookup.usegis.org/#50-10200200): El Camino Ave
-- [10200301](https://lookup.usegis.org/#50-10200301): Parklawn and Ceres, near Atlantic Dr and Olivero Rd
-- [10200302](https://lookup.usegis.org/#50-10200302): Morgan Rd
-- [10200400](https://lookup.usegis.org/#50-10200400): Ceres, near E Service-Road and Service Rd
-- [10200500](https://lookup.usegis.org/#50-10200500): Bret Harte, near Butte Ave and Spokane St
-- [10200600](https://lookup.usegis.org/#50-10200600): Bret Harte, near Imperial Ave and Lassen Ave
-- [10200701](https://lookup.usegis.org/#50-10200701): Riverdale Park
-- [10200702](https://lookup.usegis.org/#50-10200702): Riverdale Park, near Parkdale Dr and W Hatch Rd
-- [10200703](https://lookup.usegis.org/#50-10200703): Riverdale Park, near Poland Rd and W Whitmore Ave
-- [10200704](https://lookup.usegis.org/#50-10200704): Riverdale Park, near Riverdale Ave and S Rosemore Ave
-- [10200800](https://lookup.usegis.org/#50-10200800): W Don Pedro Rd and W Svc Rd
-- [10201000](https://lookup.usegis.org/#50-10201000): Crows Landing Rd, Flamingo Dr and Lodi Ave
-- [10201100](https://lookup.usegis.org/#50-10201100): Modesto, near Crystal Ave and W Hatch Rd
-- [10201201](https://lookup.usegis.org/#50-10201201): W Svc Rd, W Hackett Rd and S Carpenter Rd
-- [10201202](https://lookup.usegis.org/#50-10201202): W Svc Rd and Tuolumne River
-- [10201400](https://lookup.usegis.org/#50-10201400): Bret Harte and Modesto, near Tucson Ave and Plumas Ave
-- [10201501](https://lookup.usegis.org/#50-10201501): E Hatch Rd, S 7th St and Pecos Ave
-- [10300101](https://lookup.usegis.org/#50-10300101): Ceres, near Columbard Way and Colombard Way
-- [10300102](https://lookup.usegis.org/#50-10300102): Ceres, near Sausalito Dr and Stonum Rd
-- [10300201](https://lookup.usegis.org/#50-10300201): Ceres, near Dale Ave and Joy Ave
-- [10300202](https://lookup.usegis.org/#50-10300202): Ceres, near Glen Ridge Dr and Glen Harbor Dr
-- [10300301](https://lookup.usegis.org/#50-10300301): Ceres, near El Camino Ave and Lawrence St
-- [10300302](https://lookup.usegis.org/#50-10300302): Ceres, near Collins Rd and Don Pedro Ave
-- [10300401](https://lookup.usegis.org/#50-10300401): Ceres, near Memorial Dr and Hollister St
-- [10300402](https://lookup.usegis.org/#50-10300402): Ceres, near Caswell Ave and Thomas St
-- [10300403](https://lookup.usegis.org/#50-10300403): Ceres, near Herndon Rd and Richland Ave
-- [10300500](https://lookup.usegis.org/#50-10300500): Ceres, near Georgeann Pl and Morgan Rd
-- [10300601](https://lookup.usegis.org/#50-10300601): Ceres, near Villa Ramon Dr and Kay St
-- [10300602](https://lookup.usegis.org/#50-10300602): Ceres, near Vernal Dr and Roswell Way
-- [10300701](https://lookup.usegis.org/#50-10300701): Ceres, near Grandview Ave and Giddings St
-- [10300702](https://lookup.usegis.org/#50-10300702): Ceres, near Richard Way and Evans Rd
-- [10300801](https://lookup.usegis.org/#50-10300801): Ceres, near Venus Dr and Trina Ln
-- [10300802](https://lookup.usegis.org/#50-10300802): Ceres, near Dupre Dr and Milky Way
-- [10300901](https://lookup.usegis.org/#50-10300901): Ceres, near Riverpark Dr and River Creek Dr
-- [10300902](https://lookup.usegis.org/#50-10300902): Ceres, near Riverbend Dr and Canyon Falls Dr
-- [10301000](https://lookup.usegis.org/#50-10301000): Ceres, near El Circulo Dr and Fowler Rd
-- [10301100](https://lookup.usegis.org/#50-10301100): Ceres, near Lucchesi Ln and Vlach Way
-- [10301201](https://lookup.usegis.org/#50-10301201): Ceres, near Acorn Ln and E Hatch Rd
-- [10301202](https://lookup.usegis.org/#50-10301202): Ceres, near Ridgeway Dr and Capital Dr
-- [10301203](https://lookup.usegis.org/#50-10301203): Ceres, near Hale Aloha Way and Mauna Loa Dr
-- [10301301](https://lookup.usegis.org/#50-10301301): Ceres, near Holly Cir and Veda Dr
-- [10301302](https://lookup.usegis.org/#50-10301302): Ceres, near Christy Ln and Archcliffe Dr
-- [10301401](https://lookup.usegis.org/#50-10301401): Ceres, near Industrial Way and Hackett Rd
-- [10301402](https://lookup.usegis.org/#50-10301402): Ceres, near Nimrood Dr and Don Pedro Ave
-- [10301403](https://lookup.usegis.org/#50-10301403): Ceres, near Farris Ave and Arving Ln
-- [10301404](https://lookup.usegis.org/#50-10301404): Ceres, near Railroad Ave and West Ave
-- [10301501](https://lookup.usegis.org/#50-10301501): Ceres, near Golf Links Rd and Golf Links Dr
-- [10301600](https://lookup.usegis.org/#50-10301600): Ceres, near Farm Supply Dr and Marchy Ln
-- [10301700](https://lookup.usegis.org/#50-10301700): Ceres, near Babylon Ave and Central Ave
-- [10301801](https://lookup.usegis.org/#50-10301801): Ceres, near Big Creek Ln and Allacante Dr
-- [10301802](https://lookup.usegis.org/#50-10301802): Ceres, near Malik Ave and Moonlight Dr
-- [10301901](https://lookup.usegis.org/#50-10301901): Ceres, near Kinser Rd and Cameron Park Dr
-- [10301902](https://lookup.usegis.org/#50-10301902): Ceres, near Rockefeller Dr and E Whitmore Ave
-- [10302000](https://lookup.usegis.org/#50-10302000): Ceres, near Charlottesville Ln and Suffolk Dr
-- [10302100](https://lookup.usegis.org/#50-10302100): Ceres, near Cadillac Dr and Musick Ave
-- [10302200](https://lookup.usegis.org/#50-10302200): Ceres, near Payne Ave and Mountain Ridge Dr
-- [10302300](https://lookup.usegis.org/#50-10302300): Ceres, near Tyrus St and Bluejay Way
-- [10302400](https://lookup.usegis.org/#50-10302400): Ceres, near Nadine Ave
-- [10302500](https://lookup.usegis.org/#50-10302500): Ceres, near Tuolumne Bend Ln and Sarah Therese Way
-- [10302601](https://lookup.usegis.org/#50-10302601): Ceres, near Pomegranite Ave and Waynesboro Dr
-- [10302602](https://lookup.usegis.org/#50-10302602): Ceres, near Ficus St and Ginkgo Ct
-- [10302700](https://lookup.usegis.org/#50-10302700): Ceres
-- [10302800](https://lookup.usegis.org/#50-10302800): Ceres, near Ariano Ln and Mira Sol Dr
-- [10302900](https://lookup.usegis.org/#50-10302900): Ceres, near Alphonse Dr and Rosewood Ave
-- [10303001](https://lookup.usegis.org/#50-10303001): Ceres
-- [10303101](https://lookup.usegis.org/#50-10303101): Along Golf Links Rd
-- [10303102](https://lookup.usegis.org/#50-10303102): Near River Rd
-- [10303200](https://lookup.usegis.org/#50-10303200): Ceres, near Kinser Rd and Railroad Ave
-- [10303300](https://lookup.usegis.org/#50-10303300): Ceres, near Cornucopia Way and Tranquil Ln
-- [10303400](https://lookup.usegis.org/#50-10303400): Ceres, near Helen Perry Rd and White Fall Ct
-- [10303500](https://lookup.usegis.org/#50-10303500): Ceres, near Millcreek Dr and Shadowbrook Way
-- [10303700](https://lookup.usegis.org/#50-10303700): Ceres, near Whitehaven Ave and Fallview Ave
-- [10303800](https://lookup.usegis.org/#50-10303800): Ceres, near W Hackett Rd and Carol Ln
-- [10303900](https://lookup.usegis.org/#50-10303900): Ceres, near El Dorado Dr and Della Dr
-- [10304001](https://lookup.usegis.org/#50-10304001): Ceres, near Marazzi Ln and Havenwood Way
-- [10304002](https://lookup.usegis.org/#50-10304002): Ceres, near Burton Dr and White Cloud Ct
-- [10304003](https://lookup.usegis.org/#50-10304003): Ceres, near Woodview Dr and Harvestwood Cir
-- [10304004](https://lookup.usegis.org/#50-10304004): Ceres, near Daisy Tree and Sungate Dr
-- [10304100](https://lookup.usegis.org/#50-10304100): Ceres, near Henry Ave and Leslie Ln
-- [10304200](https://lookup.usegis.org/#50-10304200): Ceres, near Thomas Ave and Mary Ave
-- [10304300](https://lookup.usegis.org/#50-10304300): Ceres, near Beachwood Dr and Forest Ln
-- [10304400](https://lookup.usegis.org/#50-10304400): Ceres, near Alexis Ave and Alondra Dr
-- [10304500](https://lookup.usegis.org/#50-10304500): Ceres, near Larrynell Dr and Thomasnell Way
-- [10304600](https://lookup.usegis.org/#50-10304600): Ceres, near Podocarpus Dr and Kiwi Dr
-- [10304700](https://lookup.usegis.org/#50-10304700): Ceres, near Moore Rd and Whitmore Ave
-- [10400101](https://lookup.usegis.org/#50-10400101): W Bradbury Rd, Bradbury Rd and S Washington Rd
-- [10400102](https://lookup.usegis.org/#50-10400102): S Tegner Rd, W Harding Rd and S Commons Rd
-- [10400103](https://lookup.usegis.org/#50-10400103): Faith Home Rd, N Washington Rd and W Tuolumne Rd
-- [10400104](https://lookup.usegis.org/#50-10400104): N Commons Rd, N Faith Home Rd and W Main St
-- [10400105](https://lookup.usegis.org/#50-10400105): Holland Dr, S Faith Home Rd and S Commons Rd
-- [10400106](https://lookup.usegis.org/#50-10400106): Newman Rd, Levine Rd and W Harding Rd
-- [10400200](https://lookup.usegis.org/#50-10400200): Montana Ave
-- [10400301](https://lookup.usegis.org/#50-10400301): Williams Ave, Mae St and West Ave S
-- [10400302](https://lookup.usegis.org/#50-10400302): Turlock
-- [10400303](https://lookup.usegis.org/#50-10400303): Bernell Ave, Parnell Ave and Williams Ave
-- [10400304](https://lookup.usegis.org/#50-10400304): Near Freitas Park
-- [10400401](https://lookup.usegis.org/#50-10400401): Turlock, near E Greenway Ave and W Greenway Ave
-- [10400402](https://lookup.usegis.org/#50-10400402): W Glenwood Ave, W Linwood Ave and W Simmons Rd
-- [10400500](https://lookup.usegis.org/#50-10400500): Montana Ave
-- [10400600](https://lookup.usegis.org/#50-10400600): Along W Simmons Rd
-- [10400700](https://lookup.usegis.org/#50-10400700): Near S Walnut Rd
-- [10500201](https://lookup.usegis.org/#50-10500201): Eleanor Ave, Eleanor Rd and Snedigar Rd
-- [10500202](https://lookup.usegis.org/#50-10500202): Adams Gravel Plant Rd, Walker Rd and Autrey Ct
-- [10500203](https://lookup.usegis.org/#50-10500203): Stanislaus St
-- [10500204](https://lookup.usegis.org/#50-10500204): Along Atchison St
-- [10500301](https://lookup.usegis.org/#50-10500301): Kemper Rd, Langworth Rd and Claribel Rd
-- [10500302](https://lookup.usegis.org/#50-10500302): Milnes Rd, Bentley Rd and Dusty Ln
-- [10500303](https://lookup.usegis.org/#50-10500303): Albers Rd and Milnes Rd
-- [10500304](https://lookup.usegis.org/#50-10500304): Albers Rd and Rice Rd
-- [10500305](https://lookup.usegis.org/#50-10500305): Parker Rd, Wellsford Rd and Dusty Ln
-- [10500306](https://lookup.usegis.org/#50-10500306): Church St and Parker Rd
-- [10500307](https://lookup.usegis.org/#50-10500307): Near Milnes Rd
-- [10500308](https://lookup.usegis.org/#50-10500308): Near Milnes Rd
-- [10500401](https://lookup.usegis.org/#50-10500401): Minniear Ave, Davis Ave and Van Dusen Ave
-- [10500402](https://lookup.usegis.org/#50-10500402): Plainview Rd
-- [10500404](https://lookup.usegis.org/#50-10500404): Van Dusen Ave
-- [10500501](https://lookup.usegis.org/#50-10500501): Rice Rd
-- [10500502](https://lookup.usegis.org/#50-10500502): Near Langworth Rd
-- [10600101](https://lookup.usegis.org/#50-10600101): E Redwood Rd and Redwood Rd
-- [10600102](https://lookup.usegis.org/#50-10600102): Faith Home Rd
-- [10600201](https://lookup.usegis.org/#50-10600201): Davis Way, Live Oak Ct and Logan Ct
-- [10600202](https://lookup.usegis.org/#50-10600202): River Rd
-- [10600203](https://lookup.usegis.org/#50-10600203): Tuolumne River and River Rd
-- [10600204](https://lookup.usegis.org/#50-10600204): River Rd
-- [10600205](https://lookup.usegis.org/#50-10600205): Ceres, near River Rd
-- [10600301](https://lookup.usegis.org/#50-10600301): Lindstrom Ave, Steele Ave and Holm Ave
-- [10600302](https://lookup.usegis.org/#50-10600302): Bystrom, near Leo Ave and Bewley Ave
-- [10600303](https://lookup.usegis.org/#50-10600303): Bystrom, near S 9th St and Pecos Ave
-- [10600304](https://lookup.usegis.org/#50-10600304): Bystrom, along Bystrum Rd
-- [10600401](https://lookup.usegis.org/#50-10600401): Bystrom, near Avon St and Symphony Way
-- [10600402](https://lookup.usegis.org/#50-10600402): Bystrom and Modesto, near Ryder Way and River Rd
-- [10600403](https://lookup.usegis.org/#50-10600403): Bystrom, near Souza Ave and Montague Ct
-- [10600500](https://lookup.usegis.org/#50-10600500): Lockwood Rd and Roeding Rd
-- [10600601](https://lookup.usegis.org/#50-10600601): Aurora St and Herndon Rd
-- [10600602](https://lookup.usegis.org/#50-10600602): River Rd
-- [10600701](https://lookup.usegis.org/#50-10600701): Bystrom, near Janopaul Ave and Sonora Ave
-- [10600702](https://lookup.usegis.org/#50-10600702): Bunker Ave and River Rd
-- [10600703](https://lookup.usegis.org/#50-10600703): Bystrom, near Mancini Way
-- [10600704](https://lookup.usegis.org/#50-10600704): Bystrom, near Aeron St and Valente Way
-- [10600801](https://lookup.usegis.org/#50-10600801): Rainbow Ln, Thompson Rd and Richland Ave
-- [10600802](https://lookup.usegis.org/#50-10600802): Near Thompson Rd
-- [10600803](https://lookup.usegis.org/#50-10600803): Ceres, near River Rd
-- [10600900](https://lookup.usegis.org/#50-10600900): Keyes, near Rohde Rd and Frontage Rd
-- [10601000](https://lookup.usegis.org/#50-10601000): Wallin Way, Payne Ave and Lehi Ave
-- [10601100](https://lookup.usegis.org/#50-10601100): Ceres
-- [10601201](https://lookup.usegis.org/#50-10601201): Holm Ave and Richland Ave
-- [10601202](https://lookup.usegis.org/#50-10601202): Woodworth Ave
-- [10601301](https://lookup.usegis.org/#50-10601301): E Svc Rd, Don Pedro Rd and Esmar Rd
-- [10601302](https://lookup.usegis.org/#50-10601302): Ceres, near Esmar Rd
-- [10601400](https://lookup.usegis.org/#50-10601400): McGee Rd and Moore Rd
-- [10601500](https://lookup.usegis.org/#50-10601500): Along Central Ave and N Central Ave
-- [10601600](https://lookup.usegis.org/#50-10601600): Parks Rd and E Hatch Rd
-- [10601700](https://lookup.usegis.org/#50-10601700): Keyes
-- [10601800](https://lookup.usegis.org/#50-10601800): E Whitmore Ave, Gilbert Rd and Faith Home Rd
-- [10601900](https://lookup.usegis.org/#50-10601900): Whitmore Rd and McGee Rd
-- [10700100](https://lookup.usegis.org/#50-10700100): Milnes Rd, Dewitt Rd and Parker Rd
-- [10700201](https://lookup.usegis.org/#50-10700201): Modesto, near Terminal Ave and Litt Rd
-- [10700202](https://lookup.usegis.org/#50-10700202): McGee Ave and Claus Rd
-- [10700300](https://lookup.usegis.org/#50-10700300): Dewitt Rd
-- [10700400](https://lookup.usegis.org/#50-10700400): Along Patterson Rd
-- [10700500](https://lookup.usegis.org/#50-10700500): Morrow Rd, Carver Rd and Bangs Ave
-- [10700601](https://lookup.usegis.org/#50-10700601): Claribel Rd, Vella Way and Sailfish Dr
-- [10700602](https://lookup.usegis.org/#50-10700602): Near Claribel Rd
-- [10700700](https://lookup.usegis.org/#50-10700700): Thorsen Ave, Colin Ln and Selby Ln
-- [10701000](https://lookup.usegis.org/#50-10701000): Along Coffee Rd and Patterson Rd
-- [10701101](https://lookup.usegis.org/#50-10701101): Coffee Rd, Auto Center Ct and E Bangs Ave
-- [10701102](https://lookup.usegis.org/#50-10701102): Spyres Way, N Star Way and Stratos Way
-- [10800101](https://lookup.usegis.org/#50-10800101): Carpenter Rd and San Joaquin River
-- [10800102](https://lookup.usegis.org/#50-10800102): S Carpenter Rd and Carpenter Rd
-- [10800201](https://lookup.usegis.org/#50-10800201): Crows Landing, near Medlin Rd and Fink Rd
-- [10800202](https://lookup.usegis.org/#50-10800202): Crows Landing, near Eastin Rd and Anderson Rd
-- [10800203](https://lookup.usegis.org/#50-10800203): Crows Landing, near State Hwy 33
-- [10800204](https://lookup.usegis.org/#50-10800204): Diablo Grande, near Oak Flat Rd and Copper Mountain Rd
-- [10800206](https://lookup.usegis.org/#50-10800206): Oak Flat Rd and Diablo Grande Pkwy
-- [10800300](https://lookup.usegis.org/#50-10800300): Crows Landing Rd
-- [10800401](https://lookup.usegis.org/#50-10800401): Crows Landing, near E 5th St and McGinnis Ave
-- [10800402](https://lookup.usegis.org/#50-10800402): Crows Landing, along E St
-- [10800403](https://lookup.usegis.org/#50-10800403): Crows Landing, near Moran Rd and Kilburn Rd
-- [10800404](https://lookup.usegis.org/#50-10800404): Pear Ave, Alfalfa Rd and E Marshall Rd
-- [10800405](https://lookup.usegis.org/#50-10800405): Armstrong Rd
-- [10800406](https://lookup.usegis.org/#50-10800406): E Marshall Rd
-- [10800407](https://lookup.usegis.org/#50-10800407): San Joaquin River
-- [10800501](https://lookup.usegis.org/#50-10800501): Villamanucha Rd, Freitas Rd and Azevedo Rd
-- [10800502](https://lookup.usegis.org/#50-10800502): San Joaquin River, River Rd and Hills Ferry Rd
-- [10800503](https://lookup.usegis.org/#50-10800503): Merced River, Hills Ferry Rd and San Joaquin River
-- [10800601](https://lookup.usegis.org/#50-10800601): Blue Hill Grade, Red Creek Rd and Sullivan Rd
-- [10800602](https://lookup.usegis.org/#50-10800602): Hale Rd, W Stuhr Rd and Anderson Rd
-- [10800603](https://lookup.usegis.org/#50-10800603): Draper Rd
-- [10800604](https://lookup.usegis.org/#50-10800604): Stuhr Rd, W Stuhr Rd and Shiells Rd
-- [10800605](https://lookup.usegis.org/#50-10800605): Orestimba Rd, Eastin Rd and W Stuhr Rd
-- [10800606](https://lookup.usegis.org/#50-10800606): Eastin Rd and Moorehead Rd
-- [10800701](https://lookup.usegis.org/#50-10800701): Crows Landing, near W 5th St and G St
-- [10800702](https://lookup.usegis.org/#50-10800702): Crows Landing, near Bell Rd and W Ike Crow Rd
-- [10800801](https://lookup.usegis.org/#50-10800801): Draper Rd, Hallowell Rd and Moorehead Rd
-- [10800802](https://lookup.usegis.org/#50-10800802): Jensen Rd and Hardin Rd
-- [10800803](https://lookup.usegis.org/#50-10800803): Harvey Rd, Caseri Ln and Upper Rd
-- [10800804](https://lookup.usegis.org/#50-10800804): Near Fig Ln
-- [10800806](https://lookup.usegis.org/#50-10800806): Along W Mariposa St
-- [10800807](https://lookup.usegis.org/#50-10800807): Along Upper Rd and Hoyer Rd
-- [10800808](https://lookup.usegis.org/#50-10800808): Newman, near Upper Rd
-- [10800809](https://lookup.usegis.org/#50-10800809): Along Jensen Rd and Hardin Rd
-- [10800901](https://lookup.usegis.org/#50-10800901): E Stuhr Rd and Hills Ferry Rd
-- [10800902](https://lookup.usegis.org/#50-10800902): Along Jensen Rd and Lee Ave
-- [10801001](https://lookup.usegis.org/#50-10801001): Along E Inyo Ave
-- [10801002](https://lookup.usegis.org/#50-10801002): Canal School Rd
-- [10801003](https://lookup.usegis.org/#50-10801003): Canal School Rd
-- [10801004](https://lookup.usegis.org/#50-10801004): Along Hills Ferry Rd
-- [10900101](https://lookup.usegis.org/#50-10900101): Baldwin Rd
-- [10900102](https://lookup.usegis.org/#50-10900102): Old Las Palmas Ave, Ash Ave and San Joaquin River
-- [10900103](https://lookup.usegis.org/#50-10900103): Fruit Ave, Magnolia Ave and Lemon Ave
-- [10900104](https://lookup.usegis.org/#50-10900104): Sycamore Ave, Olive Ave and Walnut Ave
-- [10900105](https://lookup.usegis.org/#50-10900105): Loquat Ave, Fruit Ave and Magnolia Ave
-- [10900106](https://lookup.usegis.org/#50-10900106): Eucalyptus Ave and Lemon Ave
-- [10900107](https://lookup.usegis.org/#50-10900107): Elm Ave
-- [10900201](https://lookup.usegis.org/#50-10900201): Modesto, near Lake Ramona and Prune Ave
-- [10900202](https://lookup.usegis.org/#50-10900202): Orange Ave, Fig Ave and E Las Palmas Ave
-- [10900203](https://lookup.usegis.org/#50-10900203): Bartch Ave, Elfers Rd and Almond Ave
-- [10900204](https://lookup.usegis.org/#50-10900204): Pomegranate Ave, Apricot Ave and Marshall Rd
-- [10900205](https://lookup.usegis.org/#50-10900205): Along Westside Fwy and I- 5
-- [10900206](https://lookup.usegis.org/#50-10900206): W Marshall Rd, Ward Ave and Elfers Rd
-- [10900207](https://lookup.usegis.org/#50-10900207): Along Orange Ave
-- [10900208](https://lookup.usegis.org/#50-10900208): Along E Las Palmas Ave and Ash Ave
-- [10900209](https://lookup.usegis.org/#50-10900209): Ash Ave
-- [10900211](https://lookup.usegis.org/#50-10900211): Elm Ave and Almond Ave
-- [10900212](https://lookup.usegis.org/#50-10900212): Near Ward Ave
-- [10900303](https://lookup.usegis.org/#50-10900303): Westley, near W Stanislaus Rd and Livingston Cir
-- [10900304](https://lookup.usegis.org/#50-10900304): Stark Rd, Howard Rd and Minnear Rd
-- [10900305](https://lookup.usegis.org/#50-10900305): Grayson, near Hito Dr and Yamamoto Way
-- [10900306](https://lookup.usegis.org/#50-10900306): Westley, near Kern St and C St
-- [10900307](https://lookup.usegis.org/#50-10900307): Ingram Creek Rd, Khalsa Rd and Howard Rd
-- [10900308](https://lookup.usegis.org/#50-10900308): Grayson, near Jessie St and Jessie Ave
-- [10900312](https://lookup.usegis.org/#50-10900312): W Grayson Rd, San Joaquin River (Old River) and San Joaquin River
-- [10900400](https://lookup.usegis.org/#50-10900400): Kasson Rd, N McCracken Rd and San Joaquin River
-- [10900500](https://lookup.usegis.org/#50-10900500): San Joaquin River (Old River), E Hamilton Rd and E West Stanislaus Rd
-- [10900601](https://lookup.usegis.org/#50-10900601): Cox Rd, Grayson Rd and Frank Cox Rd
-- [10900602](https://lookup.usegis.org/#50-10900602): Mulberry Ave and Sequoia Ave
-- [10900603](https://lookup.usegis.org/#50-10900603): Richie Slough, Cox Rd and Vineyard Ave
-- [10900604](https://lookup.usegis.org/#50-10900604): Condit Ave and Vineyard Ave
-- [10900605](https://lookup.usegis.org/#50-10900605): Raines Rd and Donkin Rd
-- [10900606](https://lookup.usegis.org/#50-10900606): Donkin Rd, Raines Rd and Rogers Rd
-- [10900607](https://lookup.usegis.org/#50-10900607): Rogers Rd
-- [10900608](https://lookup.usegis.org/#50-10900608): Near Rogers Rd
-- [10900611](https://lookup.usegis.org/#50-10900611): Along Vineyard Ave
-- [10900612](https://lookup.usegis.org/#50-10900612): Sequoia Ave
-- [10900613](https://lookup.usegis.org/#50-10900613): Along Donkin Rd
-- [10900614](https://lookup.usegis.org/#50-10900614): Raines Rd
-- [10900701](https://lookup.usegis.org/#50-10900701): Del Puerto Canyon Rd, Mount Oso Rd and Adobe Canyon Rd
-- [10900800](https://lookup.usegis.org/#50-10900800): W Gaffery Rd, Gaffery Rd and Koster Rd
-- [10901101](https://lookup.usegis.org/#50-10901101): Hospital Creek, S River Rd and Center Rd
-- [10901102](https://lookup.usegis.org/#50-10901102): W Hamilton Rd, McCracken Rd and W Stanislaus Rd
-- [10901103](https://lookup.usegis.org/#50-10901103): Welty Rd, Spencer Rd and Spencer St
-- [11000101](https://lookup.usegis.org/#50-11000101): Denair, near Story Rd and San Joaquin Ave
-- [11000102](https://lookup.usegis.org/#50-11000102): Denair, near N Vincent Rd and E Monte Vista Ave
-- [11000103](https://lookup.usegis.org/#50-11000103): Riopel Ave
-- [11000201](https://lookup.usegis.org/#50-11000201): Denair, near Merced Ave and E Monte Vista Ave
-- [11000202](https://lookup.usegis.org/#50-11000202): N Waring Rd, N Quincy Rd and E Zeering Rd
-- [11000203](https://lookup.usegis.org/#50-11000203): N Waring Rd and E Zeering Rd
-- [11000300](https://lookup.usegis.org/#50-11000300): Near 9th St
-- [11000400](https://lookup.usegis.org/#50-11000400): Along W Monte Vista Ave
-- [11000500](https://lookup.usegis.org/#50-11000500): Kenwood Ave, Starr Ave and Mitchell Ave
-- [11000601](https://lookup.usegis.org/#50-11000601): Fulkerth Rd, N Tegner Rd and W Tuolumne Rd
-- [11000602](https://lookup.usegis.org/#50-11000602): Turlock, near Baxter Rd and N Washington Rd
-- [11000701](https://lookup.usegis.org/#50-11000701): E Keyes Rd, S Sperry Rd and Sperry Rd
-- [11000702](https://lookup.usegis.org/#50-11000702): S Waring Rd and S Quincy Rd
-- [11000703](https://lookup.usegis.org/#50-11000703): S Hickman Rd
-- [11000704](https://lookup.usegis.org/#50-11000704): Hall Rd
-- [11000705](https://lookup.usegis.org/#50-11000705): Downie Rd
-- [11000801](https://lookup.usegis.org/#50-11000801): N Johnson Rd
-- [11000802](https://lookup.usegis.org/#50-11000802): Merritt St
-- [11000901](https://lookup.usegis.org/#50-11000901): East Ave, Moberg Rd and N Verduga Rd
-- [11000902](https://lookup.usegis.org/#50-11000902): East Ave and N Daubenberger Rd
-- [11000903](https://lookup.usegis.org/#50-11000903): E Hawkeye Ave, N Verduga Rd and N Gratton Rd
-- [11000904](https://lookup.usegis.org/#50-11000904): N Daubenberger Rd
-- [11001000](https://lookup.usegis.org/#50-11001000): S Daubenberger Rd, Brier Rd and Evelle Ln
-- [11001100](https://lookup.usegis.org/#50-11001100): S Story Rd, S Roselawn Ave and S Vincent Rd
-- [11001200](https://lookup.usegis.org/#50-11001200): Denair, near Salluce Dr and McCauly Ave
-- [11001300](https://lookup.usegis.org/#50-11001300): Near N Quincy Rd
-- [11001401](https://lookup.usegis.org/#50-11001401): S Paulson Rd, Paulson Rd and Nowlin Ct
-- [11001402](https://lookup.usegis.org/#50-11001402): E Linwood Ave and S Roselawn Ave
-- [11001500](https://lookup.usegis.org/#50-11001500): Golden State Blvd, S 1st St and Frontage Rd
-- [11001600](https://lookup.usegis.org/#50-11001600): W F St, 8th St and 9th St
-- [11001700](https://lookup.usegis.org/#50-11001700): 5th St
-- [11001800](https://lookup.usegis.org/#50-11001800): S Berkeley Ave and Bothun Rd
-- [11001900](https://lookup.usegis.org/#50-11001900): Paulson Rd, S Johnson Rd and S Berkeley Ave
-- [11002000](https://lookup.usegis.org/#50-11002000): S Johnson Rd, Soderstrom Ln and Brier Rd
-- [11002101](https://lookup.usegis.org/#50-11002101): S Golden State Blvd, Youngstown Rd and Golf Rd
-- [11002102](https://lookup.usegis.org/#50-11002102): E Glenwood Ave and E Linwood Ave
-- [11002201](https://lookup.usegis.org/#50-11002201): E Taylor Rd, E Barnhart Rd and N Sperry Rd
-- [11002202](https://lookup.usegis.org/#50-11002202): Along Hall Rd
-- [11002203](https://lookup.usegis.org/#50-11002203): N Montpelier Rd and Bledsoe Rd
-- [11002204](https://lookup.usegis.org/#50-11002204): E Monte Vista Ave, Hall Rd and E Keyes Rd
-- [11002205](https://lookup.usegis.org/#50-11002205): N Hickman Rd, Hickman Rd and Bogue Rd
-- [11002301](https://lookup.usegis.org/#50-11002301): Denair, near N Gratton Rd and E Tuolumne Rd
-- [11002302](https://lookup.usegis.org/#50-11002302): Denair, near Lester Rd and Jeffrey Ct
-- [11002400](https://lookup.usegis.org/#50-11002400): Turlock, near S Center St and Paulson Rd
-- [11100200](https://lookup.usegis.org/#50-11100200): White Ave
-- [11100301](https://lookup.usegis.org/#50-11100301): Empire, near Yosemite Meadows Dr and Claus Rd
-- [11100302](https://lookup.usegis.org/#50-11100302): Empire and Modesto, near Brooklyn Ct and Summit Way
-- [11100303](https://lookup.usegis.org/#50-11100303): Modesto, near Frazine Rd
-- [11100304](https://lookup.usegis.org/#50-11100304): Along E St
-- [11100305](https://lookup.usegis.org/#50-11100305): Empire, near A St and B St
-- [11100400](https://lookup.usegis.org/#50-11100400): Root Rd, Garst Rd and Church St
-- [11100501](https://lookup.usegis.org/#50-11100501): Jantzen Rd, N Hopper Rd and S Hopper Rd
-- [11100502](https://lookup.usegis.org/#50-11100502): Dusty Ln
-- [11100503](https://lookup.usegis.org/#50-11100503): Tuolumne River
-- [11100504](https://lookup.usegis.org/#50-11100504): Along Dusty Ln
-- [11100505](https://lookup.usegis.org/#50-11100505): Near Roscoe Rd
-- [11100506](https://lookup.usegis.org/#50-11100506): Along N Harding Rd
-- [11100507](https://lookup.usegis.org/#50-11100507): Along Pellerin Rd
-- [11100508](https://lookup.usegis.org/#50-11100508): Geer Rd, Triangle Ranch Rd and Santa Fe Ave
-- [11100509](https://lookup.usegis.org/#50-11100509): Pellerin Rd and Tuolumne River
-- [11100600](https://lookup.usegis.org/#50-11100600): Church St
-- [11100701](https://lookup.usegis.org/#50-11100701): Modesto, near Finch Rd and S McClure Rd
-- [11100702](https://lookup.usegis.org/#50-11100702): Modesto, near Beard Ave and El Roya Ave
-- [11100800](https://lookup.usegis.org/#50-11100800): Modesto
-- [11100900](https://lookup.usegis.org/#50-11100900): Modesto and Empire, near Gomes Rd and La Coste Ln
-- [11101001](https://lookup.usegis.org/#50-11101001): Codoni Ave
-- [11101002](https://lookup.usegis.org/#50-11101002): Linley Ave, White Ave and Lapham Dr
-- [11101100](https://lookup.usegis.org/#50-11101100): Along Church St and Summit Way
-- [11101200](https://lookup.usegis.org/#50-11101200): Empire, near I St
-- [11101300](https://lookup.usegis.org/#50-11101300): Empire, near State Hwy 132
-- [11101400](https://lookup.usegis.org/#50-11101400): Root Rd and Bent Rd
-- [11101500](https://lookup.usegis.org/#50-11101500): Empire and Modesto, near Abbie St S and Sunshine Ct
-- [11101600](https://lookup.usegis.org/#50-11101600): Leek Rd
-- [11101700](https://lookup.usegis.org/#50-11101700): Empire, near N Abbie St and McCoy Ave
-- [11200101](https://lookup.usegis.org/#50-11200101): Shoemake Ave, Edsel Ln and Adair Rd
-- [11200102](https://lookup.usegis.org/#50-11200102): Blue Gum Ave, Fisher St and Shackelford Rd
-- [11200103](https://lookup.usegis.org/#50-11200103): Woodland Ave, Butler Rd and N Gates Rd
-- [11200104](https://lookup.usegis.org/#50-11200104): Miller Lake, Page Rd and Stanislaus River
-- [11200105](https://lookup.usegis.org/#50-11200105): Riley Slough, Shoemake Ave and Stanislaus River
-- [11200107](https://lookup.usegis.org/#50-11200107): Near N Gates Rd
-- [11200108](https://lookup.usegis.org/#50-11200108): Near N Gates Rd
-- [11200111](https://lookup.usegis.org/#50-11200111): Riley Slough
-- [11200201](https://lookup.usegis.org/#50-11200201): Beckwith Ct, North Ave and Dakota Ave
-- [11200202](https://lookup.usegis.org/#50-11200202): Modesto, near McDonald Ave and Shoemake Ave
-- [11200203](https://lookup.usegis.org/#50-11200203): Brink Ave and North Ave
-- [11200300](https://lookup.usegis.org/#50-11200300): Blue Gum Ave, Prichard Ave and Parr Ave
-- [11200400](https://lookup.usegis.org/#50-11200400): Temperate Ave and Torrid Ave
-- [11200500](https://lookup.usegis.org/#50-11200500): Beckwith Rd
-- [11200600](https://lookup.usegis.org/#50-11200600): Watts Ave, Walker Ave and Shaddox Ave
-- [11200700](https://lookup.usegis.org/#50-11200700): Rosemore Ave, Yellowstone Ave and N Rosemore Ave
-- [11300201](https://lookup.usegis.org/#50-11300201): La Grange, near Turlock Main Cnl and Floto Lake
-- [11300202](https://lookup.usegis.org/#50-11300202): Near Lake Rd
-- [11300301](https://lookup.usegis.org/#50-11300301): Frenchbar Rd and La Grange Rd
-- [11300303](https://lookup.usegis.org/#50-11300303): N Old la Grange Rd and Tuolumne River
-- [11400101](https://lookup.usegis.org/#50-11400101): Hughson, near Graybark Ln and Narcisco Way
-- [11400102](https://lookup.usegis.org/#50-11400102): Hughson, near E Whitmore Ave and Joe Ruddy Ct
-- [11400103](https://lookup.usegis.org/#50-11400103): Hughson, near Apiary Way and Sun Harvest Ln
-- [11400201](https://lookup.usegis.org/#50-11400201): Hughson, near Metcalf Way and E Hatch Rd
-- [11400202](https://lookup.usegis.org/#50-11400202): Hughson, near 5th St and Locust St
-- [11400301](https://lookup.usegis.org/#50-11400301): Hughson, near Hughson Ave and Santa Fe Ave
-- [11400302](https://lookup.usegis.org/#50-11400302): Hughson, near Flora Vista Dr
-- [11400402](https://lookup.usegis.org/#50-11400402): Hughson, near Leedom Rd
-- [11400500](https://lookup.usegis.org/#50-11400500): Hughson, near Huntmaster Dr and Thomas Taylor Dr
-- [11400601](https://lookup.usegis.org/#50-11400601): Hughson, near Fox Rd and Palma Ave
-- [11400602](https://lookup.usegis.org/#50-11400602): Hughson, near Pine St and 4th St
-- [11400700](https://lookup.usegis.org/#50-11400700): Along Santa Fe Ave
-- [11500101](https://lookup.usegis.org/#50-11500101): East Oakdale, near Atlas Rd and Oakhurst Dr
-- [11500102](https://lookup.usegis.org/#50-11500102): East Oakdale and Oakdale, near Belsera Dr and Jackie Ct
-- [11500103](https://lookup.usegis.org/#50-11500103): East Oakdale, near Dixon Rd and Fox Borough Dr
-- [11500201](https://lookup.usegis.org/#50-11500201): Patterson Rd, Bentley Rd and Lexington Ave
-- [11500202](https://lookup.usegis.org/#50-11500202): Albers Rd, Oakdale Waterford Hwy and Valk Rd
-- [11500204](https://lookup.usegis.org/#50-11500204): Warnerville Rd, Emery Rd and Tim Bell Rd
-- [11500205](https://lookup.usegis.org/#50-11500205): Near Milnes Rd
-- [11500206](https://lookup.usegis.org/#50-11500206): Warnerville Rd and Fogarty Rd
-- [11500207](https://lookup.usegis.org/#50-11500207): Crow Rd, Smith Rd and Ellenwood Rd
-- [11500208](https://lookup.usegis.org/#50-11500208): Wamble Rd, Sierra Rd and Tulloch Rd
-- [11500209](https://lookup.usegis.org/#50-11500209): Reservoir Rd and Modesto Reservoir
-- [11500212](https://lookup.usegis.org/#50-11500212): Along Warnerville Rd
-- [11500213](https://lookup.usegis.org/#50-11500213): Near Warnerville Rd
-- [11500214](https://lookup.usegis.org/#50-11500214): Claribel Rd
-- [11500216](https://lookup.usegis.org/#50-11500216): Reservoir Rd
-- [11500217](https://lookup.usegis.org/#50-11500217): Near Ellenwood Rd
-- [11500225](https://lookup.usegis.org/#50-11500225): Near Warnerville Rd
-- [11500226](https://lookup.usegis.org/#50-11500226): Near Wamble Rd
-- [11500227](https://lookup.usegis.org/#50-11500227): Along Albers Rd and Patterson Rd
-- [11500301](https://lookup.usegis.org/#50-11500301): Walker Rd
-- [11500302](https://lookup.usegis.org/#50-11500302): Brady Rd, Mondo Ln and Pontiac St
-- [11500303](https://lookup.usegis.org/#50-11500303): Tioga Ave, Crawford Ave and Langworth Rd
-- [11500304](https://lookup.usegis.org/#50-11500304): River Rd and Stanislaus River
-- [11500305](https://lookup.usegis.org/#50-11500305): Jackson Rd and Liberini Ave
-- [11500401](https://lookup.usegis.org/#50-11500401): East Oakdale, near Scarlet Oak Dr and Wild Oak Dr
-- [11500402](https://lookup.usegis.org/#50-11500402): East Oakdale, near Carsean Ct
-- [11500501](https://lookup.usegis.org/#50-11500501): Richardson Rd, Gold Run Dr and Mesa Dr
-- [11500502](https://lookup.usegis.org/#50-11500502): Langworth Rd and Epperson Ct
-- [11600100](https://lookup.usegis.org/#50-11600100): American Ave, Costner Rd and Carver Rd
-- [11600200](https://lookup.usegis.org/#50-11600200): Along Morrow Rd
-- [11600301](https://lookup.usegis.org/#50-11600301): Ladd Rd
-- [11600302](https://lookup.usegis.org/#50-11600302): Del Rio, near Del Cielo Way and River Nine Dr
-- [11600303](https://lookup.usegis.org/#50-11600303): Del Rio, along McHenry Ave
-- [11600304](https://lookup.usegis.org/#50-11600304): Del Rio, near Saint John Rd and Ladd Rd
-- [11600305](https://lookup.usegis.org/#50-11600305): Del Rio, near Spy Glass Dr and Stewart Rd
-- [11600306](https://lookup.usegis.org/#50-11600306): Carver Rd
-- [11600401](https://lookup.usegis.org/#50-11600401): Coffee Rd, Amy Ave and Morrill Rd
-- [11600402](https://lookup.usegis.org/#50-11600402): Near N Park Ridge Ct
-- [11600500](https://lookup.usegis.org/#50-11600500): Cipponeri Rd
-- [11600600](https://lookup.usegis.org/#50-11600600): Park Ridge Dr, N Park Ridge Ct and S Park Ridge Ct
-- [11600701](https://lookup.usegis.org/#50-11600701): Skittone Rd, Chenault Dr and Hogue Rd
-- [11600702](https://lookup.usegis.org/#50-11600702): Del Rio, near McHenry Ave and Hogue Rd
-- [11600801](https://lookup.usegis.org/#50-11600801): Modesto, near Dale Rd and Ladd Rd
-- [11600802](https://lookup.usegis.org/#50-11600802): Modesto, near Quinturn Ln and Pirrone Rd
-- [11600900](https://lookup.usegis.org/#50-11600900): Arrowwood Dr, Christmas Tree Ln and Arrowwood Ct
-- [11601000](https://lookup.usegis.org/#50-11601000): Saint Francis Ave and Tully Rd
-- [11601100](https://lookup.usegis.org/#50-11601100): Along Carver Rd
-- [11601200](https://lookup.usegis.org/#50-11601200): Saint Francis Ave, Thieman Rd and Charity Way
-- [11700100](https://lookup.usegis.org/#50-11700100): Modesto, near Bellamy St and Colfax Ave
-- [11700201](https://lookup.usegis.org/#50-11700201): Modesto, near Mc Ritchie Way and Tallent Dr
-- [11700202](https://lookup.usegis.org/#50-11700202): Modesto, near Continental Dr and Scenic Dr
-- [11700301](https://lookup.usegis.org/#50-11700301): Modesto, near Crater Ave and Boise Ave
-- [11700302](https://lookup.usegis.org/#50-11700302): Modesto, near Tuolumne River
-- [11700401](https://lookup.usegis.org/#50-11700401): Modesto, near Vicksburg St and Hudson Ln
-- [11700403](https://lookup.usegis.org/#50-11700403): Modesto, near Kazmir Ct and Victor Way
-- [11700501](https://lookup.usegis.org/#50-11700501): Modesto, near Neece Dr and Sunset Ave
-- [11700502](https://lookup.usegis.org/#50-11700502): Modesto, near Tuolumne Blvd and Calaveras Ave
-- [11700503](https://lookup.usegis.org/#50-11700503): Modesto, near Snead Dr and Roselawn Ave
-- [11700600](https://lookup.usegis.org/#50-11700600): Modesto, near S Washington St and Maple St
-- [11700700](https://lookup.usegis.org/#50-11700700): Modesto, near Ada St and Meta Ct
-- [11700800](https://lookup.usegis.org/#50-11700800): Modesto, near Ricardo Way and Panama Dr
-- [11700900](https://lookup.usegis.org/#50-11700900): Modesto, near Del Vista Ave and Del Mar Ave
-- [11701000](https://lookup.usegis.org/#50-11701000): Modesto, near Del Rey Ave and Oakwood Dr
-- [11701100](https://lookup.usegis.org/#50-11701100): Modesto, near Pearl St and Tebbutt Ave
-- [11701201](https://lookup.usegis.org/#50-11701201): Modesto, near Evergreen Ave and Clayton Ave
-- [11701300](https://lookup.usegis.org/#50-11701300): Modesto, near Goldenwood Dr and Linwood Dr
-- [11701400](https://lookup.usegis.org/#50-11701400): Modesto, near Ronald Ave and Geneva Dr
-- [11701500](https://lookup.usegis.org/#50-11701500): Modesto, near Hemminger Way and Uhlig Ave
-- [11701600](https://lookup.usegis.org/#50-11701600): Modesto, near Gulfstream Dr and Scott Ave
-- [11701701](https://lookup.usegis.org/#50-11701701): Modesto, near Janna Ave and Silvaire Dr
-- [11701702](https://lookup.usegis.org/#50-11701702): Modesto, near Coston Ave and Dickens Dr
-- [11701800](https://lookup.usegis.org/#50-11701800): Modesto, near Royalton Ave and Warfield Ave
-- [11701900](https://lookup.usegis.org/#50-11701900): Modesto, near Encina Ave and Phoenix Ave
-- [11702000](https://lookup.usegis.org/#50-11702000): Modesto, near Conejo Ave and N Conejo Ave
-- [11702100](https://lookup.usegis.org/#50-11702100): Modesto, near Camellia Way and Severin Ave
-- [11702200](https://lookup.usegis.org/#50-11702200): Modesto, near Buena Vis and Buena Vista Dr
-- [11702300](https://lookup.usegis.org/#50-11702300): Modesto and Airport, near Legion Park Dr and Hillside Dr
-- [11702400](https://lookup.usegis.org/#50-11702400): Modesto, near Fairoaks Dr and Hillview Dr
-- [11702500](https://lookup.usegis.org/#50-11702500): Modesto, near 13th St and 14th St
-- [11702600](https://lookup.usegis.org/#50-11702600): Modesto, near 10th St and N St
-- [11702700](https://lookup.usegis.org/#50-11702700): Modesto, near W Morris Ave and Achor Ct
-- [11702800](https://lookup.usegis.org/#50-11702800): Modesto, near Sunnyside Ave and Grantland Ct
-- [11702900](https://lookup.usegis.org/#50-11702900): Modesto, near Emigrant Way and Bridger Dr
-- [11703000](https://lookup.usegis.org/#50-11703000): Modesto, near Kruger Dr and Crestview Dr
-- [11703100](https://lookup.usegis.org/#50-11703100): Modesto, near Brighton Ave and E Fairmont Ave
-- [11703200](https://lookup.usegis.org/#50-11703200): Modesto, near Maynell Ave and E Morris Ave
-- [11703301](https://lookup.usegis.org/#50-11703301): Modesto, near Princeton Ave and Amherst Ave
-- [11703302](https://lookup.usegis.org/#50-11703302): Modesto, near Trinity Ave and Yale Ave
-- [11703400](https://lookup.usegis.org/#50-11703400): Modesto, near Griswold Ave and Geer Ct
-- [11703500](https://lookup.usegis.org/#50-11703500): Modesto, near Columbia Way and Mills Ave
-- [11703600](https://lookup.usegis.org/#50-11703600): Modesto, near W Fairmont Ave and Mensinger Ave
-- [11703700](https://lookup.usegis.org/#50-11703700): Modesto, near Ulrich Ave and College Ave
-- [11703800](https://lookup.usegis.org/#50-11703800): Modesto, near W Granger Ave and Florida Ave
-- [11703900](https://lookup.usegis.org/#50-11703900): Modesto, near Ardmore Ave and Bronson Ave
-- [11704000](https://lookup.usegis.org/#50-11704000): Modesto, near Monticello Ave and Monte Verde Ave
-- [11704100](https://lookup.usegis.org/#50-11704100): Modesto, near Elmhurst Dr and W Briggsmore Ave
-- [11704200](https://lookup.usegis.org/#50-11704200): Modesto, near Fremont Ave and Northgate Dr
-- [11704300](https://lookup.usegis.org/#50-11704300): Modesto, near Dana Ln and Jasmin Ave
-- [11704400](https://lookup.usegis.org/#50-11704400): Modesto, near Napier Dr and Lexington Dr
-- [11704500](https://lookup.usegis.org/#50-11704500): Modesto, near Ribier Ave and Tokay Ave
-- [11704600](https://lookup.usegis.org/#50-11704600): Modesto, near Huntington Dr and Vicki Dr
-- [11704700](https://lookup.usegis.org/#50-11704700): Modesto, near Claremont Ave and Londonderry Rd
-- [11704801](https://lookup.usegis.org/#50-11704801): Modesto, near Turquoise Dr and Govannina Dr
-- [11704802](https://lookup.usegis.org/#50-11704802): Modesto, near Middleboro Pl and Eastridge Dr
-- [11704901](https://lookup.usegis.org/#50-11704901): Modesto, near Winmoore Way and E Glenn Ave
-- [11704902](https://lookup.usegis.org/#50-11704902): Modesto, near Lodi Ave
-- [11705000](https://lookup.usegis.org/#50-11705000): Modesto, near Helen Ave and Palm Ave
-- [11705100](https://lookup.usegis.org/#50-11705100): Modesto, near E Granger Ave and Nelson Ave
-- [11705200](https://lookup.usegis.org/#50-11705200): Modesto, near Strathmore Dr and Devonshire Ave
-- [11705300](https://lookup.usegis.org/#50-11705300): Modesto, near San Ignacio Ave and El Pasado Dr
-- [11705400](https://lookup.usegis.org/#50-11705400): Modesto, near Multnomah Dr and Edison Ave
-- [11705500](https://lookup.usegis.org/#50-11705500): Modesto, near Birchwood Ct and W Rumble Rd
-- [11705600](https://lookup.usegis.org/#50-11705600): Modesto, near Robin Hood Dr and Greenwich Ln
-- [11705700](https://lookup.usegis.org/#50-11705700): Modesto, near Kavanagh Ave and Emerson Ave
-- [11705800](https://lookup.usegis.org/#50-11705800): Modesto, near Ensenada Dr and Vera Cruz Dr
-- [11705900](https://lookup.usegis.org/#50-11705900): Modesto, near Sylvan Meadows Dr and Palmwood Dr
-- [11706000](https://lookup.usegis.org/#50-11706000): Modesto, near Angelene Dr and Wolverine Way
-- [11706100](https://lookup.usegis.org/#50-11706100): Modesto, near Cummins Dr and Poust Rd
-- [11706200](https://lookup.usegis.org/#50-11706200): Modesto, near Mercy Ave and Lahontan Dr
-- [11706301](https://lookup.usegis.org/#50-11706301): Modesto
-- [11706302](https://lookup.usegis.org/#50-11706302): Modesto, near Harris Ave and Beverly Dr
-- [11706303](https://lookup.usegis.org/#50-11706303): Modesto, near Pine Tree Ln and Paradise Ave
-- [11706400](https://lookup.usegis.org/#50-11706400): Modesto, near Whitcomb Way and Brenner Way
-- [11706500](https://lookup.usegis.org/#50-11706500): Modesto, near Libra Dr and Clubhouse Dr
-- [11706600](https://lookup.usegis.org/#50-11706600): Modesto, near Norwegian Ave and Athens Ave
-- [11706700](https://lookup.usegis.org/#50-11706700): Modesto, near Eicher Ave and Plaza Pkwy
-- [11706800](https://lookup.usegis.org/#50-11706800): Modesto, near Marsha Ave and Sheldon Dr
-- [11706900](https://lookup.usegis.org/#50-11706900): Modesto, near Bridle Path Ln and Braden Ave
-- [11707000](https://lookup.usegis.org/#50-11707000): Modesto, near Bridgewood Way and Spring Oak Dr
-- [11707100](https://lookup.usegis.org/#50-11707100): Modesto, near Viola St and Roble Ave
-- [11707200](https://lookup.usegis.org/#50-11707200): Modesto, near Niabell Pl and Woodside Dr
-- [11707300](https://lookup.usegis.org/#50-11707300): Modesto, near Marin Ave and Cribari Dr
-- [11707400](https://lookup.usegis.org/#50-11707400): Modesto, near Fredricksburg Way and Fredericksburg Way
-- [11707501](https://lookup.usegis.org/#50-11707501): Modesto, near Cedar Creek Ct and Cedar Creek Dr
-- [11707502](https://lookup.usegis.org/#50-11707502): Modesto, near Wildflower Dr and Spring Creek Dr
-- [11707503](https://lookup.usegis.org/#50-11707503): Modesto, near Windwood Pl and Woodlark Way
-- [11707504](https://lookup.usegis.org/#50-11707504): Modesto, near Cedar Creek Dr
-- [11707600](https://lookup.usegis.org/#50-11707600): Modesto, near Lancey Dr and Fairfax Ave
-- [11707700](https://lookup.usegis.org/#50-11707700): Modesto, near Wolcott Way and Ellison Dr
-- [11707800](https://lookup.usegis.org/#50-11707800): Modesto, near Kathy Ave and Satariano Ln
-- [11707900](https://lookup.usegis.org/#50-11707900): Modesto, near Woodrow Ave and Sherwood Ave
-- [11708000](https://lookup.usegis.org/#50-11708000): Modesto, near Colonial Dr and John Lee Ln
-- [11708100](https://lookup.usegis.org/#50-11708100): Modesto, near Kendall Ave and Rockford Ave
-- [11708200](https://lookup.usegis.org/#50-11708200): Modesto, near Badgley Dr and Brannon Ave
-- [11708301](https://lookup.usegis.org/#50-11708301): Modesto, near Wild Palms Dr and Palmdale Dr
-- [11708302](https://lookup.usegis.org/#50-11708302): Modesto, near Nugget Dr and Goldust Dr
-- [11708303](https://lookup.usegis.org/#50-11708303): Modesto, near Parker Rd and Songbird Ct
-- [11708304](https://lookup.usegis.org/#50-11708304): Modesto, near Prospect Ln and Prairie Creek Way
-- [11708401](https://lookup.usegis.org/#50-11708401): Modesto, near Gagos Dr and Sisk Rd
-- [11708402](https://lookup.usegis.org/#50-11708402): Modesto, near Hennings Dr and Smokehouse Ave
-- [11708500](https://lookup.usegis.org/#50-11708500): Modesto, near Silverado Dr and Felkirk Way
-- [11708600](https://lookup.usegis.org/#50-11708600): Modesto, near Nightingale Dr and Landmark Cir
-- [11708701](https://lookup.usegis.org/#50-11708701): Modesto, near Airport Way
-- [11708702](https://lookup.usegis.org/#50-11708702): Modesto
-- [11708801](https://lookup.usegis.org/#50-11708801): Modesto, near Merle Ave and Allan Adale Dr
-- [11708802](https://lookup.usegis.org/#50-11708802): Modesto, near Malden Ln and Candler Ln
-- [11708900](https://lookup.usegis.org/#50-11708900): Modesto, near Scottsdale Way and Landini Way
-- [11709000](https://lookup.usegis.org/#50-11709000): Modesto, near Beachler Dr and Konynenburg Ln
-- [11709100](https://lookup.usegis.org/#50-11709100): Modesto, near Montana Dr and Grand Prix Dr
-- [11709200](https://lookup.usegis.org/#50-11709200): Modesto, near Kansas Ave Exn
-- [11709300](https://lookup.usegis.org/#50-11709300): Modesto, near E Union Ave and Swain Dr
-- [11709400](https://lookup.usegis.org/#50-11709400): Modesto, near Columbine Dr and Poinsettia Dr
-- [11709500](https://lookup.usegis.org/#50-11709500): Modesto, near Heritage Dr and Kensington Park Dr
-- [11709600](https://lookup.usegis.org/#50-11709600): Modesto, near Shawnee Dr and Choctaw Way
-- [11709700](https://lookup.usegis.org/#50-11709700): Modesto, near Mather Dr and Pembroke Dr
-- [11709800](https://lookup.usegis.org/#50-11709800): Modesto, near Palmilla Dr and Lindsay Dr
-- [11709900](https://lookup.usegis.org/#50-11709900): Modesto, near Southridge Dr and Celebrity Ln
-- [11710000](https://lookup.usegis.org/#50-11710000): Modesto, near Hashem Dr and Naraghi Lake
-- [11710101](https://lookup.usegis.org/#50-11710101): Modesto, near Stoneridge Dr and Saint Pauls Way
-- [11710102](https://lookup.usegis.org/#50-11710102): Modesto, near E Briggsmore Ave
-- [11710200](https://lookup.usegis.org/#50-11710200): Modesto, near Ortega Dr and Vallejo Dr
-- [11710300](https://lookup.usegis.org/#50-11710300): Modesto, near E Coolidge Ave and Gary Ln
-- [11710401](https://lookup.usegis.org/#50-11710401): Modesto, near Mary Todd Ln and Blue Canyon Dr
-- [11710402](https://lookup.usegis.org/#50-11710402): Modesto, near Fort Sumpter Dr and Independence Way
-- [11710501](https://lookup.usegis.org/#50-11710501): Modesto, near Trudi Way and Mid Pines Way
-- [11710502](https://lookup.usegis.org/#50-11710502): Modesto, near Novell Ct and Chamise Dr
-- [11710600](https://lookup.usegis.org/#50-11710600): Modesto, near Manor Oak Dr and Bailey Dr
-- [11710700](https://lookup.usegis.org/#50-11710700): Modesto, near Dutchollow Way and Dutch Hollow Way
-- [11710800](https://lookup.usegis.org/#50-11710800): Modesto, near Coffee Rd and Rexford Dr
-- [11710900](https://lookup.usegis.org/#50-11710900): Modesto, near Winegarden Dr and Pennington Pl
-- [11711001](https://lookup.usegis.org/#50-11711001): Modesto, near Grecian Ave and Clipper Ln
-- [11711002](https://lookup.usegis.org/#50-11711002): Modesto, near Ramsey Dr and Meily Way
-- [11711101](https://lookup.usegis.org/#50-11711101): Modesto, near Beatrice Ln and Alexia Way
-- [11711102](https://lookup.usegis.org/#50-11711102): Modesto, near Pantaleo Dr and Walnut Crest Way
-- [11711201](https://lookup.usegis.org/#50-11711201): Modesto, near Ashbrook Dr and Floyd Ave
-- [11711202](https://lookup.usegis.org/#50-11711202): Modesto, near Lauding Way and Alysheba Ave
-- [11711301](https://lookup.usegis.org/#50-11711301): Modesto, near Health Care Way and Grewal Pkwy
-- [11711302](https://lookup.usegis.org/#50-11711302): Modesto, near Steinbeck Dr and Lighthouse Ave
-- [11711303](https://lookup.usegis.org/#50-11711303): Along Kiernan Ave and Health Care Way
-- [11711400](https://lookup.usegis.org/#50-11711400): Modesto, near Mitchell Rd
-- [11711501](https://lookup.usegis.org/#50-11711501): Modesto, near Rosemont Ave and Sunset Blvd
-- [11711502](https://lookup.usegis.org/#50-11711502): Modesto, near Western Way and Yosemite Ave
-- [11711600](https://lookup.usegis.org/#50-11711600): Modesto, near Shasta Ave and Mount Hamilton Dr
-- [11711700](https://lookup.usegis.org/#50-11711700): Modesto, near Fleur de Lis Dr and Printemps Dr
-- [11711800](https://lookup.usegis.org/#50-11711800): Modesto, near Redfield Ave and Ardia Ave
-- [11711900](https://lookup.usegis.org/#50-11711900): Modesto, near Copper Creek Dr and Copper Cottage Ln
-- [11712000](https://lookup.usegis.org/#50-11712000): Modesto, near Julian Ave and Conefo Ave
-- [11712100](https://lookup.usegis.org/#50-11712100): Modesto, near Waddell Way and Codington Way
-- [11712200](https://lookup.usegis.org/#50-11712200): Modesto, near Castilla Way and Tulane Dr
-- [11712300](https://lookup.usegis.org/#50-11712300): Modesto, near Veranda Way and History Way
-- [11712401](https://lookup.usegis.org/#50-11712401): Modesto, along W Hatch Rd
-- [11712402](https://lookup.usegis.org/#50-11712402): Modesto and Bret Harte, near Ironside Dr and San Ramos Way
-- [11712403](https://lookup.usegis.org/#50-11712403): Modesto, near W Hatch Rd
-- [11712404](https://lookup.usegis.org/#50-11712404): Modesto
-- [11712405](https://lookup.usegis.org/#50-11712405): Modesto, near Carpenter Rd and Monticello Ln
-- [11712500](https://lookup.usegis.org/#50-11712500): Modesto, near Cobblestone Manor and Oaklawn Dr
-- [11712600](https://lookup.usegis.org/#50-11712600): Modesto, near Rimrock Way and Laramie Dr
-- [11712700](https://lookup.usegis.org/#50-11712700): Modesto, near Via Fonte and Trails Way
-- [11712800](https://lookup.usegis.org/#50-11712800): Modesto, near Oakdale Rd and Mable Ave
-- [11712900](https://lookup.usegis.org/#50-11712900): Modesto, near Sylvan Ave and Buttonwillow Dr
-- [11713000](https://lookup.usegis.org/#50-11713000): Modesto, near Oakdale Rd and Valeriewood Way
-- [11713100](https://lookup.usegis.org/#50-11713100): Modesto, along The Bluff
-- [11713200](https://lookup.usegis.org/#50-11713200): Modesto, near County Center 3 Ct and Brook Vale Dr
-- [11713300](https://lookup.usegis.org/#50-11713300): Modesto, near Student Center Dr and Mozart Dr
-- [11713400](https://lookup.usegis.org/#50-11713400): Modesto, along Roble Ave and Viola St
-- [11713500](https://lookup.usegis.org/#50-11713500): Modesto, near Comstock Ct and Custer Ct
-- [11713601](https://lookup.usegis.org/#50-11713601): Modesto, near Driftwood Park Dr and Sylvan Ave
-- [11713602](https://lookup.usegis.org/#50-11713602): Modesto, near Hillglen Dr and Maestro Way
-- [11713700](https://lookup.usegis.org/#50-11713700): Modesto, near Airport Way and Tioga Dr
-- [11713800](https://lookup.usegis.org/#50-11713800): Modesto, near Rosina Ave and Ferguson Ave
-- [11713900](https://lookup.usegis.org/#50-11713900): Modesto, near Alameda Dr and Arboleda Dr
-- [11714000](https://lookup.usegis.org/#50-11714000): Modesto, near S Morton Blvd and Beard St
-- [11714100](https://lookup.usegis.org/#50-11714100): Modesto, near Northridge Dr and Standiford Ave
-- [11714200](https://lookup.usegis.org/#50-11714200): Modesto, near S Morton Blvd and Grand St
-- [11714300](https://lookup.usegis.org/#50-11714300): Modesto, near Rachelle Dr and Laurel Ave
-- [11714400](https://lookup.usegis.org/#50-11714400): Modesto, near Jackellen Ln and Shawntele Way
-- [11714500](https://lookup.usegis.org/#50-11714500): Modesto, near Cottonwood Dr and Crocus Dr
-- [11714600](https://lookup.usegis.org/#50-11714600): Modesto, near Terneuzen Ave and Rotterdam Ave
-- [11714700](https://lookup.usegis.org/#50-11714700): Modesto, near Grand St and S Santa Rosa Ave
-- [11714800](https://lookup.usegis.org/#50-11714800): Modesto, near Marni Way and Parviz Ln
-- [11714900](https://lookup.usegis.org/#50-11714900): Modesto, near Delta Ave and Elgin Way
-- [11715001](https://lookup.usegis.org/#50-11715001): Modesto, near Mount Pleasant Dr and Inspiration Dr
-- [11715002](https://lookup.usegis.org/#50-11715002): Circa Dr, Tribute Ct and Inspiration Ct
-- [11715101](https://lookup.usegis.org/#50-11715101): Modesto, near Groveton Way and Marston Way
-- [11715102](https://lookup.usegis.org/#50-11715102): Modesto, along Dorset Ln and Pridmore Ave
-- [11715200](https://lookup.usegis.org/#50-11715200): Modesto, near Hamden Ln and Andover Ln
-- [11715300](https://lookup.usegis.org/#50-11715300): Modesto, near Longbridge Dr and Brixton Ln
-- [11715400](https://lookup.usegis.org/#50-11715400): Modesto, near Grouse Crossing Way and Lawson Dr
-- [11715501](https://lookup.usegis.org/#50-11715501): Modesto, near Baja Way and Bluff Creek Dr
-- [11715502](https://lookup.usegis.org/#50-11715502): Modesto, along Fara Biundo Dr
-- [11715600](https://lookup.usegis.org/#50-11715600): Modesto, near Country Ranch Dr and Spring Water Dr
-- [11715700](https://lookup.usegis.org/#50-11715700): Sutter Ave
-- [11715800](https://lookup.usegis.org/#50-11715800): Modesto, near The Bluff and Scenic Dr
-- [11715900](https://lookup.usegis.org/#50-11715900): Modesto, near Scenic Bend and Penhurst Park
-- [11716000](https://lookup.usegis.org/#50-11716000): Modesto, near S Emerald Ave and Lenore Dr
-- [11716101](https://lookup.usegis.org/#50-11716101): Modesto, near S Santa Ana Ave
-- [11716102](https://lookup.usegis.org/#50-11716102): Modesto, near Owens Dr and Kerr Ave
-- [11716103](https://lookup.usegis.org/#50-11716103): Modesto, near De Harro St and Ruffino Ave
-- [11716104](https://lookup.usegis.org/#50-11716104): Modesto, along Empire Ave
-- [11716200](https://lookup.usegis.org/#50-11716200): Modesto, near Esta Ave and Millbrook Ave
-- [11716300](https://lookup.usegis.org/#50-11716300): Modesto, near Warm Springs Dr and Eastport Dr
-- [11716401](https://lookup.usegis.org/#50-11716401): Modesto, near Pelton Ave and Marseille Ln
-- [11716402](https://lookup.usegis.org/#50-11716402): Modesto, near Hays St
-- [11716403](https://lookup.usegis.org/#50-11716403): Modesto
-- [11716404](https://lookup.usegis.org/#50-11716404): Along Robertson Rd
-- [11716500](https://lookup.usegis.org/#50-11716500): Modesto, near Aristides Dr and Calero Dr
-- [11716600](https://lookup.usegis.org/#50-11716600): Modesto, near Lamarck Ave and Rose Garden Ct
-- [11716700](https://lookup.usegis.org/#50-11716700): Modesto
-- [11716801](https://lookup.usegis.org/#50-11716801): Modesto, near Zeff Rd
-- [11716901](https://lookup.usegis.org/#50-11716901): Modesto, near Rio Grande Ave and Alamo Ave
-- [11716902](https://lookup.usegis.org/#50-11716902): Modesto, near School Ave
-- [11717001](https://lookup.usegis.org/#50-11717001): Modesto, along Herndon Rd
-- [11717002](https://lookup.usegis.org/#50-11717002): Modesto
-- [11717100](https://lookup.usegis.org/#50-11717100): Modesto, near Swarthmore Dr and Dulwich Dr
-- [11717201](https://lookup.usegis.org/#50-11717201): Modesto, near Orchard Pkwy and Oakdale Rd
-- [11717202](https://lookup.usegis.org/#50-11717202): Modesto, near Tabriz Dr and Essie Way
-- [11717203](https://lookup.usegis.org/#50-11717203): Modesto, near Prosperity Way and New York Ave
-- [11717300](https://lookup.usegis.org/#50-11717300): Modesto, near Vancouver Dr and Knightsbridge Dr
-- [11717400](https://lookup.usegis.org/#50-11717400): Modesto, near Fine Ave and Claus Rd
-- [11717500](https://lookup.usegis.org/#50-11717500): Modesto, near Peppermint Dr and Meadow Rue Dr
-- [11717600](https://lookup.usegis.org/#50-11717600): Modesto, near Algen Ave and Shaker Heights Way
-- [11717700](https://lookup.usegis.org/#50-11717700): Modesto, near Ocotillo Way and Mesquite Way
-- [11717800](https://lookup.usegis.org/#50-11717800): Modesto, near Ferrari Dr and Newby Ln
-- [11717900](https://lookup.usegis.org/#50-11717900): Modesto, near Versailles Dr and Saint Mayeul Dr
-- [11718000](https://lookup.usegis.org/#50-11718000): Modesto, near Sundance Lake and Fallen Oak Dr
-- [11718101](https://lookup.usegis.org/#50-11718101): Modesto, near Jarena Dr and Melbourne Dr
-- [11718102](https://lookup.usegis.org/#50-11718102): Modesto, near Sentinel Dr and Julene Dr
-- [11718200](https://lookup.usegis.org/#50-11718200): Modesto, near Center Court Dr and Flushing Meadows Dr
-- [11718300](https://lookup.usegis.org/#50-11718300): Modesto, near 8th St and N Washington St
-- [11718400](https://lookup.usegis.org/#50-11718400): Modesto
-- [11718500](https://lookup.usegis.org/#50-11718500): Modesto, near Doker Dr and N Carpenter Rd
-- [11718600](https://lookup.usegis.org/#50-11718600): Modesto, near Cherrywood Dr and Carver Rd
-- [11718701](https://lookup.usegis.org/#50-11718701): Modesto, near Wycliffe Dr and Kings Point Dr
-- [11718702](https://lookup.usegis.org/#50-11718702): Wycliffe Dr
-- [11718801](https://lookup.usegis.org/#50-11718801): Modesto, near N 9th St and Graphics Dr
-- [11718802](https://lookup.usegis.org/#50-11718802): Modesto, along 9th St
-- [11718900](https://lookup.usegis.org/#50-11718900): Modesto, near Mc Henry Village Way and Honeysuckle Dr
-- [11719000](https://lookup.usegis.org/#50-11719000): Harvest Rd
-- [11719100](https://lookup.usegis.org/#50-11719100): Modesto, near Winchester Ct and Elke Ct
-- [11719200](https://lookup.usegis.org/#50-11719200): Modesto, along Scenic Dr
-- [11719300](https://lookup.usegis.org/#50-11719300): Modesto, near Polaris St and Fremont St
-- [11719402](https://lookup.usegis.org/#50-11719402): Modesto, near W Briggsmore Ave
-- [11719502](https://lookup.usegis.org/#50-11719502): Modesto, near Jennings Rd and W Zeering Rd
-- [11719504](https://lookup.usegis.org/#50-11719504): Modesto, along Jennings Rd and W Monte Vista Ave
-- [11719601](https://lookup.usegis.org/#50-11719601): Modesto, near W Main Ave
-- [11719602](https://lookup.usegis.org/#50-11719602): Modesto, near San Joaquin River and W Main Ave
-- [11719700](https://lookup.usegis.org/#50-11719700): Modesto, near Las Vegas St and Glenn Ave
-- [11719800](https://lookup.usegis.org/#50-11719800): Modesto, near Grenache Ave and Vermouth Way
-- [11720000](https://lookup.usegis.org/#50-11720000): Modesto, near Vine St and S Madison St
-- [11720100](https://lookup.usegis.org/#50-11720100): Modesto, near Jeelu Way and Carlos Ct
-- [11720200](https://lookup.usegis.org/#50-11720200): Modesto, near Elm Ave
-- [11720300](https://lookup.usegis.org/#50-11720300): Modesto and Empire, near Norseman Dr and Claus Rd
-- [11720400](https://lookup.usegis.org/#50-11720400): Modesto, near Raquel Ln and Old Farm Rd
-- [11720500](https://lookup.usegis.org/#50-11720500): Modesto, near Emperor Ln and Semallon Dr
-- [11720600](https://lookup.usegis.org/#50-11720600): Modesto, near Northfield Ct and Modesto Virginia Corridor
-- [11720700](https://lookup.usegis.org/#50-11720700): Modesto
-- [11720800](https://lookup.usegis.org/#50-11720800): Modesto, near Glen Aulen Dr and Morada Dr
-- [11720900](https://lookup.usegis.org/#50-11720900): Modesto, near Downey Ave and Rue de Yoe
-- [11721000](https://lookup.usegis.org/#50-11721000): Modesto, near Caden Dr and La Force Dr
-- [11721100](https://lookup.usegis.org/#50-11721100): Modesto, near Founders Point Dr and Limelight Way
-- [11721200](https://lookup.usegis.org/#50-11721200): Modesto, near Dwight Ln and Dalton Way
-- [11721301](https://lookup.usegis.org/#50-11721301): Modesto, near Eula Dr and Whitehorn Dr
-- [11721302](https://lookup.usegis.org/#50-11721302): Modesto, near Clogston Way and Yuba Ridge Ln
-- [11721400](https://lookup.usegis.org/#50-11721400): Modesto
-- [11721500](https://lookup.usegis.org/#50-11721500): Modesto
-- [11721600](https://lookup.usegis.org/#50-11721600): Modesto, near Kansas Ave and N Emerald Ave
-- [11721700](https://lookup.usegis.org/#50-11721700): Modesto, near Pirinen Ln and Pamplona Way
-- [11721800](https://lookup.usegis.org/#50-11721800): Modesto, near N 9th St and Graphics Dr
-- [11721900](https://lookup.usegis.org/#50-11721900): Modesto, near Figaro Ave
-- [11722100](https://lookup.usegis.org/#50-11722100): Modesto, near Walnut Tree Dr and Black Walnut Dr
-- [11722200](https://lookup.usegis.org/#50-11722200): Modesto, near Leonard Ave and Coldwell Ave
-- [11722300](https://lookup.usegis.org/#50-11722300): Modesto, near Ashwood Dr and Maplewood Dr
-- [11722400](https://lookup.usegis.org/#50-11722400): Modesto, near Teresa St and Del Vale Ave
-- [11722500](https://lookup.usegis.org/#50-11722500): Modesto, along Lincoln Ave and N Riverside Dr
-- [11722600](https://lookup.usegis.org/#50-11722600): Modesto, near Glenwood Dr
-- [11722700](https://lookup.usegis.org/#50-11722700): Modesto, near Elmwood Ave and Wright St
-- [11722800](https://lookup.usegis.org/#50-11722800): Modesto, near Scenic Dr and E Morris Ave
-- [11722900](https://lookup.usegis.org/#50-11722900): Modesto, near Johnson St and Semple St
-- [11723000](https://lookup.usegis.org/#50-11723000): Modesto, near Modesto Virginia Corridor and N Orange Ave
-- [11723100](https://lookup.usegis.org/#50-11723100): Modesto, near Stoddard Ave and Campus Way
-- [11723200](https://lookup.usegis.org/#50-11723200): Capistrano Dr and El Pasado Dr
-- [11723300](https://lookup.usegis.org/#50-11723300): Modesto, near Standiford Ave and English Oaks Dr
-- [11723400](https://lookup.usegis.org/#50-11723400): Modesto, near Dry Creek Dr and Fort Henry Dr
-- [11723500](https://lookup.usegis.org/#50-11723500): Modesto, along N McClure Rd
-- [11723600](https://lookup.usegis.org/#50-11723600): Modesto, near Edgebrook Dr and Creekview Ct
-- [11723700](https://lookup.usegis.org/#50-11723700): Modesto, near Edgebrook Dr and N Riverside Dr
-- [11723800](https://lookup.usegis.org/#50-11723800): Modesto, along N McClure Rd
-- [11723900](https://lookup.usegis.org/#50-11723900): Modesto, near Bodem St and N Morton Blvd
-- [11724000](https://lookup.usegis.org/#50-11724000): Modesto, along Bangs Ave and Kiernan Ave
-- [11724100](https://lookup.usegis.org/#50-11724100): Modesto, near Bangs Ave
-- [11800101](https://lookup.usegis.org/#50-11800101): N Blaker Rd, N Morgan Rd and Fulkerth Rd
-- [11800102](https://lookup.usegis.org/#50-11800102): N Mitchell Ave, N Mitchell Rd and N Prairie Flower Rd
-- [11800103](https://lookup.usegis.org/#50-11800103): E Monte Vista Rd, Roberts Rd and E Tuolumne Rd
-- [11800104](https://lookup.usegis.org/#50-11800104): Along E Monte Vista Rd and E Zeering Rd
-- [11800105](https://lookup.usegis.org/#50-11800105): S Central Ave, S Mitchell Rd and S Prairie Flower Rd
-- [11800106](https://lookup.usegis.org/#50-11800106): S Moffett Rd, Clayton Rd and S Central Ave
-- [11800107](https://lookup.usegis.org/#50-11800107): E Monte Vista Rd, Roberts Rd and Fulkerth Rd
-- [11800108](https://lookup.usegis.org/#50-11800108): N Mitchell Ave, N Mitchell Rd and N Prairie Flower Rd
-- [11800109](https://lookup.usegis.org/#50-11800109): Bystrum Rd
-- [11800111](https://lookup.usegis.org/#50-11800111): S Blaker Rd, S Morgan Rd and W Harding Rd
-- [11800112](https://lookup.usegis.org/#50-11800112): S Prairie Flower Rd, S Mitchell Rd and Clayton Rd
-- [11800113](https://lookup.usegis.org/#50-11800113): W Simmons Rd, W Linwood Ave and S Central Ave
-- [11800114](https://lookup.usegis.org/#50-11800114): Clausen Rd, W Bradbury Rd and Bradbury Rd
-- [11800115](https://lookup.usegis.org/#50-11800115): Christofferson Rd, Ehrlich Rd and S Faith Home Rd
-- [11800116](https://lookup.usegis.org/#50-11800116): Bystrum Rd
-- [11800117](https://lookup.usegis.org/#50-11800117): El Katrina Ln and Bystrum Rd
-- [11800118](https://lookup.usegis.org/#50-11800118): El Katrina Ln, Bliss Rd and E Monte Vista Rd
-- [11800200](https://lookup.usegis.org/#50-11800200): W August Rd, August Rd and Hogin Rd
-- [11800301](https://lookup.usegis.org/#50-11800301): W Fulkerth Rd, W Main Ave and Crows Landing Rd
-- [11800302](https://lookup.usegis.org/#50-11800302): Ruble Rd, Simmons Rd and Linwood Ave
-- [11800305](https://lookup.usegis.org/#50-11800305): Harding Rd, W Harding Rd and San Joaquin River
-- [11801100](https://lookup.usegis.org/#50-11801100): W Tuolumne Rd, W Monte Vista Rd and W Monte Vista Ave
-- [11900101](https://lookup.usegis.org/#50-11900101): Newman, near Hardin Rd and Angelina Ave
-- [11900102](https://lookup.usegis.org/#50-11900102): Newman
-- [11900103](https://lookup.usegis.org/#50-11900103): Newman, near Real Ave
-- [11900104](https://lookup.usegis.org/#50-11900104): Newman
-- [11900105](https://lookup.usegis.org/#50-11900105): Newman, near Fig Ln and Jensen Rd
-- [11900106](https://lookup.usegis.org/#50-11900106): Newman
-- [11900107](https://lookup.usegis.org/#50-11900107): Newman, near Real Ave and Yolo St
-- [11900108](https://lookup.usegis.org/#50-11900108): Newman, along Fig Ln
-- [11900201](https://lookup.usegis.org/#50-11900201): Newman, near Orestimba Peak Dr and Hagerman Peak Dr
-- [11900202](https://lookup.usegis.org/#50-11900202): Newman, near Red Lion Way and Northampton Way
-- [11900203](https://lookup.usegis.org/#50-11900203): Newman, near Sweetgum Ln and Lady Slipper Ln
-- [11900204](https://lookup.usegis.org/#50-11900204): Newman, near Scott Rd
-- [11900205](https://lookup.usegis.org/#50-11900205): Newman, near Red Lion Ct and Cinnamon Teal Way
-- [11900206](https://lookup.usegis.org/#50-11900206): Newman, near Crow Mountain Dr and Crow Hill Dr
-- [11900301](https://lookup.usegis.org/#50-11900301): Newman, near Mariposa St and Kern St
-- [11900302](https://lookup.usegis.org/#50-11900302): Newman, near T St and W Mariposa St
-- [11900401](https://lookup.usegis.org/#50-11900401): Newman, near Foxglove Ave and Waxwing Ln
-- [11900402](https://lookup.usegis.org/#50-11900402): Newman, near Duck Blind Cir and Red Teal Dr
-- [11900403](https://lookup.usegis.org/#50-11900403): Newman, near Scott Rd
-- [11900405](https://lookup.usegis.org/#50-11900405): Newman, near Sumac Ln and Goldenrod Ln
-- [11900501](https://lookup.usegis.org/#50-11900501): Newman, near R St and Tulare St
-- [11900502](https://lookup.usegis.org/#50-11900502): Newman, near West Ave and Fresno St
-- [11900503](https://lookup.usegis.org/#50-11900503): Newman, near Silva Ave and Blue Spruce Way
-- [11900504](https://lookup.usegis.org/#50-11900504): Newman, along West Ave and Lupine St
-- [11900505](https://lookup.usegis.org/#50-11900505): Newman, near Q St and Tulare St
-- [11900506](https://lookup.usegis.org/#50-11900506): Newman, near P St and Fresno St
-- [11900601](https://lookup.usegis.org/#50-11900601): Newman, near Amy Dr and Rodeo Grounds Way
-- [11900602](https://lookup.usegis.org/#50-11900602): L St and Eucalyptus Ave
-- [11900603](https://lookup.usegis.org/#50-11900603): Newman, along N St
-- [11900701](https://lookup.usegis.org/#50-11900701): Newman, near Canyon Creek Dr and Patchett Dr
-- [11900702](https://lookup.usegis.org/#50-11900702): Newman, near Park Cir and Great Basin Dr
-- [11900703](https://lookup.usegis.org/#50-11900703): Newman, near Strawbridge Dr and Prince St
-- [11900704](https://lookup.usegis.org/#50-11900704): Moreno Ave and Moreno Ln
-- [11900705](https://lookup.usegis.org/#50-11900705): Newman, near Moreno Ln and Moreno Ave
-- [11900801](https://lookup.usegis.org/#50-11900801): Newman, near L St
-- [11900802](https://lookup.usegis.org/#50-11900802): Newman, along N St
-- [11900803](https://lookup.usegis.org/#50-11900803): Along L St and Industrial Way
-- [11900804](https://lookup.usegis.org/#50-11900804): L St and Industrial Way
-- [11901001](https://lookup.usegis.org/#50-11901001): Newman
-- [11901100](https://lookup.usegis.org/#50-11901100): Newman
-- [12000101](https://lookup.usegis.org/#50-12000101): Wilkins Ave, Sawyer Ave and S Victory Rd
-- [12000102](https://lookup.usegis.org/#50-12000102): 28 Mile Rd
-- [12000103](https://lookup.usegis.org/#50-12000103): Dunn Ranch Rd, 26 Mile Rd and Valley Home Rd
-- [12000104](https://lookup.usegis.org/#50-12000104): East Oakdale, near Gilbert Rd
-- [12000105](https://lookup.usegis.org/#50-12000105): Cottle Rd and River Rd
-- [12000107](https://lookup.usegis.org/#50-12000107): Near 26 Mile Rd
-- [12000108](https://lookup.usegis.org/#50-12000108): Valley Home Rd
-- [12000201](https://lookup.usegis.org/#50-12000201): Orange Blossom, near Frymire Rd
-- [12000202](https://lookup.usegis.org/#50-12000202): Knights Ferry, near Sonora Rd and Ellen St
-- [12000203](https://lookup.usegis.org/#50-12000203): Orange Blossom
-- [12000204](https://lookup.usegis.org/#50-12000204): Orange Blossom and Knights Ferry, near Morrison Rd and Frymire Rd
-- [12000205](https://lookup.usegis.org/#50-12000205): Knights Ferry and Orange Blossom, near Willms Rd and Rock River Rd
-- [12000207](https://lookup.usegis.org/#50-12000207): Knights Ferry, along Dent St
-- [12000208](https://lookup.usegis.org/#50-12000208): Knights Ferry, near Dean St
-- [12000209](https://lookup.usegis.org/#50-12000209): Orange Blossom, near Morrison Rd
-- [12000211](https://lookup.usegis.org/#50-12000211): Along Frymire Rd
-- [12000212](https://lookup.usegis.org/#50-12000212): Near Warnerville Rd
-- [12000213](https://lookup.usegis.org/#50-12000213): Near State Hwy 108
-- [12000215](https://lookup.usegis.org/#50-12000215): Cooperstown Rd, Crabtree Rd and La Grange Rd
-- [12000301](https://lookup.usegis.org/#50-12000301): Pleasant Valley Rd, S Victory Rd and Victory Ave
-- [12000302](https://lookup.usegis.org/#50-12000302): Hinds Rd, 26 Mile Rd and Valley Home Rd
-- [12000303](https://lookup.usegis.org/#50-12000303): Woodward Lake Dr, Woodward Reservoir and Sierra View Dr
-- [12000304](https://lookup.usegis.org/#50-12000304): 26 Mile Rd
-- [12000305](https://lookup.usegis.org/#50-12000305): Dodds Rd
-- [12000306](https://lookup.usegis.org/#50-12000306): Dunton Rd, Carter Rd and Milton Rd
-- [12000307](https://lookup.usegis.org/#50-12000307): Calaveras River, Milton Rd and Shelton Rd
-- [12000308](https://lookup.usegis.org/#50-12000308): Eastman Rd, E Sonora Rd and 28 Mile Rd
-- [12000309](https://lookup.usegis.org/#50-12000309): Along Sierra View Dr
-- [12000311](https://lookup.usegis.org/#50-12000311): Valley Home, near Aker Ave and Aker Rd
-- [12000312](https://lookup.usegis.org/#50-12000312): Near 26 Mile Rd
-- [12000313](https://lookup.usegis.org/#50-12000313): Along Dodds Rd
-- [12000314](https://lookup.usegis.org/#50-12000314): Near 26 Mile Rd
-- [12000401](https://lookup.usegis.org/#50-12000401): Orange Blossom and East Oakdale, near Orange Blossom Rd and Horseshoe Rd
-- [12000402](https://lookup.usegis.org/#50-12000402): Rodden Rd and Fields Ranch Rd
-- [12000403](https://lookup.usegis.org/#50-12000403): East Oakdale, near Corral Rd and Eaton Rd
-- [12000404](https://lookup.usegis.org/#50-12000404): N Oaks Ct
-- [12000405](https://lookup.usegis.org/#50-12000405): East Oakdale, near Timmerman Ln and Rodden Rd
-- [12000406](https://lookup.usegis.org/#50-12000406): East Oakdale, near N Oaks Dr and Oak Creek Ct
-- [12000407](https://lookup.usegis.org/#50-12000407): Stanislaus River
-- [12000408](https://lookup.usegis.org/#50-12000408): Oak Crest Ct, River Oaks Dr and Oak Crest Dr
-- [12000409](https://lookup.usegis.org/#50-12000409): Oak View Dr
-- [12000411](https://lookup.usegis.org/#50-12000411): Orange Blossom, along State Hwy 120
-- [12000412](https://lookup.usegis.org/#50-12000412): East Oakdale, near Lancaster Rd and Stanislaus River Dr
-- [12000414](https://lookup.usegis.org/#50-12000414): Near State Hwy 108
-- [12000416](https://lookup.usegis.org/#50-12000416): East Oakdale, near River Ranch Ct
-- [12000417](https://lookup.usegis.org/#50-12000417): East Oakdale, near Rancheria Dr and Mc Leod Rd
-- [12000418](https://lookup.usegis.org/#50-12000418): East Oakdale, along Rodden Rd
-- [12000500](https://lookup.usegis.org/#50-12000500): Cleveland Ave, Pioneer Ave and Walnut Ave
-- [12000600](https://lookup.usegis.org/#50-12000600): Near 26 Mile Rd
-- [12000700](https://lookup.usegis.org/#50-12000700): Near Mettler Rd
-- [12000800](https://lookup.usegis.org/#50-12000800): Frontage Rd and Cottle Rd
-- [12000900](https://lookup.usegis.org/#50-12000900): E Sonora Rd, Church Springs Rd and Schell Rd
-- [12001000](https://lookup.usegis.org/#50-12001000): Knights Ferry, near Lynde St
-- [12001100](https://lookup.usegis.org/#50-12001100): Frankenheimer Rd and River Rock Rd
-- [12001300](https://lookup.usegis.org/#50-12001300): Rodden Lake
-- [12001400](https://lookup.usegis.org/#50-12001400): Orange Blossom, near Horseshoe Rd
-- [12001600](https://lookup.usegis.org/#50-12001600): Cobblestone Rd, Frankenheimer Rd and Rodden Lake
-- [12001700](https://lookup.usegis.org/#50-12001700): Near Orange Blossom Rd
-- [12001800](https://lookup.usegis.org/#50-12001800): Orange Blossom, near Horseshoe Rd
-- [12002100](https://lookup.usegis.org/#50-12002100): River Rock Rd
-- [12002201](https://lookup.usegis.org/#50-12002201): Along 26 Mile Rd
-- [12002202](https://lookup.usegis.org/#50-12002202): Mettler Rd
-- [12002301](https://lookup.usegis.org/#50-12002301): Sonora Rd
-- [12002302](https://lookup.usegis.org/#50-12002302): Frankenheimer Rd
-- [12002304](https://lookup.usegis.org/#50-12002304): Along Main St
-- [12002401](https://lookup.usegis.org/#50-12002401): Near E Sonora Rd
-- [12100101](https://lookup.usegis.org/#50-12100101): Oakdale, near Ventanas Ave and E G St
-- [12100102](https://lookup.usegis.org/#50-12100102): Oakdale, near Hallman Ln and Pedersen Rd
-- [12100103](https://lookup.usegis.org/#50-12100103): Oakdale, near Grove Ave and Loma Ln
-- [12100201](https://lookup.usegis.org/#50-12100201): Oakdale, near Gilbert Ave and Davitt Ave
-- [12100202](https://lookup.usegis.org/#50-12100202): Oakdale, near S Wood Ave and S Oak Ave
-- [12100203](https://lookup.usegis.org/#50-12100203): Oakdale, near Odessa Way and Winston Cir
-- [12100204](https://lookup.usegis.org/#50-12100204): Oakdale, near Olson Ct and King Ct
-- [12100205](https://lookup.usegis.org/#50-12100205): Along W J St and Church Ave
-- [12100301](https://lookup.usegis.org/#50-12100301): Oakdale, near E E St and N 8th Ave
-- [12100302](https://lookup.usegis.org/#50-12100302): Oakdale, near E D St and Speer St
-- [12100303](https://lookup.usegis.org/#50-12100303): Oakdale, near Court St
-- [12100304](https://lookup.usegis.org/#50-12100304): Oakdale, near 9th Ave and E D St
-- [12100305](https://lookup.usegis.org/#50-12100305): Oakdale, near Reardon St and Anconia St
-- [12100306](https://lookup.usegis.org/#50-12100306): Oakdale, near Taggart St and Trevor Ave
-- [12100400](https://lookup.usegis.org/#50-12100400): Oakdale, near River Bluff Ct and River Bluff Dr
-- [12100501](https://lookup.usegis.org/#50-12100501): Oakdale, near River Ave and Kimball St
-- [12100502](https://lookup.usegis.org/#50-12100502): Oakdale, near Liberini Ave and Stanislaus River
-- [12100601](https://lookup.usegis.org/#50-12100601): Oakdale, near Stanislaus Ave and Poplar St
-- [12100602](https://lookup.usegis.org/#50-12100602): Oakdale, near N 2nd Ave and N 1st Ave
-- [12100603](https://lookup.usegis.org/#50-12100603): Oakdale, near Maxwell Ave and N Bryan Ave
-- [12100700](https://lookup.usegis.org/#50-12100700): Oakdale, near Obsidian Dr and Willowood Dr
-- [12100801](https://lookup.usegis.org/#50-12100801): Oakdale, near Smithwood Dr and N Sierra Ave
-- [12100802](https://lookup.usegis.org/#50-12100802): Oakdale, near Walnut St and Laurel Ave
-- [12100803](https://lookup.usegis.org/#50-12100803): Oakdale, near N 3rd Ave and N 2nd Ave
-- [12100901](https://lookup.usegis.org/#50-12100901): Oakdale, along Wren Rd
-- [12101001](https://lookup.usegis.org/#50-12101001): Oakdale, near Ackley Cir and Hi Tech Pkwy
-- [12101002](https://lookup.usegis.org/#50-12101002): Oakdale, near Greger St and Churchill Downs Cir
-- [12101003](https://lookup.usegis.org/#50-12101003): Oakdale, near Kaufman Rd and S Yosemite Ave
-- [12101101](https://lookup.usegis.org/#50-12101101): Oakdale, near S 5th Ave and S 4th Ave
-- [12101102](https://lookup.usegis.org/#50-12101102): Oakdale, near E J St and Church Ave
-- [12101103](https://lookup.usegis.org/#50-12101103): Oakdale, near S 3rd Ave and S 1st Ave
-- [12101200](https://lookup.usegis.org/#50-12101200): Oakdale, near N Lee Ave and Maiden Ln
-- [12101301](https://lookup.usegis.org/#50-12101301): Oakdale and East Oakdale, near Carmel Ranch Cir and Via Prego
-- [12101302](https://lookup.usegis.org/#50-12101302): Oakdale, near Crow Creek Dr and S Maag Ave
-- [12101401](https://lookup.usegis.org/#50-12101401): Oakdale, near Vintage Cir and Haven St
-- [12101402](https://lookup.usegis.org/#50-12101402): Oakdale, near Greger Rd and Meadowlands Dr
-- [12101501](https://lookup.usegis.org/#50-12101501): Oakdale, near Westport Cir and W J St
-- [12101502](https://lookup.usegis.org/#50-12101502): Oakdale, near Ada Way and Rossini Dr
-- [12101600](https://lookup.usegis.org/#50-12101600): Oakdale, near Kerr Park Dr and N Stearns Rd
-- [12101700](https://lookup.usegis.org/#50-12101700): Oakdale, near Burchell Hill Dr and Peachcrest Dr
-- [12101800](https://lookup.usegis.org/#50-12101800): Oakdale, near Mustang Dr and Greger St
-- [12101900](https://lookup.usegis.org/#50-12101900): Oakdale, near Crane Rd and Reed Rd
-- [12102000](https://lookup.usegis.org/#50-12102000): Oakdale, near Shalako Dr and Shadow Creek Ave
-- [12102100](https://lookup.usegis.org/#50-12102100): Oakdale, near Timberwood Dr and Naturewood Dr
-- [12102200](https://lookup.usegis.org/#50-12102200): Orsi Rd, Twildo Rd and Twildo Ave
-- [12102300](https://lookup.usegis.org/#50-12102300): S Stearns Rd
-- [12300100](https://lookup.usegis.org/#50-12300100): S Hart Rd, California Ave and Huntington Rd
-- [12300200](https://lookup.usegis.org/#50-12300200): West Modesto, near Pauline Ave and Garrison Ave
-- [12300301](https://lookup.usegis.org/#50-12300301): Along Maze Blvd
-- [12300302](https://lookup.usegis.org/#50-12300302): San Joaquin River
-- [12300303](https://lookup.usegis.org/#50-12300303): Paradise Rd and Paradise Ave
-- [12300401](https://lookup.usegis.org/#50-12300401): West Modesto, near Hilltop Ln and Waverly Dr
-- [12300402](https://lookup.usegis.org/#50-12300402): West Modesto, near Paradise Rd and Mosher Ave
-- [12300403](https://lookup.usegis.org/#50-12300403): West Modesto, near Donald St and John St
-- [12300404](https://lookup.usegis.org/#50-12300404): West Modesto, near Kenneth St and Vernon Ave
-- [12300405](https://lookup.usegis.org/#50-12300405): West Modesto, near Carpenter Rd and S Carpenter Rd
-- [12300501](https://lookup.usegis.org/#50-12300501): Rouse, near Sutter Ave and Leon Ave
-- [12300502](https://lookup.usegis.org/#50-12300502): Rouse, near Avalon Ave and Garden Ave
-- [12300601](https://lookup.usegis.org/#50-12300601): Paradise Ave, Bancroft Rd and Baker Rd
-- [12300602](https://lookup.usegis.org/#50-12300602): Young Rd, Tuolumne River and Baker Rd
-- [12300701](https://lookup.usegis.org/#50-12300701): West Modesto and Modesto, near Victoria Dr and Normandy Dr
-- [12300702](https://lookup.usegis.org/#50-12300702): West Modesto, near Stockton Ave and Giahos Ave
-- [12300703](https://lookup.usegis.org/#50-12300703): West Modesto, near Wade Ave
-- [12300800](https://lookup.usegis.org/#50-12300800): West Modesto, near Wheatley Ave and Seybold Ave
-- [12300900](https://lookup.usegis.org/#50-12300900): N Emerald Ave, Reno Ave and Deevon Ln
-- [12301000](https://lookup.usegis.org/#50-12301000): Modesto, near Shirley Ct and Kansas Ave
-- [12301100](https://lookup.usegis.org/#50-12301100): Clark Rd
-- [12301200](https://lookup.usegis.org/#50-12301200): Near Nebraska Ave
-- [12301300](https://lookup.usegis.org/#50-12301300): Along North Dakota Ave
-- [12301400](https://lookup.usegis.org/#50-12301400): Maze Blvd
-- [12301501](https://lookup.usegis.org/#50-12301501): Michigan Ave, Illinois Ave and Iowa Ave
-- [12301502](https://lookup.usegis.org/#50-12301502): West Modesto, near Illinois Ave
-- [12301503](https://lookup.usegis.org/#50-12301503): West Modesto, near Paradise Ave
-- [12301600](https://lookup.usegis.org/#50-12301600): Maze Blvd, Nebraska Ave and Pauline Ave
-- [12301700](https://lookup.usegis.org/#50-12301700): Along State Hwy 132 and Kansas Ave
-- [12301800](https://lookup.usegis.org/#50-12301800): N Rosemore Ave and Elm Ave
-- [12301901](https://lookup.usegis.org/#50-12301901): Ohio Ave, Chicago Ave and Houser Ln
-- [12301902](https://lookup.usegis.org/#50-12301902): Along Ohio Ave
-- [12302000](https://lookup.usegis.org/#50-12302000): Modesto, near Spencer Ave and Marshall Ave
-- [12302100](https://lookup.usegis.org/#50-12302100): West Modesto and Modesto, near Grimes Ave
-- [12302200](https://lookup.usegis.org/#50-12302200): Briggs Ave and California Ave
-- [12302300](https://lookup.usegis.org/#50-12302300): Grimes Ave and California Ave
-- [12302400](https://lookup.usegis.org/#50-12302400): Loletta Ave, Elm Way and Bennett Ave
-- [12302500](https://lookup.usegis.org/#50-12302500): Lone Palm Ave and Graphics Dr
-- [12400101](https://lookup.usegis.org/#50-12400101): Patterson, near Bullfinch Dr and Yellowhammer Dr
-- [12400102](https://lookup.usegis.org/#50-12400102): Patterson, near Eider Dr and Ibis Dr
-- [12400103](https://lookup.usegis.org/#50-12400103): Kingfisher Dr, Puffin Ct and Heartland Ranch Ave
-- [12400201](https://lookup.usegis.org/#50-12400201): Patterson, near Traina Dr and Marisa Dr
-- [12400202](https://lookup.usegis.org/#50-12400202): Patterson, along Locust Ave and Poppy Ave
-- [12400203](https://lookup.usegis.org/#50-12400203): Patterson, near Amberina Ct and Amberina Dr
-- [12400300](https://lookup.usegis.org/#50-12400300): Patterson, near N 4th St and M St
-- [12400400](https://lookup.usegis.org/#50-12400400): Along S 1st St
-- [12400501](https://lookup.usegis.org/#50-12400501): Patterson, near Garden Patch Way and Bella Flora Ln
-- [12400502](https://lookup.usegis.org/#50-12400502): Patterson, near Sweet Briar Dr and Cornflower Dr
-- [12400503](https://lookup.usegis.org/#50-12400503): Patterson, near Imperial Lily Dr and Sperry Ave
-- [12400504](https://lookup.usegis.org/#50-12400504): Patterson, near Fawn Lily Dr
-- [12400601](https://lookup.usegis.org/#50-12400601): Patterson, near Sears Dr and S Hartley St
-- [12400602](https://lookup.usegis.org/#50-12400602): Patterson, near S 1st St and Pasa Felix Dr
-- [12400603](https://lookup.usegis.org/#50-12400603): Patterson, along S 1st St
-- [12400700](https://lookup.usegis.org/#50-12400700): Patterson, near Poplar Ave and Old Las Palmas Ave
-- [12400801](https://lookup.usegis.org/#50-12400801): Patterson, near Cliff Swallow Dr and Creekside Dr
-- [12400802](https://lookup.usegis.org/#50-12400802): Patterson, near Gold Creek Dr and Samantha Creek Dr
-- [12400803](https://lookup.usegis.org/#50-12400803): Samantha Creek Dr
-- [12400901](https://lookup.usegis.org/#50-12400901): Patterson, near Millwood Dr and Stawell Dr
-- [12400902](https://lookup.usegis.org/#50-12400902): Patterson, near Headley Ln and Featherstone Dr
-- [12401001](https://lookup.usegis.org/#50-12401001): Patterson, near Blossom Ranch Rd and Verde Ranch Rd
-- [12401002](https://lookup.usegis.org/#50-12401002): Patterson, near Park Center Dr and Keystone Pacific Pkwy
-- [12401003](https://lookup.usegis.org/#50-12401003): Patterson, near Zacharias Rd and Rogers Rd
-- [12401005](https://lookup.usegis.org/#50-12401005): Patterson, near Keystone Pacific Pkwy
-- [12401006](https://lookup.usegis.org/#50-12401006): Patterson, near Rogers Rd and Rogers Ct
-- [12401101](https://lookup.usegis.org/#50-12401101): Patterson, near Zacharias Rd and Daniel Rd
-- [12401102](https://lookup.usegis.org/#50-12401102): Patterson, near Ward Ave and Ivy Ave
-- [12401103](https://lookup.usegis.org/#50-12401103): Patterson
-- [12401105](https://lookup.usegis.org/#50-12401105): Patterson
-- [12401201](https://lookup.usegis.org/#50-12401201): Patterson, near Berrendas St and Angus St
-- [12401202](https://lookup.usegis.org/#50-12401202): Patterson, near Toggenberg St and Mendocino Creek Dr
-- [12401301](https://lookup.usegis.org/#50-12401301): Patterson, near Thoroughbred St and Pinto Way
-- [12401302](https://lookup.usegis.org/#50-12401302): Patterson, near Horizon Ln and Oasis Ln
-- [12401303](https://lookup.usegis.org/#50-12401303): Patterson, near Scarlet Ln and Daisy Dr
-- [12401400](https://lookup.usegis.org/#50-12401400): Patterson, near Cougar Creek Dr and Jake Creek Dr
-- [12401500](https://lookup.usegis.org/#50-12401500): Patterson, near Marble Rd
-- [12401600](https://lookup.usegis.org/#50-12401600): Patterson, near Barros St and American Eagle Ave
-- [12401701](https://lookup.usegis.org/#50-12401701): Patterson, near Wigeon Ln and Grebe Ln
-- [12401702](https://lookup.usegis.org/#50-12401702): Patterson, near Gannet Ln and Kestrel Dr
-- [12401800](https://lookup.usegis.org/#50-12401800): Patterson, near Sweet Pea Dr and Jewel Flower Dr
-- [12401900](https://lookup.usegis.org/#50-12401900): Sweet Pea Dr, Jewel Flower Dr and Fawn Lily Dr
-- [12402001](https://lookup.usegis.org/#50-12402001): Patterson, near Weber Ave and Leverton Dr
-- [12402002](https://lookup.usegis.org/#50-12402002): Patterson, near Loreli Ln and Lorelei Ln
-- [12402101](https://lookup.usegis.org/#50-12402101): Patterson, near Arambel Dr and Mary Jane Ave
-- [12402200](https://lookup.usegis.org/#50-12402200): Patterson, near N 3rd St and N El Circulo Ave
-- [12402301](https://lookup.usegis.org/#50-12402301): Patterson, near N 6th St and N 7th St
-- [12402302](https://lookup.usegis.org/#50-12402302): Patterson, near Thrush Dr and Red Robin Dr
-- [12402400](https://lookup.usegis.org/#50-12402400): Patterson, near W Las Palmas Ave and S 6th St
-- [12402500](https://lookup.usegis.org/#50-12402500): Patterson, near Madrone Ln and Toyon Ln
-- [12402601](https://lookup.usegis.org/#50-12402601): Patterson, near S 4th St and S 5th St
-- [12402602](https://lookup.usegis.org/#50-12402602): Patterson, near S Salado Ave and Ossie St
-- [12402702](https://lookup.usegis.org/#50-12402702): Near Orange Ave
-- [12402704](https://lookup.usegis.org/#50-12402704): Near Acacia Ave
-- [12402800](https://lookup.usegis.org/#50-12402800): Patterson, near Ward Ave and Mackilhaffy Pl
-- [12402900](https://lookup.usegis.org/#50-12402900): Patterson, along Zacharias Rd
-- [12600100](https://lookup.usegis.org/#50-12600100): Riverbank, near Briarcliff Dr and River Cove Dr
-- [12600200](https://lookup.usegis.org/#50-12600200): Riverbank, near Tennessee Ave and Terminal Ave
-- [12600301](https://lookup.usegis.org/#50-12600301): Riverbank, near Nevada Ave and Arizona Ave
-- [12600302](https://lookup.usegis.org/#50-12600302): Riverbank, near Chief Tucker Ave and Tina Ln
-- [12600303](https://lookup.usegis.org/#50-12600303): Riverbank, near Cervi Rd and Stride Way
-- [12600304](https://lookup.usegis.org/#50-12600304): Riverbank, near Companion Ln and Claus Rd
-- [12600401](https://lookup.usegis.org/#50-12600401): Riverbank, near Country Manor Dr and Colony Manor Dr
-- [12600402](https://lookup.usegis.org/#50-12600402): Riverbank, near Bordona Dr and Lenay Way
-- [12600500](https://lookup.usegis.org/#50-12600500): Riverbank, near Silverock Rd and Goldstone Way
-- [12600600](https://lookup.usegis.org/#50-12600600): Riverbank, near Bradford Way and Dobbins Ln
-- [12600700](https://lookup.usegis.org/#50-12600700): Riverbank, near Prince Andrew Dr and Castlepark Dr
-- [12600800](https://lookup.usegis.org/#50-12600800): Riverbank, near Gallery Dr and Hearthsong Dr
-- [12600900](https://lookup.usegis.org/#50-12600900): Riverbank, near Pocket Ave and Talbot Ave
-- [12601000](https://lookup.usegis.org/#50-12601000): Riverbank, near Glow Rd and Blacksand Creek Way
-- [12601100](https://lookup.usegis.org/#50-12601100): Riverbank, near Newbrook Cir and Rose Brook Dr
-- [12601200](https://lookup.usegis.org/#50-12601200): Riverbank
-- [12601300](https://lookup.usegis.org/#50-12601300): Riverbank, near Zerillo Dr and Candlewood Pl
-- [12601400](https://lookup.usegis.org/#50-12601400): Riverbank, near Heartland Dr and Bracco Way
-- [12601500](https://lookup.usegis.org/#50-12601500): Riverbank, near Turpin Ave and Howard Ave
-- [12601601](https://lookup.usegis.org/#50-12601601): Riverbank, near Condray Ave and 1st St
-- [12601602](https://lookup.usegis.org/#50-12601602): Riverbank, near 1st St and 2nd St
-- [12601701](https://lookup.usegis.org/#50-12601701): Riverbank, near Riverside Dr and High St
-- [12601702](https://lookup.usegis.org/#50-12601702): Riverbank, near Patterson Rd and Sierra St
-- [12601703](https://lookup.usegis.org/#50-12601703): Riverbank, near Santa Fe St and Topeka St
-- [12601704](https://lookup.usegis.org/#50-12601704): Riverbank, near 8th St and Santa Fe Ave
-- [12601800](https://lookup.usegis.org/#50-12601800): Riverbank, near Suttermill Dr and Doubloon St
-- [12601900](https://lookup.usegis.org/#50-12601900): Riverbank, near Saxon Way and Silver Bell Dr
-- [12602001](https://lookup.usegis.org/#50-12602001): Riverbank, near S Rose Brook Dr and Greenoaks Dr
-- [12602002](https://lookup.usegis.org/#50-12602002): Riverbank, along Minniear Ave
-- [12602100](https://lookup.usegis.org/#50-12602100): Riverbank, near Minniear Ave
-- [12602200](https://lookup.usegis.org/#50-12602200): Riverbank, near Novi Dr and Rio Gabriel St
-- [12602300](https://lookup.usegis.org/#50-12602300): Riverbank, near Morrill Rd
-- [12602400](https://lookup.usegis.org/#50-12602400): Riverbank, near Starwood Dr and Shoreline Dr
-- [12602600](https://lookup.usegis.org/#50-12602600): Riverbank, near Belgian Dr and Townsend Ave
-- [12700101](https://lookup.usegis.org/#50-12700101): Salida, near Greco Ln and Amaro Way
-- [12700102](https://lookup.usegis.org/#50-12700102): Along Finney Rd and Solero Way
-- [12700201](https://lookup.usegis.org/#50-12700201): Salida, near Treetop Dr and Pirrone Ct
-- [12700202](https://lookup.usegis.org/#50-12700202): Salida, near Sugar Creek Ln and Tamara Way
-- [12700301](https://lookup.usegis.org/#50-12700301): Salida, near Whitestone Dr and Whitestone Way
-- [12700302](https://lookup.usegis.org/#50-12700302): Ciccarelli Rd and Hammett Rd
-- [12700303](https://lookup.usegis.org/#50-12700303): Salida, near Zinfandel Ave and Escamilla Ave
-- [12700304](https://lookup.usegis.org/#50-12700304): Salida, near Creekpaum Dr and Jeppson Dr
-- [12700400](https://lookup.usegis.org/#50-12700400): Salida, near Curtis St and Parks Ave
-- [12700501](https://lookup.usegis.org/#50-12700501): Salida, near Cloutier Dr and Salida Blvd
-- [12700502](https://lookup.usegis.org/#50-12700502): Salida, near Chapman Rd and Stoddard Rd
-- [12700503](https://lookup.usegis.org/#50-12700503): Ladd Rd
-- [12700505](https://lookup.usegis.org/#50-12700505): Stoddard Rd
-- [12700506](https://lookup.usegis.org/#50-12700506): Salida, near Greenleaf Ct
-- [12700507](https://lookup.usegis.org/#50-12700507): Along Ladd Rd
-- [12700508](https://lookup.usegis.org/#50-12700508): Hope Ln
-- [12700601](https://lookup.usegis.org/#50-12700601): Salida, near Amberfield Way and Port Alice Way
-- [12700602](https://lookup.usegis.org/#50-12700602): Salida, near Ratto Way and Toomes Rd
-- [12700603](https://lookup.usegis.org/#50-12700603): Salida, near San Marino Dr and Overland Pl
-- [12700701](https://lookup.usegis.org/#50-12700701): Salida, near Wincanton Rd and White Willow Rd
-- [12700702](https://lookup.usegis.org/#50-12700702): Along Murphy Rd
-- [12700801](https://lookup.usegis.org/#50-12700801): Kiernan Ave, Bacon Rd and Williams Rd
-- [12700802](https://lookup.usegis.org/#50-12700802): Stanislaus River, Beckwith Rd and Page Rd
-- [12700803](https://lookup.usegis.org/#50-12700803): Hammett Ct
-- [12700805](https://lookup.usegis.org/#50-12700805): N Gates Rd, N Hart Rd and Dunn Rd
-- [12700806](https://lookup.usegis.org/#50-12700806): Along Beckwith Rd and N Gates Rd
-- [12700900](https://lookup.usegis.org/#50-12700900): Salida, near Gold Valley Rd and Newquay Ln
-- [12701001](https://lookup.usegis.org/#50-12701001): Salida, near Trailwood Dr and Garden View Way
-- [12701002](https://lookup.usegis.org/#50-12701002): Pirrone Rd and Stanislaus River
-- [12701100](https://lookup.usegis.org/#50-12701100): Murphy Rd, Finney Rd and Bacon Rd
-- [12701200](https://lookup.usegis.org/#50-12701200): Along North Dakota Ave and Dakota Ave
-- [12701300](https://lookup.usegis.org/#50-12701300): Hammett Rd and Covert Rd
-- [12800101](https://lookup.usegis.org/#50-12800101): Turlock, near W Canal Dr and Magic Sands Way
-- [12800102](https://lookup.usegis.org/#50-12800102): Turlock, near Clifford Ave and Alaska St
-- [12800103](https://lookup.usegis.org/#50-12800103): Turlock, near Dianne Dr and Maryann Dr
-- [12800201](https://lookup.usegis.org/#50-12800201): Turlock, near W Olive St and W Olive Ave
-- [12800202](https://lookup.usegis.org/#50-12800202): Turlock, near Chestnut St and N Broadway St
-- [12800300](https://lookup.usegis.org/#50-12800300): Turlock, near E Glenwood Ave and Rosewood Dr
-- [12800401](https://lookup.usegis.org/#50-12800401): Turlock, near Rockwood Ave and Lander Ave
-- [12800402](https://lookup.usegis.org/#50-12800402): Turlock, near Market St and Lander Ave
-- [12800500](https://lookup.usegis.org/#50-12800500): Turlock, near N Rose St and N Minaret Ave
-- [12800601](https://lookup.usegis.org/#50-12800601): Turlock, near Carrigan St and Old Vineyard Rd
-- [12800603](https://lookup.usegis.org/#50-12800603): Turlock, near Elena Ct and Merritt St
-- [12800604](https://lookup.usegis.org/#50-12800604): Turlock, near E Canal Dr and E Marshall St
-- [12800605](https://lookup.usegis.org/#50-12800605): Turlock, near Sycamore St and Merritt St
-- [12800606](https://lookup.usegis.org/#50-12800606): Turlock, near El Capitan Dr and El Camino Dr
-- [12800700](https://lookup.usegis.org/#50-12800700): Turlock, near Crane Ave and S Thor St
-- [12800801](https://lookup.usegis.org/#50-12800801): Turlock, near Corello St and Camellia St
-- [12800802](https://lookup.usegis.org/#50-12800802): Turlock, near El Camino Dr and E Canal Dr
-- [12800900](https://lookup.usegis.org/#50-12800900): Turlock, near Mira Flores Dr and Arbor Way
-- [12801001](https://lookup.usegis.org/#50-12801001): Turlock, near Yosemite St and E Main St
-- [12801003](https://lookup.usegis.org/#50-12801003): Turlock, near Grandview Cir and Runyan Dr
-- [12801101](https://lookup.usegis.org/#50-12801101): Turlock, near Starr Ave and E Canal Dr
-- [12801102](https://lookup.usegis.org/#50-12801102): Turlock, near E Olive Ave and N Thor St
-- [12801200](https://lookup.usegis.org/#50-12801200): Turlock, near Carleton Dr and Delbon Ave
-- [12801300](https://lookup.usegis.org/#50-12801300): Turlock, near Panorama Ave and Pso de Sol
-- [12801400](https://lookup.usegis.org/#50-12801400): Turlock, near W Hawkeye Ave and 20th Century Blvd
-- [12801501](https://lookup.usegis.org/#50-12801501): Turlock, near Adrian St and Dow St
-- [12801502](https://lookup.usegis.org/#50-12801502): Turlock, near Drew Ave and Wiley Ct
-- [12801503](https://lookup.usegis.org/#50-12801503): Turlock, near Dels Ln and W Tuolumne Rd
-- [12801601](https://lookup.usegis.org/#50-12801601): Turlock, near Radford Way and Duquesne Way
-- [12801602](https://lookup.usegis.org/#50-12801602): Turlock, near Gettysburg St and Seaborg St
-- [12801701](https://lookup.usegis.org/#50-12801701): Turlock, near Hedstrom Rd and Hayes Dr
-- [12801702](https://lookup.usegis.org/#50-12801702): Turlock, near E Minnesota Ave and Ashland Ave
-- [12801800](https://lookup.usegis.org/#50-12801800): Turlock, near Smith Dr and Hammond Dr
-- [12801900](https://lookup.usegis.org/#50-12801900): Turlock, near Joett Dr and Sunset Dr
-- [12802000](https://lookup.usegis.org/#50-12802000): Turlock, near Geer Rd and Loyola Way
-- [12802101](https://lookup.usegis.org/#50-12802101): Turlock, near W Main St and Liberty Square Pkwy
-- [12802102](https://lookup.usegis.org/#50-12802102): Turlock, near Fransil Ln and N Clinton Rd
-- [12802103](https://lookup.usegis.org/#50-12802103): Turlock, near Ruble Rd and W Linwood Ave
-- [12802200](https://lookup.usegis.org/#50-12802200): Turlock, near Villanova Dr and Fullerton Dr
-- [12802300](https://lookup.usegis.org/#50-12802300): Turlock, near Wyndfair Dr and Tartan Rd
-- [12802401](https://lookup.usegis.org/#50-12802401): Turlock, near Campbell Way and Berry Dr
-- [12802402](https://lookup.usegis.org/#50-12802402): Turlock, near W Minnesota Ave and Northwestern Ct
-- [12802501](https://lookup.usegis.org/#50-12802501): Turlock, near Sorrel Dr and Shetland Way
-- [12802502](https://lookup.usegis.org/#50-12802502): Turlock, near Shadow Park Dr and Noble Ln
-- [12802601](https://lookup.usegis.org/#50-12802601): Turlock, near Heathernoel Way and Hedstrom Rd
-- [12802602](https://lookup.usegis.org/#50-12802602): Turlock, near Alex Cir and Tornell Ave
-- [12802700](https://lookup.usegis.org/#50-12802700): Turlock, near Bristol Park Cir and Sebastian Dr
-- [12802801](https://lookup.usegis.org/#50-12802801): Turlock, near Heartland Way and Bardini Way
-- [12802802](https://lookup.usegis.org/#50-12802802): Turlock, near Inspiration Way and Destiny Dr
-- [12802900](https://lookup.usegis.org/#50-12802900): Turlock, near Alex Way and Westminster Ln
-- [12803001](https://lookup.usegis.org/#50-12803001): Turlock, near Vermont Ave and Angelus St
-- [12803002](https://lookup.usegis.org/#50-12803002): Turlock, near W Main St and Radio St
-- [12803003](https://lookup.usegis.org/#50-12803003): Turlock, near High St and S Soderquist Rd
-- [12803004](https://lookup.usegis.org/#50-12803004): Turlock, near S Tully Rd and South Ave
-- [12803005](https://lookup.usegis.org/#50-12803005): Turlock, near S Tully Rd
-- [12803100](https://lookup.usegis.org/#50-12803100): Turlock, near Amethyst Way and Brookstone Dr
-- [12803201](https://lookup.usegis.org/#50-12803201): Turlock, near Columbia St and Columbia Ave
-- [12803202](https://lookup.usegis.org/#50-12803202): Turlock, near Sunnyside Dr and Union Pacific RR
-- [12803301](https://lookup.usegis.org/#50-12803301): Turlock, near S Kilroy Rd and Spengler Way
-- [12803302](https://lookup.usegis.org/#50-12803302): Turlock, near Venture Ln and S Walnut Rd
-- [12803400](https://lookup.usegis.org/#50-12803400): N Quincy Rd, Valdosta Dr and Augusta Pl
-- [12803500](https://lookup.usegis.org/#50-12803500): Turlock, near Wakefield Rd and Pioneer Ave
-- [12803601](https://lookup.usegis.org/#50-12803601): Turlock, near Countryside Dr and Carnival Dr
-- [12803602](https://lookup.usegis.org/#50-12803602): Turlock, near N Tegner Rd
-- [12803700](https://lookup.usegis.org/#50-12803700): Turlock, near Fulkerth Rd and Branding Iron Dr
-- [12803801](https://lookup.usegis.org/#50-12803801): Turlock, near Memory Ln and Wendy Way
-- [12803802](https://lookup.usegis.org/#50-12803802): Turlock, near Ferreira Ranch Dr and Sunshine Way
-- [12803900](https://lookup.usegis.org/#50-12803900): Turlock, near Heritage Way and E Chamberlain Dr
-- [12804000](https://lookup.usegis.org/#50-12804000): Turlock, near Tahama Ln and Shady Ln
-- [12804101](https://lookup.usegis.org/#50-12804101): Turlock, near W Glenwood Ave and W Linwood Ave
-- [12804102](https://lookup.usegis.org/#50-12804102): Turlock, along W Glenwood Ave
-- [12804200](https://lookup.usegis.org/#50-12804200): Turlock, near W Glenwood Ave and Highway 165
-- [12804301](https://lookup.usegis.org/#50-12804301): Turlock, near Cherry Blossom Ln and Arthur Mace Dr
-- [12804302](https://lookup.usegis.org/#50-12804302): Turlock, near Enclave Dr and Bethpage St
-- [12804400](https://lookup.usegis.org/#50-12804400): Turlock, near Aptos Dr and Honeycreeper Dr
-- [12804501](https://lookup.usegis.org/#50-12804501): Turlock, near Potomac Ave and Cedar Ridge Dr
-- [12804502](https://lookup.usegis.org/#50-12804502): Turlock, near E Monte Vista Ave and Burman Dr
-- [12804600](https://lookup.usegis.org/#50-12804600): Turlock, near Tapestry Way and Country Walk Ln
-- [12804701](https://lookup.usegis.org/#50-12804701): Turlock, near N Golden State Blvd and Adams St
-- [12804702](https://lookup.usegis.org/#50-12804702): Turlock, near Sandstone St and Pso Entrada
-- [12804800](https://lookup.usegis.org/#50-12804800): Turlock, near Village Cv and Willow Lake
-- [12804901](https://lookup.usegis.org/#50-12804901): Turlock, near Bethany Ave and Lewis St
-- [12804902](https://lookup.usegis.org/#50-12804902): Turlock, near Angelus St and Vermont Ave
-- [12805000](https://lookup.usegis.org/#50-12805000): Turlock, near Lepin Ln and Fairbanks Ranch Rd
-- [12805100](https://lookup.usegis.org/#50-12805100): Turlock, near Winter Haven Dr and Four Seasons Dr
-- [12805200](https://lookup.usegis.org/#50-12805200): Turlock, near N Denair Ave and Windsor Ct
-- [12805301](https://lookup.usegis.org/#50-12805301): Turlock, near Whisper Pl and Reflection Ave
-- [12805302](https://lookup.usegis.org/#50-12805302): Turlock, near Bluefield Ave and Cornell Dr
-- [12805400](https://lookup.usegis.org/#50-12805400): Turlock, near Sai Ln and Sunbird Dr
-- [12805501](https://lookup.usegis.org/#50-12805501): Turlock, near McKenna Dr and Magnolia Dr
-- [12805502](https://lookup.usegis.org/#50-12805502): Turlock, near Collegeview Dr and Summerfield Dr
-- [12805600](https://lookup.usegis.org/#50-12805600): Turlock, near Noda St and Wayside Dr
-- [12805700](https://lookup.usegis.org/#50-12805700): Turlock, near Autumn Moon Way and Oak Crest Dr
-- [12805802](https://lookup.usegis.org/#50-12805802): Turlock, near Ansel Adams Blvd and Mariposa Dr
-- [12805900](https://lookup.usegis.org/#50-12805900): Turlock, near Jensen Pl and Saint Louis Ct
-- [12806000](https://lookup.usegis.org/#50-12806000): Turlock, near Meadowlark Dr and Bucknell St
-- [12806100](https://lookup.usegis.org/#50-12806100): Turlock, near Michael Way and Wellerman Way
-- [12806200](https://lookup.usegis.org/#50-12806200): Turlock, near Waring Rd
-- [12806300](https://lookup.usegis.org/#50-12806300): Turlock, near W Syracuse Ave and N Golden State Blvd
-- [12806400](https://lookup.usegis.org/#50-12806400): Turlock, near S Broadway Ave and S Broadway St
-- [12806500](https://lookup.usegis.org/#50-12806500): Turlock, near Tampa St and Niagra St
-- [12806600](https://lookup.usegis.org/#50-12806600): Turlock, near Berea Dr and Kay Cir
-- [12806700](https://lookup.usegis.org/#50-12806700): Turlock
-- [12806800](https://lookup.usegis.org/#50-12806800): Turlock, near Taylor Ct
-- [12806900](https://lookup.usegis.org/#50-12806900): Turlock
-- [12807000](https://lookup.usegis.org/#50-12807000): Turlock, near Wayside Dr and N Olive Ave
-- [12807101](https://lookup.usegis.org/#50-12807101): Turlock, near E F St and Bothun Rd
-- [12807102](https://lookup.usegis.org/#50-12807102): Turlock, near S Minaret Ave and S Rose St
-- [12807103](https://lookup.usegis.org/#50-12807103): Turlock, near S Golden State Blvd
-- [12807200](https://lookup.usegis.org/#50-12807200): Turlock, along Myrtle St
-- [12807300](https://lookup.usegis.org/#50-12807300): Turlock, near East Ave and Myrtle St
-- [12807400](https://lookup.usegis.org/#50-12807400): Turlock, near Niel Ave and California Ave
-- [12807500](https://lookup.usegis.org/#50-12807500): Turlock, near Escondido Ave and Colorado Ave
-- [12807600](https://lookup.usegis.org/#50-12807600): Turlock, near Donnelly Park Dr and Earlham Dr
-- [12807700](https://lookup.usegis.org/#50-12807700): Turlock, near Georgia Way and Bates Way
-- [12807800](https://lookup.usegis.org/#50-12807800): Turlock, near Rochelle Ave and Julie Ave
-- [12807900](https://lookup.usegis.org/#50-12807900): Turlock, near Porsche Strasse and Porsche Strauss
-- [12808000](https://lookup.usegis.org/#50-12808000): Turlock, near N Golden State Blvd and Divanian Dr
-- [12808100](https://lookup.usegis.org/#50-12808100): Turlock, near Entertainment Way and Hotel Dr
-- [12808200](https://lookup.usegis.org/#50-12808200): Turlock, near Oleander Ln and Zina Ln
-- [12900101](https://lookup.usegis.org/#50-12900101): Waterford, near Dorsey St and Rose Way
-- [12900102](https://lookup.usegis.org/#50-12900102): Waterford, near Summers St and Dorsey St
-- [12900103](https://lookup.usegis.org/#50-12900103): Waterford, near Oden Dr and La Gallina Ave
-- [12900201](https://lookup.usegis.org/#50-12900201): Waterford, near N Western Ave and Pecan Ave
-- [12900202](https://lookup.usegis.org/#50-12900202): Waterford, near Forestal Ln and Mirandy Ln
-- [12900301](https://lookup.usegis.org/#50-12900301): Waterford, near Snowflower Dr and Heather Dr
-- [12900302](https://lookup.usegis.org/#50-12900302): Waterford, near Skyline Blvd and Bentley St
-- [12900303](https://lookup.usegis.org/#50-12900303): Amy Ln
-- [12900304](https://lookup.usegis.org/#50-12900304): Larry Way
-- [12900401](https://lookup.usegis.org/#50-12900401): Waterford, near Riverside Rd and S Western Ave
-- [12900402](https://lookup.usegis.org/#50-12900402): Waterford, near S E St and Hickman St
-- [12900501](https://lookup.usegis.org/#50-12900501): Waterford, near Quicksilver St and Goldmine Ave
-- [12900502](https://lookup.usegis.org/#50-12900502): Waterford, near F St and 1st St
-- [12900601](https://lookup.usegis.org/#50-12900601): Waterford, near Vineyard Rd and El Pomar Ave
-- [12900700](https://lookup.usegis.org/#50-12900700): Waterford, near Rivercrest Dr and Harbor Dr
-- [12900800](https://lookup.usegis.org/#50-12900800): Along N Eucalyptus Ave
-- [12900900](https://lookup.usegis.org/#50-12900900): N Eucalyptus Ave
-- [13000102](https://lookup.usegis.org/#50-13000102): W Grayson Rd, Shiloh Rd and Sanders Rd
-- [13000103](https://lookup.usegis.org/#50-13000103): Dos Rios Ln, Tuolumne River and San Joaquin River
-- [13000106](https://lookup.usegis.org/#50-13000106): Near Young Rd
-- [13000201](https://lookup.usegis.org/#50-13000201): Lucas Rd and Mitchell Rd
-- [13000203](https://lookup.usegis.org/#50-13000203): Morgan Rd
-- [13000205](https://lookup.usegis.org/#50-13000205): E Keyes Rd and Moffett Rd
-- [13000206](https://lookup.usegis.org/#50-13000206): Turner Rd, Gondring Rd and Blaker Rd
-- [13000207](https://lookup.usegis.org/#50-13000207): Cowan, near Cowan St and Lathrop St
-- [13000208](https://lookup.usegis.org/#50-13000208): Farmer Rd, Esmar Rd and Kaiser Rd
-- [13000301](https://lookup.usegis.org/#50-13000301): E Grayson Rd, Morgan Rd and Lucas Rd
-- [13000302](https://lookup.usegis.org/#50-13000302): Along E Grayson Rd
-- [13000303](https://lookup.usegis.org/#50-13000303): Gondring Rd and Mitchell Rd
-- [13000400](https://lookup.usegis.org/#50-13000400): W Keyes Rd, W Monte Vista Rd and Ustick Rd
-- [13000500](https://lookup.usegis.org/#50-13000500): Near W Grayson Rd
-- [13000601](https://lookup.usegis.org/#50-13000601): San Joaquin River
-- [13000602](https://lookup.usegis.org/#50-13000602): Monterey Park Tract, near Foy Ave and Monterey Ave
-- [13000603](https://lookup.usegis.org/#50-13000603): S Carpenter Rd, Carpenter Rd and Vivian Rd
-- [13000701](https://lookup.usegis.org/#50-13000701): E Barnhart Rd, E Zeering Rd and Bystrum Rd
-- [13000702](https://lookup.usegis.org/#50-13000702): Pike Rd, E Taylor Rd and Central Ave
-- [13000703](https://lookup.usegis.org/#50-13000703): Moffett Rd
-- [13100101](https://lookup.usegis.org/#50-13100101): Rushing Rd, Modesto Reservoir and Rushing Lake
-- [13100102](https://lookup.usegis.org/#50-13100102): Barnett Rd, Crabtree Rd and Modesto Reservoir
-- [13100103](https://lookup.usegis.org/#50-13100103): Rushing Lake, Dienstag Rd and Crabtree Rd
-- [13100201](https://lookup.usegis.org/#50-13100201): Old Tim Bell Rd, Lone Oak Rd and Tim Bell Rd
-- [13100202](https://lookup.usegis.org/#50-13100202): Ellenwood Rd
-- [13100203](https://lookup.usegis.org/#50-13100203): Ellenwood Rd
-- [13100204](https://lookup.usegis.org/#50-13100204): Reservoir Rd, Jaquay Way and Hazeldean Rd
-- [13100205](https://lookup.usegis.org/#50-13100205): Tim Bell Rd
-- [13100208](https://lookup.usegis.org/#50-13100208): Tuolumne River
-- [13100209](https://lookup.usegis.org/#50-13100209): Waterford, near El Pomar Ave
-- [13100211](https://lookup.usegis.org/#50-13100211): Waterford, near Vineyard Rd
-- [13100212](https://lookup.usegis.org/#50-13100212): Tim Bell Rd
-- [13100213](https://lookup.usegis.org/#50-13100213): Near Hazeldean Rd
-- [13100214](https://lookup.usegis.org/#50-13100214): Near State Hwy 132
-- [13100215](https://lookup.usegis.org/#50-13100215): Near Tim Bell Rd
-- [13100217](https://lookup.usegis.org/#50-13100217): Hazeldean Rd
-- [13100218](https://lookup.usegis.org/#50-13100218): Modesto Reservoir and Reservoir Rd
-- [13100221](https://lookup.usegis.org/#50-13100221): Hazeldean Rd
-- [13100222](https://lookup.usegis.org/#50-13100222): Near State Hwy 132
-- [13100301](https://lookup.usegis.org/#50-13100301): Oakdale Waterford Hwy and Milnes Rd
-- [13100302](https://lookup.usegis.org/#50-13100302): S Missouri Ave, N Blossom Rd and N Missouri Ave
-- [13100303](https://lookup.usegis.org/#50-13100303): Along Pellerin Rd
-- [13100304](https://lookup.usegis.org/#50-13100304): S Blossom Rd, Priscilla Ln and Pellerin Rd
-- [13100305](https://lookup.usegis.org/#50-13100305): Tuolumne River
-- [13100306](https://lookup.usegis.org/#50-13100306): Near Star Ave
-- [13100307](https://lookup.usegis.org/#50-13100307): Along Star Ave
-- [13100308](https://lookup.usegis.org/#50-13100308): Star Ave, El Pomar Ave and Helena Ave
-- [13100309](https://lookup.usegis.org/#50-13100309): Tuolumne River
-- [13100311](https://lookup.usegis.org/#50-13100311): Waterford, along El Pomar Ave
-- [13100312](https://lookup.usegis.org/#50-13100312): Star Ave
-- [13100313](https://lookup.usegis.org/#50-13100313): Near Star Ave
-- [13100401](https://lookup.usegis.org/#50-13100401): Denton Rd and Canal Bank Rd
-- [13100402](https://lookup.usegis.org/#50-13100402): Javey Ct, Hidden Hills Rd and Hidden Hills Ct
-- [13100403](https://lookup.usegis.org/#50-13100403): Turlock Lake, Lake Rd and Davis Rd
-- [13100404](https://lookup.usegis.org/#50-13100404): Tuolumne River
-- [13100406](https://lookup.usegis.org/#50-13100406): Near Lake Rd
-- [13100501](https://lookup.usegis.org/#50-13100501): Downie Rd
-- [13100502](https://lookup.usegis.org/#50-13100502): S Hickman Rd, Whitmore Rd and Whitmore Ave
-- [13100600](https://lookup.usegis.org/#50-13100600): Montpellier Rd, Montpelier Rd and Silver Ridge Rd
-- [13100701](https://lookup.usegis.org/#50-13100701): Hickman, near Lampley Rd and Canal Bank Rd
-- [13100702](https://lookup.usegis.org/#50-13100702): Kooyman St, Meikle Rd and Canal Bank Rd
-- [13100703](https://lookup.usegis.org/#50-13100703): Lyon Rd, E Whitmore Ave and Swanson Rd
-- [13100704](https://lookup.usegis.org/#50-13100704): Tuolumne River
-- [13200101](https://lookup.usegis.org/#50-13200101): Keyes, near 9th St and Christine Ave
-- [13200102](https://lookup.usegis.org/#50-13200102): Keyes, near Clark St and Blackberry Way
-- [13200103](https://lookup.usegis.org/#50-13200103): Keyes, near Washington Rd and S Washington Rd
-- [13200104](https://lookup.usegis.org/#50-13200104): Keyes, near Faith Home Rd
-- [13200105](https://lookup.usegis.org/#50-13200105): Keyes, near Brianna Ct and 10th St
-- [13200106](https://lookup.usegis.org/#50-13200106): Keyes, near Greendale Dr and Anna Ave
-- [13200107](https://lookup.usegis.org/#50-13200107): Anna Ave
-- [13200201](https://lookup.usegis.org/#50-13200201): W Barnhart Rd, N Mountain View Rd and E Keyes Rd
-- [13200202](https://lookup.usegis.org/#50-13200202): Pioneer Rd and Nunes Rd
-- [13200203](https://lookup.usegis.org/#50-13200203): Near E Keyes Rd
-- [13200301](https://lookup.usegis.org/#50-13200301): E Warner Rd, Harper Rd and Geer Rd
-- [13200302](https://lookup.usegis.org/#50-13200302): N Berkeley Ave, Berkeley Rd and E Taylor Rd
-- [13200303](https://lookup.usegis.org/#50-13200303): Griffin Rd, N Walnut Rd and W Taylor Rd
-- [13200401](https://lookup.usegis.org/#50-13200401): Mountain View Rd and Tully Rd
-- [13200402](https://lookup.usegis.org/#50-13200402): Near Mountain View Rd
-- [13200403](https://lookup.usegis.org/#50-13200403): Near Mountain View Rd
-- [13200404](https://lookup.usegis.org/#50-13200404): Along Mountain View Rd
-- [13200501](https://lookup.usegis.org/#50-13200501): Doerksen Rd, Hamlow Rd and S Sperry Rd
-- [13200502](https://lookup.usegis.org/#50-13200502): E Svc Rd, S Waring Rd and Downie Rd
-- [13200504](https://lookup.usegis.org/#50-13200504): Downie Rd and Doerksen Rd
-- [13200505](https://lookup.usegis.org/#50-13200505): Near Downie Rd
-- [13200506](https://lookup.usegis.org/#50-13200506): Along E Svc Rd
-- [13200601](https://lookup.usegis.org/#50-13200601): Keyes, near Jessup Rd
-- [13200602](https://lookup.usegis.org/#50-13200602): Jessup Rd
-- [13200603](https://lookup.usegis.org/#50-13200603): Keyes, near Esmail Ave and Warda Ave
-- [13200604](https://lookup.usegis.org/#50-13200604): Keyes, near Bogart Dr and Hollywood Dr
-- [13200605](https://lookup.usegis.org/#50-13200605): Keyes
-- [13200606](https://lookup.usegis.org/#50-13200606): Brando Dr
-- [13200607](https://lookup.usegis.org/#50-13200607): Keyes, near Foote Rd
-- [13200608](https://lookup.usegis.org/#50-13200608): Along Jessup Rd
-- [13200609](https://lookup.usegis.org/#50-13200609): Keyes, near Faith Home Rd and Jessup Rd
-- [13200611](https://lookup.usegis.org/#50-13200611): Keyes, near Lizzie Ave and Frontage Rd
-- [13200612](https://lookup.usegis.org/#50-13200612): Keyes, near Motsinger Rd
-- [13200613](https://lookup.usegis.org/#50-13200613): Rohde Rd
-- [13200616](https://lookup.usegis.org/#50-13200616): Keyes, near Kaiser Rd
-- [13200701](https://lookup.usegis.org/#50-13200701): Hughson, near Leedom Rd and Charles Rd
-- [13200704](https://lookup.usegis.org/#50-13200704): Tuolumne River
-- [13200705](https://lookup.usegis.org/#50-13200705): Near E Hatch Rd
-- [13200801](https://lookup.usegis.org/#50-13200801): John Fox Rd, Verduga Rd and Aldrich Rd
-- [13200802](https://lookup.usegis.org/#50-13200802): Euclid Ave
-- [13200803](https://lookup.usegis.org/#50-13200803): Fox Grove Access Rd, Lowe Rd and Tuolumne River
-- [13200804](https://lookup.usegis.org/#50-13200804): Waring Rd
-- [13200805](https://lookup.usegis.org/#50-13200805): Tuolumne River
-- [13200901](https://lookup.usegis.org/#50-13200901): Keyes, near Tanya Way and Isabella Ave
-- [13200902](https://lookup.usegis.org/#50-13200902): Along Jennie Ave
-- [13200903](https://lookup.usegis.org/#50-13200903): Jennie Ave and Norma Way
-- [13200904](https://lookup.usegis.org/#50-13200904): Kim Dr
-- [13200905](https://lookup.usegis.org/#50-13200905): 10th St, Maud Ave and Stella Ave
-- [13200906](https://lookup.usegis.org/#50-13200906): Keyes, near Rhode Rd and Horn Way
-- [13200907](https://lookup.usegis.org/#50-13200907): Nunes Rd and S Washington Rd
-- [13200908](https://lookup.usegis.org/#50-13200908): Keyes, near Chelsie Dr and Norma Way
-- [13201000](https://lookup.usegis.org/#50-13201000): Hughson, near Whitmore Rd and Whitmore Ave
-- [13201101](https://lookup.usegis.org/#50-13201101): E Hatch Rd, Clinton Rd and Washington Rd
-- [13201102](https://lookup.usegis.org/#50-13201102): Clinton Rd
-- [13201202](https://lookup.usegis.org/#50-13201202): Kaiser Rd, Prairie Flower Rd and Farmer Rd
-- [13201203](https://lookup.usegis.org/#50-13201203): Prairie Flower Rd
-- [13201300](https://lookup.usegis.org/#50-13201300): Baldwin Rd
-- [13201400](https://lookup.usegis.org/#50-13201400): E Whitmore Ave, Quincy Rd and E Svc Rd
-- [13201501](https://lookup.usegis.org/#50-13201501): Keyes, along Nunes Rd
-- [13201600](https://lookup.usegis.org/#50-13201600): Keyes, along State Hwy 99 and N Golden State Blvd
-- [13201700](https://lookup.usegis.org/#50-13201700): Keyes, near Nunes Rd
-- [13201801](https://lookup.usegis.org/#50-13201801): Clinton Rd and Baldwin Rd
-- [13201802](https://lookup.usegis.org/#50-13201802): Tegner Rd, Mountain View Rd and Griffin Rd
-- [13201803](https://lookup.usegis.org/#50-13201803): E Svc Rd, Roeding Rd and Pioneer Rd
-- [13201901](https://lookup.usegis.org/#50-13201901): Euclid Ave, Whitmore Rd and Whitmore Ave
-- [13201902](https://lookup.usegis.org/#50-13201902): Berkeley Ave, Alderson Rd and Saylor Rd
-- [13201903](https://lookup.usegis.org/#50-13201903): Walnut Rd, E Grayson Rd and Griffin Rd
-- [13202001](https://lookup.usegis.org/#50-13202001): Turlock, near Foote Rd and Taylor Ct
-- [13202002](https://lookup.usegis.org/#50-13202002): Warner Rd, Faith Home Rd and Prairie Flower Rd
-- [13202100](https://lookup.usegis.org/#50-13202100): Keyes, near N Golden State Blvd
+- [1090021](https://lookup.usegis.org/#ca-50-1090021): Hickory Ave
+- [1090031](https://lookup.usegis.org/#ca-50-1090031): Grayson, near Mary St and Martha St
+- [1090061](https://lookup.usegis.org/#ca-50-1090061): Sequoia Ave
+- [1120011](https://lookup.usegis.org/#ca-50-1120011): Shoemake Ave
+- [1150021](https://lookup.usegis.org/#ca-50-1150021): Tim Bell Rd
+- [1180011](https://lookup.usegis.org/#ca-50-1180011): W Main St, W Linwood Ave and S Morgan Rd
+- [1200031](https://lookup.usegis.org/#ca-50-1200031): Dorsey Rd, 28 Mile Rd and Woodward Reservoir
+- [1200041](https://lookup.usegis.org/#ca-50-1200041): Orange Blossom, along Orange Blossom Rd
+- [1310021](https://lookup.usegis.org/#ca-50-1310021): Along Hazeldean Rd
+- [1310022](https://lookup.usegis.org/#ca-50-1310022): Near State Hwy 132
+- [10100100](https://lookup.usegis.org/#ca-50-10100100): Modesto, near S Riverside Dr and Doherty Ave
+- [10100200](https://lookup.usegis.org/#ca-50-10100200): Santa Rita Ave, S Santa Rosa Ave and N Santa Rosa Ave
+- [10100300](https://lookup.usegis.org/#ca-50-10100300): Airport and Modesto, near Lapham Dr and Mono Dr
+- [10100400](https://lookup.usegis.org/#ca-50-10100400): Modesto, near Spenker Ave and Daly Ave
+- [10100500](https://lookup.usegis.org/#ca-50-10100500): Airport and Modesto, near Oregon Dr and Tenaya Dr
+- [10100601](https://lookup.usegis.org/#ca-50-10100601): Airport and Modesto, near Angle Ln and Kerr Ave
+- [10100602](https://lookup.usegis.org/#ca-50-10100602): Airport and Modesto, near S Conejo Ave
+- [10200102](https://lookup.usegis.org/#ca-50-10200102): S 7th St and Blankenburg Ave
+- [10200103](https://lookup.usegis.org/#ca-50-10200103): Zeff Rd
+- [10200104](https://lookup.usegis.org/#ca-50-10200104): Zeff Rd
+- [10200200](https://lookup.usegis.org/#ca-50-10200200): El Camino Ave
+- [10200301](https://lookup.usegis.org/#ca-50-10200301): Parklawn and Ceres, near Atlantic Dr and Olivero Rd
+- [10200302](https://lookup.usegis.org/#ca-50-10200302): Morgan Rd
+- [10200400](https://lookup.usegis.org/#ca-50-10200400): Ceres, near E Service-Road and Service Rd
+- [10200500](https://lookup.usegis.org/#ca-50-10200500): Bret Harte, near Butte Ave and Spokane St
+- [10200600](https://lookup.usegis.org/#ca-50-10200600): Bret Harte, near Imperial Ave and Lassen Ave
+- [10200701](https://lookup.usegis.org/#ca-50-10200701): Riverdale Park
+- [10200702](https://lookup.usegis.org/#ca-50-10200702): Riverdale Park, near Parkdale Dr and W Hatch Rd
+- [10200703](https://lookup.usegis.org/#ca-50-10200703): Riverdale Park, near Poland Rd and W Whitmore Ave
+- [10200704](https://lookup.usegis.org/#ca-50-10200704): Riverdale Park, near Riverdale Ave and S Rosemore Ave
+- [10200800](https://lookup.usegis.org/#ca-50-10200800): W Don Pedro Rd and W Svc Rd
+- [10201000](https://lookup.usegis.org/#ca-50-10201000): Crows Landing Rd, Flamingo Dr and Lodi Ave
+- [10201100](https://lookup.usegis.org/#ca-50-10201100): Modesto, near Crystal Ave and W Hatch Rd
+- [10201201](https://lookup.usegis.org/#ca-50-10201201): W Svc Rd, W Hackett Rd and S Carpenter Rd
+- [10201202](https://lookup.usegis.org/#ca-50-10201202): W Svc Rd and Tuolumne River
+- [10201400](https://lookup.usegis.org/#ca-50-10201400): Bret Harte and Modesto, near Tucson Ave and Plumas Ave
+- [10201501](https://lookup.usegis.org/#ca-50-10201501): E Hatch Rd, S 7th St and Pecos Ave
+- [10300101](https://lookup.usegis.org/#ca-50-10300101): Ceres, near Columbard Way and Colombard Way
+- [10300102](https://lookup.usegis.org/#ca-50-10300102): Ceres, near Sausalito Dr and Stonum Rd
+- [10300201](https://lookup.usegis.org/#ca-50-10300201): Ceres, near Dale Ave and Joy Ave
+- [10300202](https://lookup.usegis.org/#ca-50-10300202): Ceres, near Glen Ridge Dr and Glen Harbor Dr
+- [10300301](https://lookup.usegis.org/#ca-50-10300301): Ceres, near El Camino Ave and Lawrence St
+- [10300302](https://lookup.usegis.org/#ca-50-10300302): Ceres, near Collins Rd and Don Pedro Ave
+- [10300401](https://lookup.usegis.org/#ca-50-10300401): Ceres, near Memorial Dr and Hollister St
+- [10300402](https://lookup.usegis.org/#ca-50-10300402): Ceres, near Caswell Ave and Thomas St
+- [10300403](https://lookup.usegis.org/#ca-50-10300403): Ceres, near Herndon Rd and Richland Ave
+- [10300500](https://lookup.usegis.org/#ca-50-10300500): Ceres, near Georgeann Pl and Morgan Rd
+- [10300601](https://lookup.usegis.org/#ca-50-10300601): Ceres, near Villa Ramon Dr and Kay St
+- [10300602](https://lookup.usegis.org/#ca-50-10300602): Ceres, near Vernal Dr and Roswell Way
+- [10300701](https://lookup.usegis.org/#ca-50-10300701): Ceres, near Grandview Ave and Giddings St
+- [10300702](https://lookup.usegis.org/#ca-50-10300702): Ceres, near Richard Way and Evans Rd
+- [10300801](https://lookup.usegis.org/#ca-50-10300801): Ceres, near Venus Dr and Trina Ln
+- [10300802](https://lookup.usegis.org/#ca-50-10300802): Ceres, near Dupre Dr and Milky Way
+- [10300901](https://lookup.usegis.org/#ca-50-10300901): Ceres, near Riverpark Dr and River Creek Dr
+- [10300902](https://lookup.usegis.org/#ca-50-10300902): Ceres, near Riverbend Dr and Canyon Falls Dr
+- [10301000](https://lookup.usegis.org/#ca-50-10301000): Ceres, near El Circulo Dr and Fowler Rd
+- [10301100](https://lookup.usegis.org/#ca-50-10301100): Ceres, near Lucchesi Ln and Vlach Way
+- [10301201](https://lookup.usegis.org/#ca-50-10301201): Ceres, near Acorn Ln and E Hatch Rd
+- [10301202](https://lookup.usegis.org/#ca-50-10301202): Ceres, near Ridgeway Dr and Capital Dr
+- [10301203](https://lookup.usegis.org/#ca-50-10301203): Ceres, near Hale Aloha Way and Mauna Loa Dr
+- [10301301](https://lookup.usegis.org/#ca-50-10301301): Ceres, near Holly Cir and Veda Dr
+- [10301302](https://lookup.usegis.org/#ca-50-10301302): Ceres, near Christy Ln and Archcliffe Dr
+- [10301401](https://lookup.usegis.org/#ca-50-10301401): Ceres, near Industrial Way and Hackett Rd
+- [10301402](https://lookup.usegis.org/#ca-50-10301402): Ceres, near Nimrood Dr and Don Pedro Ave
+- [10301403](https://lookup.usegis.org/#ca-50-10301403): Ceres, near Farris Ave and Arving Ln
+- [10301404](https://lookup.usegis.org/#ca-50-10301404): Ceres, near Railroad Ave and West Ave
+- [10301501](https://lookup.usegis.org/#ca-50-10301501): Ceres, near Golf Links Rd and Golf Links Dr
+- [10301600](https://lookup.usegis.org/#ca-50-10301600): Ceres, near Farm Supply Dr and Marchy Ln
+- [10301700](https://lookup.usegis.org/#ca-50-10301700): Ceres, near Babylon Ave and Central Ave
+- [10301801](https://lookup.usegis.org/#ca-50-10301801): Ceres, near Big Creek Ln and Allacante Dr
+- [10301802](https://lookup.usegis.org/#ca-50-10301802): Ceres, near Malik Ave and Moonlight Dr
+- [10301901](https://lookup.usegis.org/#ca-50-10301901): Ceres, near Kinser Rd and Cameron Park Dr
+- [10301902](https://lookup.usegis.org/#ca-50-10301902): Ceres, near Rockefeller Dr and E Whitmore Ave
+- [10302000](https://lookup.usegis.org/#ca-50-10302000): Ceres, near Charlottesville Ln and Suffolk Dr
+- [10302100](https://lookup.usegis.org/#ca-50-10302100): Ceres, near Cadillac Dr and Musick Ave
+- [10302200](https://lookup.usegis.org/#ca-50-10302200): Ceres, near Payne Ave and Mountain Ridge Dr
+- [10302300](https://lookup.usegis.org/#ca-50-10302300): Ceres, near Tyrus St and Bluejay Way
+- [10302400](https://lookup.usegis.org/#ca-50-10302400): Ceres, near Nadine Ave
+- [10302500](https://lookup.usegis.org/#ca-50-10302500): Ceres, near Tuolumne Bend Ln and Sarah Therese Way
+- [10302601](https://lookup.usegis.org/#ca-50-10302601): Ceres, near Pomegranite Ave and Waynesboro Dr
+- [10302602](https://lookup.usegis.org/#ca-50-10302602): Ceres, near Ficus St and Ginkgo Ct
+- [10302700](https://lookup.usegis.org/#ca-50-10302700): Ceres
+- [10302800](https://lookup.usegis.org/#ca-50-10302800): Ceres, near Ariano Ln and Mira Sol Dr
+- [10302900](https://lookup.usegis.org/#ca-50-10302900): Ceres, near Alphonse Dr and Rosewood Ave
+- [10303001](https://lookup.usegis.org/#ca-50-10303001): Ceres
+- [10303101](https://lookup.usegis.org/#ca-50-10303101): Along Golf Links Rd
+- [10303102](https://lookup.usegis.org/#ca-50-10303102): Near River Rd
+- [10303200](https://lookup.usegis.org/#ca-50-10303200): Ceres, near Kinser Rd and Railroad Ave
+- [10303300](https://lookup.usegis.org/#ca-50-10303300): Ceres, near Cornucopia Way and Tranquil Ln
+- [10303400](https://lookup.usegis.org/#ca-50-10303400): Ceres, near Helen Perry Rd and White Fall Ct
+- [10303500](https://lookup.usegis.org/#ca-50-10303500): Ceres, near Millcreek Dr and Shadowbrook Way
+- [10303700](https://lookup.usegis.org/#ca-50-10303700): Ceres, near Whitehaven Ave and Fallview Ave
+- [10303800](https://lookup.usegis.org/#ca-50-10303800): Ceres, near W Hackett Rd and Carol Ln
+- [10303900](https://lookup.usegis.org/#ca-50-10303900): Ceres, near El Dorado Dr and Della Dr
+- [10304001](https://lookup.usegis.org/#ca-50-10304001): Ceres, near Marazzi Ln and Havenwood Way
+- [10304002](https://lookup.usegis.org/#ca-50-10304002): Ceres, near Burton Dr and White Cloud Ct
+- [10304003](https://lookup.usegis.org/#ca-50-10304003): Ceres, near Woodview Dr and Harvestwood Cir
+- [10304004](https://lookup.usegis.org/#ca-50-10304004): Ceres, near Daisy Tree and Sungate Dr
+- [10304100](https://lookup.usegis.org/#ca-50-10304100): Ceres, near Henry Ave and Leslie Ln
+- [10304200](https://lookup.usegis.org/#ca-50-10304200): Ceres, near Thomas Ave and Mary Ave
+- [10304300](https://lookup.usegis.org/#ca-50-10304300): Ceres, near Beachwood Dr and Forest Ln
+- [10304400](https://lookup.usegis.org/#ca-50-10304400): Ceres, near Alexis Ave and Alondra Dr
+- [10304500](https://lookup.usegis.org/#ca-50-10304500): Ceres, near Larrynell Dr and Thomasnell Way
+- [10304600](https://lookup.usegis.org/#ca-50-10304600): Ceres, near Podocarpus Dr and Kiwi Dr
+- [10304700](https://lookup.usegis.org/#ca-50-10304700): Ceres, near Moore Rd and Whitmore Ave
+- [10400101](https://lookup.usegis.org/#ca-50-10400101): W Bradbury Rd, Bradbury Rd and S Washington Rd
+- [10400102](https://lookup.usegis.org/#ca-50-10400102): S Tegner Rd, W Harding Rd and S Commons Rd
+- [10400103](https://lookup.usegis.org/#ca-50-10400103): Faith Home Rd, N Washington Rd and W Tuolumne Rd
+- [10400104](https://lookup.usegis.org/#ca-50-10400104): N Commons Rd, N Faith Home Rd and W Main St
+- [10400105](https://lookup.usegis.org/#ca-50-10400105): Holland Dr, S Faith Home Rd and S Commons Rd
+- [10400106](https://lookup.usegis.org/#ca-50-10400106): Newman Rd, Levine Rd and W Harding Rd
+- [10400200](https://lookup.usegis.org/#ca-50-10400200): Montana Ave
+- [10400301](https://lookup.usegis.org/#ca-50-10400301): Williams Ave, Mae St and West Ave S
+- [10400302](https://lookup.usegis.org/#ca-50-10400302): Turlock
+- [10400303](https://lookup.usegis.org/#ca-50-10400303): Bernell Ave, Parnell Ave and Williams Ave
+- [10400304](https://lookup.usegis.org/#ca-50-10400304): Near Freitas Park
+- [10400401](https://lookup.usegis.org/#ca-50-10400401): Turlock, near E Greenway Ave and W Greenway Ave
+- [10400402](https://lookup.usegis.org/#ca-50-10400402): W Glenwood Ave, W Linwood Ave and W Simmons Rd
+- [10400500](https://lookup.usegis.org/#ca-50-10400500): Montana Ave
+- [10400600](https://lookup.usegis.org/#ca-50-10400600): Along W Simmons Rd
+- [10400700](https://lookup.usegis.org/#ca-50-10400700): Near S Walnut Rd
+- [10500201](https://lookup.usegis.org/#ca-50-10500201): Eleanor Ave, Eleanor Rd and Snedigar Rd
+- [10500202](https://lookup.usegis.org/#ca-50-10500202): Adams Gravel Plant Rd, Walker Rd and Autrey Ct
+- [10500203](https://lookup.usegis.org/#ca-50-10500203): Stanislaus St
+- [10500204](https://lookup.usegis.org/#ca-50-10500204): Along Atchison St
+- [10500301](https://lookup.usegis.org/#ca-50-10500301): Kemper Rd, Langworth Rd and Claribel Rd
+- [10500302](https://lookup.usegis.org/#ca-50-10500302): Milnes Rd, Bentley Rd and Dusty Ln
+- [10500303](https://lookup.usegis.org/#ca-50-10500303): Albers Rd and Milnes Rd
+- [10500304](https://lookup.usegis.org/#ca-50-10500304): Albers Rd and Rice Rd
+- [10500305](https://lookup.usegis.org/#ca-50-10500305): Parker Rd, Wellsford Rd and Dusty Ln
+- [10500306](https://lookup.usegis.org/#ca-50-10500306): Church St and Parker Rd
+- [10500307](https://lookup.usegis.org/#ca-50-10500307): Near Milnes Rd
+- [10500308](https://lookup.usegis.org/#ca-50-10500308): Near Milnes Rd
+- [10500401](https://lookup.usegis.org/#ca-50-10500401): Minniear Ave, Davis Ave and Van Dusen Ave
+- [10500402](https://lookup.usegis.org/#ca-50-10500402): Plainview Rd
+- [10500404](https://lookup.usegis.org/#ca-50-10500404): Van Dusen Ave
+- [10500501](https://lookup.usegis.org/#ca-50-10500501): Rice Rd
+- [10500502](https://lookup.usegis.org/#ca-50-10500502): Near Langworth Rd
+- [10600101](https://lookup.usegis.org/#ca-50-10600101): E Redwood Rd and Redwood Rd
+- [10600102](https://lookup.usegis.org/#ca-50-10600102): Faith Home Rd
+- [10600201](https://lookup.usegis.org/#ca-50-10600201): Davis Way, Live Oak Ct and Logan Ct
+- [10600202](https://lookup.usegis.org/#ca-50-10600202): River Rd
+- [10600203](https://lookup.usegis.org/#ca-50-10600203): Tuolumne River and River Rd
+- [10600204](https://lookup.usegis.org/#ca-50-10600204): River Rd
+- [10600205](https://lookup.usegis.org/#ca-50-10600205): Ceres, near River Rd
+- [10600301](https://lookup.usegis.org/#ca-50-10600301): Lindstrom Ave, Steele Ave and Holm Ave
+- [10600302](https://lookup.usegis.org/#ca-50-10600302): Bystrom, near Leo Ave and Bewley Ave
+- [10600303](https://lookup.usegis.org/#ca-50-10600303): Bystrom, near S 9th St and Pecos Ave
+- [10600304](https://lookup.usegis.org/#ca-50-10600304): Bystrom, along Bystrum Rd
+- [10600401](https://lookup.usegis.org/#ca-50-10600401): Bystrom, near Avon St and Symphony Way
+- [10600402](https://lookup.usegis.org/#ca-50-10600402): Bystrom and Modesto, near Ryder Way and River Rd
+- [10600403](https://lookup.usegis.org/#ca-50-10600403): Bystrom, near Souza Ave and Montague Ct
+- [10600500](https://lookup.usegis.org/#ca-50-10600500): Lockwood Rd and Roeding Rd
+- [10600601](https://lookup.usegis.org/#ca-50-10600601): Aurora St and Herndon Rd
+- [10600602](https://lookup.usegis.org/#ca-50-10600602): River Rd
+- [10600701](https://lookup.usegis.org/#ca-50-10600701): Bystrom, near Janopaul Ave and Sonora Ave
+- [10600702](https://lookup.usegis.org/#ca-50-10600702): Bunker Ave and River Rd
+- [10600703](https://lookup.usegis.org/#ca-50-10600703): Bystrom, near Mancini Way
+- [10600704](https://lookup.usegis.org/#ca-50-10600704): Bystrom, near Aeron St and Valente Way
+- [10600801](https://lookup.usegis.org/#ca-50-10600801): Rainbow Ln, Thompson Rd and Richland Ave
+- [10600802](https://lookup.usegis.org/#ca-50-10600802): Near Thompson Rd
+- [10600803](https://lookup.usegis.org/#ca-50-10600803): Ceres, near River Rd
+- [10600900](https://lookup.usegis.org/#ca-50-10600900): Keyes, near Rohde Rd and Frontage Rd
+- [10601000](https://lookup.usegis.org/#ca-50-10601000): Wallin Way, Payne Ave and Lehi Ave
+- [10601100](https://lookup.usegis.org/#ca-50-10601100): Ceres
+- [10601201](https://lookup.usegis.org/#ca-50-10601201): Holm Ave and Richland Ave
+- [10601202](https://lookup.usegis.org/#ca-50-10601202): Woodworth Ave
+- [10601301](https://lookup.usegis.org/#ca-50-10601301): E Svc Rd, Don Pedro Rd and Esmar Rd
+- [10601302](https://lookup.usegis.org/#ca-50-10601302): Ceres, near Esmar Rd
+- [10601400](https://lookup.usegis.org/#ca-50-10601400): McGee Rd and Moore Rd
+- [10601500](https://lookup.usegis.org/#ca-50-10601500): Along Central Ave and N Central Ave
+- [10601600](https://lookup.usegis.org/#ca-50-10601600): Parks Rd and E Hatch Rd
+- [10601700](https://lookup.usegis.org/#ca-50-10601700): Keyes
+- [10601800](https://lookup.usegis.org/#ca-50-10601800): E Whitmore Ave, Gilbert Rd and Faith Home Rd
+- [10601900](https://lookup.usegis.org/#ca-50-10601900): Whitmore Rd and McGee Rd
+- [10700100](https://lookup.usegis.org/#ca-50-10700100): Milnes Rd, Dewitt Rd and Parker Rd
+- [10700201](https://lookup.usegis.org/#ca-50-10700201): Modesto, near Terminal Ave and Litt Rd
+- [10700202](https://lookup.usegis.org/#ca-50-10700202): McGee Ave and Claus Rd
+- [10700300](https://lookup.usegis.org/#ca-50-10700300): Dewitt Rd
+- [10700400](https://lookup.usegis.org/#ca-50-10700400): Along Patterson Rd
+- [10700500](https://lookup.usegis.org/#ca-50-10700500): Morrow Rd, Carver Rd and Bangs Ave
+- [10700601](https://lookup.usegis.org/#ca-50-10700601): Claribel Rd, Vella Way and Sailfish Dr
+- [10700602](https://lookup.usegis.org/#ca-50-10700602): Near Claribel Rd
+- [10700700](https://lookup.usegis.org/#ca-50-10700700): Thorsen Ave, Colin Ln and Selby Ln
+- [10701000](https://lookup.usegis.org/#ca-50-10701000): Along Coffee Rd and Patterson Rd
+- [10701101](https://lookup.usegis.org/#ca-50-10701101): Coffee Rd, Auto Center Ct and E Bangs Ave
+- [10701102](https://lookup.usegis.org/#ca-50-10701102): Spyres Way, N Star Way and Stratos Way
+- [10800101](https://lookup.usegis.org/#ca-50-10800101): Carpenter Rd and San Joaquin River
+- [10800102](https://lookup.usegis.org/#ca-50-10800102): S Carpenter Rd and Carpenter Rd
+- [10800201](https://lookup.usegis.org/#ca-50-10800201): Crows Landing, near Medlin Rd and Fink Rd
+- [10800202](https://lookup.usegis.org/#ca-50-10800202): Crows Landing, near Eastin Rd and Anderson Rd
+- [10800203](https://lookup.usegis.org/#ca-50-10800203): Crows Landing, near State Hwy 33
+- [10800204](https://lookup.usegis.org/#ca-50-10800204): Diablo Grande, near Oak Flat Rd and Copper Mountain Rd
+- [10800206](https://lookup.usegis.org/#ca-50-10800206): Oak Flat Rd and Diablo Grande Pkwy
+- [10800300](https://lookup.usegis.org/#ca-50-10800300): Crows Landing Rd
+- [10800401](https://lookup.usegis.org/#ca-50-10800401): Crows Landing, near E 5th St and McGinnis Ave
+- [10800402](https://lookup.usegis.org/#ca-50-10800402): Crows Landing, along E St
+- [10800403](https://lookup.usegis.org/#ca-50-10800403): Crows Landing, near Moran Rd and Kilburn Rd
+- [10800404](https://lookup.usegis.org/#ca-50-10800404): Pear Ave, Alfalfa Rd and E Marshall Rd
+- [10800405](https://lookup.usegis.org/#ca-50-10800405): Armstrong Rd
+- [10800406](https://lookup.usegis.org/#ca-50-10800406): E Marshall Rd
+- [10800407](https://lookup.usegis.org/#ca-50-10800407): San Joaquin River
+- [10800501](https://lookup.usegis.org/#ca-50-10800501): Villamanucha Rd, Freitas Rd and Azevedo Rd
+- [10800502](https://lookup.usegis.org/#ca-50-10800502): San Joaquin River, River Rd and Hills Ferry Rd
+- [10800503](https://lookup.usegis.org/#ca-50-10800503): Merced River, Hills Ferry Rd and San Joaquin River
+- [10800601](https://lookup.usegis.org/#ca-50-10800601): Blue Hill Grade, Red Creek Rd and Sullivan Rd
+- [10800602](https://lookup.usegis.org/#ca-50-10800602): Hale Rd, W Stuhr Rd and Anderson Rd
+- [10800603](https://lookup.usegis.org/#ca-50-10800603): Draper Rd
+- [10800604](https://lookup.usegis.org/#ca-50-10800604): Stuhr Rd, W Stuhr Rd and Shiells Rd
+- [10800605](https://lookup.usegis.org/#ca-50-10800605): Orestimba Rd, Eastin Rd and W Stuhr Rd
+- [10800606](https://lookup.usegis.org/#ca-50-10800606): Eastin Rd and Moorehead Rd
+- [10800701](https://lookup.usegis.org/#ca-50-10800701): Crows Landing, near W 5th St and G St
+- [10800702](https://lookup.usegis.org/#ca-50-10800702): Crows Landing, near Bell Rd and W Ike Crow Rd
+- [10800801](https://lookup.usegis.org/#ca-50-10800801): Draper Rd, Hallowell Rd and Moorehead Rd
+- [10800802](https://lookup.usegis.org/#ca-50-10800802): Jensen Rd and Hardin Rd
+- [10800803](https://lookup.usegis.org/#ca-50-10800803): Harvey Rd, Caseri Ln and Upper Rd
+- [10800804](https://lookup.usegis.org/#ca-50-10800804): Near Fig Ln
+- [10800806](https://lookup.usegis.org/#ca-50-10800806): Along W Mariposa St
+- [10800807](https://lookup.usegis.org/#ca-50-10800807): Along Upper Rd and Hoyer Rd
+- [10800808](https://lookup.usegis.org/#ca-50-10800808): Newman, near Upper Rd
+- [10800809](https://lookup.usegis.org/#ca-50-10800809): Along Jensen Rd and Hardin Rd
+- [10800901](https://lookup.usegis.org/#ca-50-10800901): E Stuhr Rd and Hills Ferry Rd
+- [10800902](https://lookup.usegis.org/#ca-50-10800902): Along Jensen Rd and Lee Ave
+- [10801001](https://lookup.usegis.org/#ca-50-10801001): Along E Inyo Ave
+- [10801002](https://lookup.usegis.org/#ca-50-10801002): Canal School Rd
+- [10801003](https://lookup.usegis.org/#ca-50-10801003): Canal School Rd
+- [10801004](https://lookup.usegis.org/#ca-50-10801004): Along Hills Ferry Rd
+- [10900101](https://lookup.usegis.org/#ca-50-10900101): Baldwin Rd
+- [10900102](https://lookup.usegis.org/#ca-50-10900102): Old Las Palmas Ave, Ash Ave and San Joaquin River
+- [10900103](https://lookup.usegis.org/#ca-50-10900103): Fruit Ave, Magnolia Ave and Lemon Ave
+- [10900104](https://lookup.usegis.org/#ca-50-10900104): Sycamore Ave, Olive Ave and Walnut Ave
+- [10900105](https://lookup.usegis.org/#ca-50-10900105): Loquat Ave, Fruit Ave and Magnolia Ave
+- [10900106](https://lookup.usegis.org/#ca-50-10900106): Eucalyptus Ave and Lemon Ave
+- [10900107](https://lookup.usegis.org/#ca-50-10900107): Elm Ave
+- [10900201](https://lookup.usegis.org/#ca-50-10900201): Modesto, near Lake Ramona and Prune Ave
+- [10900202](https://lookup.usegis.org/#ca-50-10900202): Orange Ave, Fig Ave and E Las Palmas Ave
+- [10900203](https://lookup.usegis.org/#ca-50-10900203): Bartch Ave, Elfers Rd and Almond Ave
+- [10900204](https://lookup.usegis.org/#ca-50-10900204): Pomegranate Ave, Apricot Ave and Marshall Rd
+- [10900205](https://lookup.usegis.org/#ca-50-10900205): Along Westside Fwy and I- 5
+- [10900206](https://lookup.usegis.org/#ca-50-10900206): W Marshall Rd, Ward Ave and Elfers Rd
+- [10900207](https://lookup.usegis.org/#ca-50-10900207): Along Orange Ave
+- [10900208](https://lookup.usegis.org/#ca-50-10900208): Along E Las Palmas Ave and Ash Ave
+- [10900209](https://lookup.usegis.org/#ca-50-10900209): Ash Ave
+- [10900211](https://lookup.usegis.org/#ca-50-10900211): Elm Ave and Almond Ave
+- [10900212](https://lookup.usegis.org/#ca-50-10900212): Near Ward Ave
+- [10900303](https://lookup.usegis.org/#ca-50-10900303): Westley, near W Stanislaus Rd and Livingston Cir
+- [10900304](https://lookup.usegis.org/#ca-50-10900304): Stark Rd, Howard Rd and Minnear Rd
+- [10900305](https://lookup.usegis.org/#ca-50-10900305): Grayson, near Hito Dr and Yamamoto Way
+- [10900306](https://lookup.usegis.org/#ca-50-10900306): Westley, near Kern St and C St
+- [10900307](https://lookup.usegis.org/#ca-50-10900307): Ingram Creek Rd, Khalsa Rd and Howard Rd
+- [10900308](https://lookup.usegis.org/#ca-50-10900308): Grayson, near Jessie St and Jessie Ave
+- [10900312](https://lookup.usegis.org/#ca-50-10900312): W Grayson Rd, San Joaquin River (Old River) and San Joaquin River
+- [10900400](https://lookup.usegis.org/#ca-50-10900400): Kasson Rd, N McCracken Rd and San Joaquin River
+- [10900500](https://lookup.usegis.org/#ca-50-10900500): San Joaquin River (Old River), E Hamilton Rd and E West Stanislaus Rd
+- [10900601](https://lookup.usegis.org/#ca-50-10900601): Cox Rd, Grayson Rd and Frank Cox Rd
+- [10900602](https://lookup.usegis.org/#ca-50-10900602): Mulberry Ave and Sequoia Ave
+- [10900603](https://lookup.usegis.org/#ca-50-10900603): Richie Slough, Cox Rd and Vineyard Ave
+- [10900604](https://lookup.usegis.org/#ca-50-10900604): Condit Ave and Vineyard Ave
+- [10900605](https://lookup.usegis.org/#ca-50-10900605): Raines Rd and Donkin Rd
+- [10900606](https://lookup.usegis.org/#ca-50-10900606): Donkin Rd, Raines Rd and Rogers Rd
+- [10900607](https://lookup.usegis.org/#ca-50-10900607): Rogers Rd
+- [10900608](https://lookup.usegis.org/#ca-50-10900608): Near Rogers Rd
+- [10900611](https://lookup.usegis.org/#ca-50-10900611): Along Vineyard Ave
+- [10900612](https://lookup.usegis.org/#ca-50-10900612): Sequoia Ave
+- [10900613](https://lookup.usegis.org/#ca-50-10900613): Along Donkin Rd
+- [10900614](https://lookup.usegis.org/#ca-50-10900614): Raines Rd
+- [10900701](https://lookup.usegis.org/#ca-50-10900701): Del Puerto Canyon Rd, Mount Oso Rd and Adobe Canyon Rd
+- [10900800](https://lookup.usegis.org/#ca-50-10900800): W Gaffery Rd, Gaffery Rd and Koster Rd
+- [10901101](https://lookup.usegis.org/#ca-50-10901101): Hospital Creek, S River Rd and Center Rd
+- [10901102](https://lookup.usegis.org/#ca-50-10901102): W Hamilton Rd, McCracken Rd and W Stanislaus Rd
+- [10901103](https://lookup.usegis.org/#ca-50-10901103): Welty Rd, Spencer Rd and Spencer St
+- [11000101](https://lookup.usegis.org/#ca-50-11000101): Denair, near Story Rd and San Joaquin Ave
+- [11000102](https://lookup.usegis.org/#ca-50-11000102): Denair, near N Vincent Rd and E Monte Vista Ave
+- [11000103](https://lookup.usegis.org/#ca-50-11000103): Riopel Ave
+- [11000201](https://lookup.usegis.org/#ca-50-11000201): Denair, near Merced Ave and E Monte Vista Ave
+- [11000202](https://lookup.usegis.org/#ca-50-11000202): N Waring Rd, N Quincy Rd and E Zeering Rd
+- [11000203](https://lookup.usegis.org/#ca-50-11000203): N Waring Rd and E Zeering Rd
+- [11000300](https://lookup.usegis.org/#ca-50-11000300): Near 9th St
+- [11000400](https://lookup.usegis.org/#ca-50-11000400): Along W Monte Vista Ave
+- [11000500](https://lookup.usegis.org/#ca-50-11000500): Kenwood Ave, Starr Ave and Mitchell Ave
+- [11000601](https://lookup.usegis.org/#ca-50-11000601): Fulkerth Rd, N Tegner Rd and W Tuolumne Rd
+- [11000602](https://lookup.usegis.org/#ca-50-11000602): Turlock, near Baxter Rd and N Washington Rd
+- [11000701](https://lookup.usegis.org/#ca-50-11000701): E Keyes Rd, S Sperry Rd and Sperry Rd
+- [11000702](https://lookup.usegis.org/#ca-50-11000702): S Waring Rd and S Quincy Rd
+- [11000703](https://lookup.usegis.org/#ca-50-11000703): S Hickman Rd
+- [11000704](https://lookup.usegis.org/#ca-50-11000704): Hall Rd
+- [11000705](https://lookup.usegis.org/#ca-50-11000705): Downie Rd
+- [11000801](https://lookup.usegis.org/#ca-50-11000801): N Johnson Rd
+- [11000802](https://lookup.usegis.org/#ca-50-11000802): Merritt St
+- [11000901](https://lookup.usegis.org/#ca-50-11000901): East Ave, Moberg Rd and N Verduga Rd
+- [11000902](https://lookup.usegis.org/#ca-50-11000902): East Ave and N Daubenberger Rd
+- [11000903](https://lookup.usegis.org/#ca-50-11000903): E Hawkeye Ave, N Verduga Rd and N Gratton Rd
+- [11000904](https://lookup.usegis.org/#ca-50-11000904): N Daubenberger Rd
+- [11001000](https://lookup.usegis.org/#ca-50-11001000): S Daubenberger Rd, Brier Rd and Evelle Ln
+- [11001100](https://lookup.usegis.org/#ca-50-11001100): S Story Rd, S Roselawn Ave and S Vincent Rd
+- [11001200](https://lookup.usegis.org/#ca-50-11001200): Denair, near Salluce Dr and McCauly Ave
+- [11001300](https://lookup.usegis.org/#ca-50-11001300): Near N Quincy Rd
+- [11001401](https://lookup.usegis.org/#ca-50-11001401): S Paulson Rd, Paulson Rd and Nowlin Ct
+- [11001402](https://lookup.usegis.org/#ca-50-11001402): E Linwood Ave and S Roselawn Ave
+- [11001500](https://lookup.usegis.org/#ca-50-11001500): Golden State Blvd, S 1st St and Frontage Rd
+- [11001600](https://lookup.usegis.org/#ca-50-11001600): W F St, 8th St and 9th St
+- [11001700](https://lookup.usegis.org/#ca-50-11001700): 5th St
+- [11001800](https://lookup.usegis.org/#ca-50-11001800): S Berkeley Ave and Bothun Rd
+- [11001900](https://lookup.usegis.org/#ca-50-11001900): Paulson Rd, S Johnson Rd and S Berkeley Ave
+- [11002000](https://lookup.usegis.org/#ca-50-11002000): S Johnson Rd, Soderstrom Ln and Brier Rd
+- [11002101](https://lookup.usegis.org/#ca-50-11002101): S Golden State Blvd, Youngstown Rd and Golf Rd
+- [11002102](https://lookup.usegis.org/#ca-50-11002102): E Glenwood Ave and E Linwood Ave
+- [11002201](https://lookup.usegis.org/#ca-50-11002201): E Taylor Rd, E Barnhart Rd and N Sperry Rd
+- [11002202](https://lookup.usegis.org/#ca-50-11002202): Along Hall Rd
+- [11002203](https://lookup.usegis.org/#ca-50-11002203): N Montpelier Rd and Bledsoe Rd
+- [11002204](https://lookup.usegis.org/#ca-50-11002204): E Monte Vista Ave, Hall Rd and E Keyes Rd
+- [11002205](https://lookup.usegis.org/#ca-50-11002205): N Hickman Rd, Hickman Rd and Bogue Rd
+- [11002301](https://lookup.usegis.org/#ca-50-11002301): Denair, near N Gratton Rd and E Tuolumne Rd
+- [11002302](https://lookup.usegis.org/#ca-50-11002302): Denair, near Lester Rd and Jeffrey Ct
+- [11002400](https://lookup.usegis.org/#ca-50-11002400): Turlock, near S Center St and Paulson Rd
+- [11100200](https://lookup.usegis.org/#ca-50-11100200): White Ave
+- [11100301](https://lookup.usegis.org/#ca-50-11100301): Empire, near Yosemite Meadows Dr and Claus Rd
+- [11100302](https://lookup.usegis.org/#ca-50-11100302): Empire and Modesto, near Brooklyn Ct and Summit Way
+- [11100303](https://lookup.usegis.org/#ca-50-11100303): Modesto, near Frazine Rd
+- [11100304](https://lookup.usegis.org/#ca-50-11100304): Along E St
+- [11100305](https://lookup.usegis.org/#ca-50-11100305): Empire, near A St and B St
+- [11100400](https://lookup.usegis.org/#ca-50-11100400): Root Rd, Garst Rd and Church St
+- [11100501](https://lookup.usegis.org/#ca-50-11100501): Jantzen Rd, N Hopper Rd and S Hopper Rd
+- [11100502](https://lookup.usegis.org/#ca-50-11100502): Dusty Ln
+- [11100503](https://lookup.usegis.org/#ca-50-11100503): Tuolumne River
+- [11100504](https://lookup.usegis.org/#ca-50-11100504): Along Dusty Ln
+- [11100505](https://lookup.usegis.org/#ca-50-11100505): Near Roscoe Rd
+- [11100506](https://lookup.usegis.org/#ca-50-11100506): Along N Harding Rd
+- [11100507](https://lookup.usegis.org/#ca-50-11100507): Along Pellerin Rd
+- [11100508](https://lookup.usegis.org/#ca-50-11100508): Geer Rd, Triangle Ranch Rd and Santa Fe Ave
+- [11100509](https://lookup.usegis.org/#ca-50-11100509): Pellerin Rd and Tuolumne River
+- [11100600](https://lookup.usegis.org/#ca-50-11100600): Church St
+- [11100701](https://lookup.usegis.org/#ca-50-11100701): Modesto, near Finch Rd and S McClure Rd
+- [11100702](https://lookup.usegis.org/#ca-50-11100702): Modesto, near Beard Ave and El Roya Ave
+- [11100800](https://lookup.usegis.org/#ca-50-11100800): Modesto
+- [11100900](https://lookup.usegis.org/#ca-50-11100900): Modesto and Empire, near Gomes Rd and La Coste Ln
+- [11101001](https://lookup.usegis.org/#ca-50-11101001): Codoni Ave
+- [11101002](https://lookup.usegis.org/#ca-50-11101002): Linley Ave, White Ave and Lapham Dr
+- [11101100](https://lookup.usegis.org/#ca-50-11101100): Along Church St and Summit Way
+- [11101200](https://lookup.usegis.org/#ca-50-11101200): Empire, near I St
+- [11101300](https://lookup.usegis.org/#ca-50-11101300): Empire, near State Hwy 132
+- [11101400](https://lookup.usegis.org/#ca-50-11101400): Root Rd and Bent Rd
+- [11101500](https://lookup.usegis.org/#ca-50-11101500): Empire and Modesto, near Abbie St S and Sunshine Ct
+- [11101600](https://lookup.usegis.org/#ca-50-11101600): Leek Rd
+- [11101700](https://lookup.usegis.org/#ca-50-11101700): Empire, near N Abbie St and McCoy Ave
+- [11200101](https://lookup.usegis.org/#ca-50-11200101): Shoemake Ave, Edsel Ln and Adair Rd
+- [11200102](https://lookup.usegis.org/#ca-50-11200102): Blue Gum Ave, Fisher St and Shackelford Rd
+- [11200103](https://lookup.usegis.org/#ca-50-11200103): Woodland Ave, Butler Rd and N Gates Rd
+- [11200104](https://lookup.usegis.org/#ca-50-11200104): Miller Lake, Page Rd and Stanislaus River
+- [11200105](https://lookup.usegis.org/#ca-50-11200105): Riley Slough, Shoemake Ave and Stanislaus River
+- [11200107](https://lookup.usegis.org/#ca-50-11200107): Near N Gates Rd
+- [11200108](https://lookup.usegis.org/#ca-50-11200108): Near N Gates Rd
+- [11200111](https://lookup.usegis.org/#ca-50-11200111): Riley Slough
+- [11200201](https://lookup.usegis.org/#ca-50-11200201): Beckwith Ct, North Ave and Dakota Ave
+- [11200202](https://lookup.usegis.org/#ca-50-11200202): Modesto, near McDonald Ave and Shoemake Ave
+- [11200203](https://lookup.usegis.org/#ca-50-11200203): Brink Ave and North Ave
+- [11200300](https://lookup.usegis.org/#ca-50-11200300): Blue Gum Ave, Prichard Ave and Parr Ave
+- [11200400](https://lookup.usegis.org/#ca-50-11200400): Temperate Ave and Torrid Ave
+- [11200500](https://lookup.usegis.org/#ca-50-11200500): Beckwith Rd
+- [11200600](https://lookup.usegis.org/#ca-50-11200600): Watts Ave, Walker Ave and Shaddox Ave
+- [11200700](https://lookup.usegis.org/#ca-50-11200700): Rosemore Ave, Yellowstone Ave and N Rosemore Ave
+- [11300201](https://lookup.usegis.org/#ca-50-11300201): La Grange, near Turlock Main Cnl and Floto Lake
+- [11300202](https://lookup.usegis.org/#ca-50-11300202): Near Lake Rd
+- [11300301](https://lookup.usegis.org/#ca-50-11300301): Frenchbar Rd and La Grange Rd
+- [11300303](https://lookup.usegis.org/#ca-50-11300303): N Old la Grange Rd and Tuolumne River
+- [11400101](https://lookup.usegis.org/#ca-50-11400101): Hughson, near Graybark Ln and Narcisco Way
+- [11400102](https://lookup.usegis.org/#ca-50-11400102): Hughson, near E Whitmore Ave and Joe Ruddy Ct
+- [11400103](https://lookup.usegis.org/#ca-50-11400103): Hughson, near Apiary Way and Sun Harvest Ln
+- [11400201](https://lookup.usegis.org/#ca-50-11400201): Hughson, near Metcalf Way and E Hatch Rd
+- [11400202](https://lookup.usegis.org/#ca-50-11400202): Hughson, near 5th St and Locust St
+- [11400301](https://lookup.usegis.org/#ca-50-11400301): Hughson, near Hughson Ave and Santa Fe Ave
+- [11400302](https://lookup.usegis.org/#ca-50-11400302): Hughson, near Flora Vista Dr
+- [11400402](https://lookup.usegis.org/#ca-50-11400402): Hughson, near Leedom Rd
+- [11400500](https://lookup.usegis.org/#ca-50-11400500): Hughson, near Huntmaster Dr and Thomas Taylor Dr
+- [11400601](https://lookup.usegis.org/#ca-50-11400601): Hughson, near Fox Rd and Palma Ave
+- [11400602](https://lookup.usegis.org/#ca-50-11400602): Hughson, near Pine St and 4th St
+- [11400700](https://lookup.usegis.org/#ca-50-11400700): Along Santa Fe Ave
+- [11500101](https://lookup.usegis.org/#ca-50-11500101): East Oakdale, near Atlas Rd and Oakhurst Dr
+- [11500102](https://lookup.usegis.org/#ca-50-11500102): East Oakdale and Oakdale, near Belsera Dr and Jackie Ct
+- [11500103](https://lookup.usegis.org/#ca-50-11500103): East Oakdale, near Dixon Rd and Fox Borough Dr
+- [11500201](https://lookup.usegis.org/#ca-50-11500201): Patterson Rd, Bentley Rd and Lexington Ave
+- [11500202](https://lookup.usegis.org/#ca-50-11500202): Albers Rd, Oakdale Waterford Hwy and Valk Rd
+- [11500204](https://lookup.usegis.org/#ca-50-11500204): Warnerville Rd, Emery Rd and Tim Bell Rd
+- [11500205](https://lookup.usegis.org/#ca-50-11500205): Near Milnes Rd
+- [11500206](https://lookup.usegis.org/#ca-50-11500206): Warnerville Rd and Fogarty Rd
+- [11500207](https://lookup.usegis.org/#ca-50-11500207): Crow Rd, Smith Rd and Ellenwood Rd
+- [11500208](https://lookup.usegis.org/#ca-50-11500208): Wamble Rd, Sierra Rd and Tulloch Rd
+- [11500209](https://lookup.usegis.org/#ca-50-11500209): Reservoir Rd and Modesto Reservoir
+- [11500212](https://lookup.usegis.org/#ca-50-11500212): Along Warnerville Rd
+- [11500213](https://lookup.usegis.org/#ca-50-11500213): Near Warnerville Rd
+- [11500214](https://lookup.usegis.org/#ca-50-11500214): Claribel Rd
+- [11500216](https://lookup.usegis.org/#ca-50-11500216): Reservoir Rd
+- [11500217](https://lookup.usegis.org/#ca-50-11500217): Near Ellenwood Rd
+- [11500225](https://lookup.usegis.org/#ca-50-11500225): Near Warnerville Rd
+- [11500226](https://lookup.usegis.org/#ca-50-11500226): Near Wamble Rd
+- [11500227](https://lookup.usegis.org/#ca-50-11500227): Along Albers Rd and Patterson Rd
+- [11500301](https://lookup.usegis.org/#ca-50-11500301): Walker Rd
+- [11500302](https://lookup.usegis.org/#ca-50-11500302): Brady Rd, Mondo Ln and Pontiac St
+- [11500303](https://lookup.usegis.org/#ca-50-11500303): Tioga Ave, Crawford Ave and Langworth Rd
+- [11500304](https://lookup.usegis.org/#ca-50-11500304): River Rd and Stanislaus River
+- [11500305](https://lookup.usegis.org/#ca-50-11500305): Jackson Rd and Liberini Ave
+- [11500401](https://lookup.usegis.org/#ca-50-11500401): East Oakdale, near Scarlet Oak Dr and Wild Oak Dr
+- [11500402](https://lookup.usegis.org/#ca-50-11500402): East Oakdale, near Carsean Ct
+- [11500501](https://lookup.usegis.org/#ca-50-11500501): Richardson Rd, Gold Run Dr and Mesa Dr
+- [11500502](https://lookup.usegis.org/#ca-50-11500502): Langworth Rd and Epperson Ct
+- [11600100](https://lookup.usegis.org/#ca-50-11600100): American Ave, Costner Rd and Carver Rd
+- [11600200](https://lookup.usegis.org/#ca-50-11600200): Along Morrow Rd
+- [11600301](https://lookup.usegis.org/#ca-50-11600301): Ladd Rd
+- [11600302](https://lookup.usegis.org/#ca-50-11600302): Del Rio, near Del Cielo Way and River Nine Dr
+- [11600303](https://lookup.usegis.org/#ca-50-11600303): Del Rio, along McHenry Ave
+- [11600304](https://lookup.usegis.org/#ca-50-11600304): Del Rio, near Saint John Rd and Ladd Rd
+- [11600305](https://lookup.usegis.org/#ca-50-11600305): Del Rio, near Spy Glass Dr and Stewart Rd
+- [11600306](https://lookup.usegis.org/#ca-50-11600306): Carver Rd
+- [11600401](https://lookup.usegis.org/#ca-50-11600401): Coffee Rd, Amy Ave and Morrill Rd
+- [11600402](https://lookup.usegis.org/#ca-50-11600402): Near N Park Ridge Ct
+- [11600500](https://lookup.usegis.org/#ca-50-11600500): Cipponeri Rd
+- [11600600](https://lookup.usegis.org/#ca-50-11600600): Park Ridge Dr, N Park Ridge Ct and S Park Ridge Ct
+- [11600701](https://lookup.usegis.org/#ca-50-11600701): Skittone Rd, Chenault Dr and Hogue Rd
+- [11600702](https://lookup.usegis.org/#ca-50-11600702): Del Rio, near McHenry Ave and Hogue Rd
+- [11600801](https://lookup.usegis.org/#ca-50-11600801): Modesto, near Dale Rd and Ladd Rd
+- [11600802](https://lookup.usegis.org/#ca-50-11600802): Modesto, near Quinturn Ln and Pirrone Rd
+- [11600900](https://lookup.usegis.org/#ca-50-11600900): Arrowwood Dr, Christmas Tree Ln and Arrowwood Ct
+- [11601000](https://lookup.usegis.org/#ca-50-11601000): Saint Francis Ave and Tully Rd
+- [11601100](https://lookup.usegis.org/#ca-50-11601100): Along Carver Rd
+- [11601200](https://lookup.usegis.org/#ca-50-11601200): Saint Francis Ave, Thieman Rd and Charity Way
+- [11700100](https://lookup.usegis.org/#ca-50-11700100): Modesto, near Bellamy St and Colfax Ave
+- [11700201](https://lookup.usegis.org/#ca-50-11700201): Modesto, near Mc Ritchie Way and Tallent Dr
+- [11700202](https://lookup.usegis.org/#ca-50-11700202): Modesto, near Continental Dr and Scenic Dr
+- [11700301](https://lookup.usegis.org/#ca-50-11700301): Modesto, near Crater Ave and Boise Ave
+- [11700302](https://lookup.usegis.org/#ca-50-11700302): Modesto, near Tuolumne River
+- [11700401](https://lookup.usegis.org/#ca-50-11700401): Modesto, near Vicksburg St and Hudson Ln
+- [11700403](https://lookup.usegis.org/#ca-50-11700403): Modesto, near Kazmir Ct and Victor Way
+- [11700501](https://lookup.usegis.org/#ca-50-11700501): Modesto, near Neece Dr and Sunset Ave
+- [11700502](https://lookup.usegis.org/#ca-50-11700502): Modesto, near Tuolumne Blvd and Calaveras Ave
+- [11700503](https://lookup.usegis.org/#ca-50-11700503): Modesto, near Snead Dr and Roselawn Ave
+- [11700600](https://lookup.usegis.org/#ca-50-11700600): Modesto, near S Washington St and Maple St
+- [11700700](https://lookup.usegis.org/#ca-50-11700700): Modesto, near Ada St and Meta Ct
+- [11700800](https://lookup.usegis.org/#ca-50-11700800): Modesto, near Ricardo Way and Panama Dr
+- [11700900](https://lookup.usegis.org/#ca-50-11700900): Modesto, near Del Vista Ave and Del Mar Ave
+- [11701000](https://lookup.usegis.org/#ca-50-11701000): Modesto, near Del Rey Ave and Oakwood Dr
+- [11701100](https://lookup.usegis.org/#ca-50-11701100): Modesto, near Pearl St and Tebbutt Ave
+- [11701201](https://lookup.usegis.org/#ca-50-11701201): Modesto, near Evergreen Ave and Clayton Ave
+- [11701300](https://lookup.usegis.org/#ca-50-11701300): Modesto, near Goldenwood Dr and Linwood Dr
+- [11701400](https://lookup.usegis.org/#ca-50-11701400): Modesto, near Ronald Ave and Geneva Dr
+- [11701500](https://lookup.usegis.org/#ca-50-11701500): Modesto, near Hemminger Way and Uhlig Ave
+- [11701600](https://lookup.usegis.org/#ca-50-11701600): Modesto, near Gulfstream Dr and Scott Ave
+- [11701701](https://lookup.usegis.org/#ca-50-11701701): Modesto, near Janna Ave and Silvaire Dr
+- [11701702](https://lookup.usegis.org/#ca-50-11701702): Modesto, near Coston Ave and Dickens Dr
+- [11701800](https://lookup.usegis.org/#ca-50-11701800): Modesto, near Royalton Ave and Warfield Ave
+- [11701900](https://lookup.usegis.org/#ca-50-11701900): Modesto, near Encina Ave and Phoenix Ave
+- [11702000](https://lookup.usegis.org/#ca-50-11702000): Modesto, near Conejo Ave and N Conejo Ave
+- [11702100](https://lookup.usegis.org/#ca-50-11702100): Modesto, near Camellia Way and Severin Ave
+- [11702200](https://lookup.usegis.org/#ca-50-11702200): Modesto, near Buena Vis and Buena Vista Dr
+- [11702300](https://lookup.usegis.org/#ca-50-11702300): Modesto and Airport, near Legion Park Dr and Hillside Dr
+- [11702400](https://lookup.usegis.org/#ca-50-11702400): Modesto, near Fairoaks Dr and Hillview Dr
+- [11702500](https://lookup.usegis.org/#ca-50-11702500): Modesto, near 13th St and 14th St
+- [11702600](https://lookup.usegis.org/#ca-50-11702600): Modesto, near 10th St and N St
+- [11702700](https://lookup.usegis.org/#ca-50-11702700): Modesto, near W Morris Ave and Achor Ct
+- [11702800](https://lookup.usegis.org/#ca-50-11702800): Modesto, near Sunnyside Ave and Grantland Ct
+- [11702900](https://lookup.usegis.org/#ca-50-11702900): Modesto, near Emigrant Way and Bridger Dr
+- [11703000](https://lookup.usegis.org/#ca-50-11703000): Modesto, near Kruger Dr and Crestview Dr
+- [11703100](https://lookup.usegis.org/#ca-50-11703100): Modesto, near Brighton Ave and E Fairmont Ave
+- [11703200](https://lookup.usegis.org/#ca-50-11703200): Modesto, near Maynell Ave and E Morris Ave
+- [11703301](https://lookup.usegis.org/#ca-50-11703301): Modesto, near Princeton Ave and Amherst Ave
+- [11703302](https://lookup.usegis.org/#ca-50-11703302): Modesto, near Trinity Ave and Yale Ave
+- [11703400](https://lookup.usegis.org/#ca-50-11703400): Modesto, near Griswold Ave and Geer Ct
+- [11703500](https://lookup.usegis.org/#ca-50-11703500): Modesto, near Columbia Way and Mills Ave
+- [11703600](https://lookup.usegis.org/#ca-50-11703600): Modesto, near W Fairmont Ave and Mensinger Ave
+- [11703700](https://lookup.usegis.org/#ca-50-11703700): Modesto, near Ulrich Ave and College Ave
+- [11703800](https://lookup.usegis.org/#ca-50-11703800): Modesto, near W Granger Ave and Florida Ave
+- [11703900](https://lookup.usegis.org/#ca-50-11703900): Modesto, near Ardmore Ave and Bronson Ave
+- [11704000](https://lookup.usegis.org/#ca-50-11704000): Modesto, near Monticello Ave and Monte Verde Ave
+- [11704100](https://lookup.usegis.org/#ca-50-11704100): Modesto, near Elmhurst Dr and W Briggsmore Ave
+- [11704200](https://lookup.usegis.org/#ca-50-11704200): Modesto, near Fremont Ave and Northgate Dr
+- [11704300](https://lookup.usegis.org/#ca-50-11704300): Modesto, near Dana Ln and Jasmin Ave
+- [11704400](https://lookup.usegis.org/#ca-50-11704400): Modesto, near Napier Dr and Lexington Dr
+- [11704500](https://lookup.usegis.org/#ca-50-11704500): Modesto, near Ribier Ave and Tokay Ave
+- [11704600](https://lookup.usegis.org/#ca-50-11704600): Modesto, near Huntington Dr and Vicki Dr
+- [11704700](https://lookup.usegis.org/#ca-50-11704700): Modesto, near Claremont Ave and Londonderry Rd
+- [11704801](https://lookup.usegis.org/#ca-50-11704801): Modesto, near Turquoise Dr and Govannina Dr
+- [11704802](https://lookup.usegis.org/#ca-50-11704802): Modesto, near Middleboro Pl and Eastridge Dr
+- [11704901](https://lookup.usegis.org/#ca-50-11704901): Modesto, near Winmoore Way and E Glenn Ave
+- [11704902](https://lookup.usegis.org/#ca-50-11704902): Modesto, near Lodi Ave
+- [11705000](https://lookup.usegis.org/#ca-50-11705000): Modesto, near Helen Ave and Palm Ave
+- [11705100](https://lookup.usegis.org/#ca-50-11705100): Modesto, near E Granger Ave and Nelson Ave
+- [11705200](https://lookup.usegis.org/#ca-50-11705200): Modesto, near Strathmore Dr and Devonshire Ave
+- [11705300](https://lookup.usegis.org/#ca-50-11705300): Modesto, near San Ignacio Ave and El Pasado Dr
+- [11705400](https://lookup.usegis.org/#ca-50-11705400): Modesto, near Multnomah Dr and Edison Ave
+- [11705500](https://lookup.usegis.org/#ca-50-11705500): Modesto, near Birchwood Ct and W Rumble Rd
+- [11705600](https://lookup.usegis.org/#ca-50-11705600): Modesto, near Robin Hood Dr and Greenwich Ln
+- [11705700](https://lookup.usegis.org/#ca-50-11705700): Modesto, near Kavanagh Ave and Emerson Ave
+- [11705800](https://lookup.usegis.org/#ca-50-11705800): Modesto, near Ensenada Dr and Vera Cruz Dr
+- [11705900](https://lookup.usegis.org/#ca-50-11705900): Modesto, near Sylvan Meadows Dr and Palmwood Dr
+- [11706000](https://lookup.usegis.org/#ca-50-11706000): Modesto, near Angelene Dr and Wolverine Way
+- [11706100](https://lookup.usegis.org/#ca-50-11706100): Modesto, near Cummins Dr and Poust Rd
+- [11706200](https://lookup.usegis.org/#ca-50-11706200): Modesto, near Mercy Ave and Lahontan Dr
+- [11706301](https://lookup.usegis.org/#ca-50-11706301): Modesto
+- [11706302](https://lookup.usegis.org/#ca-50-11706302): Modesto, near Harris Ave and Beverly Dr
+- [11706303](https://lookup.usegis.org/#ca-50-11706303): Modesto, near Pine Tree Ln and Paradise Ave
+- [11706400](https://lookup.usegis.org/#ca-50-11706400): Modesto, near Whitcomb Way and Brenner Way
+- [11706500](https://lookup.usegis.org/#ca-50-11706500): Modesto, near Libra Dr and Clubhouse Dr
+- [11706600](https://lookup.usegis.org/#ca-50-11706600): Modesto, near Norwegian Ave and Athens Ave
+- [11706700](https://lookup.usegis.org/#ca-50-11706700): Modesto, near Eicher Ave and Plaza Pkwy
+- [11706800](https://lookup.usegis.org/#ca-50-11706800): Modesto, near Marsha Ave and Sheldon Dr
+- [11706900](https://lookup.usegis.org/#ca-50-11706900): Modesto, near Bridle Path Ln and Braden Ave
+- [11707000](https://lookup.usegis.org/#ca-50-11707000): Modesto, near Bridgewood Way and Spring Oak Dr
+- [11707100](https://lookup.usegis.org/#ca-50-11707100): Modesto, near Viola St and Roble Ave
+- [11707200](https://lookup.usegis.org/#ca-50-11707200): Modesto, near Niabell Pl and Woodside Dr
+- [11707300](https://lookup.usegis.org/#ca-50-11707300): Modesto, near Marin Ave and Cribari Dr
+- [11707400](https://lookup.usegis.org/#ca-50-11707400): Modesto, near Fredricksburg Way and Fredericksburg Way
+- [11707501](https://lookup.usegis.org/#ca-50-11707501): Modesto, near Cedar Creek Ct and Cedar Creek Dr
+- [11707502](https://lookup.usegis.org/#ca-50-11707502): Modesto, near Wildflower Dr and Spring Creek Dr
+- [11707503](https://lookup.usegis.org/#ca-50-11707503): Modesto, near Windwood Pl and Woodlark Way
+- [11707504](https://lookup.usegis.org/#ca-50-11707504): Modesto, near Cedar Creek Dr
+- [11707600](https://lookup.usegis.org/#ca-50-11707600): Modesto, near Lancey Dr and Fairfax Ave
+- [11707700](https://lookup.usegis.org/#ca-50-11707700): Modesto, near Wolcott Way and Ellison Dr
+- [11707800](https://lookup.usegis.org/#ca-50-11707800): Modesto, near Kathy Ave and Satariano Ln
+- [11707900](https://lookup.usegis.org/#ca-50-11707900): Modesto, near Woodrow Ave and Sherwood Ave
+- [11708000](https://lookup.usegis.org/#ca-50-11708000): Modesto, near Colonial Dr and John Lee Ln
+- [11708100](https://lookup.usegis.org/#ca-50-11708100): Modesto, near Kendall Ave and Rockford Ave
+- [11708200](https://lookup.usegis.org/#ca-50-11708200): Modesto, near Badgley Dr and Brannon Ave
+- [11708301](https://lookup.usegis.org/#ca-50-11708301): Modesto, near Wild Palms Dr and Palmdale Dr
+- [11708302](https://lookup.usegis.org/#ca-50-11708302): Modesto, near Nugget Dr and Goldust Dr
+- [11708303](https://lookup.usegis.org/#ca-50-11708303): Modesto, near Parker Rd and Songbird Ct
+- [11708304](https://lookup.usegis.org/#ca-50-11708304): Modesto, near Prospect Ln and Prairie Creek Way
+- [11708401](https://lookup.usegis.org/#ca-50-11708401): Modesto, near Gagos Dr and Sisk Rd
+- [11708402](https://lookup.usegis.org/#ca-50-11708402): Modesto, near Hennings Dr and Smokehouse Ave
+- [11708500](https://lookup.usegis.org/#ca-50-11708500): Modesto, near Silverado Dr and Felkirk Way
+- [11708600](https://lookup.usegis.org/#ca-50-11708600): Modesto, near Nightingale Dr and Landmark Cir
+- [11708701](https://lookup.usegis.org/#ca-50-11708701): Modesto, near Airport Way
+- [11708702](https://lookup.usegis.org/#ca-50-11708702): Modesto
+- [11708801](https://lookup.usegis.org/#ca-50-11708801): Modesto, near Merle Ave and Allan Adale Dr
+- [11708802](https://lookup.usegis.org/#ca-50-11708802): Modesto, near Malden Ln and Candler Ln
+- [11708900](https://lookup.usegis.org/#ca-50-11708900): Modesto, near Scottsdale Way and Landini Way
+- [11709000](https://lookup.usegis.org/#ca-50-11709000): Modesto, near Beachler Dr and Konynenburg Ln
+- [11709100](https://lookup.usegis.org/#ca-50-11709100): Modesto, near Montana Dr and Grand Prix Dr
+- [11709200](https://lookup.usegis.org/#ca-50-11709200): Modesto, near Kansas Ave Exn
+- [11709300](https://lookup.usegis.org/#ca-50-11709300): Modesto, near E Union Ave and Swain Dr
+- [11709400](https://lookup.usegis.org/#ca-50-11709400): Modesto, near Columbine Dr and Poinsettia Dr
+- [11709500](https://lookup.usegis.org/#ca-50-11709500): Modesto, near Heritage Dr and Kensington Park Dr
+- [11709600](https://lookup.usegis.org/#ca-50-11709600): Modesto, near Shawnee Dr and Choctaw Way
+- [11709700](https://lookup.usegis.org/#ca-50-11709700): Modesto, near Mather Dr and Pembroke Dr
+- [11709800](https://lookup.usegis.org/#ca-50-11709800): Modesto, near Palmilla Dr and Lindsay Dr
+- [11709900](https://lookup.usegis.org/#ca-50-11709900): Modesto, near Southridge Dr and Celebrity Ln
+- [11710000](https://lookup.usegis.org/#ca-50-11710000): Modesto, near Hashem Dr and Naraghi Lake
+- [11710101](https://lookup.usegis.org/#ca-50-11710101): Modesto, near Stoneridge Dr and Saint Pauls Way
+- [11710102](https://lookup.usegis.org/#ca-50-11710102): Modesto, near E Briggsmore Ave
+- [11710200](https://lookup.usegis.org/#ca-50-11710200): Modesto, near Ortega Dr and Vallejo Dr
+- [11710300](https://lookup.usegis.org/#ca-50-11710300): Modesto, near E Coolidge Ave and Gary Ln
+- [11710401](https://lookup.usegis.org/#ca-50-11710401): Modesto, near Mary Todd Ln and Blue Canyon Dr
+- [11710402](https://lookup.usegis.org/#ca-50-11710402): Modesto, near Fort Sumpter Dr and Independence Way
+- [11710501](https://lookup.usegis.org/#ca-50-11710501): Modesto, near Trudi Way and Mid Pines Way
+- [11710502](https://lookup.usegis.org/#ca-50-11710502): Modesto, near Novell Ct and Chamise Dr
+- [11710600](https://lookup.usegis.org/#ca-50-11710600): Modesto, near Manor Oak Dr and Bailey Dr
+- [11710700](https://lookup.usegis.org/#ca-50-11710700): Modesto, near Dutchollow Way and Dutch Hollow Way
+- [11710800](https://lookup.usegis.org/#ca-50-11710800): Modesto, near Coffee Rd and Rexford Dr
+- [11710900](https://lookup.usegis.org/#ca-50-11710900): Modesto, near Winegarden Dr and Pennington Pl
+- [11711001](https://lookup.usegis.org/#ca-50-11711001): Modesto, near Grecian Ave and Clipper Ln
+- [11711002](https://lookup.usegis.org/#ca-50-11711002): Modesto, near Ramsey Dr and Meily Way
+- [11711101](https://lookup.usegis.org/#ca-50-11711101): Modesto, near Beatrice Ln and Alexia Way
+- [11711102](https://lookup.usegis.org/#ca-50-11711102): Modesto, near Pantaleo Dr and Walnut Crest Way
+- [11711201](https://lookup.usegis.org/#ca-50-11711201): Modesto, near Ashbrook Dr and Floyd Ave
+- [11711202](https://lookup.usegis.org/#ca-50-11711202): Modesto, near Lauding Way and Alysheba Ave
+- [11711301](https://lookup.usegis.org/#ca-50-11711301): Modesto, near Health Care Way and Grewal Pkwy
+- [11711302](https://lookup.usegis.org/#ca-50-11711302): Modesto, near Steinbeck Dr and Lighthouse Ave
+- [11711303](https://lookup.usegis.org/#ca-50-11711303): Along Kiernan Ave and Health Care Way
+- [11711400](https://lookup.usegis.org/#ca-50-11711400): Modesto, near Mitchell Rd
+- [11711501](https://lookup.usegis.org/#ca-50-11711501): Modesto, near Rosemont Ave and Sunset Blvd
+- [11711502](https://lookup.usegis.org/#ca-50-11711502): Modesto, near Western Way and Yosemite Ave
+- [11711600](https://lookup.usegis.org/#ca-50-11711600): Modesto, near Shasta Ave and Mount Hamilton Dr
+- [11711700](https://lookup.usegis.org/#ca-50-11711700): Modesto, near Fleur de Lis Dr and Printemps Dr
+- [11711800](https://lookup.usegis.org/#ca-50-11711800): Modesto, near Redfield Ave and Ardia Ave
+- [11711900](https://lookup.usegis.org/#ca-50-11711900): Modesto, near Copper Creek Dr and Copper Cottage Ln
+- [11712000](https://lookup.usegis.org/#ca-50-11712000): Modesto, near Julian Ave and Conefo Ave
+- [11712100](https://lookup.usegis.org/#ca-50-11712100): Modesto, near Waddell Way and Codington Way
+- [11712200](https://lookup.usegis.org/#ca-50-11712200): Modesto, near Castilla Way and Tulane Dr
+- [11712300](https://lookup.usegis.org/#ca-50-11712300): Modesto, near Veranda Way and History Way
+- [11712401](https://lookup.usegis.org/#ca-50-11712401): Modesto, along W Hatch Rd
+- [11712402](https://lookup.usegis.org/#ca-50-11712402): Modesto and Bret Harte, near Ironside Dr and San Ramos Way
+- [11712403](https://lookup.usegis.org/#ca-50-11712403): Modesto, near W Hatch Rd
+- [11712404](https://lookup.usegis.org/#ca-50-11712404): Modesto
+- [11712405](https://lookup.usegis.org/#ca-50-11712405): Modesto, near Carpenter Rd and Monticello Ln
+- [11712500](https://lookup.usegis.org/#ca-50-11712500): Modesto, near Cobblestone Manor and Oaklawn Dr
+- [11712600](https://lookup.usegis.org/#ca-50-11712600): Modesto, near Rimrock Way and Laramie Dr
+- [11712700](https://lookup.usegis.org/#ca-50-11712700): Modesto, near Via Fonte and Trails Way
+- [11712800](https://lookup.usegis.org/#ca-50-11712800): Modesto, near Oakdale Rd and Mable Ave
+- [11712900](https://lookup.usegis.org/#ca-50-11712900): Modesto, near Sylvan Ave and Buttonwillow Dr
+- [11713000](https://lookup.usegis.org/#ca-50-11713000): Modesto, near Oakdale Rd and Valeriewood Way
+- [11713100](https://lookup.usegis.org/#ca-50-11713100): Modesto, along The Bluff
+- [11713200](https://lookup.usegis.org/#ca-50-11713200): Modesto, near County Center 3 Ct and Brook Vale Dr
+- [11713300](https://lookup.usegis.org/#ca-50-11713300): Modesto, near Student Center Dr and Mozart Dr
+- [11713400](https://lookup.usegis.org/#ca-50-11713400): Modesto, along Roble Ave and Viola St
+- [11713500](https://lookup.usegis.org/#ca-50-11713500): Modesto, near Comstock Ct and Custer Ct
+- [11713601](https://lookup.usegis.org/#ca-50-11713601): Modesto, near Driftwood Park Dr and Sylvan Ave
+- [11713602](https://lookup.usegis.org/#ca-50-11713602): Modesto, near Hillglen Dr and Maestro Way
+- [11713700](https://lookup.usegis.org/#ca-50-11713700): Modesto, near Airport Way and Tioga Dr
+- [11713800](https://lookup.usegis.org/#ca-50-11713800): Modesto, near Rosina Ave and Ferguson Ave
+- [11713900](https://lookup.usegis.org/#ca-50-11713900): Modesto, near Alameda Dr and Arboleda Dr
+- [11714000](https://lookup.usegis.org/#ca-50-11714000): Modesto, near S Morton Blvd and Beard St
+- [11714100](https://lookup.usegis.org/#ca-50-11714100): Modesto, near Northridge Dr and Standiford Ave
+- [11714200](https://lookup.usegis.org/#ca-50-11714200): Modesto, near S Morton Blvd and Grand St
+- [11714300](https://lookup.usegis.org/#ca-50-11714300): Modesto, near Rachelle Dr and Laurel Ave
+- [11714400](https://lookup.usegis.org/#ca-50-11714400): Modesto, near Jackellen Ln and Shawntele Way
+- [11714500](https://lookup.usegis.org/#ca-50-11714500): Modesto, near Cottonwood Dr and Crocus Dr
+- [11714600](https://lookup.usegis.org/#ca-50-11714600): Modesto, near Terneuzen Ave and Rotterdam Ave
+- [11714700](https://lookup.usegis.org/#ca-50-11714700): Modesto, near Grand St and S Santa Rosa Ave
+- [11714800](https://lookup.usegis.org/#ca-50-11714800): Modesto, near Marni Way and Parviz Ln
+- [11714900](https://lookup.usegis.org/#ca-50-11714900): Modesto, near Delta Ave and Elgin Way
+- [11715001](https://lookup.usegis.org/#ca-50-11715001): Modesto, near Mount Pleasant Dr and Inspiration Dr
+- [11715002](https://lookup.usegis.org/#ca-50-11715002): Circa Dr, Tribute Ct and Inspiration Ct
+- [11715101](https://lookup.usegis.org/#ca-50-11715101): Modesto, near Groveton Way and Marston Way
+- [11715102](https://lookup.usegis.org/#ca-50-11715102): Modesto, along Dorset Ln and Pridmore Ave
+- [11715200](https://lookup.usegis.org/#ca-50-11715200): Modesto, near Hamden Ln and Andover Ln
+- [11715300](https://lookup.usegis.org/#ca-50-11715300): Modesto, near Longbridge Dr and Brixton Ln
+- [11715400](https://lookup.usegis.org/#ca-50-11715400): Modesto, near Grouse Crossing Way and Lawson Dr
+- [11715501](https://lookup.usegis.org/#ca-50-11715501): Modesto, near Baja Way and Bluff Creek Dr
+- [11715502](https://lookup.usegis.org/#ca-50-11715502): Modesto, along Fara Biundo Dr
+- [11715600](https://lookup.usegis.org/#ca-50-11715600): Modesto, near Country Ranch Dr and Spring Water Dr
+- [11715700](https://lookup.usegis.org/#ca-50-11715700): Sutter Ave
+- [11715800](https://lookup.usegis.org/#ca-50-11715800): Modesto, near The Bluff and Scenic Dr
+- [11715900](https://lookup.usegis.org/#ca-50-11715900): Modesto, near Scenic Bend and Penhurst Park
+- [11716000](https://lookup.usegis.org/#ca-50-11716000): Modesto, near S Emerald Ave and Lenore Dr
+- [11716101](https://lookup.usegis.org/#ca-50-11716101): Modesto, near S Santa Ana Ave
+- [11716102](https://lookup.usegis.org/#ca-50-11716102): Modesto, near Owens Dr and Kerr Ave
+- [11716103](https://lookup.usegis.org/#ca-50-11716103): Modesto, near De Harro St and Ruffino Ave
+- [11716104](https://lookup.usegis.org/#ca-50-11716104): Modesto, along Empire Ave
+- [11716200](https://lookup.usegis.org/#ca-50-11716200): Modesto, near Esta Ave and Millbrook Ave
+- [11716300](https://lookup.usegis.org/#ca-50-11716300): Modesto, near Warm Springs Dr and Eastport Dr
+- [11716401](https://lookup.usegis.org/#ca-50-11716401): Modesto, near Pelton Ave and Marseille Ln
+- [11716402](https://lookup.usegis.org/#ca-50-11716402): Modesto, near Hays St
+- [11716403](https://lookup.usegis.org/#ca-50-11716403): Modesto
+- [11716404](https://lookup.usegis.org/#ca-50-11716404): Along Robertson Rd
+- [11716500](https://lookup.usegis.org/#ca-50-11716500): Modesto, near Aristides Dr and Calero Dr
+- [11716600](https://lookup.usegis.org/#ca-50-11716600): Modesto, near Lamarck Ave and Rose Garden Ct
+- [11716700](https://lookup.usegis.org/#ca-50-11716700): Modesto
+- [11716801](https://lookup.usegis.org/#ca-50-11716801): Modesto, near Zeff Rd
+- [11716901](https://lookup.usegis.org/#ca-50-11716901): Modesto, near Rio Grande Ave and Alamo Ave
+- [11716902](https://lookup.usegis.org/#ca-50-11716902): Modesto, near School Ave
+- [11717001](https://lookup.usegis.org/#ca-50-11717001): Modesto, along Herndon Rd
+- [11717002](https://lookup.usegis.org/#ca-50-11717002): Modesto
+- [11717100](https://lookup.usegis.org/#ca-50-11717100): Modesto, near Swarthmore Dr and Dulwich Dr
+- [11717201](https://lookup.usegis.org/#ca-50-11717201): Modesto, near Orchard Pkwy and Oakdale Rd
+- [11717202](https://lookup.usegis.org/#ca-50-11717202): Modesto, near Tabriz Dr and Essie Way
+- [11717203](https://lookup.usegis.org/#ca-50-11717203): Modesto, near Prosperity Way and New York Ave
+- [11717300](https://lookup.usegis.org/#ca-50-11717300): Modesto, near Vancouver Dr and Knightsbridge Dr
+- [11717400](https://lookup.usegis.org/#ca-50-11717400): Modesto, near Fine Ave and Claus Rd
+- [11717500](https://lookup.usegis.org/#ca-50-11717500): Modesto, near Peppermint Dr and Meadow Rue Dr
+- [11717600](https://lookup.usegis.org/#ca-50-11717600): Modesto, near Algen Ave and Shaker Heights Way
+- [11717700](https://lookup.usegis.org/#ca-50-11717700): Modesto, near Ocotillo Way and Mesquite Way
+- [11717800](https://lookup.usegis.org/#ca-50-11717800): Modesto, near Ferrari Dr and Newby Ln
+- [11717900](https://lookup.usegis.org/#ca-50-11717900): Modesto, near Versailles Dr and Saint Mayeul Dr
+- [11718000](https://lookup.usegis.org/#ca-50-11718000): Modesto, near Sundance Lake and Fallen Oak Dr
+- [11718101](https://lookup.usegis.org/#ca-50-11718101): Modesto, near Jarena Dr and Melbourne Dr
+- [11718102](https://lookup.usegis.org/#ca-50-11718102): Modesto, near Sentinel Dr and Julene Dr
+- [11718200](https://lookup.usegis.org/#ca-50-11718200): Modesto, near Center Court Dr and Flushing Meadows Dr
+- [11718300](https://lookup.usegis.org/#ca-50-11718300): Modesto, near 8th St and N Washington St
+- [11718400](https://lookup.usegis.org/#ca-50-11718400): Modesto
+- [11718500](https://lookup.usegis.org/#ca-50-11718500): Modesto, near Doker Dr and N Carpenter Rd
+- [11718600](https://lookup.usegis.org/#ca-50-11718600): Modesto, near Cherrywood Dr and Carver Rd
+- [11718701](https://lookup.usegis.org/#ca-50-11718701): Modesto, near Wycliffe Dr and Kings Point Dr
+- [11718702](https://lookup.usegis.org/#ca-50-11718702): Wycliffe Dr
+- [11718801](https://lookup.usegis.org/#ca-50-11718801): Modesto, near N 9th St and Graphics Dr
+- [11718802](https://lookup.usegis.org/#ca-50-11718802): Modesto, along 9th St
+- [11718900](https://lookup.usegis.org/#ca-50-11718900): Modesto, near Mc Henry Village Way and Honeysuckle Dr
+- [11719000](https://lookup.usegis.org/#ca-50-11719000): Harvest Rd
+- [11719100](https://lookup.usegis.org/#ca-50-11719100): Modesto, near Winchester Ct and Elke Ct
+- [11719200](https://lookup.usegis.org/#ca-50-11719200): Modesto, along Scenic Dr
+- [11719300](https://lookup.usegis.org/#ca-50-11719300): Modesto, near Polaris St and Fremont St
+- [11719402](https://lookup.usegis.org/#ca-50-11719402): Modesto, near W Briggsmore Ave
+- [11719502](https://lookup.usegis.org/#ca-50-11719502): Modesto, near Jennings Rd and W Zeering Rd
+- [11719504](https://lookup.usegis.org/#ca-50-11719504): Modesto, along Jennings Rd and W Monte Vista Ave
+- [11719601](https://lookup.usegis.org/#ca-50-11719601): Modesto, near W Main Ave
+- [11719602](https://lookup.usegis.org/#ca-50-11719602): Modesto, near San Joaquin River and W Main Ave
+- [11719700](https://lookup.usegis.org/#ca-50-11719700): Modesto, near Las Vegas St and Glenn Ave
+- [11719800](https://lookup.usegis.org/#ca-50-11719800): Modesto, near Grenache Ave and Vermouth Way
+- [11720000](https://lookup.usegis.org/#ca-50-11720000): Modesto, near Vine St and S Madison St
+- [11720100](https://lookup.usegis.org/#ca-50-11720100): Modesto, near Jeelu Way and Carlos Ct
+- [11720200](https://lookup.usegis.org/#ca-50-11720200): Modesto, near Elm Ave
+- [11720300](https://lookup.usegis.org/#ca-50-11720300): Modesto and Empire, near Norseman Dr and Claus Rd
+- [11720400](https://lookup.usegis.org/#ca-50-11720400): Modesto, near Raquel Ln and Old Farm Rd
+- [11720500](https://lookup.usegis.org/#ca-50-11720500): Modesto, near Emperor Ln and Semallon Dr
+- [11720600](https://lookup.usegis.org/#ca-50-11720600): Modesto, near Northfield Ct and Modesto Virginia Corridor
+- [11720700](https://lookup.usegis.org/#ca-50-11720700): Modesto
+- [11720800](https://lookup.usegis.org/#ca-50-11720800): Modesto, near Glen Aulen Dr and Morada Dr
+- [11720900](https://lookup.usegis.org/#ca-50-11720900): Modesto, near Downey Ave and Rue de Yoe
+- [11721000](https://lookup.usegis.org/#ca-50-11721000): Modesto, near Caden Dr and La Force Dr
+- [11721100](https://lookup.usegis.org/#ca-50-11721100): Modesto, near Founders Point Dr and Limelight Way
+- [11721200](https://lookup.usegis.org/#ca-50-11721200): Modesto, near Dwight Ln and Dalton Way
+- [11721301](https://lookup.usegis.org/#ca-50-11721301): Modesto, near Eula Dr and Whitehorn Dr
+- [11721302](https://lookup.usegis.org/#ca-50-11721302): Modesto, near Clogston Way and Yuba Ridge Ln
+- [11721400](https://lookup.usegis.org/#ca-50-11721400): Modesto
+- [11721500](https://lookup.usegis.org/#ca-50-11721500): Modesto
+- [11721600](https://lookup.usegis.org/#ca-50-11721600): Modesto, near Kansas Ave and N Emerald Ave
+- [11721700](https://lookup.usegis.org/#ca-50-11721700): Modesto, near Pirinen Ln and Pamplona Way
+- [11721800](https://lookup.usegis.org/#ca-50-11721800): Modesto, near N 9th St and Graphics Dr
+- [11721900](https://lookup.usegis.org/#ca-50-11721900): Modesto, near Figaro Ave
+- [11722100](https://lookup.usegis.org/#ca-50-11722100): Modesto, near Walnut Tree Dr and Black Walnut Dr
+- [11722200](https://lookup.usegis.org/#ca-50-11722200): Modesto, near Leonard Ave and Coldwell Ave
+- [11722300](https://lookup.usegis.org/#ca-50-11722300): Modesto, near Ashwood Dr and Maplewood Dr
+- [11722400](https://lookup.usegis.org/#ca-50-11722400): Modesto, near Teresa St and Del Vale Ave
+- [11722500](https://lookup.usegis.org/#ca-50-11722500): Modesto, along Lincoln Ave and N Riverside Dr
+- [11722600](https://lookup.usegis.org/#ca-50-11722600): Modesto, near Glenwood Dr
+- [11722700](https://lookup.usegis.org/#ca-50-11722700): Modesto, near Elmwood Ave and Wright St
+- [11722800](https://lookup.usegis.org/#ca-50-11722800): Modesto, near Scenic Dr and E Morris Ave
+- [11722900](https://lookup.usegis.org/#ca-50-11722900): Modesto, near Johnson St and Semple St
+- [11723000](https://lookup.usegis.org/#ca-50-11723000): Modesto, near Modesto Virginia Corridor and N Orange Ave
+- [11723100](https://lookup.usegis.org/#ca-50-11723100): Modesto, near Stoddard Ave and Campus Way
+- [11723200](https://lookup.usegis.org/#ca-50-11723200): Capistrano Dr and El Pasado Dr
+- [11723300](https://lookup.usegis.org/#ca-50-11723300): Modesto, near Standiford Ave and English Oaks Dr
+- [11723400](https://lookup.usegis.org/#ca-50-11723400): Modesto, near Dry Creek Dr and Fort Henry Dr
+- [11723500](https://lookup.usegis.org/#ca-50-11723500): Modesto, along N McClure Rd
+- [11723600](https://lookup.usegis.org/#ca-50-11723600): Modesto, near Edgebrook Dr and Creekview Ct
+- [11723700](https://lookup.usegis.org/#ca-50-11723700): Modesto, near Edgebrook Dr and N Riverside Dr
+- [11723800](https://lookup.usegis.org/#ca-50-11723800): Modesto, along N McClure Rd
+- [11723900](https://lookup.usegis.org/#ca-50-11723900): Modesto, near Bodem St and N Morton Blvd
+- [11724000](https://lookup.usegis.org/#ca-50-11724000): Modesto, along Bangs Ave and Kiernan Ave
+- [11724100](https://lookup.usegis.org/#ca-50-11724100): Modesto, near Bangs Ave
+- [11800101](https://lookup.usegis.org/#ca-50-11800101): N Blaker Rd, N Morgan Rd and Fulkerth Rd
+- [11800102](https://lookup.usegis.org/#ca-50-11800102): N Mitchell Ave, N Mitchell Rd and N Prairie Flower Rd
+- [11800103](https://lookup.usegis.org/#ca-50-11800103): E Monte Vista Rd, Roberts Rd and E Tuolumne Rd
+- [11800104](https://lookup.usegis.org/#ca-50-11800104): Along E Monte Vista Rd and E Zeering Rd
+- [11800105](https://lookup.usegis.org/#ca-50-11800105): S Central Ave, S Mitchell Rd and S Prairie Flower Rd
+- [11800106](https://lookup.usegis.org/#ca-50-11800106): S Moffett Rd, Clayton Rd and S Central Ave
+- [11800107](https://lookup.usegis.org/#ca-50-11800107): E Monte Vista Rd, Roberts Rd and Fulkerth Rd
+- [11800108](https://lookup.usegis.org/#ca-50-11800108): N Mitchell Ave, N Mitchell Rd and N Prairie Flower Rd
+- [11800109](https://lookup.usegis.org/#ca-50-11800109): Bystrum Rd
+- [11800111](https://lookup.usegis.org/#ca-50-11800111): S Blaker Rd, S Morgan Rd and W Harding Rd
+- [11800112](https://lookup.usegis.org/#ca-50-11800112): S Prairie Flower Rd, S Mitchell Rd and Clayton Rd
+- [11800113](https://lookup.usegis.org/#ca-50-11800113): W Simmons Rd, W Linwood Ave and S Central Ave
+- [11800114](https://lookup.usegis.org/#ca-50-11800114): Clausen Rd, W Bradbury Rd and Bradbury Rd
+- [11800115](https://lookup.usegis.org/#ca-50-11800115): Christofferson Rd, Ehrlich Rd and S Faith Home Rd
+- [11800116](https://lookup.usegis.org/#ca-50-11800116): Bystrum Rd
+- [11800117](https://lookup.usegis.org/#ca-50-11800117): El Katrina Ln and Bystrum Rd
+- [11800118](https://lookup.usegis.org/#ca-50-11800118): El Katrina Ln, Bliss Rd and E Monte Vista Rd
+- [11800200](https://lookup.usegis.org/#ca-50-11800200): W August Rd, August Rd and Hogin Rd
+- [11800301](https://lookup.usegis.org/#ca-50-11800301): W Fulkerth Rd, W Main Ave and Crows Landing Rd
+- [11800302](https://lookup.usegis.org/#ca-50-11800302): Ruble Rd, Simmons Rd and Linwood Ave
+- [11800305](https://lookup.usegis.org/#ca-50-11800305): Harding Rd, W Harding Rd and San Joaquin River
+- [11801100](https://lookup.usegis.org/#ca-50-11801100): W Tuolumne Rd, W Monte Vista Rd and W Monte Vista Ave
+- [11900101](https://lookup.usegis.org/#ca-50-11900101): Newman, near Hardin Rd and Angelina Ave
+- [11900102](https://lookup.usegis.org/#ca-50-11900102): Newman
+- [11900103](https://lookup.usegis.org/#ca-50-11900103): Newman, near Real Ave
+- [11900104](https://lookup.usegis.org/#ca-50-11900104): Newman
+- [11900105](https://lookup.usegis.org/#ca-50-11900105): Newman, near Fig Ln and Jensen Rd
+- [11900106](https://lookup.usegis.org/#ca-50-11900106): Newman
+- [11900107](https://lookup.usegis.org/#ca-50-11900107): Newman, near Real Ave and Yolo St
+- [11900108](https://lookup.usegis.org/#ca-50-11900108): Newman, along Fig Ln
+- [11900201](https://lookup.usegis.org/#ca-50-11900201): Newman, near Orestimba Peak Dr and Hagerman Peak Dr
+- [11900202](https://lookup.usegis.org/#ca-50-11900202): Newman, near Red Lion Way and Northampton Way
+- [11900203](https://lookup.usegis.org/#ca-50-11900203): Newman, near Sweetgum Ln and Lady Slipper Ln
+- [11900204](https://lookup.usegis.org/#ca-50-11900204): Newman, near Scott Rd
+- [11900205](https://lookup.usegis.org/#ca-50-11900205): Newman, near Red Lion Ct and Cinnamon Teal Way
+- [11900206](https://lookup.usegis.org/#ca-50-11900206): Newman, near Crow Mountain Dr and Crow Hill Dr
+- [11900301](https://lookup.usegis.org/#ca-50-11900301): Newman, near Mariposa St and Kern St
+- [11900302](https://lookup.usegis.org/#ca-50-11900302): Newman, near T St and W Mariposa St
+- [11900401](https://lookup.usegis.org/#ca-50-11900401): Newman, near Foxglove Ave and Waxwing Ln
+- [11900402](https://lookup.usegis.org/#ca-50-11900402): Newman, near Duck Blind Cir and Red Teal Dr
+- [11900403](https://lookup.usegis.org/#ca-50-11900403): Newman, near Scott Rd
+- [11900405](https://lookup.usegis.org/#ca-50-11900405): Newman, near Sumac Ln and Goldenrod Ln
+- [11900501](https://lookup.usegis.org/#ca-50-11900501): Newman, near R St and Tulare St
+- [11900502](https://lookup.usegis.org/#ca-50-11900502): Newman, near West Ave and Fresno St
+- [11900503](https://lookup.usegis.org/#ca-50-11900503): Newman, near Silva Ave and Blue Spruce Way
+- [11900504](https://lookup.usegis.org/#ca-50-11900504): Newman, along West Ave and Lupine St
+- [11900505](https://lookup.usegis.org/#ca-50-11900505): Newman, near Q St and Tulare St
+- [11900506](https://lookup.usegis.org/#ca-50-11900506): Newman, near P St and Fresno St
+- [11900601](https://lookup.usegis.org/#ca-50-11900601): Newman, near Amy Dr and Rodeo Grounds Way
+- [11900602](https://lookup.usegis.org/#ca-50-11900602): L St and Eucalyptus Ave
+- [11900603](https://lookup.usegis.org/#ca-50-11900603): Newman, along N St
+- [11900701](https://lookup.usegis.org/#ca-50-11900701): Newman, near Canyon Creek Dr and Patchett Dr
+- [11900702](https://lookup.usegis.org/#ca-50-11900702): Newman, near Park Cir and Great Basin Dr
+- [11900703](https://lookup.usegis.org/#ca-50-11900703): Newman, near Strawbridge Dr and Prince St
+- [11900704](https://lookup.usegis.org/#ca-50-11900704): Moreno Ave and Moreno Ln
+- [11900705](https://lookup.usegis.org/#ca-50-11900705): Newman, near Moreno Ln and Moreno Ave
+- [11900801](https://lookup.usegis.org/#ca-50-11900801): Newman, near L St
+- [11900802](https://lookup.usegis.org/#ca-50-11900802): Newman, along N St
+- [11900803](https://lookup.usegis.org/#ca-50-11900803): Along L St and Industrial Way
+- [11900804](https://lookup.usegis.org/#ca-50-11900804): L St and Industrial Way
+- [11901001](https://lookup.usegis.org/#ca-50-11901001): Newman
+- [11901100](https://lookup.usegis.org/#ca-50-11901100): Newman
+- [12000101](https://lookup.usegis.org/#ca-50-12000101): Wilkins Ave, Sawyer Ave and S Victory Rd
+- [12000102](https://lookup.usegis.org/#ca-50-12000102): 28 Mile Rd
+- [12000103](https://lookup.usegis.org/#ca-50-12000103): Dunn Ranch Rd, 26 Mile Rd and Valley Home Rd
+- [12000104](https://lookup.usegis.org/#ca-50-12000104): East Oakdale, near Gilbert Rd
+- [12000105](https://lookup.usegis.org/#ca-50-12000105): Cottle Rd and River Rd
+- [12000107](https://lookup.usegis.org/#ca-50-12000107): Near 26 Mile Rd
+- [12000108](https://lookup.usegis.org/#ca-50-12000108): Valley Home Rd
+- [12000201](https://lookup.usegis.org/#ca-50-12000201): Orange Blossom, near Frymire Rd
+- [12000202](https://lookup.usegis.org/#ca-50-12000202): Knights Ferry, near Sonora Rd and Ellen St
+- [12000203](https://lookup.usegis.org/#ca-50-12000203): Orange Blossom
+- [12000204](https://lookup.usegis.org/#ca-50-12000204): Orange Blossom and Knights Ferry, near Morrison Rd and Frymire Rd
+- [12000205](https://lookup.usegis.org/#ca-50-12000205): Knights Ferry and Orange Blossom, near Willms Rd and Rock River Rd
+- [12000207](https://lookup.usegis.org/#ca-50-12000207): Knights Ferry, along Dent St
+- [12000208](https://lookup.usegis.org/#ca-50-12000208): Knights Ferry, near Dean St
+- [12000209](https://lookup.usegis.org/#ca-50-12000209): Orange Blossom, near Morrison Rd
+- [12000211](https://lookup.usegis.org/#ca-50-12000211): Along Frymire Rd
+- [12000212](https://lookup.usegis.org/#ca-50-12000212): Near Warnerville Rd
+- [12000213](https://lookup.usegis.org/#ca-50-12000213): Near State Hwy 108
+- [12000215](https://lookup.usegis.org/#ca-50-12000215): Cooperstown Rd, Crabtree Rd and La Grange Rd
+- [12000301](https://lookup.usegis.org/#ca-50-12000301): Pleasant Valley Rd, S Victory Rd and Victory Ave
+- [12000302](https://lookup.usegis.org/#ca-50-12000302): Hinds Rd, 26 Mile Rd and Valley Home Rd
+- [12000303](https://lookup.usegis.org/#ca-50-12000303): Woodward Lake Dr, Woodward Reservoir and Sierra View Dr
+- [12000304](https://lookup.usegis.org/#ca-50-12000304): 26 Mile Rd
+- [12000305](https://lookup.usegis.org/#ca-50-12000305): Dodds Rd
+- [12000306](https://lookup.usegis.org/#ca-50-12000306): Dunton Rd, Carter Rd and Milton Rd
+- [12000307](https://lookup.usegis.org/#ca-50-12000307): Calaveras River, Milton Rd and Shelton Rd
+- [12000308](https://lookup.usegis.org/#ca-50-12000308): Eastman Rd, E Sonora Rd and 28 Mile Rd
+- [12000309](https://lookup.usegis.org/#ca-50-12000309): Along Sierra View Dr
+- [12000311](https://lookup.usegis.org/#ca-50-12000311): Valley Home, near Aker Ave and Aker Rd
+- [12000312](https://lookup.usegis.org/#ca-50-12000312): Near 26 Mile Rd
+- [12000313](https://lookup.usegis.org/#ca-50-12000313): Along Dodds Rd
+- [12000314](https://lookup.usegis.org/#ca-50-12000314): Near 26 Mile Rd
+- [12000401](https://lookup.usegis.org/#ca-50-12000401): Orange Blossom and East Oakdale, near Orange Blossom Rd and Horseshoe Rd
+- [12000402](https://lookup.usegis.org/#ca-50-12000402): Rodden Rd and Fields Ranch Rd
+- [12000403](https://lookup.usegis.org/#ca-50-12000403): East Oakdale, near Corral Rd and Eaton Rd
+- [12000404](https://lookup.usegis.org/#ca-50-12000404): N Oaks Ct
+- [12000405](https://lookup.usegis.org/#ca-50-12000405): East Oakdale, near Timmerman Ln and Rodden Rd
+- [12000406](https://lookup.usegis.org/#ca-50-12000406): East Oakdale, near N Oaks Dr and Oak Creek Ct
+- [12000407](https://lookup.usegis.org/#ca-50-12000407): Stanislaus River
+- [12000408](https://lookup.usegis.org/#ca-50-12000408): Oak Crest Ct, River Oaks Dr and Oak Crest Dr
+- [12000409](https://lookup.usegis.org/#ca-50-12000409): Oak View Dr
+- [12000411](https://lookup.usegis.org/#ca-50-12000411): Orange Blossom, along State Hwy 120
+- [12000412](https://lookup.usegis.org/#ca-50-12000412): East Oakdale, near Lancaster Rd and Stanislaus River Dr
+- [12000414](https://lookup.usegis.org/#ca-50-12000414): Near State Hwy 108
+- [12000416](https://lookup.usegis.org/#ca-50-12000416): East Oakdale, near River Ranch Ct
+- [12000417](https://lookup.usegis.org/#ca-50-12000417): East Oakdale, near Rancheria Dr and Mc Leod Rd
+- [12000418](https://lookup.usegis.org/#ca-50-12000418): East Oakdale, along Rodden Rd
+- [12000500](https://lookup.usegis.org/#ca-50-12000500): Cleveland Ave, Pioneer Ave and Walnut Ave
+- [12000600](https://lookup.usegis.org/#ca-50-12000600): Near 26 Mile Rd
+- [12000700](https://lookup.usegis.org/#ca-50-12000700): Near Mettler Rd
+- [12000800](https://lookup.usegis.org/#ca-50-12000800): Frontage Rd and Cottle Rd
+- [12000900](https://lookup.usegis.org/#ca-50-12000900): E Sonora Rd, Church Springs Rd and Schell Rd
+- [12001000](https://lookup.usegis.org/#ca-50-12001000): Knights Ferry, near Lynde St
+- [12001100](https://lookup.usegis.org/#ca-50-12001100): Frankenheimer Rd and River Rock Rd
+- [12001300](https://lookup.usegis.org/#ca-50-12001300): Rodden Lake
+- [12001400](https://lookup.usegis.org/#ca-50-12001400): Orange Blossom, near Horseshoe Rd
+- [12001600](https://lookup.usegis.org/#ca-50-12001600): Cobblestone Rd, Frankenheimer Rd and Rodden Lake
+- [12001700](https://lookup.usegis.org/#ca-50-12001700): Near Orange Blossom Rd
+- [12001800](https://lookup.usegis.org/#ca-50-12001800): Orange Blossom, near Horseshoe Rd
+- [12002100](https://lookup.usegis.org/#ca-50-12002100): River Rock Rd
+- [12002201](https://lookup.usegis.org/#ca-50-12002201): Along 26 Mile Rd
+- [12002202](https://lookup.usegis.org/#ca-50-12002202): Mettler Rd
+- [12002301](https://lookup.usegis.org/#ca-50-12002301): Sonora Rd
+- [12002302](https://lookup.usegis.org/#ca-50-12002302): Frankenheimer Rd
+- [12002304](https://lookup.usegis.org/#ca-50-12002304): Along Main St
+- [12002401](https://lookup.usegis.org/#ca-50-12002401): Near E Sonora Rd
+- [12100101](https://lookup.usegis.org/#ca-50-12100101): Oakdale, near Ventanas Ave and E G St
+- [12100102](https://lookup.usegis.org/#ca-50-12100102): Oakdale, near Hallman Ln and Pedersen Rd
+- [12100103](https://lookup.usegis.org/#ca-50-12100103): Oakdale, near Grove Ave and Loma Ln
+- [12100201](https://lookup.usegis.org/#ca-50-12100201): Oakdale, near Gilbert Ave and Davitt Ave
+- [12100202](https://lookup.usegis.org/#ca-50-12100202): Oakdale, near S Wood Ave and S Oak Ave
+- [12100203](https://lookup.usegis.org/#ca-50-12100203): Oakdale, near Odessa Way and Winston Cir
+- [12100204](https://lookup.usegis.org/#ca-50-12100204): Oakdale, near Olson Ct and King Ct
+- [12100205](https://lookup.usegis.org/#ca-50-12100205): Along W J St and Church Ave
+- [12100301](https://lookup.usegis.org/#ca-50-12100301): Oakdale, near E E St and N 8th Ave
+- [12100302](https://lookup.usegis.org/#ca-50-12100302): Oakdale, near E D St and Speer St
+- [12100303](https://lookup.usegis.org/#ca-50-12100303): Oakdale, near Court St
+- [12100304](https://lookup.usegis.org/#ca-50-12100304): Oakdale, near 9th Ave and E D St
+- [12100305](https://lookup.usegis.org/#ca-50-12100305): Oakdale, near Reardon St and Anconia St
+- [12100306](https://lookup.usegis.org/#ca-50-12100306): Oakdale, near Taggart St and Trevor Ave
+- [12100400](https://lookup.usegis.org/#ca-50-12100400): Oakdale, near River Bluff Ct and River Bluff Dr
+- [12100501](https://lookup.usegis.org/#ca-50-12100501): Oakdale, near River Ave and Kimball St
+- [12100502](https://lookup.usegis.org/#ca-50-12100502): Oakdale, near Liberini Ave and Stanislaus River
+- [12100601](https://lookup.usegis.org/#ca-50-12100601): Oakdale, near Stanislaus Ave and Poplar St
+- [12100602](https://lookup.usegis.org/#ca-50-12100602): Oakdale, near N 2nd Ave and N 1st Ave
+- [12100603](https://lookup.usegis.org/#ca-50-12100603): Oakdale, near Maxwell Ave and N Bryan Ave
+- [12100700](https://lookup.usegis.org/#ca-50-12100700): Oakdale, near Obsidian Dr and Willowood Dr
+- [12100801](https://lookup.usegis.org/#ca-50-12100801): Oakdale, near Smithwood Dr and N Sierra Ave
+- [12100802](https://lookup.usegis.org/#ca-50-12100802): Oakdale, near Walnut St and Laurel Ave
+- [12100803](https://lookup.usegis.org/#ca-50-12100803): Oakdale, near N 3rd Ave and N 2nd Ave
+- [12100901](https://lookup.usegis.org/#ca-50-12100901): Oakdale, along Wren Rd
+- [12101001](https://lookup.usegis.org/#ca-50-12101001): Oakdale, near Ackley Cir and Hi Tech Pkwy
+- [12101002](https://lookup.usegis.org/#ca-50-12101002): Oakdale, near Greger St and Churchill Downs Cir
+- [12101003](https://lookup.usegis.org/#ca-50-12101003): Oakdale, near Kaufman Rd and S Yosemite Ave
+- [12101101](https://lookup.usegis.org/#ca-50-12101101): Oakdale, near S 5th Ave and S 4th Ave
+- [12101102](https://lookup.usegis.org/#ca-50-12101102): Oakdale, near E J St and Church Ave
+- [12101103](https://lookup.usegis.org/#ca-50-12101103): Oakdale, near S 3rd Ave and S 1st Ave
+- [12101200](https://lookup.usegis.org/#ca-50-12101200): Oakdale, near N Lee Ave and Maiden Ln
+- [12101301](https://lookup.usegis.org/#ca-50-12101301): Oakdale and East Oakdale, near Carmel Ranch Cir and Via Prego
+- [12101302](https://lookup.usegis.org/#ca-50-12101302): Oakdale, near Crow Creek Dr and S Maag Ave
+- [12101401](https://lookup.usegis.org/#ca-50-12101401): Oakdale, near Vintage Cir and Haven St
+- [12101402](https://lookup.usegis.org/#ca-50-12101402): Oakdale, near Greger Rd and Meadowlands Dr
+- [12101501](https://lookup.usegis.org/#ca-50-12101501): Oakdale, near Westport Cir and W J St
+- [12101502](https://lookup.usegis.org/#ca-50-12101502): Oakdale, near Ada Way and Rossini Dr
+- [12101600](https://lookup.usegis.org/#ca-50-12101600): Oakdale, near Kerr Park Dr and N Stearns Rd
+- [12101700](https://lookup.usegis.org/#ca-50-12101700): Oakdale, near Burchell Hill Dr and Peachcrest Dr
+- [12101800](https://lookup.usegis.org/#ca-50-12101800): Oakdale, near Mustang Dr and Greger St
+- [12101900](https://lookup.usegis.org/#ca-50-12101900): Oakdale, near Crane Rd and Reed Rd
+- [12102000](https://lookup.usegis.org/#ca-50-12102000): Oakdale, near Shalako Dr and Shadow Creek Ave
+- [12102100](https://lookup.usegis.org/#ca-50-12102100): Oakdale, near Timberwood Dr and Naturewood Dr
+- [12102200](https://lookup.usegis.org/#ca-50-12102200): Orsi Rd, Twildo Rd and Twildo Ave
+- [12102300](https://lookup.usegis.org/#ca-50-12102300): S Stearns Rd
+- [12300100](https://lookup.usegis.org/#ca-50-12300100): S Hart Rd, California Ave and Huntington Rd
+- [12300200](https://lookup.usegis.org/#ca-50-12300200): West Modesto, near Pauline Ave and Garrison Ave
+- [12300301](https://lookup.usegis.org/#ca-50-12300301): Along Maze Blvd
+- [12300302](https://lookup.usegis.org/#ca-50-12300302): San Joaquin River
+- [12300303](https://lookup.usegis.org/#ca-50-12300303): Paradise Rd and Paradise Ave
+- [12300401](https://lookup.usegis.org/#ca-50-12300401): West Modesto, near Hilltop Ln and Waverly Dr
+- [12300402](https://lookup.usegis.org/#ca-50-12300402): West Modesto, near Paradise Rd and Mosher Ave
+- [12300403](https://lookup.usegis.org/#ca-50-12300403): West Modesto, near Donald St and John St
+- [12300404](https://lookup.usegis.org/#ca-50-12300404): West Modesto, near Kenneth St and Vernon Ave
+- [12300405](https://lookup.usegis.org/#ca-50-12300405): West Modesto, near Carpenter Rd and S Carpenter Rd
+- [12300501](https://lookup.usegis.org/#ca-50-12300501): Rouse, near Sutter Ave and Leon Ave
+- [12300502](https://lookup.usegis.org/#ca-50-12300502): Rouse, near Avalon Ave and Garden Ave
+- [12300601](https://lookup.usegis.org/#ca-50-12300601): Paradise Ave, Bancroft Rd and Baker Rd
+- [12300602](https://lookup.usegis.org/#ca-50-12300602): Young Rd, Tuolumne River and Baker Rd
+- [12300701](https://lookup.usegis.org/#ca-50-12300701): West Modesto and Modesto, near Victoria Dr and Normandy Dr
+- [12300702](https://lookup.usegis.org/#ca-50-12300702): West Modesto, near Stockton Ave and Giahos Ave
+- [12300703](https://lookup.usegis.org/#ca-50-12300703): West Modesto, near Wade Ave
+- [12300800](https://lookup.usegis.org/#ca-50-12300800): West Modesto, near Wheatley Ave and Seybold Ave
+- [12300900](https://lookup.usegis.org/#ca-50-12300900): N Emerald Ave, Reno Ave and Deevon Ln
+- [12301000](https://lookup.usegis.org/#ca-50-12301000): Modesto, near Shirley Ct and Kansas Ave
+- [12301100](https://lookup.usegis.org/#ca-50-12301100): Clark Rd
+- [12301200](https://lookup.usegis.org/#ca-50-12301200): Near Nebraska Ave
+- [12301300](https://lookup.usegis.org/#ca-50-12301300): Along North Dakota Ave
+- [12301400](https://lookup.usegis.org/#ca-50-12301400): Maze Blvd
+- [12301501](https://lookup.usegis.org/#ca-50-12301501): Michigan Ave, Illinois Ave and Iowa Ave
+- [12301502](https://lookup.usegis.org/#ca-50-12301502): West Modesto, near Illinois Ave
+- [12301503](https://lookup.usegis.org/#ca-50-12301503): West Modesto, near Paradise Ave
+- [12301600](https://lookup.usegis.org/#ca-50-12301600): Maze Blvd, Nebraska Ave and Pauline Ave
+- [12301700](https://lookup.usegis.org/#ca-50-12301700): Along State Hwy 132 and Kansas Ave
+- [12301800](https://lookup.usegis.org/#ca-50-12301800): N Rosemore Ave and Elm Ave
+- [12301901](https://lookup.usegis.org/#ca-50-12301901): Ohio Ave, Chicago Ave and Houser Ln
+- [12301902](https://lookup.usegis.org/#ca-50-12301902): Along Ohio Ave
+- [12302000](https://lookup.usegis.org/#ca-50-12302000): Modesto, near Spencer Ave and Marshall Ave
+- [12302100](https://lookup.usegis.org/#ca-50-12302100): West Modesto and Modesto, near Grimes Ave
+- [12302200](https://lookup.usegis.org/#ca-50-12302200): Briggs Ave and California Ave
+- [12302300](https://lookup.usegis.org/#ca-50-12302300): Grimes Ave and California Ave
+- [12302400](https://lookup.usegis.org/#ca-50-12302400): Loletta Ave, Elm Way and Bennett Ave
+- [12302500](https://lookup.usegis.org/#ca-50-12302500): Lone Palm Ave and Graphics Dr
+- [12400101](https://lookup.usegis.org/#ca-50-12400101): Patterson, near Bullfinch Dr and Yellowhammer Dr
+- [12400102](https://lookup.usegis.org/#ca-50-12400102): Patterson, near Eider Dr and Ibis Dr
+- [12400103](https://lookup.usegis.org/#ca-50-12400103): Kingfisher Dr, Puffin Ct and Heartland Ranch Ave
+- [12400201](https://lookup.usegis.org/#ca-50-12400201): Patterson, near Traina Dr and Marisa Dr
+- [12400202](https://lookup.usegis.org/#ca-50-12400202): Patterson, along Locust Ave and Poppy Ave
+- [12400203](https://lookup.usegis.org/#ca-50-12400203): Patterson, near Amberina Ct and Amberina Dr
+- [12400300](https://lookup.usegis.org/#ca-50-12400300): Patterson, near N 4th St and M St
+- [12400400](https://lookup.usegis.org/#ca-50-12400400): Along S 1st St
+- [12400501](https://lookup.usegis.org/#ca-50-12400501): Patterson, near Garden Patch Way and Bella Flora Ln
+- [12400502](https://lookup.usegis.org/#ca-50-12400502): Patterson, near Sweet Briar Dr and Cornflower Dr
+- [12400503](https://lookup.usegis.org/#ca-50-12400503): Patterson, near Imperial Lily Dr and Sperry Ave
+- [12400504](https://lookup.usegis.org/#ca-50-12400504): Patterson, near Fawn Lily Dr
+- [12400601](https://lookup.usegis.org/#ca-50-12400601): Patterson, near Sears Dr and S Hartley St
+- [12400602](https://lookup.usegis.org/#ca-50-12400602): Patterson, near S 1st St and Pasa Felix Dr
+- [12400603](https://lookup.usegis.org/#ca-50-12400603): Patterson, along S 1st St
+- [12400700](https://lookup.usegis.org/#ca-50-12400700): Patterson, near Poplar Ave and Old Las Palmas Ave
+- [12400801](https://lookup.usegis.org/#ca-50-12400801): Patterson, near Cliff Swallow Dr and Creekside Dr
+- [12400802](https://lookup.usegis.org/#ca-50-12400802): Patterson, near Gold Creek Dr and Samantha Creek Dr
+- [12400803](https://lookup.usegis.org/#ca-50-12400803): Samantha Creek Dr
+- [12400901](https://lookup.usegis.org/#ca-50-12400901): Patterson, near Millwood Dr and Stawell Dr
+- [12400902](https://lookup.usegis.org/#ca-50-12400902): Patterson, near Headley Ln and Featherstone Dr
+- [12401001](https://lookup.usegis.org/#ca-50-12401001): Patterson, near Blossom Ranch Rd and Verde Ranch Rd
+- [12401002](https://lookup.usegis.org/#ca-50-12401002): Patterson, near Park Center Dr and Keystone Pacific Pkwy
+- [12401003](https://lookup.usegis.org/#ca-50-12401003): Patterson, near Zacharias Rd and Rogers Rd
+- [12401005](https://lookup.usegis.org/#ca-50-12401005): Patterson, near Keystone Pacific Pkwy
+- [12401006](https://lookup.usegis.org/#ca-50-12401006): Patterson, near Rogers Rd and Rogers Ct
+- [12401101](https://lookup.usegis.org/#ca-50-12401101): Patterson, near Zacharias Rd and Daniel Rd
+- [12401102](https://lookup.usegis.org/#ca-50-12401102): Patterson, near Ward Ave and Ivy Ave
+- [12401103](https://lookup.usegis.org/#ca-50-12401103): Patterson
+- [12401105](https://lookup.usegis.org/#ca-50-12401105): Patterson
+- [12401201](https://lookup.usegis.org/#ca-50-12401201): Patterson, near Berrendas St and Angus St
+- [12401202](https://lookup.usegis.org/#ca-50-12401202): Patterson, near Toggenberg St and Mendocino Creek Dr
+- [12401301](https://lookup.usegis.org/#ca-50-12401301): Patterson, near Thoroughbred St and Pinto Way
+- [12401302](https://lookup.usegis.org/#ca-50-12401302): Patterson, near Horizon Ln and Oasis Ln
+- [12401303](https://lookup.usegis.org/#ca-50-12401303): Patterson, near Scarlet Ln and Daisy Dr
+- [12401400](https://lookup.usegis.org/#ca-50-12401400): Patterson, near Cougar Creek Dr and Jake Creek Dr
+- [12401500](https://lookup.usegis.org/#ca-50-12401500): Patterson, near Marble Rd
+- [12401600](https://lookup.usegis.org/#ca-50-12401600): Patterson, near Barros St and American Eagle Ave
+- [12401701](https://lookup.usegis.org/#ca-50-12401701): Patterson, near Wigeon Ln and Grebe Ln
+- [12401702](https://lookup.usegis.org/#ca-50-12401702): Patterson, near Gannet Ln and Kestrel Dr
+- [12401800](https://lookup.usegis.org/#ca-50-12401800): Patterson, near Sweet Pea Dr and Jewel Flower Dr
+- [12401900](https://lookup.usegis.org/#ca-50-12401900): Sweet Pea Dr, Jewel Flower Dr and Fawn Lily Dr
+- [12402001](https://lookup.usegis.org/#ca-50-12402001): Patterson, near Weber Ave and Leverton Dr
+- [12402002](https://lookup.usegis.org/#ca-50-12402002): Patterson, near Loreli Ln and Lorelei Ln
+- [12402101](https://lookup.usegis.org/#ca-50-12402101): Patterson, near Arambel Dr and Mary Jane Ave
+- [12402200](https://lookup.usegis.org/#ca-50-12402200): Patterson, near N 3rd St and N El Circulo Ave
+- [12402301](https://lookup.usegis.org/#ca-50-12402301): Patterson, near N 6th St and N 7th St
+- [12402302](https://lookup.usegis.org/#ca-50-12402302): Patterson, near Thrush Dr and Red Robin Dr
+- [12402400](https://lookup.usegis.org/#ca-50-12402400): Patterson, near W Las Palmas Ave and S 6th St
+- [12402500](https://lookup.usegis.org/#ca-50-12402500): Patterson, near Madrone Ln and Toyon Ln
+- [12402601](https://lookup.usegis.org/#ca-50-12402601): Patterson, near S 4th St and S 5th St
+- [12402602](https://lookup.usegis.org/#ca-50-12402602): Patterson, near S Salado Ave and Ossie St
+- [12402702](https://lookup.usegis.org/#ca-50-12402702): Near Orange Ave
+- [12402704](https://lookup.usegis.org/#ca-50-12402704): Near Acacia Ave
+- [12402800](https://lookup.usegis.org/#ca-50-12402800): Patterson, near Ward Ave and Mackilhaffy Pl
+- [12402900](https://lookup.usegis.org/#ca-50-12402900): Patterson, along Zacharias Rd
+- [12600100](https://lookup.usegis.org/#ca-50-12600100): Riverbank, near Briarcliff Dr and River Cove Dr
+- [12600200](https://lookup.usegis.org/#ca-50-12600200): Riverbank, near Tennessee Ave and Terminal Ave
+- [12600301](https://lookup.usegis.org/#ca-50-12600301): Riverbank, near Nevada Ave and Arizona Ave
+- [12600302](https://lookup.usegis.org/#ca-50-12600302): Riverbank, near Chief Tucker Ave and Tina Ln
+- [12600303](https://lookup.usegis.org/#ca-50-12600303): Riverbank, near Cervi Rd and Stride Way
+- [12600304](https://lookup.usegis.org/#ca-50-12600304): Riverbank, near Companion Ln and Claus Rd
+- [12600401](https://lookup.usegis.org/#ca-50-12600401): Riverbank, near Country Manor Dr and Colony Manor Dr
+- [12600402](https://lookup.usegis.org/#ca-50-12600402): Riverbank, near Bordona Dr and Lenay Way
+- [12600500](https://lookup.usegis.org/#ca-50-12600500): Riverbank, near Silverock Rd and Goldstone Way
+- [12600600](https://lookup.usegis.org/#ca-50-12600600): Riverbank, near Bradford Way and Dobbins Ln
+- [12600700](https://lookup.usegis.org/#ca-50-12600700): Riverbank, near Prince Andrew Dr and Castlepark Dr
+- [12600800](https://lookup.usegis.org/#ca-50-12600800): Riverbank, near Gallery Dr and Hearthsong Dr
+- [12600900](https://lookup.usegis.org/#ca-50-12600900): Riverbank, near Pocket Ave and Talbot Ave
+- [12601000](https://lookup.usegis.org/#ca-50-12601000): Riverbank, near Glow Rd and Blacksand Creek Way
+- [12601100](https://lookup.usegis.org/#ca-50-12601100): Riverbank, near Newbrook Cir and Rose Brook Dr
+- [12601200](https://lookup.usegis.org/#ca-50-12601200): Riverbank
+- [12601300](https://lookup.usegis.org/#ca-50-12601300): Riverbank, near Zerillo Dr and Candlewood Pl
+- [12601400](https://lookup.usegis.org/#ca-50-12601400): Riverbank, near Heartland Dr and Bracco Way
+- [12601500](https://lookup.usegis.org/#ca-50-12601500): Riverbank, near Turpin Ave and Howard Ave
+- [12601601](https://lookup.usegis.org/#ca-50-12601601): Riverbank, near Condray Ave and 1st St
+- [12601602](https://lookup.usegis.org/#ca-50-12601602): Riverbank, near 1st St and 2nd St
+- [12601701](https://lookup.usegis.org/#ca-50-12601701): Riverbank, near Riverside Dr and High St
+- [12601702](https://lookup.usegis.org/#ca-50-12601702): Riverbank, near Patterson Rd and Sierra St
+- [12601703](https://lookup.usegis.org/#ca-50-12601703): Riverbank, near Santa Fe St and Topeka St
+- [12601704](https://lookup.usegis.org/#ca-50-12601704): Riverbank, near 8th St and Santa Fe Ave
+- [12601800](https://lookup.usegis.org/#ca-50-12601800): Riverbank, near Suttermill Dr and Doubloon St
+- [12601900](https://lookup.usegis.org/#ca-50-12601900): Riverbank, near Saxon Way and Silver Bell Dr
+- [12602001](https://lookup.usegis.org/#ca-50-12602001): Riverbank, near S Rose Brook Dr and Greenoaks Dr
+- [12602002](https://lookup.usegis.org/#ca-50-12602002): Riverbank, along Minniear Ave
+- [12602100](https://lookup.usegis.org/#ca-50-12602100): Riverbank, near Minniear Ave
+- [12602200](https://lookup.usegis.org/#ca-50-12602200): Riverbank, near Novi Dr and Rio Gabriel St
+- [12602300](https://lookup.usegis.org/#ca-50-12602300): Riverbank, near Morrill Rd
+- [12602400](https://lookup.usegis.org/#ca-50-12602400): Riverbank, near Starwood Dr and Shoreline Dr
+- [12602600](https://lookup.usegis.org/#ca-50-12602600): Riverbank, near Belgian Dr and Townsend Ave
+- [12700101](https://lookup.usegis.org/#ca-50-12700101): Salida, near Greco Ln and Amaro Way
+- [12700102](https://lookup.usegis.org/#ca-50-12700102): Along Finney Rd and Solero Way
+- [12700201](https://lookup.usegis.org/#ca-50-12700201): Salida, near Treetop Dr and Pirrone Ct
+- [12700202](https://lookup.usegis.org/#ca-50-12700202): Salida, near Sugar Creek Ln and Tamara Way
+- [12700301](https://lookup.usegis.org/#ca-50-12700301): Salida, near Whitestone Dr and Whitestone Way
+- [12700302](https://lookup.usegis.org/#ca-50-12700302): Ciccarelli Rd and Hammett Rd
+- [12700303](https://lookup.usegis.org/#ca-50-12700303): Salida, near Zinfandel Ave and Escamilla Ave
+- [12700304](https://lookup.usegis.org/#ca-50-12700304): Salida, near Creekpaum Dr and Jeppson Dr
+- [12700400](https://lookup.usegis.org/#ca-50-12700400): Salida, near Curtis St and Parks Ave
+- [12700501](https://lookup.usegis.org/#ca-50-12700501): Salida, near Cloutier Dr and Salida Blvd
+- [12700502](https://lookup.usegis.org/#ca-50-12700502): Salida, near Chapman Rd and Stoddard Rd
+- [12700503](https://lookup.usegis.org/#ca-50-12700503): Ladd Rd
+- [12700505](https://lookup.usegis.org/#ca-50-12700505): Stoddard Rd
+- [12700506](https://lookup.usegis.org/#ca-50-12700506): Salida, near Greenleaf Ct
+- [12700507](https://lookup.usegis.org/#ca-50-12700507): Along Ladd Rd
+- [12700508](https://lookup.usegis.org/#ca-50-12700508): Hope Ln
+- [12700601](https://lookup.usegis.org/#ca-50-12700601): Salida, near Amberfield Way and Port Alice Way
+- [12700602](https://lookup.usegis.org/#ca-50-12700602): Salida, near Ratto Way and Toomes Rd
+- [12700603](https://lookup.usegis.org/#ca-50-12700603): Salida, near San Marino Dr and Overland Pl
+- [12700701](https://lookup.usegis.org/#ca-50-12700701): Salida, near Wincanton Rd and White Willow Rd
+- [12700702](https://lookup.usegis.org/#ca-50-12700702): Along Murphy Rd
+- [12700801](https://lookup.usegis.org/#ca-50-12700801): Kiernan Ave, Bacon Rd and Williams Rd
+- [12700802](https://lookup.usegis.org/#ca-50-12700802): Stanislaus River, Beckwith Rd and Page Rd
+- [12700803](https://lookup.usegis.org/#ca-50-12700803): Hammett Ct
+- [12700805](https://lookup.usegis.org/#ca-50-12700805): N Gates Rd, N Hart Rd and Dunn Rd
+- [12700806](https://lookup.usegis.org/#ca-50-12700806): Along Beckwith Rd and N Gates Rd
+- [12700900](https://lookup.usegis.org/#ca-50-12700900): Salida, near Gold Valley Rd and Newquay Ln
+- [12701001](https://lookup.usegis.org/#ca-50-12701001): Salida, near Trailwood Dr and Garden View Way
+- [12701002](https://lookup.usegis.org/#ca-50-12701002): Pirrone Rd and Stanislaus River
+- [12701100](https://lookup.usegis.org/#ca-50-12701100): Murphy Rd, Finney Rd and Bacon Rd
+- [12701200](https://lookup.usegis.org/#ca-50-12701200): Along North Dakota Ave and Dakota Ave
+- [12701300](https://lookup.usegis.org/#ca-50-12701300): Hammett Rd and Covert Rd
+- [12800101](https://lookup.usegis.org/#ca-50-12800101): Turlock, near W Canal Dr and Magic Sands Way
+- [12800102](https://lookup.usegis.org/#ca-50-12800102): Turlock, near Clifford Ave and Alaska St
+- [12800103](https://lookup.usegis.org/#ca-50-12800103): Turlock, near Dianne Dr and Maryann Dr
+- [12800201](https://lookup.usegis.org/#ca-50-12800201): Turlock, near W Olive St and W Olive Ave
+- [12800202](https://lookup.usegis.org/#ca-50-12800202): Turlock, near Chestnut St and N Broadway St
+- [12800300](https://lookup.usegis.org/#ca-50-12800300): Turlock, near E Glenwood Ave and Rosewood Dr
+- [12800401](https://lookup.usegis.org/#ca-50-12800401): Turlock, near Rockwood Ave and Lander Ave
+- [12800402](https://lookup.usegis.org/#ca-50-12800402): Turlock, near Market St and Lander Ave
+- [12800500](https://lookup.usegis.org/#ca-50-12800500): Turlock, near N Rose St and N Minaret Ave
+- [12800601](https://lookup.usegis.org/#ca-50-12800601): Turlock, near Carrigan St and Old Vineyard Rd
+- [12800603](https://lookup.usegis.org/#ca-50-12800603): Turlock, near Elena Ct and Merritt St
+- [12800604](https://lookup.usegis.org/#ca-50-12800604): Turlock, near E Canal Dr and E Marshall St
+- [12800605](https://lookup.usegis.org/#ca-50-12800605): Turlock, near Sycamore St and Merritt St
+- [12800606](https://lookup.usegis.org/#ca-50-12800606): Turlock, near El Capitan Dr and El Camino Dr
+- [12800700](https://lookup.usegis.org/#ca-50-12800700): Turlock, near Crane Ave and S Thor St
+- [12800801](https://lookup.usegis.org/#ca-50-12800801): Turlock, near Corello St and Camellia St
+- [12800802](https://lookup.usegis.org/#ca-50-12800802): Turlock, near El Camino Dr and E Canal Dr
+- [12800900](https://lookup.usegis.org/#ca-50-12800900): Turlock, near Mira Flores Dr and Arbor Way
+- [12801001](https://lookup.usegis.org/#ca-50-12801001): Turlock, near Yosemite St and E Main St
+- [12801003](https://lookup.usegis.org/#ca-50-12801003): Turlock, near Grandview Cir and Runyan Dr
+- [12801101](https://lookup.usegis.org/#ca-50-12801101): Turlock, near Starr Ave and E Canal Dr
+- [12801102](https://lookup.usegis.org/#ca-50-12801102): Turlock, near E Olive Ave and N Thor St
+- [12801200](https://lookup.usegis.org/#ca-50-12801200): Turlock, near Carleton Dr and Delbon Ave
+- [12801300](https://lookup.usegis.org/#ca-50-12801300): Turlock, near Panorama Ave and Pso de Sol
+- [12801400](https://lookup.usegis.org/#ca-50-12801400): Turlock, near W Hawkeye Ave and 20th Century Blvd
+- [12801501](https://lookup.usegis.org/#ca-50-12801501): Turlock, near Adrian St and Dow St
+- [12801502](https://lookup.usegis.org/#ca-50-12801502): Turlock, near Drew Ave and Wiley Ct
+- [12801503](https://lookup.usegis.org/#ca-50-12801503): Turlock, near Dels Ln and W Tuolumne Rd
+- [12801601](https://lookup.usegis.org/#ca-50-12801601): Turlock, near Radford Way and Duquesne Way
+- [12801602](https://lookup.usegis.org/#ca-50-12801602): Turlock, near Gettysburg St and Seaborg St
+- [12801701](https://lookup.usegis.org/#ca-50-12801701): Turlock, near Hedstrom Rd and Hayes Dr
+- [12801702](https://lookup.usegis.org/#ca-50-12801702): Turlock, near E Minnesota Ave and Ashland Ave
+- [12801800](https://lookup.usegis.org/#ca-50-12801800): Turlock, near Smith Dr and Hammond Dr
+- [12801900](https://lookup.usegis.org/#ca-50-12801900): Turlock, near Joett Dr and Sunset Dr
+- [12802000](https://lookup.usegis.org/#ca-50-12802000): Turlock, near Geer Rd and Loyola Way
+- [12802101](https://lookup.usegis.org/#ca-50-12802101): Turlock, near W Main St and Liberty Square Pkwy
+- [12802102](https://lookup.usegis.org/#ca-50-12802102): Turlock, near Fransil Ln and N Clinton Rd
+- [12802103](https://lookup.usegis.org/#ca-50-12802103): Turlock, near Ruble Rd and W Linwood Ave
+- [12802200](https://lookup.usegis.org/#ca-50-12802200): Turlock, near Villanova Dr and Fullerton Dr
+- [12802300](https://lookup.usegis.org/#ca-50-12802300): Turlock, near Wyndfair Dr and Tartan Rd
+- [12802401](https://lookup.usegis.org/#ca-50-12802401): Turlock, near Campbell Way and Berry Dr
+- [12802402](https://lookup.usegis.org/#ca-50-12802402): Turlock, near W Minnesota Ave and Northwestern Ct
+- [12802501](https://lookup.usegis.org/#ca-50-12802501): Turlock, near Sorrel Dr and Shetland Way
+- [12802502](https://lookup.usegis.org/#ca-50-12802502): Turlock, near Shadow Park Dr and Noble Ln
+- [12802601](https://lookup.usegis.org/#ca-50-12802601): Turlock, near Heathernoel Way and Hedstrom Rd
+- [12802602](https://lookup.usegis.org/#ca-50-12802602): Turlock, near Alex Cir and Tornell Ave
+- [12802700](https://lookup.usegis.org/#ca-50-12802700): Turlock, near Bristol Park Cir and Sebastian Dr
+- [12802801](https://lookup.usegis.org/#ca-50-12802801): Turlock, near Heartland Way and Bardini Way
+- [12802802](https://lookup.usegis.org/#ca-50-12802802): Turlock, near Inspiration Way and Destiny Dr
+- [12802900](https://lookup.usegis.org/#ca-50-12802900): Turlock, near Alex Way and Westminster Ln
+- [12803001](https://lookup.usegis.org/#ca-50-12803001): Turlock, near Vermont Ave and Angelus St
+- [12803002](https://lookup.usegis.org/#ca-50-12803002): Turlock, near W Main St and Radio St
+- [12803003](https://lookup.usegis.org/#ca-50-12803003): Turlock, near High St and S Soderquist Rd
+- [12803004](https://lookup.usegis.org/#ca-50-12803004): Turlock, near S Tully Rd and South Ave
+- [12803005](https://lookup.usegis.org/#ca-50-12803005): Turlock, near S Tully Rd
+- [12803100](https://lookup.usegis.org/#ca-50-12803100): Turlock, near Amethyst Way and Brookstone Dr
+- [12803201](https://lookup.usegis.org/#ca-50-12803201): Turlock, near Columbia St and Columbia Ave
+- [12803202](https://lookup.usegis.org/#ca-50-12803202): Turlock, near Sunnyside Dr and Union Pacific RR
+- [12803301](https://lookup.usegis.org/#ca-50-12803301): Turlock, near S Kilroy Rd and Spengler Way
+- [12803302](https://lookup.usegis.org/#ca-50-12803302): Turlock, near Venture Ln and S Walnut Rd
+- [12803400](https://lookup.usegis.org/#ca-50-12803400): N Quincy Rd, Valdosta Dr and Augusta Pl
+- [12803500](https://lookup.usegis.org/#ca-50-12803500): Turlock, near Wakefield Rd and Pioneer Ave
+- [12803601](https://lookup.usegis.org/#ca-50-12803601): Turlock, near Countryside Dr and Carnival Dr
+- [12803602](https://lookup.usegis.org/#ca-50-12803602): Turlock, near N Tegner Rd
+- [12803700](https://lookup.usegis.org/#ca-50-12803700): Turlock, near Fulkerth Rd and Branding Iron Dr
+- [12803801](https://lookup.usegis.org/#ca-50-12803801): Turlock, near Memory Ln and Wendy Way
+- [12803802](https://lookup.usegis.org/#ca-50-12803802): Turlock, near Ferreira Ranch Dr and Sunshine Way
+- [12803900](https://lookup.usegis.org/#ca-50-12803900): Turlock, near Heritage Way and E Chamberlain Dr
+- [12804000](https://lookup.usegis.org/#ca-50-12804000): Turlock, near Tahama Ln and Shady Ln
+- [12804101](https://lookup.usegis.org/#ca-50-12804101): Turlock, near W Glenwood Ave and W Linwood Ave
+- [12804102](https://lookup.usegis.org/#ca-50-12804102): Turlock, along W Glenwood Ave
+- [12804200](https://lookup.usegis.org/#ca-50-12804200): Turlock, near W Glenwood Ave and Highway 165
+- [12804301](https://lookup.usegis.org/#ca-50-12804301): Turlock, near Cherry Blossom Ln and Arthur Mace Dr
+- [12804302](https://lookup.usegis.org/#ca-50-12804302): Turlock, near Enclave Dr and Bethpage St
+- [12804400](https://lookup.usegis.org/#ca-50-12804400): Turlock, near Aptos Dr and Honeycreeper Dr
+- [12804501](https://lookup.usegis.org/#ca-50-12804501): Turlock, near Potomac Ave and Cedar Ridge Dr
+- [12804502](https://lookup.usegis.org/#ca-50-12804502): Turlock, near E Monte Vista Ave and Burman Dr
+- [12804600](https://lookup.usegis.org/#ca-50-12804600): Turlock, near Tapestry Way and Country Walk Ln
+- [12804701](https://lookup.usegis.org/#ca-50-12804701): Turlock, near N Golden State Blvd and Adams St
+- [12804702](https://lookup.usegis.org/#ca-50-12804702): Turlock, near Sandstone St and Pso Entrada
+- [12804800](https://lookup.usegis.org/#ca-50-12804800): Turlock, near Village Cv and Willow Lake
+- [12804901](https://lookup.usegis.org/#ca-50-12804901): Turlock, near Bethany Ave and Lewis St
+- [12804902](https://lookup.usegis.org/#ca-50-12804902): Turlock, near Angelus St and Vermont Ave
+- [12805000](https://lookup.usegis.org/#ca-50-12805000): Turlock, near Lepin Ln and Fairbanks Ranch Rd
+- [12805100](https://lookup.usegis.org/#ca-50-12805100): Turlock, near Winter Haven Dr and Four Seasons Dr
+- [12805200](https://lookup.usegis.org/#ca-50-12805200): Turlock, near N Denair Ave and Windsor Ct
+- [12805301](https://lookup.usegis.org/#ca-50-12805301): Turlock, near Whisper Pl and Reflection Ave
+- [12805302](https://lookup.usegis.org/#ca-50-12805302): Turlock, near Bluefield Ave and Cornell Dr
+- [12805400](https://lookup.usegis.org/#ca-50-12805400): Turlock, near Sai Ln and Sunbird Dr
+- [12805501](https://lookup.usegis.org/#ca-50-12805501): Turlock, near McKenna Dr and Magnolia Dr
+- [12805502](https://lookup.usegis.org/#ca-50-12805502): Turlock, near Collegeview Dr and Summerfield Dr
+- [12805600](https://lookup.usegis.org/#ca-50-12805600): Turlock, near Noda St and Wayside Dr
+- [12805700](https://lookup.usegis.org/#ca-50-12805700): Turlock, near Autumn Moon Way and Oak Crest Dr
+- [12805802](https://lookup.usegis.org/#ca-50-12805802): Turlock, near Ansel Adams Blvd and Mariposa Dr
+- [12805900](https://lookup.usegis.org/#ca-50-12805900): Turlock, near Jensen Pl and Saint Louis Ct
+- [12806000](https://lookup.usegis.org/#ca-50-12806000): Turlock, near Meadowlark Dr and Bucknell St
+- [12806100](https://lookup.usegis.org/#ca-50-12806100): Turlock, near Michael Way and Wellerman Way
+- [12806200](https://lookup.usegis.org/#ca-50-12806200): Turlock, near Waring Rd
+- [12806300](https://lookup.usegis.org/#ca-50-12806300): Turlock, near W Syracuse Ave and N Golden State Blvd
+- [12806400](https://lookup.usegis.org/#ca-50-12806400): Turlock, near S Broadway Ave and S Broadway St
+- [12806500](https://lookup.usegis.org/#ca-50-12806500): Turlock, near Tampa St and Niagra St
+- [12806600](https://lookup.usegis.org/#ca-50-12806600): Turlock, near Berea Dr and Kay Cir
+- [12806700](https://lookup.usegis.org/#ca-50-12806700): Turlock
+- [12806800](https://lookup.usegis.org/#ca-50-12806800): Turlock, near Taylor Ct
+- [12806900](https://lookup.usegis.org/#ca-50-12806900): Turlock
+- [12807000](https://lookup.usegis.org/#ca-50-12807000): Turlock, near Wayside Dr and N Olive Ave
+- [12807101](https://lookup.usegis.org/#ca-50-12807101): Turlock, near E F St and Bothun Rd
+- [12807102](https://lookup.usegis.org/#ca-50-12807102): Turlock, near S Minaret Ave and S Rose St
+- [12807103](https://lookup.usegis.org/#ca-50-12807103): Turlock, near S Golden State Blvd
+- [12807200](https://lookup.usegis.org/#ca-50-12807200): Turlock, along Myrtle St
+- [12807300](https://lookup.usegis.org/#ca-50-12807300): Turlock, near East Ave and Myrtle St
+- [12807400](https://lookup.usegis.org/#ca-50-12807400): Turlock, near Niel Ave and California Ave
+- [12807500](https://lookup.usegis.org/#ca-50-12807500): Turlock, near Escondido Ave and Colorado Ave
+- [12807600](https://lookup.usegis.org/#ca-50-12807600): Turlock, near Donnelly Park Dr and Earlham Dr
+- [12807700](https://lookup.usegis.org/#ca-50-12807700): Turlock, near Georgia Way and Bates Way
+- [12807800](https://lookup.usegis.org/#ca-50-12807800): Turlock, near Rochelle Ave and Julie Ave
+- [12807900](https://lookup.usegis.org/#ca-50-12807900): Turlock, near Porsche Strasse and Porsche Strauss
+- [12808000](https://lookup.usegis.org/#ca-50-12808000): Turlock, near N Golden State Blvd and Divanian Dr
+- [12808100](https://lookup.usegis.org/#ca-50-12808100): Turlock, near Entertainment Way and Hotel Dr
+- [12808200](https://lookup.usegis.org/#ca-50-12808200): Turlock, near Oleander Ln and Zina Ln
+- [12900101](https://lookup.usegis.org/#ca-50-12900101): Waterford, near Dorsey St and Rose Way
+- [12900102](https://lookup.usegis.org/#ca-50-12900102): Waterford, near Summers St and Dorsey St
+- [12900103](https://lookup.usegis.org/#ca-50-12900103): Waterford, near Oden Dr and La Gallina Ave
+- [12900201](https://lookup.usegis.org/#ca-50-12900201): Waterford, near N Western Ave and Pecan Ave
+- [12900202](https://lookup.usegis.org/#ca-50-12900202): Waterford, near Forestal Ln and Mirandy Ln
+- [12900301](https://lookup.usegis.org/#ca-50-12900301): Waterford, near Snowflower Dr and Heather Dr
+- [12900302](https://lookup.usegis.org/#ca-50-12900302): Waterford, near Skyline Blvd and Bentley St
+- [12900303](https://lookup.usegis.org/#ca-50-12900303): Amy Ln
+- [12900304](https://lookup.usegis.org/#ca-50-12900304): Larry Way
+- [12900401](https://lookup.usegis.org/#ca-50-12900401): Waterford, near Riverside Rd and S Western Ave
+- [12900402](https://lookup.usegis.org/#ca-50-12900402): Waterford, near S E St and Hickman St
+- [12900501](https://lookup.usegis.org/#ca-50-12900501): Waterford, near Quicksilver St and Goldmine Ave
+- [12900502](https://lookup.usegis.org/#ca-50-12900502): Waterford, near F St and 1st St
+- [12900601](https://lookup.usegis.org/#ca-50-12900601): Waterford, near Vineyard Rd and El Pomar Ave
+- [12900700](https://lookup.usegis.org/#ca-50-12900700): Waterford, near Rivercrest Dr and Harbor Dr
+- [12900800](https://lookup.usegis.org/#ca-50-12900800): Along N Eucalyptus Ave
+- [12900900](https://lookup.usegis.org/#ca-50-12900900): N Eucalyptus Ave
+- [13000102](https://lookup.usegis.org/#ca-50-13000102): W Grayson Rd, Shiloh Rd and Sanders Rd
+- [13000103](https://lookup.usegis.org/#ca-50-13000103): Dos Rios Ln, Tuolumne River and San Joaquin River
+- [13000106](https://lookup.usegis.org/#ca-50-13000106): Near Young Rd
+- [13000201](https://lookup.usegis.org/#ca-50-13000201): Lucas Rd and Mitchell Rd
+- [13000203](https://lookup.usegis.org/#ca-50-13000203): Morgan Rd
+- [13000205](https://lookup.usegis.org/#ca-50-13000205): E Keyes Rd and Moffett Rd
+- [13000206](https://lookup.usegis.org/#ca-50-13000206): Turner Rd, Gondring Rd and Blaker Rd
+- [13000207](https://lookup.usegis.org/#ca-50-13000207): Cowan, near Cowan St and Lathrop St
+- [13000208](https://lookup.usegis.org/#ca-50-13000208): Farmer Rd, Esmar Rd and Kaiser Rd
+- [13000301](https://lookup.usegis.org/#ca-50-13000301): E Grayson Rd, Morgan Rd and Lucas Rd
+- [13000302](https://lookup.usegis.org/#ca-50-13000302): Along E Grayson Rd
+- [13000303](https://lookup.usegis.org/#ca-50-13000303): Gondring Rd and Mitchell Rd
+- [13000400](https://lookup.usegis.org/#ca-50-13000400): W Keyes Rd, W Monte Vista Rd and Ustick Rd
+- [13000500](https://lookup.usegis.org/#ca-50-13000500): Near W Grayson Rd
+- [13000601](https://lookup.usegis.org/#ca-50-13000601): San Joaquin River
+- [13000602](https://lookup.usegis.org/#ca-50-13000602): Monterey Park Tract, near Foy Ave and Monterey Ave
+- [13000603](https://lookup.usegis.org/#ca-50-13000603): S Carpenter Rd, Carpenter Rd and Vivian Rd
+- [13000701](https://lookup.usegis.org/#ca-50-13000701): E Barnhart Rd, E Zeering Rd and Bystrum Rd
+- [13000702](https://lookup.usegis.org/#ca-50-13000702): Pike Rd, E Taylor Rd and Central Ave
+- [13000703](https://lookup.usegis.org/#ca-50-13000703): Moffett Rd
+- [13100101](https://lookup.usegis.org/#ca-50-13100101): Rushing Rd, Modesto Reservoir and Rushing Lake
+- [13100102](https://lookup.usegis.org/#ca-50-13100102): Barnett Rd, Crabtree Rd and Modesto Reservoir
+- [13100103](https://lookup.usegis.org/#ca-50-13100103): Rushing Lake, Dienstag Rd and Crabtree Rd
+- [13100201](https://lookup.usegis.org/#ca-50-13100201): Old Tim Bell Rd, Lone Oak Rd and Tim Bell Rd
+- [13100202](https://lookup.usegis.org/#ca-50-13100202): Ellenwood Rd
+- [13100203](https://lookup.usegis.org/#ca-50-13100203): Ellenwood Rd
+- [13100204](https://lookup.usegis.org/#ca-50-13100204): Reservoir Rd, Jaquay Way and Hazeldean Rd
+- [13100205](https://lookup.usegis.org/#ca-50-13100205): Tim Bell Rd
+- [13100208](https://lookup.usegis.org/#ca-50-13100208): Tuolumne River
+- [13100209](https://lookup.usegis.org/#ca-50-13100209): Waterford, near El Pomar Ave
+- [13100211](https://lookup.usegis.org/#ca-50-13100211): Waterford, near Vineyard Rd
+- [13100212](https://lookup.usegis.org/#ca-50-13100212): Tim Bell Rd
+- [13100213](https://lookup.usegis.org/#ca-50-13100213): Near Hazeldean Rd
+- [13100214](https://lookup.usegis.org/#ca-50-13100214): Near State Hwy 132
+- [13100215](https://lookup.usegis.org/#ca-50-13100215): Near Tim Bell Rd
+- [13100217](https://lookup.usegis.org/#ca-50-13100217): Hazeldean Rd
+- [13100218](https://lookup.usegis.org/#ca-50-13100218): Modesto Reservoir and Reservoir Rd
+- [13100221](https://lookup.usegis.org/#ca-50-13100221): Hazeldean Rd
+- [13100222](https://lookup.usegis.org/#ca-50-13100222): Near State Hwy 132
+- [13100301](https://lookup.usegis.org/#ca-50-13100301): Oakdale Waterford Hwy and Milnes Rd
+- [13100302](https://lookup.usegis.org/#ca-50-13100302): S Missouri Ave, N Blossom Rd and N Missouri Ave
+- [13100303](https://lookup.usegis.org/#ca-50-13100303): Along Pellerin Rd
+- [13100304](https://lookup.usegis.org/#ca-50-13100304): S Blossom Rd, Priscilla Ln and Pellerin Rd
+- [13100305](https://lookup.usegis.org/#ca-50-13100305): Tuolumne River
+- [13100306](https://lookup.usegis.org/#ca-50-13100306): Near Star Ave
+- [13100307](https://lookup.usegis.org/#ca-50-13100307): Along Star Ave
+- [13100308](https://lookup.usegis.org/#ca-50-13100308): Star Ave, El Pomar Ave and Helena Ave
+- [13100309](https://lookup.usegis.org/#ca-50-13100309): Tuolumne River
+- [13100311](https://lookup.usegis.org/#ca-50-13100311): Waterford, along El Pomar Ave
+- [13100312](https://lookup.usegis.org/#ca-50-13100312): Star Ave
+- [13100313](https://lookup.usegis.org/#ca-50-13100313): Near Star Ave
+- [13100401](https://lookup.usegis.org/#ca-50-13100401): Denton Rd and Canal Bank Rd
+- [13100402](https://lookup.usegis.org/#ca-50-13100402): Javey Ct, Hidden Hills Rd and Hidden Hills Ct
+- [13100403](https://lookup.usegis.org/#ca-50-13100403): Turlock Lake, Lake Rd and Davis Rd
+- [13100404](https://lookup.usegis.org/#ca-50-13100404): Tuolumne River
+- [13100406](https://lookup.usegis.org/#ca-50-13100406): Near Lake Rd
+- [13100501](https://lookup.usegis.org/#ca-50-13100501): Downie Rd
+- [13100502](https://lookup.usegis.org/#ca-50-13100502): S Hickman Rd, Whitmore Rd and Whitmore Ave
+- [13100600](https://lookup.usegis.org/#ca-50-13100600): Montpellier Rd, Montpelier Rd and Silver Ridge Rd
+- [13100701](https://lookup.usegis.org/#ca-50-13100701): Hickman, near Lampley Rd and Canal Bank Rd
+- [13100702](https://lookup.usegis.org/#ca-50-13100702): Kooyman St, Meikle Rd and Canal Bank Rd
+- [13100703](https://lookup.usegis.org/#ca-50-13100703): Lyon Rd, E Whitmore Ave and Swanson Rd
+- [13100704](https://lookup.usegis.org/#ca-50-13100704): Tuolumne River
+- [13200101](https://lookup.usegis.org/#ca-50-13200101): Keyes, near 9th St and Christine Ave
+- [13200102](https://lookup.usegis.org/#ca-50-13200102): Keyes, near Clark St and Blackberry Way
+- [13200103](https://lookup.usegis.org/#ca-50-13200103): Keyes, near Washington Rd and S Washington Rd
+- [13200104](https://lookup.usegis.org/#ca-50-13200104): Keyes, near Faith Home Rd
+- [13200105](https://lookup.usegis.org/#ca-50-13200105): Keyes, near Brianna Ct and 10th St
+- [13200106](https://lookup.usegis.org/#ca-50-13200106): Keyes, near Greendale Dr and Anna Ave
+- [13200107](https://lookup.usegis.org/#ca-50-13200107): Anna Ave
+- [13200201](https://lookup.usegis.org/#ca-50-13200201): W Barnhart Rd, N Mountain View Rd and E Keyes Rd
+- [13200202](https://lookup.usegis.org/#ca-50-13200202): Pioneer Rd and Nunes Rd
+- [13200203](https://lookup.usegis.org/#ca-50-13200203): Near E Keyes Rd
+- [13200301](https://lookup.usegis.org/#ca-50-13200301): E Warner Rd, Harper Rd and Geer Rd
+- [13200302](https://lookup.usegis.org/#ca-50-13200302): N Berkeley Ave, Berkeley Rd and E Taylor Rd
+- [13200303](https://lookup.usegis.org/#ca-50-13200303): Griffin Rd, N Walnut Rd and W Taylor Rd
+- [13200401](https://lookup.usegis.org/#ca-50-13200401): Mountain View Rd and Tully Rd
+- [13200402](https://lookup.usegis.org/#ca-50-13200402): Near Mountain View Rd
+- [13200403](https://lookup.usegis.org/#ca-50-13200403): Near Mountain View Rd
+- [13200404](https://lookup.usegis.org/#ca-50-13200404): Along Mountain View Rd
+- [13200501](https://lookup.usegis.org/#ca-50-13200501): Doerksen Rd, Hamlow Rd and S Sperry Rd
+- [13200502](https://lookup.usegis.org/#ca-50-13200502): E Svc Rd, S Waring Rd and Downie Rd
+- [13200504](https://lookup.usegis.org/#ca-50-13200504): Downie Rd and Doerksen Rd
+- [13200505](https://lookup.usegis.org/#ca-50-13200505): Near Downie Rd
+- [13200506](https://lookup.usegis.org/#ca-50-13200506): Along E Svc Rd
+- [13200601](https://lookup.usegis.org/#ca-50-13200601): Keyes, near Jessup Rd
+- [13200602](https://lookup.usegis.org/#ca-50-13200602): Jessup Rd
+- [13200603](https://lookup.usegis.org/#ca-50-13200603): Keyes, near Esmail Ave and Warda Ave
+- [13200604](https://lookup.usegis.org/#ca-50-13200604): Keyes, near Bogart Dr and Hollywood Dr
+- [13200605](https://lookup.usegis.org/#ca-50-13200605): Keyes
+- [13200606](https://lookup.usegis.org/#ca-50-13200606): Brando Dr
+- [13200607](https://lookup.usegis.org/#ca-50-13200607): Keyes, near Foote Rd
+- [13200608](https://lookup.usegis.org/#ca-50-13200608): Along Jessup Rd
+- [13200609](https://lookup.usegis.org/#ca-50-13200609): Keyes, near Faith Home Rd and Jessup Rd
+- [13200611](https://lookup.usegis.org/#ca-50-13200611): Keyes, near Lizzie Ave and Frontage Rd
+- [13200612](https://lookup.usegis.org/#ca-50-13200612): Keyes, near Motsinger Rd
+- [13200613](https://lookup.usegis.org/#ca-50-13200613): Rohde Rd
+- [13200616](https://lookup.usegis.org/#ca-50-13200616): Keyes, near Kaiser Rd
+- [13200701](https://lookup.usegis.org/#ca-50-13200701): Hughson, near Leedom Rd and Charles Rd
+- [13200704](https://lookup.usegis.org/#ca-50-13200704): Tuolumne River
+- [13200705](https://lookup.usegis.org/#ca-50-13200705): Near E Hatch Rd
+- [13200801](https://lookup.usegis.org/#ca-50-13200801): John Fox Rd, Verduga Rd and Aldrich Rd
+- [13200802](https://lookup.usegis.org/#ca-50-13200802): Euclid Ave
+- [13200803](https://lookup.usegis.org/#ca-50-13200803): Fox Grove Access Rd, Lowe Rd and Tuolumne River
+- [13200804](https://lookup.usegis.org/#ca-50-13200804): Waring Rd
+- [13200805](https://lookup.usegis.org/#ca-50-13200805): Tuolumne River
+- [13200901](https://lookup.usegis.org/#ca-50-13200901): Keyes, near Tanya Way and Isabella Ave
+- [13200902](https://lookup.usegis.org/#ca-50-13200902): Along Jennie Ave
+- [13200903](https://lookup.usegis.org/#ca-50-13200903): Jennie Ave and Norma Way
+- [13200904](https://lookup.usegis.org/#ca-50-13200904): Kim Dr
+- [13200905](https://lookup.usegis.org/#ca-50-13200905): 10th St, Maud Ave and Stella Ave
+- [13200906](https://lookup.usegis.org/#ca-50-13200906): Keyes, near Rhode Rd and Horn Way
+- [13200907](https://lookup.usegis.org/#ca-50-13200907): Nunes Rd and S Washington Rd
+- [13200908](https://lookup.usegis.org/#ca-50-13200908): Keyes, near Chelsie Dr and Norma Way
+- [13201000](https://lookup.usegis.org/#ca-50-13201000): Hughson, near Whitmore Rd and Whitmore Ave
+- [13201101](https://lookup.usegis.org/#ca-50-13201101): E Hatch Rd, Clinton Rd and Washington Rd
+- [13201102](https://lookup.usegis.org/#ca-50-13201102): Clinton Rd
+- [13201202](https://lookup.usegis.org/#ca-50-13201202): Kaiser Rd, Prairie Flower Rd and Farmer Rd
+- [13201203](https://lookup.usegis.org/#ca-50-13201203): Prairie Flower Rd
+- [13201300](https://lookup.usegis.org/#ca-50-13201300): Baldwin Rd
+- [13201400](https://lookup.usegis.org/#ca-50-13201400): E Whitmore Ave, Quincy Rd and E Svc Rd
+- [13201501](https://lookup.usegis.org/#ca-50-13201501): Keyes, along Nunes Rd
+- [13201600](https://lookup.usegis.org/#ca-50-13201600): Keyes, along State Hwy 99 and N Golden State Blvd
+- [13201700](https://lookup.usegis.org/#ca-50-13201700): Keyes, near Nunes Rd
+- [13201801](https://lookup.usegis.org/#ca-50-13201801): Clinton Rd and Baldwin Rd
+- [13201802](https://lookup.usegis.org/#ca-50-13201802): Tegner Rd, Mountain View Rd and Griffin Rd
+- [13201803](https://lookup.usegis.org/#ca-50-13201803): E Svc Rd, Roeding Rd and Pioneer Rd
+- [13201901](https://lookup.usegis.org/#ca-50-13201901): Euclid Ave, Whitmore Rd and Whitmore Ave
+- [13201902](https://lookup.usegis.org/#ca-50-13201902): Berkeley Ave, Alderson Rd and Saylor Rd
+- [13201903](https://lookup.usegis.org/#ca-50-13201903): Walnut Rd, E Grayson Rd and Griffin Rd
+- [13202001](https://lookup.usegis.org/#ca-50-13202001): Turlock, near Foote Rd and Taylor Ct
+- [13202002](https://lookup.usegis.org/#ca-50-13202002): Warner Rd, Faith Home Rd and Prairie Flower Rd
+- [13202100](https://lookup.usegis.org/#ca-50-13202100): Keyes, near N Golden State Blvd
 
 ---
 

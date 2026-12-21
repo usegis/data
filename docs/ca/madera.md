@@ -9,337 +9,337 @@ sources:
 
 Madera County, California, has 331 precincts:
 
-- [1000](https://lookup.usegis.org/#20-1000): Rd 39 1/2, Ave 15 and Rd 38
-- [1001](https://lookup.usegis.org/#20-1001): Bonadelle Ranchos, near Ave 15 and Rd 39 1/2
-- [1002](https://lookup.usegis.org/#20-1002): Rolling Hills, near Rd 40 and Rd 38
-- [1003](https://lookup.usegis.org/#20-1003): Rolling Hills, near Root Creek Pkwy W and Riverstone Blvd SW
-- [1020](https://lookup.usegis.org/#20-1020): Bonadelle Ranchos, near La Canada Rd and Anaconda Rd
-- [1021](https://lookup.usegis.org/#20-1021): Bonadelle Ranchos, near Kenneth Ave and Pauline Ave
-- [1022](https://lookup.usegis.org/#20-1022): Bonadelle Ranchos, near Bonadelle Ave and John Albert Dr
-- [1023](https://lookup.usegis.org/#20-1023): Bonadelle Ranchos, near Rd 35 and Ave 13 1/4
-- [1024](https://lookup.usegis.org/#20-1024): Ave 13 1/2 and Ave 14
-- [1025](https://lookup.usegis.org/#20-1025): Bonadelle Ranchos and Madera Ranchos, near Manon Ave and Ave 351/2
-- [1026](https://lookup.usegis.org/#20-1026): Madera Ranchos, near Cloverleaf Ave and Marciel Ave
-- [1027](https://lookup.usegis.org/#20-1027): Madera Ranchos, near Berkshire Dr and Kensington Dr
-- [1028](https://lookup.usegis.org/#20-1028): Near Ave 12
-- [1029](https://lookup.usegis.org/#20-1029): Rd 33 1/2, Root Creek Rd and Ave 12
-- [1030](https://lookup.usegis.org/#20-1030): Rd 36
-- [1031](https://lookup.usegis.org/#20-1031): Ave 9 and Rd 35
-- [1040](https://lookup.usegis.org/#20-1040): Rd 28 1/2
-- [1041](https://lookup.usegis.org/#20-1041): Madera Lake, Island Dr and Rd 30 1/2
-- [1042](https://lookup.usegis.org/#20-1042): Arizona Ave, Oregon Ave and Amador St
-- [1043](https://lookup.usegis.org/#20-1043): Near State Hwy 145
-- [1044](https://lookup.usegis.org/#20-1044): Ave 15, Rd 400 and Donald Ave
-- [1047](https://lookup.usegis.org/#20-1047): Bonadelle Ranchos, near Rd 34 1/2 and Ave 13
-- [1048](https://lookup.usegis.org/#20-1048): Santa Fe Dr
-- [1049](https://lookup.usegis.org/#20-1049): Ave 12, Pecan Ln and Rd 30 1/2
-- [1050](https://lookup.usegis.org/#20-1050): Pecan Ln, Rd 29 and Ave 12 1/2
-- [1060](https://lookup.usegis.org/#20-1060): Near River Rd
-- [1080](https://lookup.usegis.org/#20-1080): Ave 16 1/4, Island Dr and Bridle Ln
-- [1081](https://lookup.usegis.org/#20-1081): Near State Hwy 145
-- [1082](https://lookup.usegis.org/#20-1082): Along Ave 16 1/4
-- [1083](https://lookup.usegis.org/#20-1083): Along Rd 29 and Ave 15 1/2
-- [1100](https://lookup.usegis.org/#20-1100): Parkwood, near Parkwood Ave and Perkins Rd
-- [1101](https://lookup.usegis.org/#20-1101): Parkwood and Madera, near Raymond Thomas Rd and Raymond Thomas Pl
-- [1120](https://lookup.usegis.org/#20-1120): Ave 29 and Golden State Blvd
-- [1140](https://lookup.usegis.org/#20-1140): Borden St and Ave 12 1/4
-- [1160](https://lookup.usegis.org/#20-1160): Madera, near Rd 28 1/4 and S Tangerine Ave
-- [1161](https://lookup.usegis.org/#20-1161): Madera, near Pecan Ln and Rd 29
-- [1162](https://lookup.usegis.org/#20-1162): Madera, near Pecan Ln and Ave 12 1/2
-- [1178](https://lookup.usegis.org/#20-1178): Madera, near Adell St and E Adell St
-- [1179](https://lookup.usegis.org/#20-1179): Madera, near E Clark St and Clark St
-- [1180](https://lookup.usegis.org/#20-1180): Madera, near Clark St and Cardwell St
-- [1181](https://lookup.usegis.org/#20-1181): Madera, near Sharon Blvd and W Sherwood Way
-- [1182](https://lookup.usegis.org/#20-1182): Madera, near Country Club Dr and Winding Dirt Rd
-- [1183](https://lookup.usegis.org/#20-1183): Madera, near Noreen Way and Lucia Way
-- [1184](https://lookup.usegis.org/#20-1184): Along Adell St
-- [1185](https://lookup.usegis.org/#20-1185): Madera, near Dellavalle Ave and Nebraska Ave
-- [1186](https://lookup.usegis.org/#20-1186): Madera, near Toronado Dr and Phillip St
-- [1187](https://lookup.usegis.org/#20-1187): Madera, near Sierra St and Columbia St
-- [1188](https://lookup.usegis.org/#20-1188): Madera, near N Lake St and E Clark St
-- [1189](https://lookup.usegis.org/#20-1189): Madera, near E Ashlan Way and Rogers St
-- [1190](https://lookup.usegis.org/#20-1190): Madera, near E Sherwood Way and Wessmith Way
-- [1191](https://lookup.usegis.org/#20-1191): Madera, near Austin St and Green Way
-- [1200](https://lookup.usegis.org/#20-1200): Ave 20 1/2 and Rd 28
-- [1201](https://lookup.usegis.org/#20-1201): Rd 27
-- [1203](https://lookup.usegis.org/#20-1203): Rd 27, Ave 20 and Rd 28
-- [1204](https://lookup.usegis.org/#20-1204): Rd 27, Lake St and Harper Blvd
-- [1205](https://lookup.usegis.org/#20-1205): Western Way and Pacific Dr
-- [1206](https://lookup.usegis.org/#20-1206): Amador St, Oregon Ave and Ave 17
-- [1220](https://lookup.usegis.org/#20-1220): Madera Acres, near El Paso Rd and Haley Way
-- [1221](https://lookup.usegis.org/#20-1221): Madera Acres and Madera, near Camden Dr and Daley Rd
-- [1222](https://lookup.usegis.org/#20-1222): N D St, E Adell St and Austin St
-- [1240](https://lookup.usegis.org/#20-1240): Madera and Madera Acres, near Arnold Way and Sharon Blvd
-- [1901](https://lookup.usegis.org/#20-1901): Rd 35
-- [2008](https://lookup.usegis.org/#20-2008): Near Ave 5
-- [2009](https://lookup.usegis.org/#20-2009): Rd 30, Rd 29 1/2 and Rd 31 1/2
-- [2010](https://lookup.usegis.org/#20-2010): Rd 28, Rd 28 1/2 and Ave 11
-- [2011](https://lookup.usegis.org/#20-2011): Rd 33, Rd 30 1/2 and Rd 34
-- [2012](https://lookup.usegis.org/#20-2012): Ave 10
-- [2013](https://lookup.usegis.org/#20-2013): Near Ave 8
-- [2014](https://lookup.usegis.org/#20-2014): Ave 7, San Joaquin River and Rd 34
-- [2015](https://lookup.usegis.org/#20-2015): Along Ave 5
-- [2016](https://lookup.usegis.org/#20-2016): Along Ave 5 1/2
-- [2020](https://lookup.usegis.org/#20-2020): Ave 8 1/2, Ave 7 3/4 and S Granada Dr
-- [2021](https://lookup.usegis.org/#20-2021): Along Madera Ave and River Grove Ln
-- [2022](https://lookup.usegis.org/#20-2022): Ave 5 1/2, Highway 145 and Ave 6 1/2
-- [2023](https://lookup.usegis.org/#20-2023): Rd 26 3/4
-- [2024](https://lookup.usegis.org/#20-2024): Near Golden State Blvd
-- [2025](https://lookup.usegis.org/#20-2025): Near Ave 5 1/2
-- [2027](https://lookup.usegis.org/#20-2027): Along Rd 29 1/2
-- [2028](https://lookup.usegis.org/#20-2028): Near Ave 6
-- [2029](https://lookup.usegis.org/#20-2029): San Joaquin River and Rd 31
-- [2030](https://lookup.usegis.org/#20-2030): Near Rd 32
-- [2039](https://lookup.usegis.org/#20-2039): Madera Acres, near Baldwin St and Brook Dr W
-- [2040](https://lookup.usegis.org/#20-2040): Chowchilla Cnl, Ave 13 and Ave 14 1/2
-- [2043](https://lookup.usegis.org/#20-2043): Near Garfield Rd
-- [2044](https://lookup.usegis.org/#20-2044): Rd 16, Ave 19 1/2 and Ave 19
-- [2045](https://lookup.usegis.org/#20-2045): Rd 16, Fresno River and Ave 16 1/2
-- [2046](https://lookup.usegis.org/#20-2046): Fresno River, Ave 16 and Rd 17 1/2
-- [2047](https://lookup.usegis.org/#20-2047): Ave 18 1/2, Ave 16 1/2 and Ave 17
-- [2048](https://lookup.usegis.org/#20-2048): Golden State Blvd, Rd 22 and Ave 19 1/2
-- [2049](https://lookup.usegis.org/#20-2049): Madera Acres, near Rhine Dr and Burgundy Dr
-- [2050](https://lookup.usegis.org/#20-2050): Madera Acres, near Melba Dr and Crest Dr
-- [2051](https://lookup.usegis.org/#20-2051): Madera Acres, near Fairfield Dr and Norwalk Dr
-- [2052](https://lookup.usegis.org/#20-2052): Madera Acres, near Ridgedale Dr and El Vado Dr
-- [2053](https://lookup.usegis.org/#20-2053): Madera Acres, near Bedford Dr and Wabash Rd
-- [2054](https://lookup.usegis.org/#20-2054): Madera, near Rd 22 1/2
-- [2055](https://lookup.usegis.org/#20-2055): Madera, near W Cleveland Ave and Ave 15 1/2
-- [2056](https://lookup.usegis.org/#20-2056): Madera, along Rd 23 and Ave 14 1/2
-- [2057](https://lookup.usegis.org/#20-2057): Madera, near Ave 15 and Rd 23
-- [2058](https://lookup.usegis.org/#20-2058): Near Rd 20
-- [2059](https://lookup.usegis.org/#20-2059): Rd 16, Ave 7 1/2 and Ave 6
-- [2060](https://lookup.usegis.org/#20-2060): Ave 12, W Pecan Ave and Rd 25
-- [2061](https://lookup.usegis.org/#20-2061): La Vina, near Ave 11 1/2 and Rd 23 1/2
-- [2062](https://lookup.usegis.org/#20-2062): Along Rd 27 1/2
-- [2063](https://lookup.usegis.org/#20-2063): Ave 5, Ave 6 and Ave 6 1/2
-- [2064](https://lookup.usegis.org/#20-2064): Gravelly Ford Dr, Ave 5 and Ave 4 1/2
-- [2066](https://lookup.usegis.org/#20-2066): Along Ave 9
-- [2067](https://lookup.usegis.org/#20-2067): Ave 10 1/2, Ave 10 3/4 and Rd 21 1/2
-- [2068](https://lookup.usegis.org/#20-2068): Madera, near Rd 22 1/2 and W Cleveland Ave
-- [2069](https://lookup.usegis.org/#20-2069): Ave 16, Rd 19 and Rd 19 1/2
-- [2070](https://lookup.usegis.org/#20-2070): Buttonwillow Slough, Rd 5 1/2 and Rd 6
-- [2071](https://lookup.usegis.org/#20-2071): Eastside Dr, Chowchilla Canal Rd and Firebaugh Blvd
-- [2081](https://lookup.usegis.org/#20-2081): Lincoln Rd, Rd 4 and Kingwood Rd
-- [2082](https://lookup.usegis.org/#20-2082): Ash Slough, Highway 152 and Rd 8
-- [2083](https://lookup.usegis.org/#20-2083): Ashview Canal, Ave 19 1/2 and Ave 19
-- [2084](https://lookup.usegis.org/#20-2084): Rd 9 1/2
-- [2085](https://lookup.usegis.org/#20-2085): Hayes Rd, Berenda Slough and Ave 17
-- [2087](https://lookup.usegis.org/#20-2087): Near Hemlock Rd
-- [2088](https://lookup.usegis.org/#20-2088): Rd 12, Ave 21 and Robertson Blvd
-- [2089](https://lookup.usegis.org/#20-2089): Railroad Ave, Ave 22 1/2 and Robertson Blvd
-- [2090](https://lookup.usegis.org/#20-2090): Ave 19 1/2, Robertson Blvd and Ave 19
-- [2091](https://lookup.usegis.org/#20-2091): Berenda Slough, Ave 18 and Hayes Ct
-- [2092](https://lookup.usegis.org/#20-2092): Ave 17 1/2 and Grant Rd
-- [2093](https://lookup.usegis.org/#20-2093): Near Ave 17
-- [2094](https://lookup.usegis.org/#20-2094): Near Rd 16
-- [2095](https://lookup.usegis.org/#20-2095): Near Rd 16
-- [2096](https://lookup.usegis.org/#20-2096): Along Rd 16
-- [2100](https://lookup.usegis.org/#20-2100): Chowchilla, near Ave 25 1/2 and Hemlock Rd
-- [2101](https://lookup.usegis.org/#20-2101): Chowchilla, near Highway 233 and Rd 13
-- [2102](https://lookup.usegis.org/#20-2102): Rd 15 3/4, Highway 233 and Railroad Dr
-- [2103](https://lookup.usegis.org/#20-2103): Rd 16 and Ave 24
-- [2104](https://lookup.usegis.org/#20-2104): Along Rd 16 and Ave 23 1/2
-- [2105](https://lookup.usegis.org/#20-2105): Fairmead, near Fairmead Blvd and Ave 22 3/4
-- [2106](https://lookup.usegis.org/#20-2106): Fairmead, near Rd 18 1/2
-- [2107](https://lookup.usegis.org/#20-2107): Fairmead, near Highway 99 and Fairmead Blvd
-- [2108](https://lookup.usegis.org/#20-2108): Fairmead, near Rd 21 and Ave 21 1/2
-- [2109](https://lookup.usegis.org/#20-2109): Califa Lateral D, Vanburen Rd and Rd 18
-- [2110](https://lookup.usegis.org/#20-2110): Rd 18, Rd 18 1/2 and Ave 20 1/2
-- [2116](https://lookup.usegis.org/#20-2116): Chowchilla, near Monterey Ave and N 2nd St
-- [2117](https://lookup.usegis.org/#20-2117): Chowchilla, near Sonoma Ave and Ventura Ave
-- [2118](https://lookup.usegis.org/#20-2118): Chowchilla, near N 12th St and N 11th St
-- [2119](https://lookup.usegis.org/#20-2119): Chowchilla, near Santa Cruz Bvd and Phillip Way
-- [2120](https://lookup.usegis.org/#20-2120): Chowchilla, near Cottonwood Dr and Pine St
-- [2121](https://lookup.usegis.org/#20-2121): Chowchilla, near Washington Rd and Myer Dr
-- [2122](https://lookup.usegis.org/#20-2122): Chowchilla, near Calaveras St and Rosehill Dr
-- [2123](https://lookup.usegis.org/#20-2123): Chowchilla, near N 13th St and N 14th St
-- [2124](https://lookup.usegis.org/#20-2124): Chowchilla, near Defender St and Kites Way
-- [2125](https://lookup.usegis.org/#20-2125): Chowchilla, near Truman Dr and Palm Pkwy
-- [2126](https://lookup.usegis.org/#20-2126): Chowchilla, near N 2nd St and N 3rd St
-- [2127](https://lookup.usegis.org/#20-2127): Chowchilla, near Kings Ave and Riverside Ave
-- [2128](https://lookup.usegis.org/#20-2128): Chowchilla, near Orange Ave and Alameda Ave
-- [2129](https://lookup.usegis.org/#20-2129): Chowchilla, near S 14th St and S 13th St
-- [2130](https://lookup.usegis.org/#20-2130): Chowchilla, near Rd 15 1/2 and Ave 24 1/2
-- [2131](https://lookup.usegis.org/#20-2131): Chowchilla, near Golf Dr W and Spyglass Cir
-- [2132](https://lookup.usegis.org/#20-2132): Chowchilla and Fairmead, near Airport Dr and S Chowchilla Blvd
-- [2133](https://lookup.usegis.org/#20-2133): Chowchilla and Fairmead, near Highway 152 and Chowchilla Blvd
-- [2134](https://lookup.usegis.org/#20-2134): Chowchilla, near N 1st St and W Front St
-- [2135](https://lookup.usegis.org/#20-2135): Chowchilla, near Mariposa Ave and S 14th St
-- [2136](https://lookup.usegis.org/#20-2136): Chowchilla, near Colusa Ave and S 11th St
-- [2137](https://lookup.usegis.org/#20-2137): Along Truman Dr
-- [2140](https://lookup.usegis.org/#20-2140): Chowchilla, near Bettencourt St and Ave 27
-- [2142](https://lookup.usegis.org/#20-2142): Chowchilla Blvd and Rd 15
-- [2143](https://lookup.usegis.org/#20-2143): Chowchilla River, Ave 27 and Ave 24 1/2
-- [2144](https://lookup.usegis.org/#20-2144): Along Ave 24 1/2
-- [2145](https://lookup.usegis.org/#20-2145): Chowchilla, near Berenda Reservoir and Santa Fe Dr
-- [2146](https://lookup.usegis.org/#20-2146): Rd 22 and Ave 23
-- [2147](https://lookup.usegis.org/#20-2147): Ave 22
-- [2148](https://lookup.usegis.org/#20-2148): Chowchilla River
-- [2160](https://lookup.usegis.org/#20-2160): Ave 27 1/2, Santa Fe Dr and Berenda Reservoir
-- [2161](https://lookup.usegis.org/#20-2161): Rd 19 and Ave 26
-- [2180](https://lookup.usegis.org/#20-2180): Chowchilla, near Ave 24 and Ave 23
-- [2221](https://lookup.usegis.org/#20-2221): Ave 22 and Ave 23
-- [2222](https://lookup.usegis.org/#20-2222): Berenda Blvd, Masa St and Litt Dr
-- [2223](https://lookup.usegis.org/#20-2223): Near Ave 20 1/2
-- [2224](https://lookup.usegis.org/#20-2224): Country Club Dr
-- [2225](https://lookup.usegis.org/#20-2225): Rd 24, Ave 19 and Foxwood Dr
-- [2226](https://lookup.usegis.org/#20-2226): Rd 24, Ave 20 and Ave 19
-- [2227](https://lookup.usegis.org/#20-2227): Buchanan Rd and Ave 19
-- [2228](https://lookup.usegis.org/#20-2228): Hanover Dr, Buchanan Rd and Ave 19
-- [2229](https://lookup.usegis.org/#20-2229): Dry Creek
-- [2233](https://lookup.usegis.org/#20-2233): Fairmead Blvd and Masa St
-- [2235](https://lookup.usegis.org/#20-2235): Near Highway 99
-- [2240](https://lookup.usegis.org/#20-2240): Madera Acres, along Rd 27 and Ave 19 1/2
-- [2241](https://lookup.usegis.org/#20-2241): Madera Acres, near Varden Dr and Club Dr
-- [2260](https://lookup.usegis.org/#20-2260): Madera, along Rd 23
-- [2261](https://lookup.usegis.org/#20-2261): Madera, near Condor Rd and Aviation Dr
-- [2262](https://lookup.usegis.org/#20-2262): Madera, near Golden State Blvd
-- [2263](https://lookup.usegis.org/#20-2263): Madera
-- [2264](https://lookup.usegis.org/#20-2264): Madera, near N Schnoor St and Ave 16
-- [2265](https://lookup.usegis.org/#20-2265): Madera, along Ave 16 and Golden State Blvd
-- [2266](https://lookup.usegis.org/#20-2266): Madera, near Foxglove Way and Beechwood Way
-- [2267](https://lookup.usegis.org/#20-2267): Madera, near Ave 16 and Golden State Blvd
-- [2268](https://lookup.usegis.org/#20-2268): Madera, near N Gateway Dr
-- [2280](https://lookup.usegis.org/#20-2280): Madera
-- [2300](https://lookup.usegis.org/#20-2300): Rd 27 1/2 and Ave 11 1/2
-- [2900](https://lookup.usegis.org/#20-2900): Madera, near Rd 21 1/2 and Rd 21
-- [3000](https://lookup.usegis.org/#20-3000): Madera, near S Pine St and Almond Ave
-- [3001](https://lookup.usegis.org/#20-3001): Madera, near Highway 145 and Ave 13
-- [3002](https://lookup.usegis.org/#20-3002): Madera, near W Dunham St and Dunham Ave
-- [3003](https://lookup.usegis.org/#20-3003): Madera, near E Almond Ave and E Dunham Ave
-- [3004](https://lookup.usegis.org/#20-3004): Madera, along State Hwy 99 and Hwy 99
-- [3005](https://lookup.usegis.org/#20-3005): Madera, near E Pecan Ave and Gary Ln
-- [3006](https://lookup.usegis.org/#20-3006): Madera, near Glade Ave and Encantada Ave
-- [3007](https://lookup.usegis.org/#20-3007): Madera, near Via Cerioni and Caitlan Dr
-- [3008](https://lookup.usegis.org/#20-3008): Madera, near Monocott Dr and Paintbrush Dr
-- [3009](https://lookup.usegis.org/#20-3009): Madera, near Westgate Dr and Summer Ln
-- [3010](https://lookup.usegis.org/#20-3010): Madera, near S Westberry Blvd and Merlot Ave
-- [3011](https://lookup.usegis.org/#20-3011): Madera, near Shannon Ave and River Pointe
-- [3012](https://lookup.usegis.org/#20-3012): Madera, near Laurel St and Linden St
-- [3013](https://lookup.usegis.org/#20-3013): Madera, near Pointe W and Seasons Ct
-- [3014](https://lookup.usegis.org/#20-3014): Madera, near N Schnoor St and N Schnoor Ave
-- [3015](https://lookup.usegis.org/#20-3015): Madera, near Orchard Ave and W Roberts Ave
-- [3016](https://lookup.usegis.org/#20-3016): Madera, near W Central Ave and Terrace Pl
-- [3017](https://lookup.usegis.org/#20-3017): Madera, near W 3rd St and Shannon St
-- [3018](https://lookup.usegis.org/#20-3018): Madera, near N H St and N G St
-- [3019](https://lookup.usegis.org/#20-3019): Madera, near N I St
-- [3020](https://lookup.usegis.org/#20-3020): Madera, near N Park Dr and S Park Dr
-- [3021](https://lookup.usegis.org/#20-3021): Madera, near N L St and N M St
-- [3022](https://lookup.usegis.org/#20-3022): Madera, near N O St and S O St
-- [3023](https://lookup.usegis.org/#20-3023): Madera, near N G St and N Gateway Dr
-- [3024](https://lookup.usegis.org/#20-3024): Madera, near S I St and S K St
-- [3025](https://lookup.usegis.org/#20-3025): Madera, near W 6th St and S H St
-- [3026](https://lookup.usegis.org/#20-3026): Madera, near S H St and S G St
-- [3027](https://lookup.usegis.org/#20-3027): Madera, near S Gateway Dr and 11th St
-- [3028](https://lookup.usegis.org/#20-3028): Madera, near Asilomar Dr
-- [3029](https://lookup.usegis.org/#20-3029): Madera, near N Gateway Dr
-- [3030](https://lookup.usegis.org/#20-3030): Ave 12 1/2, Rd 25 1/2 and Rd 26
-- [3031](https://lookup.usegis.org/#20-3031): Madera, near Rd 26 1/2 and Ave 12 1/4
-- [3032](https://lookup.usegis.org/#20-3032): Madera, near W 5th St and Fairview Ave
-- [3033](https://lookup.usegis.org/#20-3033): Madera, near N I St and W 4th St
-- [3034](https://lookup.usegis.org/#20-3034): Madera, near N N St
-- [3035](https://lookup.usegis.org/#20-3035): Madera, near N Pine St and N O St
-- [3040](https://lookup.usegis.org/#20-3040): Madera, near Ave 13 3/4 and S Granada Dr
-- [3041](https://lookup.usegis.org/#20-3041): Along Rd 24
-- [3042](https://lookup.usegis.org/#20-3042): Near Ren Way
-- [3060](https://lookup.usegis.org/#20-3060): W Pecan Ave
-- [3900](https://lookup.usegis.org/#20-3900): Along 13 1/2 Ave and Almond Ave
-- [4000](https://lookup.usegis.org/#20-4000): Parksdale, near Lada Ave and Cedar St
-- [4001](https://lookup.usegis.org/#20-4001): Parksdale, near Fern St and Robbins Ln
-- [4002](https://lookup.usegis.org/#20-4002): Parksdale, near Hai Ln and Rd 29
-- [4003](https://lookup.usegis.org/#20-4003): Parksdale, near Aretha St and Azalea Ave
-- [4004](https://lookup.usegis.org/#20-4004): Parksdale, near Cronin St and Wood St
-- [4005](https://lookup.usegis.org/#20-4005): Parksdale, near Cholla Ave and Saquro Ave
-- [4006](https://lookup.usegis.org/#20-4006): Parksdale, near Ave 14 1/2
-- [4007](https://lookup.usegis.org/#20-4007): Parksdale, near Rd 29 1/4 and Parksdale Dr
-- [4008](https://lookup.usegis.org/#20-4008): Parksdale, near Rd 29 1/4 and Rd 29 1/2
-- [4009](https://lookup.usegis.org/#20-4009): Parksdale, near Ward St and Rd 28 3/4
-- [4019](https://lookup.usegis.org/#20-4019): Barcelona Way
-- [4020](https://lookup.usegis.org/#20-4020): Madera, near Lacreta Ave and Adanac Way
-- [4021](https://lookup.usegis.org/#20-4021): Madera, near Wessmith Way and E Cleveland Ave
-- [4022](https://lookup.usegis.org/#20-4022): Madera, near Segovia Way and San Sebastian Way
-- [4023](https://lookup.usegis.org/#20-4023): Madera, near E Cleveland Ave and Sherwood Way
-- [4025](https://lookup.usegis.org/#20-4025): Madera, near E Rush St and E South St
-- [4026](https://lookup.usegis.org/#20-4026): Madera, near Garfield Ave and Daulton Ave
-- [4027](https://lookup.usegis.org/#20-4027): Madera, near Tulare St and E Lincoln Ave
-- [4028](https://lookup.usegis.org/#20-4028): Madera
-- [4029](https://lookup.usegis.org/#20-4029): Madera, near N E St and N D St
-- [4030](https://lookup.usegis.org/#20-4030): Madera, near E 6th St and Washington Ave
-- [4031](https://lookup.usegis.org/#20-4031): Madera, near Lyons St and E 5th St
-- [4033](https://lookup.usegis.org/#20-4033): Madera, near Tozer St
-- [4034](https://lookup.usegis.org/#20-4034): Madera, near Storey Rd and Azure Dr
-- [4035](https://lookup.usegis.org/#20-4035): Madera, along S E St
-- [4036](https://lookup.usegis.org/#20-4036): Madera, near S E St
-- [4037](https://lookup.usegis.org/#20-4037): Madera, near S C St and E 7th St
-- [4038](https://lookup.usegis.org/#20-4038): Madera, near E 11th St and E 10th St
-- [4039](https://lookup.usegis.org/#20-4039): Madera, near Sunrise Ave and Lilly St
-- [4040](https://lookup.usegis.org/#20-4040): Madera, near Roosevelt St and Roosevelt Ave
-- [4041](https://lookup.usegis.org/#20-4041): Madera, near Hull Ave and Hull St
-- [4042](https://lookup.usegis.org/#20-4042): Madera, near S Knox St and Rd 27 3/4
-- [4043](https://lookup.usegis.org/#20-4043): Madera, near E 9th St
-- [4044](https://lookup.usegis.org/#20-4044): Madera, near E 9th St
-- [4050](https://lookup.usegis.org/#20-4050): Near State Hwy 145
-- [4051](https://lookup.usegis.org/#20-4051): Raymond Rd
-- [4052](https://lookup.usegis.org/#20-4052): Madera, near Watson St and Ave 15
-- [4053](https://lookup.usegis.org/#20-4053): Ave 14 1/2 and Rd 28 1/2
-- [4054](https://lookup.usegis.org/#20-4054): Ave 14 and Rd 28 1/2
-- [4056](https://lookup.usegis.org/#20-4056): Near Ave 13 1/2
-- [4060](https://lookup.usegis.org/#20-4060): Echo St and Ave 16
-- [4061](https://lookup.usegis.org/#20-4061): Madera, near E Kennedy St
-- [5000](https://lookup.usegis.org/#20-5000): Skyview Rd, Brookhill Rd and Huntington Rd
-- [5001](https://lookup.usegis.org/#20-5001): Rolling Hills, near N 41 Ftrd E and Ave 14
-- [5002](https://lookup.usegis.org/#20-5002): Bonny Kerry Dr, Bonny-Kerry Ln and Rose of Trallee Pl
-- [5003](https://lookup.usegis.org/#20-5003): Along Rd 39 1/2
-- [5004](https://lookup.usegis.org/#20-5004): Near State Hwy 41
-- [5020](https://lookup.usegis.org/#20-5020): Yosemite Lakes, near Rd 211 and O'Neals Rd
-- [5021](https://lookup.usegis.org/#20-5021): North Fork, near Rd 8066 and Lake Moic
-- [5022](https://lookup.usegis.org/#20-5022): North Fork, near Rd 224 and Bonnie B Rd
-- [5023](https://lookup.usegis.org/#20-5023): North Fork, near Rd 225 and Corrine Lake
-- [5024](https://lookup.usegis.org/#20-5024): North Fork, near Whisky Snowmobile Trails Rd and Nydiver Lakes
-- [5025](https://lookup.usegis.org/#20-5025): Treasure Hills Dr, Killarney Dr and Hillside Rd
-- [5026](https://lookup.usegis.org/#20-5026): Rd 8082
-- [5040](https://lookup.usegis.org/#20-5040): Oakhurst, near Star Lakes and 6S10
-- [5041](https://lookup.usegis.org/#20-5041): Oakhurst and Bass Lake, near Chilkoot Lake and Bass Lake
-- [5042](https://lookup.usegis.org/#20-5042): Ahwahnee and Nipinnawasee, near Rd 628 and Bissett Station Rd
-- [5043](https://lookup.usegis.org/#20-5043): Oakhurst, near Rd 425A and Stage Coach Rd
-- [5044](https://lookup.usegis.org/#20-5044): Oakhurst, near Rd 426 and Indian Springs Rd
-- [5046](https://lookup.usegis.org/#20-5046): Ahwahnee and Oakhurst, near Indian Rock Rd and Goldside Dr
-- [5047](https://lookup.usegis.org/#20-5047): Oakhurst and Ahwahnee, near Potter Ridge Fire Rd and Rd 600
-- [5048](https://lookup.usegis.org/#20-5048): Oakhurst, near Falcon View Rd and Rd 423
-- [5049](https://lookup.usegis.org/#20-5049): Oakhurst and North Fork, near Thornberry Rd and Rd 420
-- [5060](https://lookup.usegis.org/#20-5060): Yosemite Lakes and Coarsegold, near Revis Rd and N Dome Dr
-- [5061](https://lookup.usegis.org/#20-5061): Coarsegold and Yosemite Lakes, near Chukchansi Lake and Rd 415
-- [5062](https://lookup.usegis.org/#20-5062): Coarsegold, near Rd 416 and Spinelli Rd
-- [5063](https://lookup.usegis.org/#20-5063): Coarsegold, near Wells Rd and Rd 8079
-- [5078](https://lookup.usegis.org/#20-5078): Near Grub Gulch Rd
-- [5080](https://lookup.usegis.org/#20-5080): Yosemite Lakes, near Madera Equalization Reservoir and Hensley Lake
-- [5081](https://lookup.usegis.org/#20-5081): Along E Robertson Blvd and Greenhills Blvd
-- [5083](https://lookup.usegis.org/#20-5083): Rd 800, Bailey Flats Rd and Rd 812
-- [5084](https://lookup.usegis.org/#20-5084): Hidden Springs Rd, Rd 8085 and Grub Gulch Rd
-- [5100](https://lookup.usegis.org/#20-5100): Highway 145, River Rd and Rd 33
-- [5120](https://lookup.usegis.org/#20-5120): River Rd, Rabbit Hill and Rd 603
-- [5140](https://lookup.usegis.org/#20-5140): Near Shari Ln
-- [5141](https://lookup.usegis.org/#20-5141): Del Mar Rd, Olympia Rd and Brightwood Rd
-- [5142](https://lookup.usegis.org/#20-5142): Shari Ln, Melrose Ct and Ave 22
-- [5160](https://lookup.usegis.org/#20-5160): Valley View Rd, Steward Rd and Dennis Rd
-- [5161](https://lookup.usegis.org/#20-5161): Ave 20 1/2, Co Rd 29 and Ave 19 1/2
-- [5168](https://lookup.usegis.org/#20-5168): Near Pacific Dr
-- [5180](https://lookup.usegis.org/#20-5180): Near Ave 21
-- [5181](https://lookup.usegis.org/#20-5181): Rd 28 1/2, Dry Creek and Raymond Rd
-- [5183](https://lookup.usegis.org/#20-5183): Elmwood Rd, Beechwood Rd and Rancho Ave
-- [5200](https://lookup.usegis.org/#20-5200): Ave 26 1/2, Aveunue 26 and Ave 27
-- [5201](https://lookup.usegis.org/#20-5201): Ave 23, Broadway and Ave 24 1/2
-- [5202](https://lookup.usegis.org/#20-5202): Sharon St, Santa Fe Dr and Grant Ave
-- [5203](https://lookup.usegis.org/#20-5203): El Caminito Ct, Stolley Ln and Blue Ct
-- [5204](https://lookup.usegis.org/#20-5204): Ave 22 1/2 and Ave 22
-- [5220](https://lookup.usegis.org/#20-5220): Ave 28, Ave 27 3/4 and E Robertson Blvd
-- [5221](https://lookup.usegis.org/#20-5221): Ave 25, Rd 25 and Rd 24
-- [5222](https://lookup.usegis.org/#20-5222): Along Rd 25 1/2
-- [5224](https://lookup.usegis.org/#20-5224): Country Club Dr
-- [5225](https://lookup.usegis.org/#20-5225): Country Club Dr and Ave 23
-- [5240](https://lookup.usegis.org/#20-5240): Rd 26, Ave 28 and Rd 24
-- [5241](https://lookup.usegis.org/#20-5241): Rd 26 and Greenhills Blvd
+- [1000](https://lookup.usegis.org/#ca-20-1000): Rd 39 1/2, Ave 15 and Rd 38
+- [1001](https://lookup.usegis.org/#ca-20-1001): Bonadelle Ranchos, near Ave 15 and Rd 39 1/2
+- [1002](https://lookup.usegis.org/#ca-20-1002): Rolling Hills, near Rd 40 and Rd 38
+- [1003](https://lookup.usegis.org/#ca-20-1003): Rolling Hills, near Root Creek Pkwy W and Riverstone Blvd SW
+- [1020](https://lookup.usegis.org/#ca-20-1020): Bonadelle Ranchos, near La Canada Rd and Anaconda Rd
+- [1021](https://lookup.usegis.org/#ca-20-1021): Bonadelle Ranchos, near Kenneth Ave and Pauline Ave
+- [1022](https://lookup.usegis.org/#ca-20-1022): Bonadelle Ranchos, near Bonadelle Ave and John Albert Dr
+- [1023](https://lookup.usegis.org/#ca-20-1023): Bonadelle Ranchos, near Rd 35 and Ave 13 1/4
+- [1024](https://lookup.usegis.org/#ca-20-1024): Ave 13 1/2 and Ave 14
+- [1025](https://lookup.usegis.org/#ca-20-1025): Bonadelle Ranchos and Madera Ranchos, near Manon Ave and Ave 351/2
+- [1026](https://lookup.usegis.org/#ca-20-1026): Madera Ranchos, near Cloverleaf Ave and Marciel Ave
+- [1027](https://lookup.usegis.org/#ca-20-1027): Madera Ranchos, near Berkshire Dr and Kensington Dr
+- [1028](https://lookup.usegis.org/#ca-20-1028): Near Ave 12
+- [1029](https://lookup.usegis.org/#ca-20-1029): Rd 33 1/2, Root Creek Rd and Ave 12
+- [1030](https://lookup.usegis.org/#ca-20-1030): Rd 36
+- [1031](https://lookup.usegis.org/#ca-20-1031): Ave 9 and Rd 35
+- [1040](https://lookup.usegis.org/#ca-20-1040): Rd 28 1/2
+- [1041](https://lookup.usegis.org/#ca-20-1041): Madera Lake, Island Dr and Rd 30 1/2
+- [1042](https://lookup.usegis.org/#ca-20-1042): Arizona Ave, Oregon Ave and Amador St
+- [1043](https://lookup.usegis.org/#ca-20-1043): Near State Hwy 145
+- [1044](https://lookup.usegis.org/#ca-20-1044): Ave 15, Rd 400 and Donald Ave
+- [1047](https://lookup.usegis.org/#ca-20-1047): Bonadelle Ranchos, near Rd 34 1/2 and Ave 13
+- [1048](https://lookup.usegis.org/#ca-20-1048): Santa Fe Dr
+- [1049](https://lookup.usegis.org/#ca-20-1049): Ave 12, Pecan Ln and Rd 30 1/2
+- [1050](https://lookup.usegis.org/#ca-20-1050): Pecan Ln, Rd 29 and Ave 12 1/2
+- [1060](https://lookup.usegis.org/#ca-20-1060): Near River Rd
+- [1080](https://lookup.usegis.org/#ca-20-1080): Ave 16 1/4, Island Dr and Bridle Ln
+- [1081](https://lookup.usegis.org/#ca-20-1081): Near State Hwy 145
+- [1082](https://lookup.usegis.org/#ca-20-1082): Along Ave 16 1/4
+- [1083](https://lookup.usegis.org/#ca-20-1083): Along Rd 29 and Ave 15 1/2
+- [1100](https://lookup.usegis.org/#ca-20-1100): Parkwood, near Parkwood Ave and Perkins Rd
+- [1101](https://lookup.usegis.org/#ca-20-1101): Parkwood and Madera, near Raymond Thomas Rd and Raymond Thomas Pl
+- [1120](https://lookup.usegis.org/#ca-20-1120): Ave 29 and Golden State Blvd
+- [1140](https://lookup.usegis.org/#ca-20-1140): Borden St and Ave 12 1/4
+- [1160](https://lookup.usegis.org/#ca-20-1160): Madera, near Rd 28 1/4 and S Tangerine Ave
+- [1161](https://lookup.usegis.org/#ca-20-1161): Madera, near Pecan Ln and Rd 29
+- [1162](https://lookup.usegis.org/#ca-20-1162): Madera, near Pecan Ln and Ave 12 1/2
+- [1178](https://lookup.usegis.org/#ca-20-1178): Madera, near Adell St and E Adell St
+- [1179](https://lookup.usegis.org/#ca-20-1179): Madera, near E Clark St and Clark St
+- [1180](https://lookup.usegis.org/#ca-20-1180): Madera, near Clark St and Cardwell St
+- [1181](https://lookup.usegis.org/#ca-20-1181): Madera, near Sharon Blvd and W Sherwood Way
+- [1182](https://lookup.usegis.org/#ca-20-1182): Madera, near Country Club Dr and Winding Dirt Rd
+- [1183](https://lookup.usegis.org/#ca-20-1183): Madera, near Noreen Way and Lucia Way
+- [1184](https://lookup.usegis.org/#ca-20-1184): Along Adell St
+- [1185](https://lookup.usegis.org/#ca-20-1185): Madera, near Dellavalle Ave and Nebraska Ave
+- [1186](https://lookup.usegis.org/#ca-20-1186): Madera, near Toronado Dr and Phillip St
+- [1187](https://lookup.usegis.org/#ca-20-1187): Madera, near Sierra St and Columbia St
+- [1188](https://lookup.usegis.org/#ca-20-1188): Madera, near N Lake St and E Clark St
+- [1189](https://lookup.usegis.org/#ca-20-1189): Madera, near E Ashlan Way and Rogers St
+- [1190](https://lookup.usegis.org/#ca-20-1190): Madera, near E Sherwood Way and Wessmith Way
+- [1191](https://lookup.usegis.org/#ca-20-1191): Madera, near Austin St and Green Way
+- [1200](https://lookup.usegis.org/#ca-20-1200): Ave 20 1/2 and Rd 28
+- [1201](https://lookup.usegis.org/#ca-20-1201): Rd 27
+- [1203](https://lookup.usegis.org/#ca-20-1203): Rd 27, Ave 20 and Rd 28
+- [1204](https://lookup.usegis.org/#ca-20-1204): Rd 27, Lake St and Harper Blvd
+- [1205](https://lookup.usegis.org/#ca-20-1205): Western Way and Pacific Dr
+- [1206](https://lookup.usegis.org/#ca-20-1206): Amador St, Oregon Ave and Ave 17
+- [1220](https://lookup.usegis.org/#ca-20-1220): Madera Acres, near El Paso Rd and Haley Way
+- [1221](https://lookup.usegis.org/#ca-20-1221): Madera Acres and Madera, near Camden Dr and Daley Rd
+- [1222](https://lookup.usegis.org/#ca-20-1222): N D St, E Adell St and Austin St
+- [1240](https://lookup.usegis.org/#ca-20-1240): Madera and Madera Acres, near Arnold Way and Sharon Blvd
+- [1901](https://lookup.usegis.org/#ca-20-1901): Rd 35
+- [2008](https://lookup.usegis.org/#ca-20-2008): Near Ave 5
+- [2009](https://lookup.usegis.org/#ca-20-2009): Rd 30, Rd 29 1/2 and Rd 31 1/2
+- [2010](https://lookup.usegis.org/#ca-20-2010): Rd 28, Rd 28 1/2 and Ave 11
+- [2011](https://lookup.usegis.org/#ca-20-2011): Rd 33, Rd 30 1/2 and Rd 34
+- [2012](https://lookup.usegis.org/#ca-20-2012): Ave 10
+- [2013](https://lookup.usegis.org/#ca-20-2013): Near Ave 8
+- [2014](https://lookup.usegis.org/#ca-20-2014): Ave 7, San Joaquin River and Rd 34
+- [2015](https://lookup.usegis.org/#ca-20-2015): Along Ave 5
+- [2016](https://lookup.usegis.org/#ca-20-2016): Along Ave 5 1/2
+- [2020](https://lookup.usegis.org/#ca-20-2020): Ave 8 1/2, Ave 7 3/4 and S Granada Dr
+- [2021](https://lookup.usegis.org/#ca-20-2021): Along Madera Ave and River Grove Ln
+- [2022](https://lookup.usegis.org/#ca-20-2022): Ave 5 1/2, Highway 145 and Ave 6 1/2
+- [2023](https://lookup.usegis.org/#ca-20-2023): Rd 26 3/4
+- [2024](https://lookup.usegis.org/#ca-20-2024): Near Golden State Blvd
+- [2025](https://lookup.usegis.org/#ca-20-2025): Near Ave 5 1/2
+- [2027](https://lookup.usegis.org/#ca-20-2027): Along Rd 29 1/2
+- [2028](https://lookup.usegis.org/#ca-20-2028): Near Ave 6
+- [2029](https://lookup.usegis.org/#ca-20-2029): San Joaquin River and Rd 31
+- [2030](https://lookup.usegis.org/#ca-20-2030): Near Rd 32
+- [2039](https://lookup.usegis.org/#ca-20-2039): Madera Acres, near Baldwin St and Brook Dr W
+- [2040](https://lookup.usegis.org/#ca-20-2040): Chowchilla Cnl, Ave 13 and Ave 14 1/2
+- [2043](https://lookup.usegis.org/#ca-20-2043): Near Garfield Rd
+- [2044](https://lookup.usegis.org/#ca-20-2044): Rd 16, Ave 19 1/2 and Ave 19
+- [2045](https://lookup.usegis.org/#ca-20-2045): Rd 16, Fresno River and Ave 16 1/2
+- [2046](https://lookup.usegis.org/#ca-20-2046): Fresno River, Ave 16 and Rd 17 1/2
+- [2047](https://lookup.usegis.org/#ca-20-2047): Ave 18 1/2, Ave 16 1/2 and Ave 17
+- [2048](https://lookup.usegis.org/#ca-20-2048): Golden State Blvd, Rd 22 and Ave 19 1/2
+- [2049](https://lookup.usegis.org/#ca-20-2049): Madera Acres, near Rhine Dr and Burgundy Dr
+- [2050](https://lookup.usegis.org/#ca-20-2050): Madera Acres, near Melba Dr and Crest Dr
+- [2051](https://lookup.usegis.org/#ca-20-2051): Madera Acres, near Fairfield Dr and Norwalk Dr
+- [2052](https://lookup.usegis.org/#ca-20-2052): Madera Acres, near Ridgedale Dr and El Vado Dr
+- [2053](https://lookup.usegis.org/#ca-20-2053): Madera Acres, near Bedford Dr and Wabash Rd
+- [2054](https://lookup.usegis.org/#ca-20-2054): Madera, near Rd 22 1/2
+- [2055](https://lookup.usegis.org/#ca-20-2055): Madera, near W Cleveland Ave and Ave 15 1/2
+- [2056](https://lookup.usegis.org/#ca-20-2056): Madera, along Rd 23 and Ave 14 1/2
+- [2057](https://lookup.usegis.org/#ca-20-2057): Madera, near Ave 15 and Rd 23
+- [2058](https://lookup.usegis.org/#ca-20-2058): Near Rd 20
+- [2059](https://lookup.usegis.org/#ca-20-2059): Rd 16, Ave 7 1/2 and Ave 6
+- [2060](https://lookup.usegis.org/#ca-20-2060): Ave 12, W Pecan Ave and Rd 25
+- [2061](https://lookup.usegis.org/#ca-20-2061): La Vina, near Ave 11 1/2 and Rd 23 1/2
+- [2062](https://lookup.usegis.org/#ca-20-2062): Along Rd 27 1/2
+- [2063](https://lookup.usegis.org/#ca-20-2063): Ave 5, Ave 6 and Ave 6 1/2
+- [2064](https://lookup.usegis.org/#ca-20-2064): Gravelly Ford Dr, Ave 5 and Ave 4 1/2
+- [2066](https://lookup.usegis.org/#ca-20-2066): Along Ave 9
+- [2067](https://lookup.usegis.org/#ca-20-2067): Ave 10 1/2, Ave 10 3/4 and Rd 21 1/2
+- [2068](https://lookup.usegis.org/#ca-20-2068): Madera, near Rd 22 1/2 and W Cleveland Ave
+- [2069](https://lookup.usegis.org/#ca-20-2069): Ave 16, Rd 19 and Rd 19 1/2
+- [2070](https://lookup.usegis.org/#ca-20-2070): Buttonwillow Slough, Rd 5 1/2 and Rd 6
+- [2071](https://lookup.usegis.org/#ca-20-2071): Eastside Dr, Chowchilla Canal Rd and Firebaugh Blvd
+- [2081](https://lookup.usegis.org/#ca-20-2081): Lincoln Rd, Rd 4 and Kingwood Rd
+- [2082](https://lookup.usegis.org/#ca-20-2082): Ash Slough, Highway 152 and Rd 8
+- [2083](https://lookup.usegis.org/#ca-20-2083): Ashview Canal, Ave 19 1/2 and Ave 19
+- [2084](https://lookup.usegis.org/#ca-20-2084): Rd 9 1/2
+- [2085](https://lookup.usegis.org/#ca-20-2085): Hayes Rd, Berenda Slough and Ave 17
+- [2087](https://lookup.usegis.org/#ca-20-2087): Near Hemlock Rd
+- [2088](https://lookup.usegis.org/#ca-20-2088): Rd 12, Ave 21 and Robertson Blvd
+- [2089](https://lookup.usegis.org/#ca-20-2089): Railroad Ave, Ave 22 1/2 and Robertson Blvd
+- [2090](https://lookup.usegis.org/#ca-20-2090): Ave 19 1/2, Robertson Blvd and Ave 19
+- [2091](https://lookup.usegis.org/#ca-20-2091): Berenda Slough, Ave 18 and Hayes Ct
+- [2092](https://lookup.usegis.org/#ca-20-2092): Ave 17 1/2 and Grant Rd
+- [2093](https://lookup.usegis.org/#ca-20-2093): Near Ave 17
+- [2094](https://lookup.usegis.org/#ca-20-2094): Near Rd 16
+- [2095](https://lookup.usegis.org/#ca-20-2095): Near Rd 16
+- [2096](https://lookup.usegis.org/#ca-20-2096): Along Rd 16
+- [2100](https://lookup.usegis.org/#ca-20-2100): Chowchilla, near Ave 25 1/2 and Hemlock Rd
+- [2101](https://lookup.usegis.org/#ca-20-2101): Chowchilla, near Highway 233 and Rd 13
+- [2102](https://lookup.usegis.org/#ca-20-2102): Rd 15 3/4, Highway 233 and Railroad Dr
+- [2103](https://lookup.usegis.org/#ca-20-2103): Rd 16 and Ave 24
+- [2104](https://lookup.usegis.org/#ca-20-2104): Along Rd 16 and Ave 23 1/2
+- [2105](https://lookup.usegis.org/#ca-20-2105): Fairmead, near Fairmead Blvd and Ave 22 3/4
+- [2106](https://lookup.usegis.org/#ca-20-2106): Fairmead, near Rd 18 1/2
+- [2107](https://lookup.usegis.org/#ca-20-2107): Fairmead, near Highway 99 and Fairmead Blvd
+- [2108](https://lookup.usegis.org/#ca-20-2108): Fairmead, near Rd 21 and Ave 21 1/2
+- [2109](https://lookup.usegis.org/#ca-20-2109): Califa Lateral D, Vanburen Rd and Rd 18
+- [2110](https://lookup.usegis.org/#ca-20-2110): Rd 18, Rd 18 1/2 and Ave 20 1/2
+- [2116](https://lookup.usegis.org/#ca-20-2116): Chowchilla, near Monterey Ave and N 2nd St
+- [2117](https://lookup.usegis.org/#ca-20-2117): Chowchilla, near Sonoma Ave and Ventura Ave
+- [2118](https://lookup.usegis.org/#ca-20-2118): Chowchilla, near N 12th St and N 11th St
+- [2119](https://lookup.usegis.org/#ca-20-2119): Chowchilla, near Santa Cruz Bvd and Phillip Way
+- [2120](https://lookup.usegis.org/#ca-20-2120): Chowchilla, near Cottonwood Dr and Pine St
+- [2121](https://lookup.usegis.org/#ca-20-2121): Chowchilla, near Washington Rd and Myer Dr
+- [2122](https://lookup.usegis.org/#ca-20-2122): Chowchilla, near Calaveras St and Rosehill Dr
+- [2123](https://lookup.usegis.org/#ca-20-2123): Chowchilla, near N 13th St and N 14th St
+- [2124](https://lookup.usegis.org/#ca-20-2124): Chowchilla, near Defender St and Kites Way
+- [2125](https://lookup.usegis.org/#ca-20-2125): Chowchilla, near Truman Dr and Palm Pkwy
+- [2126](https://lookup.usegis.org/#ca-20-2126): Chowchilla, near N 2nd St and N 3rd St
+- [2127](https://lookup.usegis.org/#ca-20-2127): Chowchilla, near Kings Ave and Riverside Ave
+- [2128](https://lookup.usegis.org/#ca-20-2128): Chowchilla, near Orange Ave and Alameda Ave
+- [2129](https://lookup.usegis.org/#ca-20-2129): Chowchilla, near S 14th St and S 13th St
+- [2130](https://lookup.usegis.org/#ca-20-2130): Chowchilla, near Rd 15 1/2 and Ave 24 1/2
+- [2131](https://lookup.usegis.org/#ca-20-2131): Chowchilla, near Golf Dr W and Spyglass Cir
+- [2132](https://lookup.usegis.org/#ca-20-2132): Chowchilla and Fairmead, near Airport Dr and S Chowchilla Blvd
+- [2133](https://lookup.usegis.org/#ca-20-2133): Chowchilla and Fairmead, near Highway 152 and Chowchilla Blvd
+- [2134](https://lookup.usegis.org/#ca-20-2134): Chowchilla, near N 1st St and W Front St
+- [2135](https://lookup.usegis.org/#ca-20-2135): Chowchilla, near Mariposa Ave and S 14th St
+- [2136](https://lookup.usegis.org/#ca-20-2136): Chowchilla, near Colusa Ave and S 11th St
+- [2137](https://lookup.usegis.org/#ca-20-2137): Along Truman Dr
+- [2140](https://lookup.usegis.org/#ca-20-2140): Chowchilla, near Bettencourt St and Ave 27
+- [2142](https://lookup.usegis.org/#ca-20-2142): Chowchilla Blvd and Rd 15
+- [2143](https://lookup.usegis.org/#ca-20-2143): Chowchilla River, Ave 27 and Ave 24 1/2
+- [2144](https://lookup.usegis.org/#ca-20-2144): Along Ave 24 1/2
+- [2145](https://lookup.usegis.org/#ca-20-2145): Chowchilla, near Berenda Reservoir and Santa Fe Dr
+- [2146](https://lookup.usegis.org/#ca-20-2146): Rd 22 and Ave 23
+- [2147](https://lookup.usegis.org/#ca-20-2147): Ave 22
+- [2148](https://lookup.usegis.org/#ca-20-2148): Chowchilla River
+- [2160](https://lookup.usegis.org/#ca-20-2160): Ave 27 1/2, Santa Fe Dr and Berenda Reservoir
+- [2161](https://lookup.usegis.org/#ca-20-2161): Rd 19 and Ave 26
+- [2180](https://lookup.usegis.org/#ca-20-2180): Chowchilla, near Ave 24 and Ave 23
+- [2221](https://lookup.usegis.org/#ca-20-2221): Ave 22 and Ave 23
+- [2222](https://lookup.usegis.org/#ca-20-2222): Berenda Blvd, Masa St and Litt Dr
+- [2223](https://lookup.usegis.org/#ca-20-2223): Near Ave 20 1/2
+- [2224](https://lookup.usegis.org/#ca-20-2224): Country Club Dr
+- [2225](https://lookup.usegis.org/#ca-20-2225): Rd 24, Ave 19 and Foxwood Dr
+- [2226](https://lookup.usegis.org/#ca-20-2226): Rd 24, Ave 20 and Ave 19
+- [2227](https://lookup.usegis.org/#ca-20-2227): Buchanan Rd and Ave 19
+- [2228](https://lookup.usegis.org/#ca-20-2228): Hanover Dr, Buchanan Rd and Ave 19
+- [2229](https://lookup.usegis.org/#ca-20-2229): Dry Creek
+- [2233](https://lookup.usegis.org/#ca-20-2233): Fairmead Blvd and Masa St
+- [2235](https://lookup.usegis.org/#ca-20-2235): Near Highway 99
+- [2240](https://lookup.usegis.org/#ca-20-2240): Madera Acres, along Rd 27 and Ave 19 1/2
+- [2241](https://lookup.usegis.org/#ca-20-2241): Madera Acres, near Varden Dr and Club Dr
+- [2260](https://lookup.usegis.org/#ca-20-2260): Madera, along Rd 23
+- [2261](https://lookup.usegis.org/#ca-20-2261): Madera, near Condor Rd and Aviation Dr
+- [2262](https://lookup.usegis.org/#ca-20-2262): Madera, near Golden State Blvd
+- [2263](https://lookup.usegis.org/#ca-20-2263): Madera
+- [2264](https://lookup.usegis.org/#ca-20-2264): Madera, near N Schnoor St and Ave 16
+- [2265](https://lookup.usegis.org/#ca-20-2265): Madera, along Ave 16 and Golden State Blvd
+- [2266](https://lookup.usegis.org/#ca-20-2266): Madera, near Foxglove Way and Beechwood Way
+- [2267](https://lookup.usegis.org/#ca-20-2267): Madera, near Ave 16 and Golden State Blvd
+- [2268](https://lookup.usegis.org/#ca-20-2268): Madera, near N Gateway Dr
+- [2280](https://lookup.usegis.org/#ca-20-2280): Madera
+- [2300](https://lookup.usegis.org/#ca-20-2300): Rd 27 1/2 and Ave 11 1/2
+- [2900](https://lookup.usegis.org/#ca-20-2900): Madera, near Rd 21 1/2 and Rd 21
+- [3000](https://lookup.usegis.org/#ca-20-3000): Madera, near S Pine St and Almond Ave
+- [3001](https://lookup.usegis.org/#ca-20-3001): Madera, near Highway 145 and Ave 13
+- [3002](https://lookup.usegis.org/#ca-20-3002): Madera, near W Dunham St and Dunham Ave
+- [3003](https://lookup.usegis.org/#ca-20-3003): Madera, near E Almond Ave and E Dunham Ave
+- [3004](https://lookup.usegis.org/#ca-20-3004): Madera, along State Hwy 99 and Hwy 99
+- [3005](https://lookup.usegis.org/#ca-20-3005): Madera, near E Pecan Ave and Gary Ln
+- [3006](https://lookup.usegis.org/#ca-20-3006): Madera, near Glade Ave and Encantada Ave
+- [3007](https://lookup.usegis.org/#ca-20-3007): Madera, near Via Cerioni and Caitlan Dr
+- [3008](https://lookup.usegis.org/#ca-20-3008): Madera, near Monocott Dr and Paintbrush Dr
+- [3009](https://lookup.usegis.org/#ca-20-3009): Madera, near Westgate Dr and Summer Ln
+- [3010](https://lookup.usegis.org/#ca-20-3010): Madera, near S Westberry Blvd and Merlot Ave
+- [3011](https://lookup.usegis.org/#ca-20-3011): Madera, near Shannon Ave and River Pointe
+- [3012](https://lookup.usegis.org/#ca-20-3012): Madera, near Laurel St and Linden St
+- [3013](https://lookup.usegis.org/#ca-20-3013): Madera, near Pointe W and Seasons Ct
+- [3014](https://lookup.usegis.org/#ca-20-3014): Madera, near N Schnoor St and N Schnoor Ave
+- [3015](https://lookup.usegis.org/#ca-20-3015): Madera, near Orchard Ave and W Roberts Ave
+- [3016](https://lookup.usegis.org/#ca-20-3016): Madera, near W Central Ave and Terrace Pl
+- [3017](https://lookup.usegis.org/#ca-20-3017): Madera, near W 3rd St and Shannon St
+- [3018](https://lookup.usegis.org/#ca-20-3018): Madera, near N H St and N G St
+- [3019](https://lookup.usegis.org/#ca-20-3019): Madera, near N I St
+- [3020](https://lookup.usegis.org/#ca-20-3020): Madera, near N Park Dr and S Park Dr
+- [3021](https://lookup.usegis.org/#ca-20-3021): Madera, near N L St and N M St
+- [3022](https://lookup.usegis.org/#ca-20-3022): Madera, near N O St and S O St
+- [3023](https://lookup.usegis.org/#ca-20-3023): Madera, near N G St and N Gateway Dr
+- [3024](https://lookup.usegis.org/#ca-20-3024): Madera, near S I St and S K St
+- [3025](https://lookup.usegis.org/#ca-20-3025): Madera, near W 6th St and S H St
+- [3026](https://lookup.usegis.org/#ca-20-3026): Madera, near S H St and S G St
+- [3027](https://lookup.usegis.org/#ca-20-3027): Madera, near S Gateway Dr and 11th St
+- [3028](https://lookup.usegis.org/#ca-20-3028): Madera, near Asilomar Dr
+- [3029](https://lookup.usegis.org/#ca-20-3029): Madera, near N Gateway Dr
+- [3030](https://lookup.usegis.org/#ca-20-3030): Ave 12 1/2, Rd 25 1/2 and Rd 26
+- [3031](https://lookup.usegis.org/#ca-20-3031): Madera, near Rd 26 1/2 and Ave 12 1/4
+- [3032](https://lookup.usegis.org/#ca-20-3032): Madera, near W 5th St and Fairview Ave
+- [3033](https://lookup.usegis.org/#ca-20-3033): Madera, near N I St and W 4th St
+- [3034](https://lookup.usegis.org/#ca-20-3034): Madera, near N N St
+- [3035](https://lookup.usegis.org/#ca-20-3035): Madera, near N Pine St and N O St
+- [3040](https://lookup.usegis.org/#ca-20-3040): Madera, near Ave 13 3/4 and S Granada Dr
+- [3041](https://lookup.usegis.org/#ca-20-3041): Along Rd 24
+- [3042](https://lookup.usegis.org/#ca-20-3042): Near Ren Way
+- [3060](https://lookup.usegis.org/#ca-20-3060): W Pecan Ave
+- [3900](https://lookup.usegis.org/#ca-20-3900): Along 13 1/2 Ave and Almond Ave
+- [4000](https://lookup.usegis.org/#ca-20-4000): Parksdale, near Lada Ave and Cedar St
+- [4001](https://lookup.usegis.org/#ca-20-4001): Parksdale, near Fern St and Robbins Ln
+- [4002](https://lookup.usegis.org/#ca-20-4002): Parksdale, near Hai Ln and Rd 29
+- [4003](https://lookup.usegis.org/#ca-20-4003): Parksdale, near Aretha St and Azalea Ave
+- [4004](https://lookup.usegis.org/#ca-20-4004): Parksdale, near Cronin St and Wood St
+- [4005](https://lookup.usegis.org/#ca-20-4005): Parksdale, near Cholla Ave and Saquro Ave
+- [4006](https://lookup.usegis.org/#ca-20-4006): Parksdale, near Ave 14 1/2
+- [4007](https://lookup.usegis.org/#ca-20-4007): Parksdale, near Rd 29 1/4 and Parksdale Dr
+- [4008](https://lookup.usegis.org/#ca-20-4008): Parksdale, near Rd 29 1/4 and Rd 29 1/2
+- [4009](https://lookup.usegis.org/#ca-20-4009): Parksdale, near Ward St and Rd 28 3/4
+- [4019](https://lookup.usegis.org/#ca-20-4019): Barcelona Way
+- [4020](https://lookup.usegis.org/#ca-20-4020): Madera, near Lacreta Ave and Adanac Way
+- [4021](https://lookup.usegis.org/#ca-20-4021): Madera, near Wessmith Way and E Cleveland Ave
+- [4022](https://lookup.usegis.org/#ca-20-4022): Madera, near Segovia Way and San Sebastian Way
+- [4023](https://lookup.usegis.org/#ca-20-4023): Madera, near E Cleveland Ave and Sherwood Way
+- [4025](https://lookup.usegis.org/#ca-20-4025): Madera, near E Rush St and E South St
+- [4026](https://lookup.usegis.org/#ca-20-4026): Madera, near Garfield Ave and Daulton Ave
+- [4027](https://lookup.usegis.org/#ca-20-4027): Madera, near Tulare St and E Lincoln Ave
+- [4028](https://lookup.usegis.org/#ca-20-4028): Madera
+- [4029](https://lookup.usegis.org/#ca-20-4029): Madera, near N E St and N D St
+- [4030](https://lookup.usegis.org/#ca-20-4030): Madera, near E 6th St and Washington Ave
+- [4031](https://lookup.usegis.org/#ca-20-4031): Madera, near Lyons St and E 5th St
+- [4033](https://lookup.usegis.org/#ca-20-4033): Madera, near Tozer St
+- [4034](https://lookup.usegis.org/#ca-20-4034): Madera, near Storey Rd and Azure Dr
+- [4035](https://lookup.usegis.org/#ca-20-4035): Madera, along S E St
+- [4036](https://lookup.usegis.org/#ca-20-4036): Madera, near S E St
+- [4037](https://lookup.usegis.org/#ca-20-4037): Madera, near S C St and E 7th St
+- [4038](https://lookup.usegis.org/#ca-20-4038): Madera, near E 11th St and E 10th St
+- [4039](https://lookup.usegis.org/#ca-20-4039): Madera, near Sunrise Ave and Lilly St
+- [4040](https://lookup.usegis.org/#ca-20-4040): Madera, near Roosevelt St and Roosevelt Ave
+- [4041](https://lookup.usegis.org/#ca-20-4041): Madera, near Hull Ave and Hull St
+- [4042](https://lookup.usegis.org/#ca-20-4042): Madera, near S Knox St and Rd 27 3/4
+- [4043](https://lookup.usegis.org/#ca-20-4043): Madera, near E 9th St
+- [4044](https://lookup.usegis.org/#ca-20-4044): Madera, near E 9th St
+- [4050](https://lookup.usegis.org/#ca-20-4050): Near State Hwy 145
+- [4051](https://lookup.usegis.org/#ca-20-4051): Raymond Rd
+- [4052](https://lookup.usegis.org/#ca-20-4052): Madera, near Watson St and Ave 15
+- [4053](https://lookup.usegis.org/#ca-20-4053): Ave 14 1/2 and Rd 28 1/2
+- [4054](https://lookup.usegis.org/#ca-20-4054): Ave 14 and Rd 28 1/2
+- [4056](https://lookup.usegis.org/#ca-20-4056): Near Ave 13 1/2
+- [4060](https://lookup.usegis.org/#ca-20-4060): Echo St and Ave 16
+- [4061](https://lookup.usegis.org/#ca-20-4061): Madera, near E Kennedy St
+- [5000](https://lookup.usegis.org/#ca-20-5000): Skyview Rd, Brookhill Rd and Huntington Rd
+- [5001](https://lookup.usegis.org/#ca-20-5001): Rolling Hills, near N 41 Ftrd E and Ave 14
+- [5002](https://lookup.usegis.org/#ca-20-5002): Bonny Kerry Dr, Bonny-Kerry Ln and Rose of Trallee Pl
+- [5003](https://lookup.usegis.org/#ca-20-5003): Along Rd 39 1/2
+- [5004](https://lookup.usegis.org/#ca-20-5004): Near State Hwy 41
+- [5020](https://lookup.usegis.org/#ca-20-5020): Yosemite Lakes, near Rd 211 and O'Neals Rd
+- [5021](https://lookup.usegis.org/#ca-20-5021): North Fork, near Rd 8066 and Lake Moic
+- [5022](https://lookup.usegis.org/#ca-20-5022): North Fork, near Rd 224 and Bonnie B Rd
+- [5023](https://lookup.usegis.org/#ca-20-5023): North Fork, near Rd 225 and Corrine Lake
+- [5024](https://lookup.usegis.org/#ca-20-5024): North Fork, near Whisky Snowmobile Trails Rd and Nydiver Lakes
+- [5025](https://lookup.usegis.org/#ca-20-5025): Treasure Hills Dr, Killarney Dr and Hillside Rd
+- [5026](https://lookup.usegis.org/#ca-20-5026): Rd 8082
+- [5040](https://lookup.usegis.org/#ca-20-5040): Oakhurst, near Star Lakes and 6S10
+- [5041](https://lookup.usegis.org/#ca-20-5041): Oakhurst and Bass Lake, near Chilkoot Lake and Bass Lake
+- [5042](https://lookup.usegis.org/#ca-20-5042): Ahwahnee and Nipinnawasee, near Rd 628 and Bissett Station Rd
+- [5043](https://lookup.usegis.org/#ca-20-5043): Oakhurst, near Rd 425A and Stage Coach Rd
+- [5044](https://lookup.usegis.org/#ca-20-5044): Oakhurst, near Rd 426 and Indian Springs Rd
+- [5046](https://lookup.usegis.org/#ca-20-5046): Ahwahnee and Oakhurst, near Indian Rock Rd and Goldside Dr
+- [5047](https://lookup.usegis.org/#ca-20-5047): Oakhurst and Ahwahnee, near Potter Ridge Fire Rd and Rd 600
+- [5048](https://lookup.usegis.org/#ca-20-5048): Oakhurst, near Falcon View Rd and Rd 423
+- [5049](https://lookup.usegis.org/#ca-20-5049): Oakhurst and North Fork, near Thornberry Rd and Rd 420
+- [5060](https://lookup.usegis.org/#ca-20-5060): Yosemite Lakes and Coarsegold, near Revis Rd and N Dome Dr
+- [5061](https://lookup.usegis.org/#ca-20-5061): Coarsegold and Yosemite Lakes, near Chukchansi Lake and Rd 415
+- [5062](https://lookup.usegis.org/#ca-20-5062): Coarsegold, near Rd 416 and Spinelli Rd
+- [5063](https://lookup.usegis.org/#ca-20-5063): Coarsegold, near Wells Rd and Rd 8079
+- [5078](https://lookup.usegis.org/#ca-20-5078): Near Grub Gulch Rd
+- [5080](https://lookup.usegis.org/#ca-20-5080): Yosemite Lakes, near Madera Equalization Reservoir and Hensley Lake
+- [5081](https://lookup.usegis.org/#ca-20-5081): Along E Robertson Blvd and Greenhills Blvd
+- [5083](https://lookup.usegis.org/#ca-20-5083): Rd 800, Bailey Flats Rd and Rd 812
+- [5084](https://lookup.usegis.org/#ca-20-5084): Hidden Springs Rd, Rd 8085 and Grub Gulch Rd
+- [5100](https://lookup.usegis.org/#ca-20-5100): Highway 145, River Rd and Rd 33
+- [5120](https://lookup.usegis.org/#ca-20-5120): River Rd, Rabbit Hill and Rd 603
+- [5140](https://lookup.usegis.org/#ca-20-5140): Near Shari Ln
+- [5141](https://lookup.usegis.org/#ca-20-5141): Del Mar Rd, Olympia Rd and Brightwood Rd
+- [5142](https://lookup.usegis.org/#ca-20-5142): Shari Ln, Melrose Ct and Ave 22
+- [5160](https://lookup.usegis.org/#ca-20-5160): Valley View Rd, Steward Rd and Dennis Rd
+- [5161](https://lookup.usegis.org/#ca-20-5161): Ave 20 1/2, Co Rd 29 and Ave 19 1/2
+- [5168](https://lookup.usegis.org/#ca-20-5168): Near Pacific Dr
+- [5180](https://lookup.usegis.org/#ca-20-5180): Near Ave 21
+- [5181](https://lookup.usegis.org/#ca-20-5181): Rd 28 1/2, Dry Creek and Raymond Rd
+- [5183](https://lookup.usegis.org/#ca-20-5183): Elmwood Rd, Beechwood Rd and Rancho Ave
+- [5200](https://lookup.usegis.org/#ca-20-5200): Ave 26 1/2, Aveunue 26 and Ave 27
+- [5201](https://lookup.usegis.org/#ca-20-5201): Ave 23, Broadway and Ave 24 1/2
+- [5202](https://lookup.usegis.org/#ca-20-5202): Sharon St, Santa Fe Dr and Grant Ave
+- [5203](https://lookup.usegis.org/#ca-20-5203): El Caminito Ct, Stolley Ln and Blue Ct
+- [5204](https://lookup.usegis.org/#ca-20-5204): Ave 22 1/2 and Ave 22
+- [5220](https://lookup.usegis.org/#ca-20-5220): Ave 28, Ave 27 3/4 and E Robertson Blvd
+- [5221](https://lookup.usegis.org/#ca-20-5221): Ave 25, Rd 25 and Rd 24
+- [5222](https://lookup.usegis.org/#ca-20-5222): Along Rd 25 1/2
+- [5224](https://lookup.usegis.org/#ca-20-5224): Country Club Dr
+- [5225](https://lookup.usegis.org/#ca-20-5225): Country Club Dr and Ave 23
+- [5240](https://lookup.usegis.org/#ca-20-5240): Rd 26, Ave 28 and Rd 24
+- [5241](https://lookup.usegis.org/#ca-20-5241): Rd 26 and Greenhills Blvd
 
 ---
 

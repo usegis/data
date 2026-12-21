@@ -11,11 +11,11 @@ sources:
 
 Alpine County, California, has 5 precincts:
 
-- [1](https://lookup.usegis.org/#02-1): Markleeville, near Lp Canyon Rd and Upper Sunset Lake
-- [2](https://lookup.usegis.org/#02-2): Alpine Village, near Blue Lakes Rd and Lost Lakes
-- [3](https://lookup.usegis.org/#02-3): Alpine Village, near Old State Hwy 88 and Carson River Rd
-- [4](https://lookup.usegis.org/#02-4): Bear Valley and Kirkwood, near Highland Lakes and Lake Alpine
-- [5](https://lookup.usegis.org/#02-5): Mesa Vista, near Emigrant Trl and Foothill Rd
+- [1](https://lookup.usegis.org/#ca-02-1): Markleeville, near Lp Canyon Rd and Upper Sunset Lake
+- [2](https://lookup.usegis.org/#ca-02-2): Alpine Village, near Blue Lakes Rd and Lost Lakes
+- [3](https://lookup.usegis.org/#ca-02-3): Alpine Village, near Old State Hwy 88 and Carson River Rd
+- [4](https://lookup.usegis.org/#ca-02-4): Bear Valley and Kirkwood, near Highland Lakes and Lake Alpine
+- [5](https://lookup.usegis.org/#ca-02-5): Mesa Vista, near Emigrant Trl and Foothill Rd
 
 ---
 

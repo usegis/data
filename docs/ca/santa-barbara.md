@@ -9,728 +9,728 @@ these sources:
 
 Santa Barbara County, California, has 722 precincts:
 
-- [10-0400](https://lookup.usegis.org/#42-10-0400): Rincon Point Rd and Rincon Point Ln
-- [10-0406](https://lookup.usegis.org/#42-10-0406): Rincon Hill Rd, Cam Carreta and Highway 150
-- [10-0408](https://lookup.usegis.org/#42-10-0408): Highway 192
-- [10-0410](https://lookup.usegis.org/#42-10-0410): Gobernador Canyon Rd, Shepard Mesa Rd and Highway 150
-- [10-0412](https://lookup.usegis.org/#42-10-0412): Carpinteria, near Mark Ave
-- [10-0414](https://lookup.usegis.org/#42-10-0414): Santa Monica Rd, Upson Rd and Cravens Ln
-- [10-0416](https://lookup.usegis.org/#42-10-0416): Monte Alegre Dr and Santa Monica Rd
-- [10-0418](https://lookup.usegis.org/#42-10-0418): Toro Canyon, near Via Real and Santa Claus Ln
-- [10-0420](https://lookup.usegis.org/#42-10-0420): Sand Point Rd, Ave del Mar and Sandyland Cove Rd
-- [10-0421](https://lookup.usegis.org/#42-10-0421): Toro Canyon, near Toro Canyon Park Rd
-- [10-0422](https://lookup.usegis.org/#42-10-0422): Venice Ln, Via Marcina and Via Latina
-- [10-0424](https://lookup.usegis.org/#42-10-0424): Along Sand Point Rd
-- [10-0426](https://lookup.usegis.org/#42-10-0426): Along Santa Claus Ln
-- [10-0428](https://lookup.usegis.org/#42-10-0428): Toro Canyon, near Via Real
-- [10-0430](https://lookup.usegis.org/#42-10-0430): Toro Canyon
-- [10-0432](https://lookup.usegis.org/#42-10-0432): Toro Canyon, near Via Real
-- [10-0436](https://lookup.usegis.org/#42-10-0436): Toro Canyon, near Padaro Ln
-- [10-0438](https://lookup.usegis.org/#42-10-0438): Along Beach Club Rd
-- [10-0440](https://lookup.usegis.org/#42-10-0440): Toro Canyon, near Polo Dr and Polo Way
-- [10-0446](https://lookup.usegis.org/#42-10-0446): Toro Canyon
-- [10-0448](https://lookup.usegis.org/#42-10-0448): Along Toro Canyon Rd
-- [10-0450](https://lookup.usegis.org/#42-10-0450): Toro Canyon, near Toro Canyon Park Rd and Toro Canyon Rd
-- [10-0456](https://lookup.usegis.org/#42-10-0456): Toro Canyon, near Ocean View Ave and Serena Ave
-- [10-0458](https://lookup.usegis.org/#42-10-0458): Summerland and Toro Canyon, near Padaro Ln
-- [10-0460](https://lookup.usegis.org/#42-10-0460): Toro Canyon, near Beach Club Rd
-- [10-0464](https://lookup.usegis.org/#42-10-0464): Toro Canyon and Summerland, near Ortega Reservoir and Lambert Rd
-- [10-0468](https://lookup.usegis.org/#42-10-0468): Romero Canyon Rd
-- [10-0470](https://lookup.usegis.org/#42-10-0470): Romero Canyon Rd, Bella Vista Dr and Bella Vista Rd
-- [10-0472](https://lookup.usegis.org/#42-10-0472): Bella Vista Rd
-- [10-0474](https://lookup.usegis.org/#42-10-0474): Montecito, near Buckthorn Rd
-- [10-0476](https://lookup.usegis.org/#42-10-0476): Bella Vista Dr and Buckthorn Rd
-- [10-0478](https://lookup.usegis.org/#42-10-0478): Toro Canyon, near Ladera Ln and Cherimoya Way
-- [10-0480](https://lookup.usegis.org/#42-10-0480): Montecito and Toro Canyon, near Cima del Mundo Rd and Bella Vista Dr
-- [10-0482](https://lookup.usegis.org/#42-10-0482): Summerland and Toro Canyon, near Greenwell Ave and Lillie Ave
-- [10-0484](https://lookup.usegis.org/#42-10-0484): Summerland, near Summerland Heights Ln and Ortega Ridge Rd
-- [10-0488](https://lookup.usegis.org/#42-10-0488): Montecito and Summerland, near Hot Springs Rd and San Ysidro Rd
-- [10-0490](https://lookup.usegis.org/#42-10-0490): Near W Park Ln
-- [10-0494](https://lookup.usegis.org/#42-10-0494): Montecito, near Channel Dr
-- [10-0496](https://lookup.usegis.org/#42-10-0496): Montecito, near Cold Springs Rd and Ashley Rd
-- [10-0500](https://lookup.usegis.org/#42-10-0500): Near E Mountain Dr
-- [10-0504](https://lookup.usegis.org/#42-10-0504): Montecito, near E Mountain Dr
-- [10-0506](https://lookup.usegis.org/#42-10-0506): Montecito, near Coyote Rd and Lower Hyde
-- [10-0510](https://lookup.usegis.org/#42-10-0510): Montecito, near Westmont Rd
-- [10-0512](https://lookup.usegis.org/#42-10-0512): Montecito, near Barker Pass Rd and Sierra Vista Rd
-- [10-0514](https://lookup.usegis.org/#42-10-0514): Montecito, near Canon View Rd and Sierra Vista Rd
-- [10-0516](https://lookup.usegis.org/#42-10-0516): Gibraltar Rd
-- [10-0518](https://lookup.usegis.org/#42-10-0518): Mission Canyon, near Mission Canyon Rd and Tunnel Rd
-- [10-0522](https://lookup.usegis.org/#42-10-0522): Along Laurel Canyon Rd
-- [10-0524](https://lookup.usegis.org/#42-10-0524): Mission Canyon, near Spy Glass Rdg and Spyglass Ridge Rd
-- [10-0525](https://lookup.usegis.org/#42-10-0525): Eastern Goleta Valley, along Cll Cita
-- [10-0526](https://lookup.usegis.org/#42-10-0526): Eastern Goleta Valley, near Carol Ave and Cll Cita
-- [10-0528](https://lookup.usegis.org/#42-10-0528): Along Carol Ave
-- [10-0530](https://lookup.usegis.org/#42-10-0530): Eastern Goleta Valley, near Harrold Ave and Russell Way
-- [10-0534](https://lookup.usegis.org/#42-10-0534): Eastern Goleta Valley, near Pemm Pl
-- [10-0536](https://lookup.usegis.org/#42-10-0536): Pemm Pl
-- [10-0538](https://lookup.usegis.org/#42-10-0538): Eastern Goleta Valley, near N La Cumbre Rd
-- [10-0540](https://lookup.usegis.org/#42-10-0540): Cathedral Vista Ln
-- [10-0542](https://lookup.usegis.org/#42-10-0542): Eastern Goleta Valley, near Highway 192
-- [10-0544](https://lookup.usegis.org/#42-10-0544): Eastern Goleta Valley, near Cathedral Vista Ln
-- [10-0546](https://lookup.usegis.org/#42-10-0546): Eastern Goleta Valley, near Pueblo Ave and N La Cumbre Rd
-- [10-0548](https://lookup.usegis.org/#42-10-0548): Eastern Goleta Valley, near Sterrett Ave and Crescent Dr
-- [10-0550](https://lookup.usegis.org/#42-10-0550): Eastern Goleta Valley, near Crestwood Dr and Center Ave
-- [10-0552](https://lookup.usegis.org/#42-10-0552): Eastern Goleta Valley, near Barger Canyon Rd
-- [10-0556](https://lookup.usegis.org/#42-10-0556): Eastern Goleta Valley, near La Vista Rd
-- [10-0558](https://lookup.usegis.org/#42-10-0558): Eastern Goleta Valley, near La Vista Rd
-- [10-0560](https://lookup.usegis.org/#42-10-0560): Debra Dr, Cocopah Dr and Cieneguitas Rd
-- [10-0564](https://lookup.usegis.org/#42-10-0564): Eastern Goleta Valley, near La Vista Rd and Barger Canyon Rd
-- [10-0566](https://lookup.usegis.org/#42-10-0566): Via Gaitero
-- [10-0568](https://lookup.usegis.org/#42-10-0568): Eastern Goleta Valley, along Via Gaitero and Salvar Rd
-- [10-0570](https://lookup.usegis.org/#42-10-0570): Eastern Goleta Valley, near Via Chaparral and Salvar Rd
-- [10-0572](https://lookup.usegis.org/#42-10-0572): Eastern Goleta Valley, near Meadowlark Ln and Via Chaparral
-- [10-0574](https://lookup.usegis.org/#42-10-0574): Eastern Goleta Valley, near Cam del Rio and Cam del Retiro
-- [10-0576](https://lookup.usegis.org/#42-10-0576): Eastern Goleta Valley, near Via Los Padres and San Antonio Creek Rd
-- [10-0578](https://lookup.usegis.org/#42-10-0578): Sunset Vista Private Rd
-- [10-0580](https://lookup.usegis.org/#42-10-0580): Eastern Goleta Valley, near La Espada Dr and Pennell Rd
-- [10-0581](https://lookup.usegis.org/#42-10-0581): Eastern Goleta Valley, near Maria Ygnacia Ln
-- [10-0584](https://lookup.usegis.org/#42-10-0584): Eastern Goleta Valley, near Maria Ygnacia Ln and Twinridge Rd
-- [10-0586](https://lookup.usegis.org/#42-10-0586): Eastern Goleta Valley
-- [10-0590](https://lookup.usegis.org/#42-10-0590): Eastern Goleta Valley, near San Marcos Pass Rd
-- [10-0592](https://lookup.usegis.org/#42-10-0592): Highway 154
-- [10-0596](https://lookup.usegis.org/#42-10-0596): San Marcos
-- [10-0600](https://lookup.usegis.org/#42-10-0600): Near La Vista Rd
-- [10-0602](https://lookup.usegis.org/#42-10-0602): E Cam Cielo, Painted Cave Rd and Fremont Trl
-- [10-0606](https://lookup.usegis.org/#42-10-0606): Along Paradise Rd and Forest Rte 5N18
-- [10-0608](https://lookup.usegis.org/#42-10-0608): Camuesa Rd, Jameson Lake and Gibraltar Reservoir
-- [10-0610](https://lookup.usegis.org/#42-10-0610): Big Pine Rd, Sierra Madre Rd and Cuyama River
-- [10-0612](https://lookup.usegis.org/#42-10-0612): Sierra Madre Rd, Old Sierra Madre Rd and Miranda Pine Rd
-- [10-0616](https://lookup.usegis.org/#42-10-0616): Near Highway 33
-- [10-0618](https://lookup.usegis.org/#42-10-0618): Perkins Rd
-- [10-0620](https://lookup.usegis.org/#42-10-0620): New Cuyama, near Newsome St and Cebrian Ave
-- [10-0624](https://lookup.usegis.org/#42-10-0624): Cuyama and New Cuyama, near Foothill Rd and Cuyama River
-- [11-1400](https://lookup.usegis.org/#42-11-1400): Carpinteria, along Palm Ave and Highway 224
-- [11-1401](https://lookup.usegis.org/#42-11-1401): Carpinteria, near 4th St
-- [11-1402](https://lookup.usegis.org/#42-11-1402): Carpinteria, near Ash Ave and Sandyland Rd
-- [11-1403](https://lookup.usegis.org/#42-11-1403): Carpinteria, near Carpinteria Ave and 7th St
-- [11-1404](https://lookup.usegis.org/#42-11-1404): Carpinteria, near Carpinteria Ave
-- [11-1406](https://lookup.usegis.org/#42-11-1406): Carpinteria, near Cramer Rd and Plum St
-- [11-1407](https://lookup.usegis.org/#42-11-1407): Carpinteria, near Lavender Ct and Carpinteria Ave
-- [11-1408](https://lookup.usegis.org/#42-11-1408): Carpinteria, near 9th St and Reynolds Ave
-- [11-1411](https://lookup.usegis.org/#42-11-1411): Carpinteria, near 4th St
-- [11-2400](https://lookup.usegis.org/#42-11-2400): Carpinteria, near Catlin Cir and Camellia Cir
-- [11-2401](https://lookup.usegis.org/#42-11-2401): Carpinteria, near Eleanor Dr and Chaney Ave
-- [11-2402](https://lookup.usegis.org/#42-11-2402): Carpinteria, near Franciscan Ct and Cramer Cir
-- [11-2404](https://lookup.usegis.org/#42-11-2404): Carpinteria
-- [11-2406](https://lookup.usegis.org/#42-11-2406): Carpinteria, near Verano St and Santa Monica Rd
-- [11-2408](https://lookup.usegis.org/#42-11-2408): Along Lemon Dr
-- [11-2410](https://lookup.usegis.org/#42-11-2410): Carpinteria, near La Tierra St and La Tierra Ln
-- [11-2412](https://lookup.usegis.org/#42-11-2412): Carpinteria, near Pacific View Dr and Harbor Dr
-- [11-3400](https://lookup.usegis.org/#42-11-3400): Carpinteria, near Ogan Rd and Cam Trillado
-- [11-3401](https://lookup.usegis.org/#42-11-3401): Carpinteria, near Dariesa St and Cambridge Ln
-- [11-3402](https://lookup.usegis.org/#42-11-3402): Along Casitas Pass Rd
-- [11-3404](https://lookup.usegis.org/#42-11-3404): El Carro Ln
-- [11-3406](https://lookup.usegis.org/#42-11-3406): Carpinteria
-- [11-3410](https://lookup.usegis.org/#42-11-3410): Carpinteria
-- [11-3411](https://lookup.usegis.org/#42-11-3411): Carpinteria
-- [11-3412](https://lookup.usegis.org/#42-11-3412): Carpinteria, near Meadow Cir and El Carro Ln
-- [11-3414](https://lookup.usegis.org/#42-11-3414): Carpinteria, near Nipomo Dr and Tomol St
-- [11-3416](https://lookup.usegis.org/#42-11-3416): Carpinteria, near Sterling Ave and Sterling Way
-- [11-4400](https://lookup.usegis.org/#42-11-4400): Carpinteria, near Cindy Ln and Mark Ave
-- [11-4404](https://lookup.usegis.org/#42-11-4404): Carpinteria, near Bailard Ave
-- [11-4406](https://lookup.usegis.org/#42-11-4406): Carpinteria
-- [11-4408](https://lookup.usegis.org/#42-11-4408): Carpinteria, near Via Richardo and Via el Rincon
-- [11-4412](https://lookup.usegis.org/#42-11-4412): Carpinteria, near Cameo Rd and La Brea Ln
-- [11-4414](https://lookup.usegis.org/#42-11-4414): Carpinteria, near Hales Ln and Pacific Village Dr
-- [11-4416](https://lookup.usegis.org/#42-11-4416): Carpinteria, near Casitas Pass Rd
-- [11-5402](https://lookup.usegis.org/#42-11-5402): Carpinteria, near Carpinteria Ave
-- [11-5406](https://lookup.usegis.org/#42-11-5406): Along Carpinteria Ave
-- [11-5408](https://lookup.usegis.org/#42-11-5408): Carpinteria
-- [11-5412](https://lookup.usegis.org/#42-11-5412): Along Carpinteria Ave
-- [11-5413](https://lookup.usegis.org/#42-11-5413): Carpinteria, near Arbol Verde St and Canalino Dr
-- [11-5414](https://lookup.usegis.org/#42-11-5414): Carpinteria, near Willow Pl and Carpinteria Ave
-- [11-5415](https://lookup.usegis.org/#42-11-5415): Carpinteria, near Walnut St and Walnut Ave
-- [11-5416](https://lookup.usegis.org/#42-11-5416): Carpinteria, near Dump Rd and Beach Parking
-- [11-5420](https://lookup.usegis.org/#42-11-5420): Carpinteria, near Highway 224
-- [11-5422](https://lookup.usegis.org/#42-11-5422): Carpinteria, near Eugenia Pl and Church Ln
-- [11-5423](https://lookup.usegis.org/#42-11-5423): Carpinteria, near Sawyer Ave and Holly Ave
-- [11-5424](https://lookup.usegis.org/#42-11-5424): Carpinteria, near Carpinteria Ave and Sawyer Ave
-- [11-5426](https://lookup.usegis.org/#42-11-5426): Carpinteria, near Yucca Ln and Cedar Pl
-- [11-5427](https://lookup.usegis.org/#42-11-5427): Carpinteria, near 6th Pl and Yucca Ln
-- [12-1400](https://lookup.usegis.org/#42-12-1400): Santa Barbara, near N Quarantina St and E De la Guerra St
-- [12-1404](https://lookup.usegis.org/#42-12-1404): Santa Barbara, near N Alisos St and N Milpas St
-- [12-1410](https://lookup.usegis.org/#42-12-1410): Santa Barbara, near Lou Dillon Ln and Scenic Dr
-- [12-2400](https://lookup.usegis.org/#42-12-2400): Santa Barbara, near Plz del Monte and Cll Cerrito
-- [12-2402](https://lookup.usegis.org/#42-12-2402): Santa Barbara, near Clearview Rd and Mountain Ave
-- [12-3400](https://lookup.usegis.org/#42-12-3400): Santa Barbara, near Rancheria St and Ladera St
-- [12-3402](https://lookup.usegis.org/#42-12-3402): Santa Barbara, near San Pascual St and San Andres St
-- [12-3406](https://lookup.usegis.org/#42-12-3406): Santa Barbara, near Robbins St and Gillespie St
-- [12-3408](https://lookup.usegis.org/#42-12-3408): Santa Barbara, near W Carrillo St and Vis del Pueblo
-- [12-3412](https://lookup.usegis.org/#42-12-3412): Santa Barbara, near W Gutierrez St and W Cota St
-- [12-4400](https://lookup.usegis.org/#42-12-4400): Santa Barbara and Montecito, near Coast Village Cir and Coast Village Rd
-- [12-4402](https://lookup.usegis.org/#42-12-4402): Santa Barbara, near Coast Village Rd and Summit Rd
-- [12-4404](https://lookup.usegis.org/#42-12-4404): Santa Barbara, near Por la Mar Cir and Los Patos Way
-- [12-4406](https://lookup.usegis.org/#42-12-4406): Santa Barbara, near Old Coast Hwy and Channel Dr
-- [12-4408](https://lookup.usegis.org/#42-12-4408): Santa Barbara, near Alston Rd and Cima Linda Ln
-- [12-4410](https://lookup.usegis.org/#42-12-4410): Santa Barbara, near Eucalyptus Hill Cir and Overlook Ln
-- [12-4412](https://lookup.usegis.org/#42-12-4412): Santa Barbara, near Via Alicia
-- [12-4414](https://lookup.usegis.org/#42-12-4414): Santa Barbara, along Sycamore Canyon Rd and Highway 144
-- [12-4416](https://lookup.usegis.org/#42-12-4416): Santa Barbara, near Sycamore Vista Rd
-- [12-4420](https://lookup.usegis.org/#42-12-4420): Santa Barbara, near Coyote Cir and Banana Rd
-- [12-4421](https://lookup.usegis.org/#42-12-4421): Santa Barbara, near Westmont Rd and Circle Dr
-- [12-4422](https://lookup.usegis.org/#42-12-4422): Santa Barbara, near Coyote Rd
-- [12-4424](https://lookup.usegis.org/#42-12-4424): Santa Barbara, near Sheffield Reservoir and Mission Ridge Rd
-- [12-4428](https://lookup.usegis.org/#42-12-4428): Santa Barbara, near San Roque Rd and Alamar Ave
-- [12-4430](https://lookup.usegis.org/#42-12-4430): Santa Barbara, near Diana Ln and Chiquita Rd
-- [12-4432](https://lookup.usegis.org/#42-12-4432): Santa Barbara, near Spring St and N Alisos St
-- [12-4434](https://lookup.usegis.org/#42-12-4434): Santa Barbara, near Anacapa St and E Valerio St
-- [12-4438](https://lookup.usegis.org/#42-12-4438): Santa Barbara
-- [12-5400](https://lookup.usegis.org/#42-12-5400): Santa Barbara, near Canon Dr and Madrona Dr
-- [12-5402](https://lookup.usegis.org/#42-12-5402): Santa Barbara, near San Remo Dr
-- [12-5404](https://lookup.usegis.org/#42-12-5404): Santa Barbara, near San Remo Dr
-- [12-5406](https://lookup.usegis.org/#42-12-5406): Santa Barbara, near Eileen Way and Woodley Ct
-- [12-5408](https://lookup.usegis.org/#42-12-5408): Santa Barbara, near Willow Glen Rd and Avon Ln
-- [12-5410](https://lookup.usegis.org/#42-12-5410): Santa Barbara, near Foxen Dr and Grove Ln
-- [12-5412](https://lookup.usegis.org/#42-12-5412): Santa Barbara, along Pemm Pl
-- [12-6400](https://lookup.usegis.org/#42-12-6400): Santa Barbara, near W Canon Perdido St and W De la Guerra St
-- [12-6402](https://lookup.usegis.org/#42-12-6402): Santa Barbara, near Bath St and W Figueroa St
-- [12-6404](https://lookup.usegis.org/#42-12-6404): Santa Barbara, near E Figueroa St and E Carrillo St
-- [12-6406](https://lookup.usegis.org/#42-12-6406): Santa Barbara, near E Anapamu St and Donze Ave
-- [12-6408](https://lookup.usegis.org/#42-12-6408): Santa Barbara, near Rinconada Rd and N Nopal St
-- [12-6410](https://lookup.usegis.org/#42-12-6410): Santa Barbara, near Philinda Ave and Clifford St
-- [12-6412](https://lookup.usegis.org/#42-12-6412): Santa Barbara, near E Sola St and E Victoria St
-- [12-6414](https://lookup.usegis.org/#42-12-6414): Santa Barbara, near Chapala St and W Islay St
-- [20-0402](https://lookup.usegis.org/#42-20-0402): Veronica Springs Rd, La Entrada and Stonecreek Rd
-- [20-0404](https://lookup.usegis.org/#42-20-0404): Near Brosian Way
-- [20-0405](https://lookup.usegis.org/#42-20-0405): Near Yankee Farm Rd
-- [20-0406](https://lookup.usegis.org/#42-20-0406): Braemar Dr
-- [20-0408](https://lookup.usegis.org/#42-20-0408): Near Modoc Rd
-- [20-0410](https://lookup.usegis.org/#42-20-0410): Along Las Positas Rd
-- [20-0412](https://lookup.usegis.org/#42-20-0412): Stevens Rd, Apple Grove Cir and Apple Grove Ln
-- [20-0414](https://lookup.usegis.org/#42-20-0414): Eastern Goleta Valley, near Monte Dr and Laguna Blanca
-- [20-0416](https://lookup.usegis.org/#42-20-0416): Eastern Goleta Valley, near Encore Dr and Via Zorro
-- [20-0418](https://lookup.usegis.org/#42-20-0418): Eastern Goleta Valley and Santa Barbara, near State St and San Marcos Pass Rd
-- [20-0420](https://lookup.usegis.org/#42-20-0420): Santa Barbara
-- [20-0424](https://lookup.usegis.org/#42-20-0424): Vieja Dr and Nogal Dr
-- [20-0426](https://lookup.usegis.org/#42-20-0426): Eastern Goleta Valley, near Vieja Dr
-- [20-0428](https://lookup.usegis.org/#42-20-0428): Eastern Goleta Valley, near Arroyo Rd
-- [20-0434](https://lookup.usegis.org/#42-20-0434): Via Laguna
-- [20-0438](https://lookup.usegis.org/#42-20-0438): Eastern Goleta Valley, near Via Trepadora
-- [20-0440](https://lookup.usegis.org/#42-20-0440): Along Vieja Dr and Puente Dr
-- [20-0442](https://lookup.usegis.org/#42-20-0442): Eastern Goleta Valley, along Puente Dr and Via Cayente
-- [20-0444](https://lookup.usegis.org/#42-20-0444): Eastern Goleta Valley, near Puente Dr
-- [20-0446](https://lookup.usegis.org/#42-20-0446): Eastern Goleta Valley, near Puente Dr
-- [20-0448](https://lookup.usegis.org/#42-20-0448): Eastern Goleta Valley, near Modoc Rd
-- [20-0450](https://lookup.usegis.org/#42-20-0450): Eastern Goleta Valley, near Via Esperanza and Via Roblada
-- [20-0451](https://lookup.usegis.org/#42-20-0451): Fairfax Rd, Sunset Rd and Sunset Dr
-- [20-0452](https://lookup.usegis.org/#42-20-0452): Near Cedar Vis
-- [20-0454](https://lookup.usegis.org/#42-20-0454): Sunset Rd and Sunset Dr
-- [20-0456](https://lookup.usegis.org/#42-20-0456): Near N La Cumbre Rd
-- [20-0458](https://lookup.usegis.org/#42-20-0458): N La Cumbre Rd
-- [20-0460](https://lookup.usegis.org/#42-20-0460): La Barbara Dr
-- [20-0462](https://lookup.usegis.org/#42-20-0462): Eastern Goleta Valley, near Cll Albatros and Cll Amarilla
-- [20-0464](https://lookup.usegis.org/#42-20-0464): Eastern Goleta Valley, near Old Mill Rd and El Sueno Rd
-- [20-0466](https://lookup.usegis.org/#42-20-0466): Eastern Goleta Valley, near Nueces Dr and Auhay Dr
-- [20-0468](https://lookup.usegis.org/#42-20-0468): Eastern Goleta Valley, near Vintage Ranch Ln and Puente Dr
-- [20-0470](https://lookup.usegis.org/#42-20-0470): Eastern Goleta Valley, near Los Feliz and Los Feliz Dr
-- [20-0472](https://lookup.usegis.org/#42-20-0472): Eastern Goleta Valley, near Puente Dr
-- [20-0473](https://lookup.usegis.org/#42-20-0473): Eastern Goleta Valley, along S San Antonio Rd
-- [20-0474](https://lookup.usegis.org/#42-20-0474): Eastern Goleta Valley, near Juvenile Hall Rd
-- [20-0476](https://lookup.usegis.org/#42-20-0476): Eastern Goleta Valley, near El Sueno Rd and Sherwood Dr
-- [20-0478](https://lookup.usegis.org/#42-20-0478): Eastern Goleta Valley, near Nogal Dr
-- [20-0480](https://lookup.usegis.org/#42-20-0480): Eastern Goleta Valley, near County Dump Rd and Highway 101
-- [20-0482](https://lookup.usegis.org/#42-20-0482): Eastern Goleta Valley, near Cam del Remedio and Honor Farm Rd
-- [20-0486](https://lookup.usegis.org/#42-20-0486): Along Gerona Way
-- [20-0488](https://lookup.usegis.org/#42-20-0488): Los Verdes Dr
-- [20-0492](https://lookup.usegis.org/#42-20-0492): Eastern Goleta Valley, near Torero Rd
-- [20-0494](https://lookup.usegis.org/#42-20-0494): Along N San Marcos Rd
-- [20-0498](https://lookup.usegis.org/#42-20-0498): Along Cathedral Oaks Rd and Ribera Dr
-- [20-0502](https://lookup.usegis.org/#42-20-0502): Eastern Goleta Valley, near La Buena Tierra and N Patterson Ave
-- [20-0504](https://lookup.usegis.org/#42-20-0504): Eastern Goleta Valley, near Oak Glen Dr and Venado Dr
-- [20-0506](https://lookup.usegis.org/#42-20-0506): Eastern Goleta Valley, near La Ramada Dr and Ribera Dr
-- [20-0508](https://lookup.usegis.org/#42-20-0508): Eastern Goleta Valley, near Traci Dr and Cam Campana
-- [20-0510](https://lookup.usegis.org/#42-20-0510): Eastern Goleta Valley, near Pso Cameo and Cathedral Oaks Rd
-- [20-0512](https://lookup.usegis.org/#42-20-0512): Eastern Goleta Valley, near Cathedral Oaks Rd and Poinsettia Way
-- [20-0513](https://lookup.usegis.org/#42-20-0513): Eastern Goleta Valley, near Via Campobello and N San Marcos Rd
-- [20-0514](https://lookup.usegis.org/#42-20-0514): Eastern Goleta Valley, near Patterson Ave and N San Marcos Rd
-- [20-0515](https://lookup.usegis.org/#42-20-0515): Poinsettia Way
-- [20-0516](https://lookup.usegis.org/#42-20-0516): Eastern Goleta Valley, along Vineyard Rd
-- [20-0518](https://lookup.usegis.org/#42-20-0518): Eastern Goleta Valley, near Via del Rey and Cam Rio Verde
-- [20-0520](https://lookup.usegis.org/#42-20-0520): Eastern Goleta Valley, near Cam Manadero and Cam Meleno
-- [20-0522](https://lookup.usegis.org/#42-20-0522): Eastern Goleta Valley, along Queen Ann Ln and Randolph Rd
-- [20-0524](https://lookup.usegis.org/#42-20-0524): Eastern Goleta Valley, near N Patterson Ave and Via Lemora
-- [20-0526](https://lookup.usegis.org/#42-20-0526): Eastern Goleta Valley, near N Patterson Ave
-- [20-0528](https://lookup.usegis.org/#42-20-0528): Eastern Goleta Valley, near N Patterson Ave
-- [20-0530](https://lookup.usegis.org/#42-20-0530): Eastern Goleta Valley, near Via Lemora and Cuesta Verde
-- [20-0532](https://lookup.usegis.org/#42-20-0532): Eastern Goleta Valley, near Pine Tree Ln and N Fairview Ave
-- [20-0534](https://lookup.usegis.org/#42-20-0534): Eastern Goleta Valley, near N Fairview Ave
-- [20-0536](https://lookup.usegis.org/#42-20-0536): Eastern Goleta Valley, near Holiday Hill Rd and N Fairview Ave
-- [20-0537](https://lookup.usegis.org/#42-20-0537): El Camino Ratel
-- [20-0538](https://lookup.usegis.org/#42-20-0538): Eastern Goleta Valley, near Franklin Ranch Rd and Sunset Ridge Rd
-- [20-0539](https://lookup.usegis.org/#42-20-0539): Goleta, near N Fairview Ave
-- [20-0542](https://lookup.usegis.org/#42-20-0542): San Marcos Trout Club, Hidden Valley Rd and W Cam Cielo
-- [20-0548](https://lookup.usegis.org/#42-20-0548): N La Patera Ln and N Fairview Ave
-- [20-0550](https://lookup.usegis.org/#42-20-0550): Near Glen Annie Rd
-- [20-0552](https://lookup.usegis.org/#42-20-0552): Near Glen Annie Rd
-- [20-0555](https://lookup.usegis.org/#42-20-0555): Eastern Goleta Valley
-- [20-0556](https://lookup.usegis.org/#42-20-0556): Along Plunkett Ln
-- [20-0560](https://lookup.usegis.org/#42-20-0560): Eastern Goleta Valley, near Cam de Vida and San Simeon Dr
-- [20-0562](https://lookup.usegis.org/#42-20-0562): Eastern Goleta Valley, near S San Marcos Rd and San Simeon Dr
-- [20-0564](https://lookup.usegis.org/#42-20-0564): Eastern Goleta Valley, near Ranch Ln and Sungate Ranch Rd
-- [20-0566](https://lookup.usegis.org/#42-20-0566): Eastern Goleta Valley, near Lassen Dr and Santa Ana Ave
-- [20-0568](https://lookup.usegis.org/#42-20-0568): Eastern Goleta Valley, near Gwyne Ave and San Ricardo Dr
-- [20-0570](https://lookup.usegis.org/#42-20-0570): Eastern Goleta Valley, near San Marino Dr and Ella Ln
-- [20-0572](https://lookup.usegis.org/#42-20-0572): Eastern Goleta Valley, near Rhoads Ave and Evonshire Ave
-- [20-0574](https://lookup.usegis.org/#42-20-0574): Eastern Goleta Valley, along Anita Ln
-- [20-0576](https://lookup.usegis.org/#42-20-0576): Eastern Goleta Valley, near Magna Vista St and Halkirk St
-- [20-0578](https://lookup.usegis.org/#42-20-0578): Eastern Goleta Valley, near Clle Camarada and Cll Camarada
-- [20-0580](https://lookup.usegis.org/#42-20-0580): Vieja Dr
-- [20-0582](https://lookup.usegis.org/#42-20-0582): Eastern Goleta Valley, near Diamond Crest Center and Mockingbird Ln
-- [20-0584](https://lookup.usegis.org/#42-20-0584): Eastern Goleta Valley, near Orchid Dr and Austin Rd
-- [20-0586](https://lookup.usegis.org/#42-20-0586): Eastern Goleta Valley, near Barwick Rd
-- [20-0588](https://lookup.usegis.org/#42-20-0588): Eastern Goleta Valley, near Anderson Ln and Shoreline Dr
-- [20-0590](https://lookup.usegis.org/#42-20-0590): Eastern Goleta Valley, near Anderson Ln and Dorwin Ln
-- [20-0594](https://lookup.usegis.org/#42-20-0594): Eastern Goleta Valley and Santa Barbara, near More Ranch Rd and Goleta Slough
-- [20-0596](https://lookup.usegis.org/#42-20-0596): Eastern Goleta Valley, along Ward Dr
-- [20-0602](https://lookup.usegis.org/#42-20-0602): Eastern Goleta Valley, near S Patterson Ave
-- [20-0604](https://lookup.usegis.org/#42-20-0604): Eastern Goleta Valley, near Wm L Moffett Ln and Goleta Slough
-- [20-0606](https://lookup.usegis.org/#42-20-0606): Eastern Goleta Valley
-- [20-0608](https://lookup.usegis.org/#42-20-0608): Eastern Goleta Valley, near Tajo Dr and La Venta Dr
-- [20-0610](https://lookup.usegis.org/#42-20-0610): University of California-Santa Barbara, near Lagoon Rd and Ucen Rd
-- [20-0612](https://lookup.usegis.org/#42-20-0612): University of California-Santa Barbara and Isla Vista, near University Rd and Ucsb Lagoon
-- [20-0614](https://lookup.usegis.org/#42-20-0614): Isla Vista, near Ocean Rd
-- [20-0616](https://lookup.usegis.org/#42-20-0616): Isla Vista, near Pardall Rd and Madrid Rd
-- [20-0618](https://lookup.usegis.org/#42-20-0618): Isla Vista
-- [20-0620](https://lookup.usegis.org/#42-20-0620): Along Embarcadero del Norte and Pardall Rd
-- [20-0622](https://lookup.usegis.org/#42-20-0622): Isla Vista, near Cervantes Rd and Segovia Rd
-- [20-0624](https://lookup.usegis.org/#42-20-0624): Along Embarcadero del Norte
-- [20-0626](https://lookup.usegis.org/#42-20-0626): Isla Vista, near Cam Pescadero and Pasado Rd
-- [20-0627](https://lookup.usegis.org/#42-20-0627): Isla Vista, near Del Playa Dr and Sabado Tarde Rd
-- [20-0628](https://lookup.usegis.org/#42-20-0628): Berkshire Ter
-- [20-0630](https://lookup.usegis.org/#42-20-0630): Isla Vista, near Cam Corto and Cam del Sur
-- [20-0632](https://lookup.usegis.org/#42-20-0632): University of California-Santa Barbara, near El Colegio Rd and Mesa Rd
-- [20-0634](https://lookup.usegis.org/#42-20-0634): University of California-Santa Barbara, near Sequoia Walk and Acacia Walk
-- [20-0636](https://lookup.usegis.org/#42-20-0636): University of California-Santa Barbara and Goleta, near El Colegio Rd and Kroeber Walk
-- [20-0638](https://lookup.usegis.org/#42-20-0638): Elkus Walk and Atlantic Ln
-- [20-0639](https://lookup.usegis.org/#42-20-0639): Goleta, near Ocean Walk Ln and Pacific Coast Dr
-- [20-0640](https://lookup.usegis.org/#42-20-0640): Goleta, near Pacific Coast Dr and Coral Way
-- [20-0644](https://lookup.usegis.org/#42-20-0644): University of California-Santa Barbara, near Slough Rd and Devereaux Slough
-- [20-0646](https://lookup.usegis.org/#42-20-0646): University of California-Santa Barbara, near Seaway Dr and Devereux Way
-- [22-1400](https://lookup.usegis.org/#42-22-1400): Santa Barbara, near Stearns Wharf
-- [22-2400](https://lookup.usegis.org/#42-22-2400): Santa Barbara, near W Yanonali St and W Mason St
-- [22-2402](https://lookup.usegis.org/#42-22-2402): Santa Barbara, near Harbor Way and Wilson St
-- [22-2404](https://lookup.usegis.org/#42-22-2404): Santa Barbara, near Shoreline Dr and San Miguel Ave
-- [22-2406](https://lookup.usegis.org/#42-22-2406): Santa Barbara, near Vic Trace Reservoir and Miramonte Dr
-- [22-2416](https://lookup.usegis.org/#42-22-2416): Santa Barbara, near Crestline Dr and Manitou Rd
-- [22-2420](https://lookup.usegis.org/#42-22-2420): Along Las Positas Rd and Parks Rd
-- [22-3400](https://lookup.usegis.org/#42-22-3400): Santa Barbara, near Eucalyptus Ave and Kentia Ave
-- [22-3402](https://lookup.usegis.org/#42-22-3402): Santa Barbara, near Oak Ave and Modoc Rd
-- [22-3404](https://lookup.usegis.org/#42-22-3404): Portesuello Ave and Modoc Rd
-- [22-4400](https://lookup.usegis.org/#42-22-4400): Santa Barbara, near W Cll Crespis and Archer's Aly
-- [22-5400](https://lookup.usegis.org/#42-22-5400): Santa Barbara, near Las Positas Rd and Samarkand Dr
-- [22-5402](https://lookup.usegis.org/#42-22-5402): Santa Barbara, near Cliff Dr and Cll de Los Amigos
-- [22-5404](https://lookup.usegis.org/#42-22-5404): Santa Barbara, near Las Positas Pl and Veronica Pl
-- [22-5406](https://lookup.usegis.org/#42-22-5406): Santa Barbara, near Hitchcock Way and S Hope Ave
-- [22-5408](https://lookup.usegis.org/#42-22-5408): Santa Barbara, near Via Lucero and La Colina Rd
-- [22-5410](https://lookup.usegis.org/#42-22-5410): Santa Barbara and Eastern Goleta Valley, near Primavera Rd and Via Diego
-- [22-5412](https://lookup.usegis.org/#42-22-5412): Santa Barbara, near N Hope Ave and Lincolnwood Dr
-- [22-5414](https://lookup.usegis.org/#42-22-5414): Santa Barbara, near Via Lucero and N Hope Ave
-- [22-5416](https://lookup.usegis.org/#42-22-5416): Santa Barbara, near De Paul Dr and Piro Ln
-- [22-5418](https://lookup.usegis.org/#42-22-5418): Santa Barbara, near Consuelo Dr
-- [22-5420](https://lookup.usegis.org/#42-22-5420): Santa Barbara, near Rosario Dr and Verano Dr
-- [22-5422](https://lookup.usegis.org/#42-22-5422): Santa Barbara and Eastern Goleta Valley, near Hollister Ave and Firestone Rd
-- [22-5424](https://lookup.usegis.org/#42-22-5424): Santa Barbara, near Placencia St and Fairview Ave
-- [22-6400](https://lookup.usegis.org/#42-22-6400): Santa Barbara, near W Alamar Ave and W Pueblo St
-- [23-1400](https://lookup.usegis.org/#42-23-1400): Goleta, near Highway 217 and N Patterson Ave
-- [23-1402](https://lookup.usegis.org/#42-23-1402): Goleta, near Somerset Dr and Huntington Dr
-- [23-1404](https://lookup.usegis.org/#42-23-1404): Goleta, along N Fairview Ave
-- [23-1406](https://lookup.usegis.org/#42-23-1406): Goleta, near Encina Rd and Wakefield Rd
-- [23-1408](https://lookup.usegis.org/#42-23-1408): Goleta
-- [23-1410](https://lookup.usegis.org/#42-23-1410): N Fairview Ave
-- [23-1412](https://lookup.usegis.org/#42-23-1412): Goleta, near Cambridge Dr
-- [23-1414](https://lookup.usegis.org/#42-23-1414): Goleta, near Pso Palmilla Las and Manzanillo Dr
-- [23-1416](https://lookup.usegis.org/#42-23-1416): La Goleta Rd
-- [23-1418](https://lookup.usegis.org/#42-23-1418): Along Via Salerno
-- [23-1420](https://lookup.usegis.org/#42-23-1420): Along La Goleta Rd
-- [23-1424](https://lookup.usegis.org/#42-23-1424): Goleta, near Carlo Dr and Vega Dr
-- [23-1426](https://lookup.usegis.org/#42-23-1426): Goleta, near Cathedral Oaks Rd and Stow Canyon Rd
-- [23-1428](https://lookup.usegis.org/#42-23-1428): Goleta, near N Fairview Ave
-- [23-1432](https://lookup.usegis.org/#42-23-1432): Goleta, near N Fairview Ave
-- [23-2400](https://lookup.usegis.org/#42-23-2400): Goleta, near Ekwill St
-- [23-2402](https://lookup.usegis.org/#42-23-2402): Goleta, near Ward Dr and Plz del Centro
-- [23-2404](https://lookup.usegis.org/#42-23-2404): Goleta, near Patterson Pl and S Patterson Ave
-- [23-2406](https://lookup.usegis.org/#42-23-2406): Goleta, near Overpass Rd and Summer Gardens Ln
-- [23-2408](https://lookup.usegis.org/#42-23-2408): Along Saint Josephs St
-- [23-2416](https://lookup.usegis.org/#42-23-2416): Goleta
-- [30-0400](https://lookup.usegis.org/#42-30-0400): Big Pine Rd, Kentucky Rd and Camuesa Canyon Rd
-- [30-0402](https://lookup.usegis.org/#42-30-0402): Santa Cruz Bay, Cachuma Bay and Lake Cachuma
-- [30-0404](https://lookup.usegis.org/#42-30-0404): Near San Marcos Pass Rd
-- [30-0406](https://lookup.usegis.org/#42-30-0406): W Cam Cielo and Stagecoach Rd
-- [30-0408](https://lookup.usegis.org/#42-30-0408): Near San Marcos Pass Rd
-- [30-0414](https://lookup.usegis.org/#42-30-0414): Near San Marcos Pass Rd
-- [30-0416](https://lookup.usegis.org/#42-30-0416): Lakeview Dr, Lake Vw and Oakview Dr
-- [30-0418](https://lookup.usegis.org/#42-30-0418): Along Meadowlark Rd and Armour Ranch Rd
-- [30-0420](https://lookup.usegis.org/#42-30-0420): Meadowlark Rd
-- [30-0424](https://lookup.usegis.org/#42-30-0424): Indian Way, N Refugio Rd and White Oak Rd
-- [30-0425](https://lookup.usegis.org/#42-30-0425): Mesa Verde Rd and N Refugio Rd
-- [30-0426](https://lookup.usegis.org/#42-30-0426): Meadowlark Rd
-- [30-0428](https://lookup.usegis.org/#42-30-0428): Santa Ynez, near N Refugio Rd and Kara Ln
-- [30-0430](https://lookup.usegis.org/#42-30-0430): Along Exterior Rd and Sienna Way
-- [30-0434](https://lookup.usegis.org/#42-30-0434): Along Covered Wagon Rd and Covered Wagon
-- [30-0438](https://lookup.usegis.org/#42-30-0438): Santa Ynez, near Friendship Ln and Sienna Way
-- [30-0440](https://lookup.usegis.org/#42-30-0440): Along Highway 246 and Lucky Ln
-- [30-0442](https://lookup.usegis.org/#42-30-0442): Santa Ynez, near Via Juana Ln and Won A Nee Rd
-- [30-0444](https://lookup.usegis.org/#42-30-0444): Kalawa Shaq, Sanja Cota and Pasquala Ln
-- [30-0446](https://lookup.usegis.org/#42-30-0446): Santa Ynez, near Sanja Cota Ave and Santa Ynez Airport
-- [30-0448](https://lookup.usegis.org/#42-30-0448): Meadowlark Rd, Skylark Rd and Edgehill Rd
-- [30-0450](https://lookup.usegis.org/#42-30-0450): Santa Ynez, near Airport Rd and Santa Ynez Airport
-- [30-0454](https://lookup.usegis.org/#42-30-0454): Santa Ynez, near Sanja Cota Ave
-- [30-0456](https://lookup.usegis.org/#42-30-0456): Santa Ynez, along Highway 246 and Armour Ranch Rd
-- [30-0458](https://lookup.usegis.org/#42-30-0458): Santa Ynez, near Numancia St
-- [30-0560](https://lookup.usegis.org/#42-30-0560): Santa Ynez, near Faraday St and Cerrito St
-- [30-0562](https://lookup.usegis.org/#42-30-0562): Santa Ynez, near Sagunto St and Tivola St
-- [30-0564](https://lookup.usegis.org/#42-30-0564): Santa Ynez, near Stadium Dr and Deer Trail Ln
-- [30-0566](https://lookup.usegis.org/#42-30-0566): Santa Ynez, near Quail Valley Rd
-- [30-0568](https://lookup.usegis.org/#42-30-0568): Santa Ynez, near Quail Valley Rd and Deer Trail Ln
-- [30-0570](https://lookup.usegis.org/#42-30-0570): Santa Ynez, near Quail Ridge Rd and N Refugio Rd
-- [30-0572](https://lookup.usegis.org/#42-30-0572): Santa Ynez, near Country Rd and Cimarron Dr
-- [30-0576](https://lookup.usegis.org/#42-30-0576): N Refugio Rd and Refugio Rd
-- [30-0578](https://lookup.usegis.org/#42-30-0578): Santa Ynez, near Edison St and Meadowvale Rd
-- [30-0580](https://lookup.usegis.org/#42-30-0580): Ballard, near N Refugio Rd and Baseline Ave
-- [30-0582](https://lookup.usegis.org/#42-30-0582): Ballard, near Baseline Ave and Refugio Rd
-- [30-0584](https://lookup.usegis.org/#42-30-0584): Old San Marcos Rd, Edison St and Highway 154
-- [30-0586](https://lookup.usegis.org/#42-30-0586): Torrance Ave
-- [30-0588](https://lookup.usegis.org/#42-30-0588): Long Valley Rd, W Oak Trail Rd and Roblar Ave
-- [30-0590](https://lookup.usegis.org/#42-30-0590): Santa Ynez, near Meadowvale Rd
-- [30-0592](https://lookup.usegis.org/#42-30-0592): Happy Canyon Rd, Alisos Rd and Alisos Ave
-- [30-0594](https://lookup.usegis.org/#42-30-0594): Tunnel Rd
-- [30-0600](https://lookup.usegis.org/#42-30-0600): Tim's Rd, Figueroa Mountain Rd and White Pine Ln
-- [30-0602](https://lookup.usegis.org/#42-30-0602): Cll Bonita, Ave Caballo and Canada Este Rd
-- [30-0604](https://lookup.usegis.org/#42-30-0604): Zaca Station Rd, Zaca Canyon Rd and Zaca Rd
-- [30-0606](https://lookup.usegis.org/#42-30-0606): Jonata Park Rd
-- [30-0610](https://lookup.usegis.org/#42-30-0610): Los Olivos, near Sheep Camp Rd and Calkins Rd
-- [30-0612](https://lookup.usegis.org/#42-30-0612): Tapadero Rd, Latigo Dr and Little Creek Ln
-- [30-0614](https://lookup.usegis.org/#42-30-0614): Along Ballard Canyon Rd
-- [30-0616](https://lookup.usegis.org/#42-30-0616): Los Olivos, near Ballard Canyon Rd
-- [30-0618](https://lookup.usegis.org/#42-30-0618): Los Olivos, near San Marcos Ave and Santa Barbara Ave
-- [30-0620](https://lookup.usegis.org/#42-30-0620): Los Olivos, near North St and Calkins Rd
-- [30-0624](https://lookup.usegis.org/#42-30-0624): Los Olivos, near Railway Ave and Bramadero Rd
-- [30-0626](https://lookup.usegis.org/#42-30-0626): N Refugio Rd
-- [30-0630](https://lookup.usegis.org/#42-30-0630): Ballard and Santa Ynez, near Still Meadow Rd and Ontiveros Rd
-- [30-0632](https://lookup.usegis.org/#42-30-0632): Ballard and Solvang, near Alamo Pintado Rd and Lolland Flaster Rd
-- [30-0634](https://lookup.usegis.org/#42-30-0634): Santa Ynez, near Dove Meadow Rd and Dove Meadow Ln
-- [30-0636](https://lookup.usegis.org/#42-30-0636): Santa Ynez, near Deer Hill Dr and Deer Hill Ln
-- [30-0638](https://lookup.usegis.org/#42-30-0638): Santa Ynez, near Old Ranch Rd and Quail Valley Rd
-- [30-0639](https://lookup.usegis.org/#42-30-0639): Santa Ynez, near Coyote Creek Rd
-- [30-0640](https://lookup.usegis.org/#42-30-0640): Ballard and Solvang, near Ladan Dr and Dermanak Dr
-- [30-0642](https://lookup.usegis.org/#42-30-0642): Ballard and Los Olivos, near Alamo Pintado Rd
-- [30-0646](https://lookup.usegis.org/#42-30-0646): Fredensborg Canyon Rd, Via San Carlos and Sheep Camp Rd
-- [30-0650](https://lookup.usegis.org/#42-30-0650): Ballard Canyon Rd and Roble Blanco Rd
-- [30-0652](https://lookup.usegis.org/#42-30-0652): Arroyo Mesa Rd, Chalk Hill Rd and Mesa Vista Ln
-- [30-0654](https://lookup.usegis.org/#42-30-0654): Santa Ynez, near Janin Way and Meadow Ranch Rd
-- [30-0656](https://lookup.usegis.org/#42-30-0656): Solvang, near Ranch Rd and Mesa Verde Rd
-- [30-0658](https://lookup.usegis.org/#42-30-0658): Old Santa Rosa Rd
-- [30-0660](https://lookup.usegis.org/#42-30-0660): Three Springs Rd, Alisal Reservoir and Rancho Alisal Dr
-- [30-0670](https://lookup.usegis.org/#42-30-0670): Via Rancheros Rd (Private Rd), Via Rancheros Rd and S Refugio Rd
-- [30-0676](https://lookup.usegis.org/#42-30-0676): S Refugio Rd, Highway 154 and Refugio Rd
-- [30-0678](https://lookup.usegis.org/#42-30-0678): Cachuma Village and Cachuma Vlg
-- [30-0680](https://lookup.usegis.org/#42-30-0680): Cachuma Vlg, Cachuma Village and Lake Cachuma
-- [30-0684](https://lookup.usegis.org/#42-30-0684): Greenfield Rd and Greenfield Way
-- [30-0700](https://lookup.usegis.org/#42-30-0700): N La Patera Ln, La Patera Canyon Rd and S C E Powerln Svc Rd
-- [30-0702](https://lookup.usegis.org/#42-30-0702): Goleta, near Ellwood Canyon Rd and Ellwood Ranch Rd
-- [30-0706](https://lookup.usegis.org/#42-30-0706): Along Ellwood Ridge Rd
-- [30-0708](https://lookup.usegis.org/#42-30-0708): Near Ellwood Ridge Rd
-- [30-0710](https://lookup.usegis.org/#42-30-0710): Glen Annie Rd
-- [30-0712](https://lookup.usegis.org/#42-30-0712): Glen Annie Reservoir, S C E Powerln Svc Rd and Glen Annie Rd
-- [30-0714](https://lookup.usegis.org/#42-30-0714): Near Glen Annie Rd
-- [30-0718](https://lookup.usegis.org/#42-30-0718): Cll Ecuestre, Naples Access Rual Rd and Naples Access Rual Road Water-Silo Rd
-- [30-0720](https://lookup.usegis.org/#42-30-0720): Ellwood Ranch Rd
-- [30-0722](https://lookup.usegis.org/#42-30-0722): Winchester Canyon Rd
-- [30-0724](https://lookup.usegis.org/#42-30-0724): Winchester Canyon Rd
-- [30-0726](https://lookup.usegis.org/#42-30-0726): Along Winchester Canyon Rd
-- [30-0728](https://lookup.usegis.org/#42-30-0728): Armas Canyon Rd
-- [30-0729](https://lookup.usegis.org/#42-30-0729): Goleta, near Ver Cordillera and Cll Real
-- [30-0730](https://lookup.usegis.org/#42-30-0730): Ver del Ciervo, Ver Leyenda and Ver del Padre
-- [30-0732](https://lookup.usegis.org/#42-30-0732): Near Farren Rd
-- [30-0734](https://lookup.usegis.org/#42-30-0734): Near Farren Rd
-- [30-0736](https://lookup.usegis.org/#42-30-0736): Goleta, near Eagle Canyon Creek and Farren Rd
-- [30-0738](https://lookup.usegis.org/#42-30-0738): La Casa Grande Cir, El Camino Real and De la Rosa Rd
-- [30-0742](https://lookup.usegis.org/#42-30-0742): Langtry Ave, Dos Pueblos Cyn Rd and Naples Access Rd
-- [30-0744](https://lookup.usegis.org/#42-30-0744): Las Varas Cyn Rd, N Dos Pueblos Cyn Rd and Dos Pueblos Canyon Rd
-- [30-0748](https://lookup.usegis.org/#42-30-0748): Kinevan Rd, Rosario Park Rd and Rosario Park
-- [30-0754](https://lookup.usegis.org/#42-30-0754): Refugio Rd, Cll Real and Access Trl
-- [30-0756](https://lookup.usegis.org/#42-30-0756): Along Cll Real
-- [30-0760](https://lookup.usegis.org/#42-30-0760): Nina Pl, Fire Rd and Zaca Creek
-- [30-0762](https://lookup.usegis.org/#42-30-0762): Highway 101
-- [30-0764](https://lookup.usegis.org/#42-30-0764): Santa Rosa Rd
-- [30-0766](https://lookup.usegis.org/#42-30-0766): Highway 246
-- [30-0768](https://lookup.usegis.org/#42-30-0768): Cougar Ridge Rd, Bobcat Springs Rd and Canyata de Laguana Rd
-- [30-0772](https://lookup.usegis.org/#42-30-0772): Buellton, near Bobcat Springs Rd and Highway 246
-- [30-0774](https://lookup.usegis.org/#42-30-0774): McMurray Rd, Jonata Park Rd and Highway 101
-- [30-0776](https://lookup.usegis.org/#42-30-0776): Croft Ln, Viendra Dr and Cuatro Caminos
-- [30-0778](https://lookup.usegis.org/#42-30-0778): Near Damassa Rd
-- [30-0780](https://lookup.usegis.org/#42-30-0780): Ballard Canyon Rd
-- [30-0782](https://lookup.usegis.org/#42-30-0782): Highway 246
-- [30-0784](https://lookup.usegis.org/#42-30-0784): Solvang, near Zaca Creek and Access Rd
-- [30-0786](https://lookup.usegis.org/#42-30-0786): Ave of Flags
-- [30-0792](https://lookup.usegis.org/#42-30-0792): Rancho Real, Hollister Ranch Rd and Segundo
-- [30-0800](https://lookup.usegis.org/#42-30-0800): Alamo Creek Rd, Rancho Yridises and Cabrillo Hwy
-- [30-0806](https://lookup.usegis.org/#42-30-0806): Santa Rosa Rd
-- [30-0808](https://lookup.usegis.org/#42-30-0808): River Park Rd and Co Rd 2
-- [30-0810](https://lookup.usegis.org/#42-30-0810): Santa Rita Rd, Drum Canyon Rd and Campbell Rd
-- [30-0812](https://lookup.usegis.org/#42-30-0812): Wild Oak Rd, Tularosa Rd and Avena Rd
-- [30-0816](https://lookup.usegis.org/#42-30-0816): Sweeney Rd
-- [30-0820](https://lookup.usegis.org/#42-30-0820): Sweeney Rd, Santos Rd and Mail Rd
-- [30-0822](https://lookup.usegis.org/#42-30-0822): Santa Rosa Rd
-- [30-0824](https://lookup.usegis.org/#42-30-0824): Near Highway 1
-- [30-0826](https://lookup.usegis.org/#42-30-0826): San Pasqual Rd, San Miguelito Canyon Rd and San Pasqual Canyon Rd
-- [30-0828](https://lookup.usegis.org/#42-30-0828): Bodger Rd
-- [30-0830](https://lookup.usegis.org/#42-30-0830): Along S V St and S Bailey Ave
-- [30-0831](https://lookup.usegis.org/#42-30-0831): North Ave, Bailey Ave and W Airport Ave
-- [30-0832](https://lookup.usegis.org/#42-30-0832): Jalama Rd, Coast Rd and San Miguelito Rd
-- [30-0836](https://lookup.usegis.org/#42-30-0836): Arguello Blvd, Clark St and Lasalle Canyon Rd
-- [30-0840](https://lookup.usegis.org/#42-30-0840): Cll Lindero
-- [30-0848](https://lookup.usegis.org/#42-30-0848): Purisima Rd, Rucker Rd and 10 Rd
-- [30-0852](https://lookup.usegis.org/#42-30-0852): Near Highway 1
-- [30-0856](https://lookup.usegis.org/#42-30-0856): Near Harris Grade Rd
-- [32-5400](https://lookup.usegis.org/#42-32-5400): Along Fairview Ave
-- [32-5404](https://lookup.usegis.org/#42-32-5404): Santa Barbara, near Love Pl and Botello Rd
-- [33-1400](https://lookup.usegis.org/#42-33-1400): Goleta, near Valdez Ave and Windsor Ave
-- [33-1404](https://lookup.usegis.org/#42-33-1404): Goleta, near La Patera Pl
-- [33-1406](https://lookup.usegis.org/#42-33-1406): Caroldale Ln
-- [33-1408](https://lookup.usegis.org/#42-33-1408): Goleta, near Los Carneros Lake and N Los Carneros Rd
-- [33-1410](https://lookup.usegis.org/#42-33-1410): Goleta, near N Glen Annie Rd and Cathedral Oaks Rd
-- [33-2400](https://lookup.usegis.org/#42-33-2400): Goleta and Eastern Goleta Valley, near S Kellogg Ave and Thornwood Dr
-- [33-2402](https://lookup.usegis.org/#42-33-2402): Goleta, along Kellogg Way
-- [33-2404](https://lookup.usegis.org/#42-33-2404): Goleta, along Dearborn Pl
-- [33-2406](https://lookup.usegis.org/#42-33-2406): Goleta, near Armitos Ave and Dearborn Pl
-- [33-2408](https://lookup.usegis.org/#42-33-2408): Goleta, near Fairview Ave and N Fairview Ave
-- [33-2410](https://lookup.usegis.org/#42-33-2410): Goleta, near Aero Camino and S La Patera Ln
-- [33-2412](https://lookup.usegis.org/#42-33-2412): Goleta and Santa Barbara, near S Los Carneros Rd and Cll Koral
-- [33-3400](https://lookup.usegis.org/#42-33-3400): Goleta, near McDonald Pl and Village Way
-- [33-3402](https://lookup.usegis.org/#42-33-3402): Goleta, along Cll Real
-- [33-3404](https://lookup.usegis.org/#42-33-3404): Goleta, near Del Norte Dr and Madera Dr
-- [33-3406](https://lookup.usegis.org/#42-33-3406): Goleta, along Ellwood Ridge Rd
-- [33-3407](https://lookup.usegis.org/#42-33-3407): Goleta, near Alameda Ave and Placer Dr
-- [33-3408](https://lookup.usegis.org/#42-33-3408): Goleta, near Evergreen Dr and Brandon Dr
-- [33-4400](https://lookup.usegis.org/#42-33-4400): Goleta, near Walking Path and Sweetwater Way
-- [33-4402](https://lookup.usegis.org/#42-33-4402): Goleta, near Pacific Oaks Rd and Santa Felicia Dr
-- [33-4403](https://lookup.usegis.org/#42-33-4403): Goleta, near Cannon Green Dr and Chapman Pl
-- [33-4404](https://lookup.usegis.org/#42-33-4404): Goleta, near Sanderling Ln and Whimbrel Ln
-- [33-4406](https://lookup.usegis.org/#42-33-4406): Goleta, near Daytona Dr and Santa Barbara Shores Dr
-- [33-4407](https://lookup.usegis.org/#42-33-4407): Goleta, near Elderberry Dr and Kestrel Ln
-- [33-4408](https://lookup.usegis.org/#42-33-4408): Goleta
-- [33-4410](https://lookup.usegis.org/#42-33-4410): Goleta, near Hollister Ave
-- [33-4412](https://lookup.usegis.org/#42-33-4412): Goleta, near Hollister Ave
-- [34-1400](https://lookup.usegis.org/#42-34-1400): Solvang, near Vester Sted and Aarhus Dr
-- [34-1402](https://lookup.usegis.org/#42-34-1402): Solvang, near Ash Ln and 5th St
-- [34-1404](https://lookup.usegis.org/#42-34-1404): Solvang, near Aebeltoft Way and Coast Oak Dr
-- [34-1406](https://lookup.usegis.org/#42-34-1406): Solvang, near Pistache Ave and Viking Way
-- [34-1408](https://lookup.usegis.org/#42-34-1408): Solvang, near Fredensborg Way and Squire Ln
-- [34-1410](https://lookup.usegis.org/#42-34-1410): Solvang, near Ringsted Dr and Skagen Dr
-- [34-1412](https://lookup.usegis.org/#42-34-1412): Solvang, near Skagen Dr and Ringsted Dr
-- [34-1414](https://lookup.usegis.org/#42-34-1414): Along Hornbeck Pl
-- [34-1416](https://lookup.usegis.org/#42-34-1416): Solvang, near Creekside Pl and Nysted Dr
-- [34-1418](https://lookup.usegis.org/#42-34-1418): Solvang, near Hornbeck Pl and Viborg Rd
-- [34-1420](https://lookup.usegis.org/#42-34-1420): Along Skagen Dr
-- [34-1422](https://lookup.usegis.org/#42-34-1422): Along Augustenborg Pl and Augustenburg Pl
-- [34-2400](https://lookup.usegis.org/#42-34-2400): Solvang, near Valhalla Dr and Alisal Mesa Rd
-- [34-2402](https://lookup.usegis.org/#42-34-2402): Solvang, near Windmill Ln and Old Mill Rd
-- [34-2404](https://lookup.usegis.org/#42-34-2404): Solvang, near Village Ln and Kolding Ave
-- [34-2406](https://lookup.usegis.org/#42-34-2406): Solvang, near Coyote Creek Rd
-- [34-2408](https://lookup.usegis.org/#42-34-2408): Solvang, near Hillside Dr and Old Mission Dr
-- [34-2410](https://lookup.usegis.org/#42-34-2410): Solvang, near Windharp Dr and Roskilde Rd
-- [34-3400](https://lookup.usegis.org/#42-34-3400): Solvang, near Copenhagen Dr and Molle Way
-- [34-3402](https://lookup.usegis.org/#42-34-3402): Solvang, near Fourth Pl and 4th Pl
-- [34-3404](https://lookup.usegis.org/#42-34-3404): Solvang, near Laurel Ave and 2nd Pl
-- [34-3406](https://lookup.usegis.org/#42-34-3406): Solvang, near Amber Way and Maple Ave
-- [34-4402](https://lookup.usegis.org/#42-34-4402): Solvang, near Alisal Rd and Rincon Dr
-- [34-4404](https://lookup.usegis.org/#42-34-4404): Solvang, near Rancho Alisal Dr and Fairway Dr
-- [34-4406](https://lookup.usegis.org/#42-34-4406): Solvang, near Manzanita Dr and Willow Dr
-- [34-4408](https://lookup.usegis.org/#42-34-4408): Solvang, near Elverhoy Way and Oster Sted
-- [34-4410](https://lookup.usegis.org/#42-34-4410): Solvang, near Alta Vis and Sierra Vis
-- [35-1400](https://lookup.usegis.org/#42-35-1400): Buellton, near Six Flags Cir and Zaca St
-- [35-1402](https://lookup.usegis.org/#42-35-1402): Buellton, near Farmland Dr and Industrial Way
-- [35-1404](https://lookup.usegis.org/#42-35-1404): Buellton, near Oak Tree Way and Twin Oak Dr
-- [35-2400](https://lookup.usegis.org/#42-35-2400): Buellton, near Via Corona and Dogwood Dr
-- [35-3400](https://lookup.usegis.org/#42-35-3400): Buellton, near H St and I St
-- [35-3402](https://lookup.usegis.org/#42-35-3402): Buellton, near Ave of the Flags and Central Ave
-- [35-3404](https://lookup.usegis.org/#42-35-3404): Buellton, near Downey Cir and Menlo Dr
-- [35-4400](https://lookup.usegis.org/#42-35-4400): Buellton, along E State Rte 246
-- [35-4402](https://lookup.usegis.org/#42-35-4402): Buellton, near Kendale Rd and Thumbelina Dr
-- [35-4404](https://lookup.usegis.org/#42-35-4404): Buellton, near McMurray Rd and Valley Vineyard Cir
-- [36-1400](https://lookup.usegis.org/#42-36-1400): Lompoc, near Rancho Lompoc Farm Rd and Klein Blvd
-- [36-1402](https://lookup.usegis.org/#42-36-1402): Lompoc, near Harris Grade Rd and Purisima Rd
-- [36-1404](https://lookup.usegis.org/#42-36-1404): Lompoc, near Riverside Dr and Calvert Ave
-- [36-1406](https://lookup.usegis.org/#42-36-1406): Lompoc, near W Central Ave and W Barton Ave
-- [36-2400](https://lookup.usegis.org/#42-36-2400): Lompoc, near W College Ave and W Airport Ave
-- [36-2402](https://lookup.usegis.org/#42-36-2402): Lompoc, near W Cherry Ave and W North Ave
-- [36-2408](https://lookup.usegis.org/#42-36-2408): Lompoc, near N G St and N F St
-- [36-2410](https://lookup.usegis.org/#42-36-2410): Lompoc, near N J St and N I St
-- [36-2412](https://lookup.usegis.org/#42-36-2412): Lompoc, near W Laurel Ave and W Maple Ave
-- [36-3400](https://lookup.usegis.org/#42-36-3400): Lompoc, near Beattie Dr and Berkeley Dr
-- [36-3402](https://lookup.usegis.org/#42-36-3402): Lompoc, near S A St and E Cypress Ave
-- [36-3406](https://lookup.usegis.org/#42-36-3406): Lompoc, near N A St and E College Ave
-- [36-3410](https://lookup.usegis.org/#42-36-3410): Lompoc, near E Lemon Ave and E Oak Ave
-- [36-3412](https://lookup.usegis.org/#42-36-3412): Lompoc, near E Cherry Ave and N D St
-- [36-4400](https://lookup.usegis.org/#42-36-4400): Lompoc, near W Olive Ave and W Cypress Ave
-- [36-4402](https://lookup.usegis.org/#42-36-4402): Lompoc, near E Hickory Ave and E Olive Ave
-- [36-4404](https://lookup.usegis.org/#42-36-4404): Lompoc, near N E St and F St
-- [36-4408](https://lookup.usegis.org/#42-36-4408): Lompoc, near W Walnut Ave and Village Cir Dr
-- [36-4410](https://lookup.usegis.org/#42-36-4410): Lompoc, near W Ocean Way and N Y St
-- [40-0400](https://lookup.usegis.org/#42-40-0400): Sunset Valley Rd, Zaca Lake and Tunl Canon
-- [40-0402](https://lookup.usegis.org/#42-40-0402): FS Rd 8N11 and Zaca Rd
-- [40-0404](https://lookup.usegis.org/#42-40-0404): La Brea Canyon Rd, Colson Canyon Rd and Old Sierra Madre Rd
-- [40-0406](https://lookup.usegis.org/#42-40-0406): Alisos Canyon Rd, Alisos Canyon and Dempsey Dr
-- [40-0408](https://lookup.usegis.org/#42-40-0408): Twitchell Reservoir, Tepusquet Rd and Old Tepusquet Rd
-- [40-0410](https://lookup.usegis.org/#42-40-0410): Sisquoc and Garey, near Cat Canyon Rd and Long Canyon Rd
-- [40-0412](https://lookup.usegis.org/#42-40-0412): Sisquoc and Garey, near Whiterock Ln and Andrew St
-- [40-0414](https://lookup.usegis.org/#42-40-0414): Garey, near Dominion Rd and Clark Ave
-- [40-0418](https://lookup.usegis.org/#42-40-0418): Santa Maria, near Prell Rd and Telephone Rd
-- [40-0420](https://lookup.usegis.org/#42-40-0420): Garey, near Santa Maria River and Foxen Canyon Rd
-- [40-0422](https://lookup.usegis.org/#42-40-0422): Santa Maria, near Philbric Rd and E Stowell Rd
-- [40-0424](https://lookup.usegis.org/#42-40-0424): E Main St and Rosemary Rd
-- [40-0426](https://lookup.usegis.org/#42-40-0426): Along E Main St and Panther Dr
-- [40-0428](https://lookup.usegis.org/#42-40-0428): Orcutt, near Quail Meadows Dr and N Ridge View Dr
-- [40-0430](https://lookup.usegis.org/#42-40-0430): Orcutt and Santa Maria, near Morningside Dr and Founder Ave
-- [40-0432](https://lookup.usegis.org/#42-40-0432): Orcutt, near Drake Dr and Lakeview Rd
-- [40-0434](https://lookup.usegis.org/#42-40-0434): Orcutt and Santa Maria, near Goodwin Rd and W Waller Ln
-- [40-0436](https://lookup.usegis.org/#42-40-0436): Rayville Ln
-- [40-0438](https://lookup.usegis.org/#42-40-0438): Orcutt, near Harsin Ln and Siler Ln
-- [40-0440](https://lookup.usegis.org/#42-40-0440): Orcutt, near Hillview Rd and Dahlia Pl
-- [40-0442](https://lookup.usegis.org/#42-40-0442): Orcutt, along Foster Rd
-- [40-0444](https://lookup.usegis.org/#42-40-0444): Orcutt, near Brookside Ave and Millstone Ave
-- [40-0446](https://lookup.usegis.org/#42-40-0446): Orcutt, near Berwyn Dr and Cherry Hill Rd
-- [40-0448](https://lookup.usegis.org/#42-40-0448): Orcutt, near Kenneth Ave and Harmony Ln
-- [40-0450](https://lookup.usegis.org/#42-40-0450): Orcutt, near Lake Marie Dr and Glacier Ln
-- [40-0452](https://lookup.usegis.org/#42-40-0452): Orcutt, near Clark and E Clark
-- [40-0500](https://lookup.usegis.org/#42-40-0500): Orcutt, near Patterson Rd and Hummel Dr
-- [40-0552](https://lookup.usegis.org/#42-40-0552): Orcutt, near Foxenwood Dr and Hartnell Rd
-- [40-0554](https://lookup.usegis.org/#42-40-0554): Orcutt, near Oakhill Dr and W Rice Ranch Rd
-- [40-0560](https://lookup.usegis.org/#42-40-0560): Orcutt, near Crescent Ave and Highland Dr
-- [40-0564](https://lookup.usegis.org/#42-40-0564): Orcutt, near Black Oak Dr and Via Alta
-- [40-0568](https://lookup.usegis.org/#42-40-0568): Orcutt, near Quail Canyon Rd and Richview Rd
-- [40-0570](https://lookup.usegis.org/#42-40-0570): Presqu'ile Dr
-- [40-0574](https://lookup.usegis.org/#42-40-0574): Los Alamos, near Cat Canyon Rd and Palmer Rd
-- [40-0576](https://lookup.usegis.org/#42-40-0576): Los Alamos, near Peppertree Ln and Price Ranch Rd
-- [40-0580](https://lookup.usegis.org/#42-40-0580): Los Alamos, near Augusta St and Shaw St
-- [40-0582](https://lookup.usegis.org/#42-40-0582): Vandenberg AFB and Los Alamos, near San Antonio Dr and Graciosa Rd
-- [40-0584](https://lookup.usegis.org/#42-40-0584): Bradley, Graciosa Rd and Stillwell
-- [40-0586](https://lookup.usegis.org/#42-40-0586): Associated Rd, Airox Rd and Casmalia Rd
-- [40-0590](https://lookup.usegis.org/#42-40-0590): Brown Rd, Point Sal Rd and Highway 1
-- [40-0594](https://lookup.usegis.org/#42-40-0594): Casmalia, near Ntu Rd and Point Sal Rd
-- [40-0598](https://lookup.usegis.org/#42-40-0598): Casmalia, near Santos St and Someo St
-- [40-0600](https://lookup.usegis.org/#42-40-0600): Vandenberg AFB, near El Rancho Rd and W Lompoc Casmalia Rd
-- [40-0604](https://lookup.usegis.org/#42-40-0604): Vandenberg AFB, near 26th St and California Blvd
-- [40-0606](https://lookup.usegis.org/#42-40-0606): Vandenberg Village and Vandenberg AFB, near Santa Ynez River and 13th St
-- [40-0612](https://lookup.usegis.org/#42-40-0612): Lompoc, near De Wolff Ave and Douglass Ave
-- [40-0614](https://lookup.usegis.org/#42-40-0614): Harris Grade Rd and Rucker Rd
-- [40-0616](https://lookup.usegis.org/#42-40-0616): Cll Lindero
-- [40-0618](https://lookup.usegis.org/#42-40-0618): Mission Hills, near Rucker Rd
-- [40-0620](https://lookup.usegis.org/#42-40-0620): Mission Hills, near Onstott Rd and Via Lato
-- [40-0622](https://lookup.usegis.org/#42-40-0622): Mission Hills, near Harris Grade Rd and Courtney Dr
-- [40-0630](https://lookup.usegis.org/#42-40-0630): Rucker Rd
-- [40-0632](https://lookup.usegis.org/#42-40-0632): Vandenberg Village, near Constellation Rd and St Andrews Way
-- [47-2400](https://lookup.usegis.org/#42-47-2400): Santa Maria, near Stonebridge Dr and Emerald Dr
-- [47-2402](https://lookup.usegis.org/#42-47-2402): Santa Maria, near Stokes and Dena Way
-- [47-2404](https://lookup.usegis.org/#42-47-2404): Santa Maria, near Magellan Dr and Carlotti Dr
-- [47-2406](https://lookup.usegis.org/#42-47-2406): Santa Maria, near Seaward Dr and Borges Dr
-- [47-3400](https://lookup.usegis.org/#42-47-3400): Santa Maria, near Foxenwood Cir and W Foster Rd
-- [47-3402](https://lookup.usegis.org/#42-47-3402): Santa Maria and Orcutt, near Mitchell Rd and Skyway Dr
-- [47-3404](https://lookup.usegis.org/#42-47-3404): Santa Maria, near Mercury Dr and Auto Park Dr
-- [47-3408](https://lookup.usegis.org/#42-47-3408): Santa Maria
-- [47-3410](https://lookup.usegis.org/#42-47-3410): Santa Maria, near Ocotillo Ave and Marlberry Dr
-- [47-3412](https://lookup.usegis.org/#42-47-3412): Santa Maria, near Lorencita Dr and La Costa Dr
-- [47-3414](https://lookup.usegis.org/#42-47-3414): Santa Maria, near Industrial Pkwy and W McCoy Ln
-- [47-3416](https://lookup.usegis.org/#42-47-3416): Santa Maria, near Skyway Dr and Airpark Dr
-- [47-3420](https://lookup.usegis.org/#42-47-3420): Santa Maria, near Dal Porto Ln and West St
-- [47-3422](https://lookup.usegis.org/#42-47-3422): Santa Maria, near S Thornburg St and Lolita Ln
-- [47-3424](https://lookup.usegis.org/#42-47-3424): Santa Maria, near Carmen Ln
-- [47-3426](https://lookup.usegis.org/#42-47-3426): Santa Maria, near Newlove Dr and Sheila Ln
-- [47-3428](https://lookup.usegis.org/#42-47-3428): Santa Maria, near Wallis Ave and Victoria Pl
-- [47-3430](https://lookup.usegis.org/#42-47-3430): Santa Maria, near Yale Pl and Ronald Pl
-- [47-4400](https://lookup.usegis.org/#42-47-4400): Santa Maria, near Greenacre Dr and Turtle Creek Dr
-- [47-4402](https://lookup.usegis.org/#42-47-4402): Santa Maria and Orcutt, near Santa Maria Way and Blueridge Dr
-- [47-4404](https://lookup.usegis.org/#42-47-4404): Santa Maria, near Bunfill Dr and Stardust Dr
-- [47-4406](https://lookup.usegis.org/#42-47-4406): Santa Maria, near McCoy Ln and E Betteravia Rd
-- [47-4410](https://lookup.usegis.org/#42-47-4410): Santa Maria, along E Betteravia Rd and Daniel Dr
-- [47-4412](https://lookup.usegis.org/#42-47-4412): Santa Maria, near S Miller St and Miller St
-- [47-4414](https://lookup.usegis.org/#42-47-4414): Santa Maria, near Sequoia Dr and Olive Dr
-- [47-4416](https://lookup.usegis.org/#42-47-4416): Santa Maria, near E Enos Dr and Enos Dr
-- [47-4418](https://lookup.usegis.org/#42-47-4418): Santa Maria, near E Stowell Rd and E Battles Rd
-- [47-4420](https://lookup.usegis.org/#42-47-4420): Santa Maria, near Palisade Dr and Estes Dr
-- [47-4422](https://lookup.usegis.org/#42-47-4422): Santa Maria, near Panther Dr and Fremont St
-- [47-4424](https://lookup.usegis.org/#42-47-4424): Nicholson Ave
-- [47-4426](https://lookup.usegis.org/#42-47-4426): Santa Maria
-- [50-0400](https://lookup.usegis.org/#42-50-0400): Sandalwood Dr, Dutard St and Satinwood Rd
-- [50-0402](https://lookup.usegis.org/#42-50-0402): Solomon Rd
-- [50-0404](https://lookup.usegis.org/#42-50-0404): Black Rd, Dutard St and Highway 1
-- [50-0406](https://lookup.usegis.org/#42-50-0406): Mahoney Rd and F St
-- [50-0408](https://lookup.usegis.org/#42-50-0408): W Betteravia Rd, St No 1 and Ray Rd
-- [50-0410](https://lookup.usegis.org/#42-50-0410): Sinton Rd
-- [50-0414](https://lookup.usegis.org/#42-50-0414): Along Ray Rd
-- [50-0416](https://lookup.usegis.org/#42-50-0416): Santa Maria Valley, Brown Rd and Ray Rd
-- [50-0418](https://lookup.usegis.org/#42-50-0418): Guadalupe, near Conway Oil Rd
-- [50-0420](https://lookup.usegis.org/#42-50-0420): Brown Rd, Point Sal Rd and W Main St
-- [50-0422](https://lookup.usegis.org/#42-50-0422): W Main St and 8th St
-- [50-0426](https://lookup.usegis.org/#42-50-0426): Peralta St, Santa Maria River and 8th St
-- [50-0428](https://lookup.usegis.org/#42-50-0428): Guadalupe, near Simas Rd and Main St
-- [50-0430](https://lookup.usegis.org/#42-50-0430): Highway 166
-- [50-0432](https://lookup.usegis.org/#42-50-0432): Simas Rd
-- [50-0434](https://lookup.usegis.org/#42-50-0434): W Betteravia Rd, Brown Rd and Ray Rd
-- [50-0436](https://lookup.usegis.org/#42-50-0436): Sinton Rd and Ray Rd
-- [50-0438](https://lookup.usegis.org/#42-50-0438): Santa Maria, near Ray Rd and Highway 166
-- [50-0440](https://lookup.usegis.org/#42-50-0440): Bonita School Rd, Bonita Lateral Rd and Unnamed Farm Rd
-- [57-1400](https://lookup.usegis.org/#42-57-1400): Santa Maria, near Preisker Ln and Hidden Pines Way
-- [57-1402](https://lookup.usegis.org/#42-57-1402): Santa Maria, near Atlantic Pl and N Railroad Ave
-- [57-1404](https://lookup.usegis.org/#42-57-1404): Santa Maria, near Blosser Rd
-- [57-1406](https://lookup.usegis.org/#42-57-1406): Santa Maria, near Gaylene Dr and Kingston Dr
-- [57-1410](https://lookup.usegis.org/#42-57-1410): Santa Maria, near N Oakley Ave and Lee Dr
-- [57-1412](https://lookup.usegis.org/#42-57-1412): Santa Maria, near Mary Dr and Benwiley Ave
-- [57-1414](https://lookup.usegis.org/#42-57-1414): Santa Maria, near Kathleen Ct and N Blosser Rd
-- [57-1416](https://lookup.usegis.org/#42-57-1416): Santa Maria, near N Smith St and N Curryer St
-- [57-1418](https://lookup.usegis.org/#42-57-1418): Santa Maria, near N Pine St and W Chapel St
-- [57-1420](https://lookup.usegis.org/#42-57-1420): Santa Maria, near Barrett St and W Church St
-- [57-1422](https://lookup.usegis.org/#42-57-1422): Santa Maria, near Boone and W Cook St
-- [57-1424](https://lookup.usegis.org/#42-57-1424): Santa Maria, near Hanson Way and Blosser Rd
-- [57-1426](https://lookup.usegis.org/#42-57-1426): Santa Maria, near Furukawa Way and Blosser Rd
-- [57-1428](https://lookup.usegis.org/#42-57-1428): Santa Maria, near Knudsen Way and S Oakley Ct
-- [57-2400](https://lookup.usegis.org/#42-57-2400): Santa Maria, near W Grant St and W Monroe St
-- [57-2402](https://lookup.usegis.org/#42-57-2402): Santa Maria, near Lynne Dr and Grant St
-- [57-2404](https://lookup.usegis.org/#42-57-2404): Santa Maria, near Vickie Ave and Christina St
-- [57-2406](https://lookup.usegis.org/#42-57-2406): Santa Maria, near N McClelland St and N Bradley Rd
-- [57-2408](https://lookup.usegis.org/#42-57-2408): Santa Maria, near E Mill St and Vine St
-- [57-2410](https://lookup.usegis.org/#42-57-2410): Santa Maria, near N Lincoln St and Lincoln St
-- [57-2412](https://lookup.usegis.org/#42-57-2412): Santa Maria, near N Thornburg St and Depot Dr
-- [57-2414](https://lookup.usegis.org/#42-57-2414): Santa Maria, near Pleman Pl and N Elm Ave
-- [57-3400](https://lookup.usegis.org/#42-57-3400): Santa Maria, near S Pine St and W Cook St
-- [57-3402](https://lookup.usegis.org/#42-57-3402): Santa Maria, near W Church St and S Smith St
-- [57-3404](https://lookup.usegis.org/#42-57-3404): Santa Maria, near Lemon St and S Smith St
-- [57-3406](https://lookup.usegis.org/#42-57-3406): Santa Maria, near Orange St and W Jones St
-- [57-3408](https://lookup.usegis.org/#42-57-3408): Santa Maria, near Morrison Ave and W Morrison Ave
-- [57-3410](https://lookup.usegis.org/#42-57-3410): Santa Maria, near S Depot St and W Morrison Ave
-- [57-3412](https://lookup.usegis.org/#42-57-3412): Santa Maria, near Pershing St and W Las Flores Way
-- [57-3414](https://lookup.usegis.org/#42-57-3414): Santa Maria, near Biscayne St and Provance Ave
-- [57-3416](https://lookup.usegis.org/#42-57-3416): Santa Maria, near W Stowell Rd and Prandini Way
-- [57-3418](https://lookup.usegis.org/#42-57-3418): Santa Maria, near La Brea Ave and Almeria Ave
-- [57-3420](https://lookup.usegis.org/#42-57-3420): Santa Maria, near Via Rosa and Carmen Ln
-- [57-3422](https://lookup.usegis.org/#42-57-3422): Santa Maria, near Dan Blough Dr and Walker Ave
-- [57-3424](https://lookup.usegis.org/#42-57-3424): Santa Maria, near Black Rd
-- [57-4400](https://lookup.usegis.org/#42-57-4400): Santa Maria, near E El Camino St and E Hermosa St
-- [57-4402](https://lookup.usegis.org/#42-57-4402): Santa Maria, near E Chapel St and Chapel St
-- [57-4404](https://lookup.usegis.org/#42-57-4404): Santa Maria, near Cook St and Town Center E
-- [57-4406](https://lookup.usegis.org/#42-57-4406): Santa Maria, near S Ranch St and Ranch St
-- [57-4408](https://lookup.usegis.org/#42-57-4408): Santa Maria, near Arctic Ave and E Cook St
-- [57-4410](https://lookup.usegis.org/#42-57-4410): Santa Maria, near Speed St and Palm Court Dr
-- [57-4412](https://lookup.usegis.org/#42-57-4412): Santa Maria, near E Mariposa Way and Sierra Madre Ave
-- [58-8400](https://lookup.usegis.org/#42-58-8400): Guadalupe, near Peralta St and Pacheco St
-- [58-8402](https://lookup.usegis.org/#42-58-8402): Guadalupe, near Eleventh St and Olivera St
-- [58-8404](https://lookup.usegis.org/#42-58-8404): Guadalupe, along Pioneer St
-- [58-8406](https://lookup.usegis.org/#42-58-8406): Along Pioneer St
-- [58-8408](https://lookup.usegis.org/#42-58-8408): Guadalupe, near Olivera St and Ninth St
-- [58-8410](https://lookup.usegis.org/#42-58-8410): Guadalupe, near Escalante St and Gularte Ln
-- [58-8412](https://lookup.usegis.org/#42-58-8412): Guadalupe, near Flower Ave and Holly St
-- [58-8414](https://lookup.usegis.org/#42-58-8414): Guadalupe, near Obispo St and Cedar St
-- [58-8416](https://lookup.usegis.org/#42-58-8416): Pacheco St, Olivera St and 9th St
-- [58-8418](https://lookup.usegis.org/#42-58-8418): Guadalupe, near 6th St and 5th St
-- [58-8420](https://lookup.usegis.org/#42-58-8420): Guadalupe, near Campodonico Ave and Tognazzini Ave
-- [58-8422](https://lookup.usegis.org/#42-58-8422): Guadalupe, near Almaguer St and Pagaling Dr
-- [58-8424](https://lookup.usegis.org/#42-58-8424): Guadalupe, near Egret Ln and Sandpiper Ln
-- [58-8426](https://lookup.usegis.org/#42-58-8426): Guadalupe, near Snowy Plover Ln and Pacific Dunes Way
-- [58-8428](https://lookup.usegis.org/#42-58-8428): Guadalupe, near Cll Cesar E Chavez and La Purisima St
-- [58-8430](https://lookup.usegis.org/#42-58-8430): Guadalupe, near Amber St and Flower Ave
-- [58-8432](https://lookup.usegis.org/#42-58-8432): Guadalupe, near Arroyo Seco Rd and Jalama Dr
+- [10-0400](https://lookup.usegis.org/#ca-42-10-0400): Rincon Point Rd and Rincon Point Ln
+- [10-0406](https://lookup.usegis.org/#ca-42-10-0406): Rincon Hill Rd, Cam Carreta and Highway 150
+- [10-0408](https://lookup.usegis.org/#ca-42-10-0408): Highway 192
+- [10-0410](https://lookup.usegis.org/#ca-42-10-0410): Gobernador Canyon Rd, Shepard Mesa Rd and Highway 150
+- [10-0412](https://lookup.usegis.org/#ca-42-10-0412): Carpinteria, near Mark Ave
+- [10-0414](https://lookup.usegis.org/#ca-42-10-0414): Santa Monica Rd, Upson Rd and Cravens Ln
+- [10-0416](https://lookup.usegis.org/#ca-42-10-0416): Monte Alegre Dr and Santa Monica Rd
+- [10-0418](https://lookup.usegis.org/#ca-42-10-0418): Toro Canyon, near Via Real and Santa Claus Ln
+- [10-0420](https://lookup.usegis.org/#ca-42-10-0420): Sand Point Rd, Ave del Mar and Sandyland Cove Rd
+- [10-0421](https://lookup.usegis.org/#ca-42-10-0421): Toro Canyon, near Toro Canyon Park Rd
+- [10-0422](https://lookup.usegis.org/#ca-42-10-0422): Venice Ln, Via Marcina and Via Latina
+- [10-0424](https://lookup.usegis.org/#ca-42-10-0424): Along Sand Point Rd
+- [10-0426](https://lookup.usegis.org/#ca-42-10-0426): Along Santa Claus Ln
+- [10-0428](https://lookup.usegis.org/#ca-42-10-0428): Toro Canyon, near Via Real
+- [10-0430](https://lookup.usegis.org/#ca-42-10-0430): Toro Canyon
+- [10-0432](https://lookup.usegis.org/#ca-42-10-0432): Toro Canyon, near Via Real
+- [10-0436](https://lookup.usegis.org/#ca-42-10-0436): Toro Canyon, near Padaro Ln
+- [10-0438](https://lookup.usegis.org/#ca-42-10-0438): Along Beach Club Rd
+- [10-0440](https://lookup.usegis.org/#ca-42-10-0440): Toro Canyon, near Polo Dr and Polo Way
+- [10-0446](https://lookup.usegis.org/#ca-42-10-0446): Toro Canyon
+- [10-0448](https://lookup.usegis.org/#ca-42-10-0448): Along Toro Canyon Rd
+- [10-0450](https://lookup.usegis.org/#ca-42-10-0450): Toro Canyon, near Toro Canyon Park Rd and Toro Canyon Rd
+- [10-0456](https://lookup.usegis.org/#ca-42-10-0456): Toro Canyon, near Ocean View Ave and Serena Ave
+- [10-0458](https://lookup.usegis.org/#ca-42-10-0458): Summerland and Toro Canyon, near Padaro Ln
+- [10-0460](https://lookup.usegis.org/#ca-42-10-0460): Toro Canyon, near Beach Club Rd
+- [10-0464](https://lookup.usegis.org/#ca-42-10-0464): Toro Canyon and Summerland, near Ortega Reservoir and Lambert Rd
+- [10-0468](https://lookup.usegis.org/#ca-42-10-0468): Romero Canyon Rd
+- [10-0470](https://lookup.usegis.org/#ca-42-10-0470): Romero Canyon Rd, Bella Vista Dr and Bella Vista Rd
+- [10-0472](https://lookup.usegis.org/#ca-42-10-0472): Bella Vista Rd
+- [10-0474](https://lookup.usegis.org/#ca-42-10-0474): Montecito, near Buckthorn Rd
+- [10-0476](https://lookup.usegis.org/#ca-42-10-0476): Bella Vista Dr and Buckthorn Rd
+- [10-0478](https://lookup.usegis.org/#ca-42-10-0478): Toro Canyon, near Ladera Ln and Cherimoya Way
+- [10-0480](https://lookup.usegis.org/#ca-42-10-0480): Montecito and Toro Canyon, near Cima del Mundo Rd and Bella Vista Dr
+- [10-0482](https://lookup.usegis.org/#ca-42-10-0482): Summerland and Toro Canyon, near Greenwell Ave and Lillie Ave
+- [10-0484](https://lookup.usegis.org/#ca-42-10-0484): Summerland, near Summerland Heights Ln and Ortega Ridge Rd
+- [10-0488](https://lookup.usegis.org/#ca-42-10-0488): Montecito and Summerland, near Hot Springs Rd and San Ysidro Rd
+- [10-0490](https://lookup.usegis.org/#ca-42-10-0490): Near W Park Ln
+- [10-0494](https://lookup.usegis.org/#ca-42-10-0494): Montecito, near Channel Dr
+- [10-0496](https://lookup.usegis.org/#ca-42-10-0496): Montecito, near Cold Springs Rd and Ashley Rd
+- [10-0500](https://lookup.usegis.org/#ca-42-10-0500): Near E Mountain Dr
+- [10-0504](https://lookup.usegis.org/#ca-42-10-0504): Montecito, near E Mountain Dr
+- [10-0506](https://lookup.usegis.org/#ca-42-10-0506): Montecito, near Coyote Rd and Lower Hyde
+- [10-0510](https://lookup.usegis.org/#ca-42-10-0510): Montecito, near Westmont Rd
+- [10-0512](https://lookup.usegis.org/#ca-42-10-0512): Montecito, near Barker Pass Rd and Sierra Vista Rd
+- [10-0514](https://lookup.usegis.org/#ca-42-10-0514): Montecito, near Canon View Rd and Sierra Vista Rd
+- [10-0516](https://lookup.usegis.org/#ca-42-10-0516): Gibraltar Rd
+- [10-0518](https://lookup.usegis.org/#ca-42-10-0518): Mission Canyon, near Mission Canyon Rd and Tunnel Rd
+- [10-0522](https://lookup.usegis.org/#ca-42-10-0522): Along Laurel Canyon Rd
+- [10-0524](https://lookup.usegis.org/#ca-42-10-0524): Mission Canyon, near Spy Glass Rdg and Spyglass Ridge Rd
+- [10-0525](https://lookup.usegis.org/#ca-42-10-0525): Eastern Goleta Valley, along Cll Cita
+- [10-0526](https://lookup.usegis.org/#ca-42-10-0526): Eastern Goleta Valley, near Carol Ave and Cll Cita
+- [10-0528](https://lookup.usegis.org/#ca-42-10-0528): Along Carol Ave
+- [10-0530](https://lookup.usegis.org/#ca-42-10-0530): Eastern Goleta Valley, near Harrold Ave and Russell Way
+- [10-0534](https://lookup.usegis.org/#ca-42-10-0534): Eastern Goleta Valley, near Pemm Pl
+- [10-0536](https://lookup.usegis.org/#ca-42-10-0536): Pemm Pl
+- [10-0538](https://lookup.usegis.org/#ca-42-10-0538): Eastern Goleta Valley, near N La Cumbre Rd
+- [10-0540](https://lookup.usegis.org/#ca-42-10-0540): Cathedral Vista Ln
+- [10-0542](https://lookup.usegis.org/#ca-42-10-0542): Eastern Goleta Valley, near Highway 192
+- [10-0544](https://lookup.usegis.org/#ca-42-10-0544): Eastern Goleta Valley, near Cathedral Vista Ln
+- [10-0546](https://lookup.usegis.org/#ca-42-10-0546): Eastern Goleta Valley, near Pueblo Ave and N La Cumbre Rd
+- [10-0548](https://lookup.usegis.org/#ca-42-10-0548): Eastern Goleta Valley, near Sterrett Ave and Crescent Dr
+- [10-0550](https://lookup.usegis.org/#ca-42-10-0550): Eastern Goleta Valley, near Crestwood Dr and Center Ave
+- [10-0552](https://lookup.usegis.org/#ca-42-10-0552): Eastern Goleta Valley, near Barger Canyon Rd
+- [10-0556](https://lookup.usegis.org/#ca-42-10-0556): Eastern Goleta Valley, near La Vista Rd
+- [10-0558](https://lookup.usegis.org/#ca-42-10-0558): Eastern Goleta Valley, near La Vista Rd
+- [10-0560](https://lookup.usegis.org/#ca-42-10-0560): Debra Dr, Cocopah Dr and Cieneguitas Rd
+- [10-0564](https://lookup.usegis.org/#ca-42-10-0564): Eastern Goleta Valley, near La Vista Rd and Barger Canyon Rd
+- [10-0566](https://lookup.usegis.org/#ca-42-10-0566): Via Gaitero
+- [10-0568](https://lookup.usegis.org/#ca-42-10-0568): Eastern Goleta Valley, along Via Gaitero and Salvar Rd
+- [10-0570](https://lookup.usegis.org/#ca-42-10-0570): Eastern Goleta Valley, near Via Chaparral and Salvar Rd
+- [10-0572](https://lookup.usegis.org/#ca-42-10-0572): Eastern Goleta Valley, near Meadowlark Ln and Via Chaparral
+- [10-0574](https://lookup.usegis.org/#ca-42-10-0574): Eastern Goleta Valley, near Cam del Rio and Cam del Retiro
+- [10-0576](https://lookup.usegis.org/#ca-42-10-0576): Eastern Goleta Valley, near Via Los Padres and San Antonio Creek Rd
+- [10-0578](https://lookup.usegis.org/#ca-42-10-0578): Sunset Vista Private Rd
+- [10-0580](https://lookup.usegis.org/#ca-42-10-0580): Eastern Goleta Valley, near La Espada Dr and Pennell Rd
+- [10-0581](https://lookup.usegis.org/#ca-42-10-0581): Eastern Goleta Valley, near Maria Ygnacia Ln
+- [10-0584](https://lookup.usegis.org/#ca-42-10-0584): Eastern Goleta Valley, near Maria Ygnacia Ln and Twinridge Rd
+- [10-0586](https://lookup.usegis.org/#ca-42-10-0586): Eastern Goleta Valley
+- [10-0590](https://lookup.usegis.org/#ca-42-10-0590): Eastern Goleta Valley, near San Marcos Pass Rd
+- [10-0592](https://lookup.usegis.org/#ca-42-10-0592): Highway 154
+- [10-0596](https://lookup.usegis.org/#ca-42-10-0596): San Marcos
+- [10-0600](https://lookup.usegis.org/#ca-42-10-0600): Near La Vista Rd
+- [10-0602](https://lookup.usegis.org/#ca-42-10-0602): E Cam Cielo, Painted Cave Rd and Fremont Trl
+- [10-0606](https://lookup.usegis.org/#ca-42-10-0606): Along Paradise Rd and Forest Rte 5N18
+- [10-0608](https://lookup.usegis.org/#ca-42-10-0608): Camuesa Rd, Jameson Lake and Gibraltar Reservoir
+- [10-0610](https://lookup.usegis.org/#ca-42-10-0610): Big Pine Rd, Sierra Madre Rd and Cuyama River
+- [10-0612](https://lookup.usegis.org/#ca-42-10-0612): Sierra Madre Rd, Old Sierra Madre Rd and Miranda Pine Rd
+- [10-0616](https://lookup.usegis.org/#ca-42-10-0616): Near Highway 33
+- [10-0618](https://lookup.usegis.org/#ca-42-10-0618): Perkins Rd
+- [10-0620](https://lookup.usegis.org/#ca-42-10-0620): New Cuyama, near Newsome St and Cebrian Ave
+- [10-0624](https://lookup.usegis.org/#ca-42-10-0624): Cuyama and New Cuyama, near Foothill Rd and Cuyama River
+- [11-1400](https://lookup.usegis.org/#ca-42-11-1400): Carpinteria, along Palm Ave and Highway 224
+- [11-1401](https://lookup.usegis.org/#ca-42-11-1401): Carpinteria, near 4th St
+- [11-1402](https://lookup.usegis.org/#ca-42-11-1402): Carpinteria, near Ash Ave and Sandyland Rd
+- [11-1403](https://lookup.usegis.org/#ca-42-11-1403): Carpinteria, near Carpinteria Ave and 7th St
+- [11-1404](https://lookup.usegis.org/#ca-42-11-1404): Carpinteria, near Carpinteria Ave
+- [11-1406](https://lookup.usegis.org/#ca-42-11-1406): Carpinteria, near Cramer Rd and Plum St
+- [11-1407](https://lookup.usegis.org/#ca-42-11-1407): Carpinteria, near Lavender Ct and Carpinteria Ave
+- [11-1408](https://lookup.usegis.org/#ca-42-11-1408): Carpinteria, near 9th St and Reynolds Ave
+- [11-1411](https://lookup.usegis.org/#ca-42-11-1411): Carpinteria, near 4th St
+- [11-2400](https://lookup.usegis.org/#ca-42-11-2400): Carpinteria, near Catlin Cir and Camellia Cir
+- [11-2401](https://lookup.usegis.org/#ca-42-11-2401): Carpinteria, near Eleanor Dr and Chaney Ave
+- [11-2402](https://lookup.usegis.org/#ca-42-11-2402): Carpinteria, near Franciscan Ct and Cramer Cir
+- [11-2404](https://lookup.usegis.org/#ca-42-11-2404): Carpinteria
+- [11-2406](https://lookup.usegis.org/#ca-42-11-2406): Carpinteria, near Verano St and Santa Monica Rd
+- [11-2408](https://lookup.usegis.org/#ca-42-11-2408): Along Lemon Dr
+- [11-2410](https://lookup.usegis.org/#ca-42-11-2410): Carpinteria, near La Tierra St and La Tierra Ln
+- [11-2412](https://lookup.usegis.org/#ca-42-11-2412): Carpinteria, near Pacific View Dr and Harbor Dr
+- [11-3400](https://lookup.usegis.org/#ca-42-11-3400): Carpinteria, near Ogan Rd and Cam Trillado
+- [11-3401](https://lookup.usegis.org/#ca-42-11-3401): Carpinteria, near Dariesa St and Cambridge Ln
+- [11-3402](https://lookup.usegis.org/#ca-42-11-3402): Along Casitas Pass Rd
+- [11-3404](https://lookup.usegis.org/#ca-42-11-3404): El Carro Ln
+- [11-3406](https://lookup.usegis.org/#ca-42-11-3406): Carpinteria
+- [11-3410](https://lookup.usegis.org/#ca-42-11-3410): Carpinteria
+- [11-3411](https://lookup.usegis.org/#ca-42-11-3411): Carpinteria
+- [11-3412](https://lookup.usegis.org/#ca-42-11-3412): Carpinteria, near Meadow Cir and El Carro Ln
+- [11-3414](https://lookup.usegis.org/#ca-42-11-3414): Carpinteria, near Nipomo Dr and Tomol St
+- [11-3416](https://lookup.usegis.org/#ca-42-11-3416): Carpinteria, near Sterling Ave and Sterling Way
+- [11-4400](https://lookup.usegis.org/#ca-42-11-4400): Carpinteria, near Cindy Ln and Mark Ave
+- [11-4404](https://lookup.usegis.org/#ca-42-11-4404): Carpinteria, near Bailard Ave
+- [11-4406](https://lookup.usegis.org/#ca-42-11-4406): Carpinteria
+- [11-4408](https://lookup.usegis.org/#ca-42-11-4408): Carpinteria, near Via Richardo and Via el Rincon
+- [11-4412](https://lookup.usegis.org/#ca-42-11-4412): Carpinteria, near Cameo Rd and La Brea Ln
+- [11-4414](https://lookup.usegis.org/#ca-42-11-4414): Carpinteria, near Hales Ln and Pacific Village Dr
+- [11-4416](https://lookup.usegis.org/#ca-42-11-4416): Carpinteria, near Casitas Pass Rd
+- [11-5402](https://lookup.usegis.org/#ca-42-11-5402): Carpinteria, near Carpinteria Ave
+- [11-5406](https://lookup.usegis.org/#ca-42-11-5406): Along Carpinteria Ave
+- [11-5408](https://lookup.usegis.org/#ca-42-11-5408): Carpinteria
+- [11-5412](https://lookup.usegis.org/#ca-42-11-5412): Along Carpinteria Ave
+- [11-5413](https://lookup.usegis.org/#ca-42-11-5413): Carpinteria, near Arbol Verde St and Canalino Dr
+- [11-5414](https://lookup.usegis.org/#ca-42-11-5414): Carpinteria, near Willow Pl and Carpinteria Ave
+- [11-5415](https://lookup.usegis.org/#ca-42-11-5415): Carpinteria, near Walnut St and Walnut Ave
+- [11-5416](https://lookup.usegis.org/#ca-42-11-5416): Carpinteria, near Dump Rd and Beach Parking
+- [11-5420](https://lookup.usegis.org/#ca-42-11-5420): Carpinteria, near Highway 224
+- [11-5422](https://lookup.usegis.org/#ca-42-11-5422): Carpinteria, near Eugenia Pl and Church Ln
+- [11-5423](https://lookup.usegis.org/#ca-42-11-5423): Carpinteria, near Sawyer Ave and Holly Ave
+- [11-5424](https://lookup.usegis.org/#ca-42-11-5424): Carpinteria, near Carpinteria Ave and Sawyer Ave
+- [11-5426](https://lookup.usegis.org/#ca-42-11-5426): Carpinteria, near Yucca Ln and Cedar Pl
+- [11-5427](https://lookup.usegis.org/#ca-42-11-5427): Carpinteria, near 6th Pl and Yucca Ln
+- [12-1400](https://lookup.usegis.org/#ca-42-12-1400): Santa Barbara, near N Quarantina St and E De la Guerra St
+- [12-1404](https://lookup.usegis.org/#ca-42-12-1404): Santa Barbara, near N Alisos St and N Milpas St
+- [12-1410](https://lookup.usegis.org/#ca-42-12-1410): Santa Barbara, near Lou Dillon Ln and Scenic Dr
+- [12-2400](https://lookup.usegis.org/#ca-42-12-2400): Santa Barbara, near Plz del Monte and Cll Cerrito
+- [12-2402](https://lookup.usegis.org/#ca-42-12-2402): Santa Barbara, near Clearview Rd and Mountain Ave
+- [12-3400](https://lookup.usegis.org/#ca-42-12-3400): Santa Barbara, near Rancheria St and Ladera St
+- [12-3402](https://lookup.usegis.org/#ca-42-12-3402): Santa Barbara, near San Pascual St and San Andres St
+- [12-3406](https://lookup.usegis.org/#ca-42-12-3406): Santa Barbara, near Robbins St and Gillespie St
+- [12-3408](https://lookup.usegis.org/#ca-42-12-3408): Santa Barbara, near W Carrillo St and Vis del Pueblo
+- [12-3412](https://lookup.usegis.org/#ca-42-12-3412): Santa Barbara, near W Gutierrez St and W Cota St
+- [12-4400](https://lookup.usegis.org/#ca-42-12-4400): Santa Barbara and Montecito, near Coast Village Cir and Coast Village Rd
+- [12-4402](https://lookup.usegis.org/#ca-42-12-4402): Santa Barbara, near Coast Village Rd and Summit Rd
+- [12-4404](https://lookup.usegis.org/#ca-42-12-4404): Santa Barbara, near Por la Mar Cir and Los Patos Way
+- [12-4406](https://lookup.usegis.org/#ca-42-12-4406): Santa Barbara, near Old Coast Hwy and Channel Dr
+- [12-4408](https://lookup.usegis.org/#ca-42-12-4408): Santa Barbara, near Alston Rd and Cima Linda Ln
+- [12-4410](https://lookup.usegis.org/#ca-42-12-4410): Santa Barbara, near Eucalyptus Hill Cir and Overlook Ln
+- [12-4412](https://lookup.usegis.org/#ca-42-12-4412): Santa Barbara, near Via Alicia
+- [12-4414](https://lookup.usegis.org/#ca-42-12-4414): Santa Barbara, along Sycamore Canyon Rd and Highway 144
+- [12-4416](https://lookup.usegis.org/#ca-42-12-4416): Santa Barbara, near Sycamore Vista Rd
+- [12-4420](https://lookup.usegis.org/#ca-42-12-4420): Santa Barbara, near Coyote Cir and Banana Rd
+- [12-4421](https://lookup.usegis.org/#ca-42-12-4421): Santa Barbara, near Westmont Rd and Circle Dr
+- [12-4422](https://lookup.usegis.org/#ca-42-12-4422): Santa Barbara, near Coyote Rd
+- [12-4424](https://lookup.usegis.org/#ca-42-12-4424): Santa Barbara, near Sheffield Reservoir and Mission Ridge Rd
+- [12-4428](https://lookup.usegis.org/#ca-42-12-4428): Santa Barbara, near San Roque Rd and Alamar Ave
+- [12-4430](https://lookup.usegis.org/#ca-42-12-4430): Santa Barbara, near Diana Ln and Chiquita Rd
+- [12-4432](https://lookup.usegis.org/#ca-42-12-4432): Santa Barbara, near Spring St and N Alisos St
+- [12-4434](https://lookup.usegis.org/#ca-42-12-4434): Santa Barbara, near Anacapa St and E Valerio St
+- [12-4438](https://lookup.usegis.org/#ca-42-12-4438): Santa Barbara
+- [12-5400](https://lookup.usegis.org/#ca-42-12-5400): Santa Barbara, near Canon Dr and Madrona Dr
+- [12-5402](https://lookup.usegis.org/#ca-42-12-5402): Santa Barbara, near San Remo Dr
+- [12-5404](https://lookup.usegis.org/#ca-42-12-5404): Santa Barbara, near San Remo Dr
+- [12-5406](https://lookup.usegis.org/#ca-42-12-5406): Santa Barbara, near Eileen Way and Woodley Ct
+- [12-5408](https://lookup.usegis.org/#ca-42-12-5408): Santa Barbara, near Willow Glen Rd and Avon Ln
+- [12-5410](https://lookup.usegis.org/#ca-42-12-5410): Santa Barbara, near Foxen Dr and Grove Ln
+- [12-5412](https://lookup.usegis.org/#ca-42-12-5412): Santa Barbara, along Pemm Pl
+- [12-6400](https://lookup.usegis.org/#ca-42-12-6400): Santa Barbara, near W Canon Perdido St and W De la Guerra St
+- [12-6402](https://lookup.usegis.org/#ca-42-12-6402): Santa Barbara, near Bath St and W Figueroa St
+- [12-6404](https://lookup.usegis.org/#ca-42-12-6404): Santa Barbara, near E Figueroa St and E Carrillo St
+- [12-6406](https://lookup.usegis.org/#ca-42-12-6406): Santa Barbara, near E Anapamu St and Donze Ave
+- [12-6408](https://lookup.usegis.org/#ca-42-12-6408): Santa Barbara, near Rinconada Rd and N Nopal St
+- [12-6410](https://lookup.usegis.org/#ca-42-12-6410): Santa Barbara, near Philinda Ave and Clifford St
+- [12-6412](https://lookup.usegis.org/#ca-42-12-6412): Santa Barbara, near E Sola St and E Victoria St
+- [12-6414](https://lookup.usegis.org/#ca-42-12-6414): Santa Barbara, near Chapala St and W Islay St
+- [20-0402](https://lookup.usegis.org/#ca-42-20-0402): Veronica Springs Rd, La Entrada and Stonecreek Rd
+- [20-0404](https://lookup.usegis.org/#ca-42-20-0404): Near Brosian Way
+- [20-0405](https://lookup.usegis.org/#ca-42-20-0405): Near Yankee Farm Rd
+- [20-0406](https://lookup.usegis.org/#ca-42-20-0406): Braemar Dr
+- [20-0408](https://lookup.usegis.org/#ca-42-20-0408): Near Modoc Rd
+- [20-0410](https://lookup.usegis.org/#ca-42-20-0410): Along Las Positas Rd
+- [20-0412](https://lookup.usegis.org/#ca-42-20-0412): Stevens Rd, Apple Grove Cir and Apple Grove Ln
+- [20-0414](https://lookup.usegis.org/#ca-42-20-0414): Eastern Goleta Valley, near Monte Dr and Laguna Blanca
+- [20-0416](https://lookup.usegis.org/#ca-42-20-0416): Eastern Goleta Valley, near Encore Dr and Via Zorro
+- [20-0418](https://lookup.usegis.org/#ca-42-20-0418): Eastern Goleta Valley and Santa Barbara, near State St and San Marcos Pass Rd
+- [20-0420](https://lookup.usegis.org/#ca-42-20-0420): Santa Barbara
+- [20-0424](https://lookup.usegis.org/#ca-42-20-0424): Vieja Dr and Nogal Dr
+- [20-0426](https://lookup.usegis.org/#ca-42-20-0426): Eastern Goleta Valley, near Vieja Dr
+- [20-0428](https://lookup.usegis.org/#ca-42-20-0428): Eastern Goleta Valley, near Arroyo Rd
+- [20-0434](https://lookup.usegis.org/#ca-42-20-0434): Via Laguna
+- [20-0438](https://lookup.usegis.org/#ca-42-20-0438): Eastern Goleta Valley, near Via Trepadora
+- [20-0440](https://lookup.usegis.org/#ca-42-20-0440): Along Vieja Dr and Puente Dr
+- [20-0442](https://lookup.usegis.org/#ca-42-20-0442): Eastern Goleta Valley, along Puente Dr and Via Cayente
+- [20-0444](https://lookup.usegis.org/#ca-42-20-0444): Eastern Goleta Valley, near Puente Dr
+- [20-0446](https://lookup.usegis.org/#ca-42-20-0446): Eastern Goleta Valley, near Puente Dr
+- [20-0448](https://lookup.usegis.org/#ca-42-20-0448): Eastern Goleta Valley, near Modoc Rd
+- [20-0450](https://lookup.usegis.org/#ca-42-20-0450): Eastern Goleta Valley, near Via Esperanza and Via Roblada
+- [20-0451](https://lookup.usegis.org/#ca-42-20-0451): Fairfax Rd, Sunset Rd and Sunset Dr
+- [20-0452](https://lookup.usegis.org/#ca-42-20-0452): Near Cedar Vis
+- [20-0454](https://lookup.usegis.org/#ca-42-20-0454): Sunset Rd and Sunset Dr
+- [20-0456](https://lookup.usegis.org/#ca-42-20-0456): Near N La Cumbre Rd
+- [20-0458](https://lookup.usegis.org/#ca-42-20-0458): N La Cumbre Rd
+- [20-0460](https://lookup.usegis.org/#ca-42-20-0460): La Barbara Dr
+- [20-0462](https://lookup.usegis.org/#ca-42-20-0462): Eastern Goleta Valley, near Cll Albatros and Cll Amarilla
+- [20-0464](https://lookup.usegis.org/#ca-42-20-0464): Eastern Goleta Valley, near Old Mill Rd and El Sueno Rd
+- [20-0466](https://lookup.usegis.org/#ca-42-20-0466): Eastern Goleta Valley, near Nueces Dr and Auhay Dr
+- [20-0468](https://lookup.usegis.org/#ca-42-20-0468): Eastern Goleta Valley, near Vintage Ranch Ln and Puente Dr
+- [20-0470](https://lookup.usegis.org/#ca-42-20-0470): Eastern Goleta Valley, near Los Feliz and Los Feliz Dr
+- [20-0472](https://lookup.usegis.org/#ca-42-20-0472): Eastern Goleta Valley, near Puente Dr
+- [20-0473](https://lookup.usegis.org/#ca-42-20-0473): Eastern Goleta Valley, along S San Antonio Rd
+- [20-0474](https://lookup.usegis.org/#ca-42-20-0474): Eastern Goleta Valley, near Juvenile Hall Rd
+- [20-0476](https://lookup.usegis.org/#ca-42-20-0476): Eastern Goleta Valley, near El Sueno Rd and Sherwood Dr
+- [20-0478](https://lookup.usegis.org/#ca-42-20-0478): Eastern Goleta Valley, near Nogal Dr
+- [20-0480](https://lookup.usegis.org/#ca-42-20-0480): Eastern Goleta Valley, near County Dump Rd and Highway 101
+- [20-0482](https://lookup.usegis.org/#ca-42-20-0482): Eastern Goleta Valley, near Cam del Remedio and Honor Farm Rd
+- [20-0486](https://lookup.usegis.org/#ca-42-20-0486): Along Gerona Way
+- [20-0488](https://lookup.usegis.org/#ca-42-20-0488): Los Verdes Dr
+- [20-0492](https://lookup.usegis.org/#ca-42-20-0492): Eastern Goleta Valley, near Torero Rd
+- [20-0494](https://lookup.usegis.org/#ca-42-20-0494): Along N San Marcos Rd
+- [20-0498](https://lookup.usegis.org/#ca-42-20-0498): Along Cathedral Oaks Rd and Ribera Dr
+- [20-0502](https://lookup.usegis.org/#ca-42-20-0502): Eastern Goleta Valley, near La Buena Tierra and N Patterson Ave
+- [20-0504](https://lookup.usegis.org/#ca-42-20-0504): Eastern Goleta Valley, near Oak Glen Dr and Venado Dr
+- [20-0506](https://lookup.usegis.org/#ca-42-20-0506): Eastern Goleta Valley, near La Ramada Dr and Ribera Dr
+- [20-0508](https://lookup.usegis.org/#ca-42-20-0508): Eastern Goleta Valley, near Traci Dr and Cam Campana
+- [20-0510](https://lookup.usegis.org/#ca-42-20-0510): Eastern Goleta Valley, near Pso Cameo and Cathedral Oaks Rd
+- [20-0512](https://lookup.usegis.org/#ca-42-20-0512): Eastern Goleta Valley, near Cathedral Oaks Rd and Poinsettia Way
+- [20-0513](https://lookup.usegis.org/#ca-42-20-0513): Eastern Goleta Valley, near Via Campobello and N San Marcos Rd
+- [20-0514](https://lookup.usegis.org/#ca-42-20-0514): Eastern Goleta Valley, near Patterson Ave and N San Marcos Rd
+- [20-0515](https://lookup.usegis.org/#ca-42-20-0515): Poinsettia Way
+- [20-0516](https://lookup.usegis.org/#ca-42-20-0516): Eastern Goleta Valley, along Vineyard Rd
+- [20-0518](https://lookup.usegis.org/#ca-42-20-0518): Eastern Goleta Valley, near Via del Rey and Cam Rio Verde
+- [20-0520](https://lookup.usegis.org/#ca-42-20-0520): Eastern Goleta Valley, near Cam Manadero and Cam Meleno
+- [20-0522](https://lookup.usegis.org/#ca-42-20-0522): Eastern Goleta Valley, along Queen Ann Ln and Randolph Rd
+- [20-0524](https://lookup.usegis.org/#ca-42-20-0524): Eastern Goleta Valley, near N Patterson Ave and Via Lemora
+- [20-0526](https://lookup.usegis.org/#ca-42-20-0526): Eastern Goleta Valley, near N Patterson Ave
+- [20-0528](https://lookup.usegis.org/#ca-42-20-0528): Eastern Goleta Valley, near N Patterson Ave
+- [20-0530](https://lookup.usegis.org/#ca-42-20-0530): Eastern Goleta Valley, near Via Lemora and Cuesta Verde
+- [20-0532](https://lookup.usegis.org/#ca-42-20-0532): Eastern Goleta Valley, near Pine Tree Ln and N Fairview Ave
+- [20-0534](https://lookup.usegis.org/#ca-42-20-0534): Eastern Goleta Valley, near N Fairview Ave
+- [20-0536](https://lookup.usegis.org/#ca-42-20-0536): Eastern Goleta Valley, near Holiday Hill Rd and N Fairview Ave
+- [20-0537](https://lookup.usegis.org/#ca-42-20-0537): El Camino Ratel
+- [20-0538](https://lookup.usegis.org/#ca-42-20-0538): Eastern Goleta Valley, near Franklin Ranch Rd and Sunset Ridge Rd
+- [20-0539](https://lookup.usegis.org/#ca-42-20-0539): Goleta, near N Fairview Ave
+- [20-0542](https://lookup.usegis.org/#ca-42-20-0542): San Marcos Trout Club, Hidden Valley Rd and W Cam Cielo
+- [20-0548](https://lookup.usegis.org/#ca-42-20-0548): N La Patera Ln and N Fairview Ave
+- [20-0550](https://lookup.usegis.org/#ca-42-20-0550): Near Glen Annie Rd
+- [20-0552](https://lookup.usegis.org/#ca-42-20-0552): Near Glen Annie Rd
+- [20-0555](https://lookup.usegis.org/#ca-42-20-0555): Eastern Goleta Valley
+- [20-0556](https://lookup.usegis.org/#ca-42-20-0556): Along Plunkett Ln
+- [20-0560](https://lookup.usegis.org/#ca-42-20-0560): Eastern Goleta Valley, near Cam de Vida and San Simeon Dr
+- [20-0562](https://lookup.usegis.org/#ca-42-20-0562): Eastern Goleta Valley, near S San Marcos Rd and San Simeon Dr
+- [20-0564](https://lookup.usegis.org/#ca-42-20-0564): Eastern Goleta Valley, near Ranch Ln and Sungate Ranch Rd
+- [20-0566](https://lookup.usegis.org/#ca-42-20-0566): Eastern Goleta Valley, near Lassen Dr and Santa Ana Ave
+- [20-0568](https://lookup.usegis.org/#ca-42-20-0568): Eastern Goleta Valley, near Gwyne Ave and San Ricardo Dr
+- [20-0570](https://lookup.usegis.org/#ca-42-20-0570): Eastern Goleta Valley, near San Marino Dr and Ella Ln
+- [20-0572](https://lookup.usegis.org/#ca-42-20-0572): Eastern Goleta Valley, near Rhoads Ave and Evonshire Ave
+- [20-0574](https://lookup.usegis.org/#ca-42-20-0574): Eastern Goleta Valley, along Anita Ln
+- [20-0576](https://lookup.usegis.org/#ca-42-20-0576): Eastern Goleta Valley, near Magna Vista St and Halkirk St
+- [20-0578](https://lookup.usegis.org/#ca-42-20-0578): Eastern Goleta Valley, near Clle Camarada and Cll Camarada
+- [20-0580](https://lookup.usegis.org/#ca-42-20-0580): Vieja Dr
+- [20-0582](https://lookup.usegis.org/#ca-42-20-0582): Eastern Goleta Valley, near Diamond Crest Center and Mockingbird Ln
+- [20-0584](https://lookup.usegis.org/#ca-42-20-0584): Eastern Goleta Valley, near Orchid Dr and Austin Rd
+- [20-0586](https://lookup.usegis.org/#ca-42-20-0586): Eastern Goleta Valley, near Barwick Rd
+- [20-0588](https://lookup.usegis.org/#ca-42-20-0588): Eastern Goleta Valley, near Anderson Ln and Shoreline Dr
+- [20-0590](https://lookup.usegis.org/#ca-42-20-0590): Eastern Goleta Valley, near Anderson Ln and Dorwin Ln
+- [20-0594](https://lookup.usegis.org/#ca-42-20-0594): Eastern Goleta Valley and Santa Barbara, near More Ranch Rd and Goleta Slough
+- [20-0596](https://lookup.usegis.org/#ca-42-20-0596): Eastern Goleta Valley, along Ward Dr
+- [20-0602](https://lookup.usegis.org/#ca-42-20-0602): Eastern Goleta Valley, near S Patterson Ave
+- [20-0604](https://lookup.usegis.org/#ca-42-20-0604): Eastern Goleta Valley, near Wm L Moffett Ln and Goleta Slough
+- [20-0606](https://lookup.usegis.org/#ca-42-20-0606): Eastern Goleta Valley
+- [20-0608](https://lookup.usegis.org/#ca-42-20-0608): Eastern Goleta Valley, near Tajo Dr and La Venta Dr
+- [20-0610](https://lookup.usegis.org/#ca-42-20-0610): University of California-Santa Barbara, near Lagoon Rd and Ucen Rd
+- [20-0612](https://lookup.usegis.org/#ca-42-20-0612): University of California-Santa Barbara and Isla Vista, near University Rd and Ucsb Lagoon
+- [20-0614](https://lookup.usegis.org/#ca-42-20-0614): Isla Vista, near Ocean Rd
+- [20-0616](https://lookup.usegis.org/#ca-42-20-0616): Isla Vista, near Pardall Rd and Madrid Rd
+- [20-0618](https://lookup.usegis.org/#ca-42-20-0618): Isla Vista
+- [20-0620](https://lookup.usegis.org/#ca-42-20-0620): Along Embarcadero del Norte and Pardall Rd
+- [20-0622](https://lookup.usegis.org/#ca-42-20-0622): Isla Vista, near Cervantes Rd and Segovia Rd
+- [20-0624](https://lookup.usegis.org/#ca-42-20-0624): Along Embarcadero del Norte
+- [20-0626](https://lookup.usegis.org/#ca-42-20-0626): Isla Vista, near Cam Pescadero and Pasado Rd
+- [20-0627](https://lookup.usegis.org/#ca-42-20-0627): Isla Vista, near Del Playa Dr and Sabado Tarde Rd
+- [20-0628](https://lookup.usegis.org/#ca-42-20-0628): Berkshire Ter
+- [20-0630](https://lookup.usegis.org/#ca-42-20-0630): Isla Vista, near Cam Corto and Cam del Sur
+- [20-0632](https://lookup.usegis.org/#ca-42-20-0632): University of California-Santa Barbara, near El Colegio Rd and Mesa Rd
+- [20-0634](https://lookup.usegis.org/#ca-42-20-0634): University of California-Santa Barbara, near Sequoia Walk and Acacia Walk
+- [20-0636](https://lookup.usegis.org/#ca-42-20-0636): University of California-Santa Barbara and Goleta, near El Colegio Rd and Kroeber Walk
+- [20-0638](https://lookup.usegis.org/#ca-42-20-0638): Elkus Walk and Atlantic Ln
+- [20-0639](https://lookup.usegis.org/#ca-42-20-0639): Goleta, near Ocean Walk Ln and Pacific Coast Dr
+- [20-0640](https://lookup.usegis.org/#ca-42-20-0640): Goleta, near Pacific Coast Dr and Coral Way
+- [20-0644](https://lookup.usegis.org/#ca-42-20-0644): University of California-Santa Barbara, near Slough Rd and Devereaux Slough
+- [20-0646](https://lookup.usegis.org/#ca-42-20-0646): University of California-Santa Barbara, near Seaway Dr and Devereux Way
+- [22-1400](https://lookup.usegis.org/#ca-42-22-1400): Santa Barbara, near Stearns Wharf
+- [22-2400](https://lookup.usegis.org/#ca-42-22-2400): Santa Barbara, near W Yanonali St and W Mason St
+- [22-2402](https://lookup.usegis.org/#ca-42-22-2402): Santa Barbara, near Harbor Way and Wilson St
+- [22-2404](https://lookup.usegis.org/#ca-42-22-2404): Santa Barbara, near Shoreline Dr and San Miguel Ave
+- [22-2406](https://lookup.usegis.org/#ca-42-22-2406): Santa Barbara, near Vic Trace Reservoir and Miramonte Dr
+- [22-2416](https://lookup.usegis.org/#ca-42-22-2416): Santa Barbara, near Crestline Dr and Manitou Rd
+- [22-2420](https://lookup.usegis.org/#ca-42-22-2420): Along Las Positas Rd and Parks Rd
+- [22-3400](https://lookup.usegis.org/#ca-42-22-3400): Santa Barbara, near Eucalyptus Ave and Kentia Ave
+- [22-3402](https://lookup.usegis.org/#ca-42-22-3402): Santa Barbara, near Oak Ave and Modoc Rd
+- [22-3404](https://lookup.usegis.org/#ca-42-22-3404): Portesuello Ave and Modoc Rd
+- [22-4400](https://lookup.usegis.org/#ca-42-22-4400): Santa Barbara, near W Cll Crespis and Archer's Aly
+- [22-5400](https://lookup.usegis.org/#ca-42-22-5400): Santa Barbara, near Las Positas Rd and Samarkand Dr
+- [22-5402](https://lookup.usegis.org/#ca-42-22-5402): Santa Barbara, near Cliff Dr and Cll de Los Amigos
+- [22-5404](https://lookup.usegis.org/#ca-42-22-5404): Santa Barbara, near Las Positas Pl and Veronica Pl
+- [22-5406](https://lookup.usegis.org/#ca-42-22-5406): Santa Barbara, near Hitchcock Way and S Hope Ave
+- [22-5408](https://lookup.usegis.org/#ca-42-22-5408): Santa Barbara, near Via Lucero and La Colina Rd
+- [22-5410](https://lookup.usegis.org/#ca-42-22-5410): Santa Barbara and Eastern Goleta Valley, near Primavera Rd and Via Diego
+- [22-5412](https://lookup.usegis.org/#ca-42-22-5412): Santa Barbara, near N Hope Ave and Lincolnwood Dr
+- [22-5414](https://lookup.usegis.org/#ca-42-22-5414): Santa Barbara, near Via Lucero and N Hope Ave
+- [22-5416](https://lookup.usegis.org/#ca-42-22-5416): Santa Barbara, near De Paul Dr and Piro Ln
+- [22-5418](https://lookup.usegis.org/#ca-42-22-5418): Santa Barbara, near Consuelo Dr
+- [22-5420](https://lookup.usegis.org/#ca-42-22-5420): Santa Barbara, near Rosario Dr and Verano Dr
+- [22-5422](https://lookup.usegis.org/#ca-42-22-5422): Santa Barbara and Eastern Goleta Valley, near Hollister Ave and Firestone Rd
+- [22-5424](https://lookup.usegis.org/#ca-42-22-5424): Santa Barbara, near Placencia St and Fairview Ave
+- [22-6400](https://lookup.usegis.org/#ca-42-22-6400): Santa Barbara, near W Alamar Ave and W Pueblo St
+- [23-1400](https://lookup.usegis.org/#ca-42-23-1400): Goleta, near Highway 217 and N Patterson Ave
+- [23-1402](https://lookup.usegis.org/#ca-42-23-1402): Goleta, near Somerset Dr and Huntington Dr
+- [23-1404](https://lookup.usegis.org/#ca-42-23-1404): Goleta, along N Fairview Ave
+- [23-1406](https://lookup.usegis.org/#ca-42-23-1406): Goleta, near Encina Rd and Wakefield Rd
+- [23-1408](https://lookup.usegis.org/#ca-42-23-1408): Goleta
+- [23-1410](https://lookup.usegis.org/#ca-42-23-1410): N Fairview Ave
+- [23-1412](https://lookup.usegis.org/#ca-42-23-1412): Goleta, near Cambridge Dr
+- [23-1414](https://lookup.usegis.org/#ca-42-23-1414): Goleta, near Pso Palmilla Las and Manzanillo Dr
+- [23-1416](https://lookup.usegis.org/#ca-42-23-1416): La Goleta Rd
+- [23-1418](https://lookup.usegis.org/#ca-42-23-1418): Along Via Salerno
+- [23-1420](https://lookup.usegis.org/#ca-42-23-1420): Along La Goleta Rd
+- [23-1424](https://lookup.usegis.org/#ca-42-23-1424): Goleta, near Carlo Dr and Vega Dr
+- [23-1426](https://lookup.usegis.org/#ca-42-23-1426): Goleta, near Cathedral Oaks Rd and Stow Canyon Rd
+- [23-1428](https://lookup.usegis.org/#ca-42-23-1428): Goleta, near N Fairview Ave
+- [23-1432](https://lookup.usegis.org/#ca-42-23-1432): Goleta, near N Fairview Ave
+- [23-2400](https://lookup.usegis.org/#ca-42-23-2400): Goleta, near Ekwill St
+- [23-2402](https://lookup.usegis.org/#ca-42-23-2402): Goleta, near Ward Dr and Plz del Centro
+- [23-2404](https://lookup.usegis.org/#ca-42-23-2404): Goleta, near Patterson Pl and S Patterson Ave
+- [23-2406](https://lookup.usegis.org/#ca-42-23-2406): Goleta, near Overpass Rd and Summer Gardens Ln
+- [23-2408](https://lookup.usegis.org/#ca-42-23-2408): Along Saint Josephs St
+- [23-2416](https://lookup.usegis.org/#ca-42-23-2416): Goleta
+- [30-0400](https://lookup.usegis.org/#ca-42-30-0400): Big Pine Rd, Kentucky Rd and Camuesa Canyon Rd
+- [30-0402](https://lookup.usegis.org/#ca-42-30-0402): Santa Cruz Bay, Cachuma Bay and Lake Cachuma
+- [30-0404](https://lookup.usegis.org/#ca-42-30-0404): Near San Marcos Pass Rd
+- [30-0406](https://lookup.usegis.org/#ca-42-30-0406): W Cam Cielo and Stagecoach Rd
+- [30-0408](https://lookup.usegis.org/#ca-42-30-0408): Near San Marcos Pass Rd
+- [30-0414](https://lookup.usegis.org/#ca-42-30-0414): Near San Marcos Pass Rd
+- [30-0416](https://lookup.usegis.org/#ca-42-30-0416): Lakeview Dr, Lake Vw and Oakview Dr
+- [30-0418](https://lookup.usegis.org/#ca-42-30-0418): Along Meadowlark Rd and Armour Ranch Rd
+- [30-0420](https://lookup.usegis.org/#ca-42-30-0420): Meadowlark Rd
+- [30-0424](https://lookup.usegis.org/#ca-42-30-0424): Indian Way, N Refugio Rd and White Oak Rd
+- [30-0425](https://lookup.usegis.org/#ca-42-30-0425): Mesa Verde Rd and N Refugio Rd
+- [30-0426](https://lookup.usegis.org/#ca-42-30-0426): Meadowlark Rd
+- [30-0428](https://lookup.usegis.org/#ca-42-30-0428): Santa Ynez, near N Refugio Rd and Kara Ln
+- [30-0430](https://lookup.usegis.org/#ca-42-30-0430): Along Exterior Rd and Sienna Way
+- [30-0434](https://lookup.usegis.org/#ca-42-30-0434): Along Covered Wagon Rd and Covered Wagon
+- [30-0438](https://lookup.usegis.org/#ca-42-30-0438): Santa Ynez, near Friendship Ln and Sienna Way
+- [30-0440](https://lookup.usegis.org/#ca-42-30-0440): Along Highway 246 and Lucky Ln
+- [30-0442](https://lookup.usegis.org/#ca-42-30-0442): Santa Ynez, near Via Juana Ln and Won A Nee Rd
+- [30-0444](https://lookup.usegis.org/#ca-42-30-0444): Kalawa Shaq, Sanja Cota and Pasquala Ln
+- [30-0446](https://lookup.usegis.org/#ca-42-30-0446): Santa Ynez, near Sanja Cota Ave and Santa Ynez Airport
+- [30-0448](https://lookup.usegis.org/#ca-42-30-0448): Meadowlark Rd, Skylark Rd and Edgehill Rd
+- [30-0450](https://lookup.usegis.org/#ca-42-30-0450): Santa Ynez, near Airport Rd and Santa Ynez Airport
+- [30-0454](https://lookup.usegis.org/#ca-42-30-0454): Santa Ynez, near Sanja Cota Ave
+- [30-0456](https://lookup.usegis.org/#ca-42-30-0456): Santa Ynez, along Highway 246 and Armour Ranch Rd
+- [30-0458](https://lookup.usegis.org/#ca-42-30-0458): Santa Ynez, near Numancia St
+- [30-0560](https://lookup.usegis.org/#ca-42-30-0560): Santa Ynez, near Faraday St and Cerrito St
+- [30-0562](https://lookup.usegis.org/#ca-42-30-0562): Santa Ynez, near Sagunto St and Tivola St
+- [30-0564](https://lookup.usegis.org/#ca-42-30-0564): Santa Ynez, near Stadium Dr and Deer Trail Ln
+- [30-0566](https://lookup.usegis.org/#ca-42-30-0566): Santa Ynez, near Quail Valley Rd
+- [30-0568](https://lookup.usegis.org/#ca-42-30-0568): Santa Ynez, near Quail Valley Rd and Deer Trail Ln
+- [30-0570](https://lookup.usegis.org/#ca-42-30-0570): Santa Ynez, near Quail Ridge Rd and N Refugio Rd
+- [30-0572](https://lookup.usegis.org/#ca-42-30-0572): Santa Ynez, near Country Rd and Cimarron Dr
+- [30-0576](https://lookup.usegis.org/#ca-42-30-0576): N Refugio Rd and Refugio Rd
+- [30-0578](https://lookup.usegis.org/#ca-42-30-0578): Santa Ynez, near Edison St and Meadowvale Rd
+- [30-0580](https://lookup.usegis.org/#ca-42-30-0580): Ballard, near N Refugio Rd and Baseline Ave
+- [30-0582](https://lookup.usegis.org/#ca-42-30-0582): Ballard, near Baseline Ave and Refugio Rd
+- [30-0584](https://lookup.usegis.org/#ca-42-30-0584): Old San Marcos Rd, Edison St and Highway 154
+- [30-0586](https://lookup.usegis.org/#ca-42-30-0586): Torrance Ave
+- [30-0588](https://lookup.usegis.org/#ca-42-30-0588): Long Valley Rd, W Oak Trail Rd and Roblar Ave
+- [30-0590](https://lookup.usegis.org/#ca-42-30-0590): Santa Ynez, near Meadowvale Rd
+- [30-0592](https://lookup.usegis.org/#ca-42-30-0592): Happy Canyon Rd, Alisos Rd and Alisos Ave
+- [30-0594](https://lookup.usegis.org/#ca-42-30-0594): Tunnel Rd
+- [30-0600](https://lookup.usegis.org/#ca-42-30-0600): Tim's Rd, Figueroa Mountain Rd and White Pine Ln
+- [30-0602](https://lookup.usegis.org/#ca-42-30-0602): Cll Bonita, Ave Caballo and Canada Este Rd
+- [30-0604](https://lookup.usegis.org/#ca-42-30-0604): Zaca Station Rd, Zaca Canyon Rd and Zaca Rd
+- [30-0606](https://lookup.usegis.org/#ca-42-30-0606): Jonata Park Rd
+- [30-0610](https://lookup.usegis.org/#ca-42-30-0610): Los Olivos, near Sheep Camp Rd and Calkins Rd
+- [30-0612](https://lookup.usegis.org/#ca-42-30-0612): Tapadero Rd, Latigo Dr and Little Creek Ln
+- [30-0614](https://lookup.usegis.org/#ca-42-30-0614): Along Ballard Canyon Rd
+- [30-0616](https://lookup.usegis.org/#ca-42-30-0616): Los Olivos, near Ballard Canyon Rd
+- [30-0618](https://lookup.usegis.org/#ca-42-30-0618): Los Olivos, near San Marcos Ave and Santa Barbara Ave
+- [30-0620](https://lookup.usegis.org/#ca-42-30-0620): Los Olivos, near North St and Calkins Rd
+- [30-0624](https://lookup.usegis.org/#ca-42-30-0624): Los Olivos, near Railway Ave and Bramadero Rd
+- [30-0626](https://lookup.usegis.org/#ca-42-30-0626): N Refugio Rd
+- [30-0630](https://lookup.usegis.org/#ca-42-30-0630): Ballard and Santa Ynez, near Still Meadow Rd and Ontiveros Rd
+- [30-0632](https://lookup.usegis.org/#ca-42-30-0632): Ballard and Solvang, near Alamo Pintado Rd and Lolland Flaster Rd
+- [30-0634](https://lookup.usegis.org/#ca-42-30-0634): Santa Ynez, near Dove Meadow Rd and Dove Meadow Ln
+- [30-0636](https://lookup.usegis.org/#ca-42-30-0636): Santa Ynez, near Deer Hill Dr and Deer Hill Ln
+- [30-0638](https://lookup.usegis.org/#ca-42-30-0638): Santa Ynez, near Old Ranch Rd and Quail Valley Rd
+- [30-0639](https://lookup.usegis.org/#ca-42-30-0639): Santa Ynez, near Coyote Creek Rd
+- [30-0640](https://lookup.usegis.org/#ca-42-30-0640): Ballard and Solvang, near Ladan Dr and Dermanak Dr
+- [30-0642](https://lookup.usegis.org/#ca-42-30-0642): Ballard and Los Olivos, near Alamo Pintado Rd
+- [30-0646](https://lookup.usegis.org/#ca-42-30-0646): Fredensborg Canyon Rd, Via San Carlos and Sheep Camp Rd
+- [30-0650](https://lookup.usegis.org/#ca-42-30-0650): Ballard Canyon Rd and Roble Blanco Rd
+- [30-0652](https://lookup.usegis.org/#ca-42-30-0652): Arroyo Mesa Rd, Chalk Hill Rd and Mesa Vista Ln
+- [30-0654](https://lookup.usegis.org/#ca-42-30-0654): Santa Ynez, near Janin Way and Meadow Ranch Rd
+- [30-0656](https://lookup.usegis.org/#ca-42-30-0656): Solvang, near Ranch Rd and Mesa Verde Rd
+- [30-0658](https://lookup.usegis.org/#ca-42-30-0658): Old Santa Rosa Rd
+- [30-0660](https://lookup.usegis.org/#ca-42-30-0660): Three Springs Rd, Alisal Reservoir and Rancho Alisal Dr
+- [30-0670](https://lookup.usegis.org/#ca-42-30-0670): Via Rancheros Rd (Private Rd), Via Rancheros Rd and S Refugio Rd
+- [30-0676](https://lookup.usegis.org/#ca-42-30-0676): S Refugio Rd, Highway 154 and Refugio Rd
+- [30-0678](https://lookup.usegis.org/#ca-42-30-0678): Cachuma Village and Cachuma Vlg
+- [30-0680](https://lookup.usegis.org/#ca-42-30-0680): Cachuma Vlg, Cachuma Village and Lake Cachuma
+- [30-0684](https://lookup.usegis.org/#ca-42-30-0684): Greenfield Rd and Greenfield Way
+- [30-0700](https://lookup.usegis.org/#ca-42-30-0700): N La Patera Ln, La Patera Canyon Rd and S C E Powerln Svc Rd
+- [30-0702](https://lookup.usegis.org/#ca-42-30-0702): Goleta, near Ellwood Canyon Rd and Ellwood Ranch Rd
+- [30-0706](https://lookup.usegis.org/#ca-42-30-0706): Along Ellwood Ridge Rd
+- [30-0708](https://lookup.usegis.org/#ca-42-30-0708): Near Ellwood Ridge Rd
+- [30-0710](https://lookup.usegis.org/#ca-42-30-0710): Glen Annie Rd
+- [30-0712](https://lookup.usegis.org/#ca-42-30-0712): Glen Annie Reservoir, S C E Powerln Svc Rd and Glen Annie Rd
+- [30-0714](https://lookup.usegis.org/#ca-42-30-0714): Near Glen Annie Rd
+- [30-0718](https://lookup.usegis.org/#ca-42-30-0718): Cll Ecuestre, Naples Access Rual Rd and Naples Access Rual Road Water-Silo Rd
+- [30-0720](https://lookup.usegis.org/#ca-42-30-0720): Ellwood Ranch Rd
+- [30-0722](https://lookup.usegis.org/#ca-42-30-0722): Winchester Canyon Rd
+- [30-0724](https://lookup.usegis.org/#ca-42-30-0724): Winchester Canyon Rd
+- [30-0726](https://lookup.usegis.org/#ca-42-30-0726): Along Winchester Canyon Rd
+- [30-0728](https://lookup.usegis.org/#ca-42-30-0728): Armas Canyon Rd
+- [30-0729](https://lookup.usegis.org/#ca-42-30-0729): Goleta, near Ver Cordillera and Cll Real
+- [30-0730](https://lookup.usegis.org/#ca-42-30-0730): Ver del Ciervo, Ver Leyenda and Ver del Padre
+- [30-0732](https://lookup.usegis.org/#ca-42-30-0732): Near Farren Rd
+- [30-0734](https://lookup.usegis.org/#ca-42-30-0734): Near Farren Rd
+- [30-0736](https://lookup.usegis.org/#ca-42-30-0736): Goleta, near Eagle Canyon Creek and Farren Rd
+- [30-0738](https://lookup.usegis.org/#ca-42-30-0738): La Casa Grande Cir, El Camino Real and De la Rosa Rd
+- [30-0742](https://lookup.usegis.org/#ca-42-30-0742): Langtry Ave, Dos Pueblos Cyn Rd and Naples Access Rd
+- [30-0744](https://lookup.usegis.org/#ca-42-30-0744): Las Varas Cyn Rd, N Dos Pueblos Cyn Rd and Dos Pueblos Canyon Rd
+- [30-0748](https://lookup.usegis.org/#ca-42-30-0748): Kinevan Rd, Rosario Park Rd and Rosario Park
+- [30-0754](https://lookup.usegis.org/#ca-42-30-0754): Refugio Rd, Cll Real and Access Trl
+- [30-0756](https://lookup.usegis.org/#ca-42-30-0756): Along Cll Real
+- [30-0760](https://lookup.usegis.org/#ca-42-30-0760): Nina Pl, Fire Rd and Zaca Creek
+- [30-0762](https://lookup.usegis.org/#ca-42-30-0762): Highway 101
+- [30-0764](https://lookup.usegis.org/#ca-42-30-0764): Santa Rosa Rd
+- [30-0766](https://lookup.usegis.org/#ca-42-30-0766): Highway 246
+- [30-0768](https://lookup.usegis.org/#ca-42-30-0768): Cougar Ridge Rd, Bobcat Springs Rd and Canyata de Laguana Rd
+- [30-0772](https://lookup.usegis.org/#ca-42-30-0772): Buellton, near Bobcat Springs Rd and Highway 246
+- [30-0774](https://lookup.usegis.org/#ca-42-30-0774): McMurray Rd, Jonata Park Rd and Highway 101
+- [30-0776](https://lookup.usegis.org/#ca-42-30-0776): Croft Ln, Viendra Dr and Cuatro Caminos
+- [30-0778](https://lookup.usegis.org/#ca-42-30-0778): Near Damassa Rd
+- [30-0780](https://lookup.usegis.org/#ca-42-30-0780): Ballard Canyon Rd
+- [30-0782](https://lookup.usegis.org/#ca-42-30-0782): Highway 246
+- [30-0784](https://lookup.usegis.org/#ca-42-30-0784): Solvang, near Zaca Creek and Access Rd
+- [30-0786](https://lookup.usegis.org/#ca-42-30-0786): Ave of Flags
+- [30-0792](https://lookup.usegis.org/#ca-42-30-0792): Rancho Real, Hollister Ranch Rd and Segundo
+- [30-0800](https://lookup.usegis.org/#ca-42-30-0800): Alamo Creek Rd, Rancho Yridises and Cabrillo Hwy
+- [30-0806](https://lookup.usegis.org/#ca-42-30-0806): Santa Rosa Rd
+- [30-0808](https://lookup.usegis.org/#ca-42-30-0808): River Park Rd and Co Rd 2
+- [30-0810](https://lookup.usegis.org/#ca-42-30-0810): Santa Rita Rd, Drum Canyon Rd and Campbell Rd
+- [30-0812](https://lookup.usegis.org/#ca-42-30-0812): Wild Oak Rd, Tularosa Rd and Avena Rd
+- [30-0816](https://lookup.usegis.org/#ca-42-30-0816): Sweeney Rd
+- [30-0820](https://lookup.usegis.org/#ca-42-30-0820): Sweeney Rd, Santos Rd and Mail Rd
+- [30-0822](https://lookup.usegis.org/#ca-42-30-0822): Santa Rosa Rd
+- [30-0824](https://lookup.usegis.org/#ca-42-30-0824): Near Highway 1
+- [30-0826](https://lookup.usegis.org/#ca-42-30-0826): San Pasqual Rd, San Miguelito Canyon Rd and San Pasqual Canyon Rd
+- [30-0828](https://lookup.usegis.org/#ca-42-30-0828): Bodger Rd
+- [30-0830](https://lookup.usegis.org/#ca-42-30-0830): Along S V St and S Bailey Ave
+- [30-0831](https://lookup.usegis.org/#ca-42-30-0831): North Ave, Bailey Ave and W Airport Ave
+- [30-0832](https://lookup.usegis.org/#ca-42-30-0832): Jalama Rd, Coast Rd and San Miguelito Rd
+- [30-0836](https://lookup.usegis.org/#ca-42-30-0836): Arguello Blvd, Clark St and Lasalle Canyon Rd
+- [30-0840](https://lookup.usegis.org/#ca-42-30-0840): Cll Lindero
+- [30-0848](https://lookup.usegis.org/#ca-42-30-0848): Purisima Rd, Rucker Rd and 10 Rd
+- [30-0852](https://lookup.usegis.org/#ca-42-30-0852): Near Highway 1
+- [30-0856](https://lookup.usegis.org/#ca-42-30-0856): Near Harris Grade Rd
+- [32-5400](https://lookup.usegis.org/#ca-42-32-5400): Along Fairview Ave
+- [32-5404](https://lookup.usegis.org/#ca-42-32-5404): Santa Barbara, near Love Pl and Botello Rd
+- [33-1400](https://lookup.usegis.org/#ca-42-33-1400): Goleta, near Valdez Ave and Windsor Ave
+- [33-1404](https://lookup.usegis.org/#ca-42-33-1404): Goleta, near La Patera Pl
+- [33-1406](https://lookup.usegis.org/#ca-42-33-1406): Caroldale Ln
+- [33-1408](https://lookup.usegis.org/#ca-42-33-1408): Goleta, near Los Carneros Lake and N Los Carneros Rd
+- [33-1410](https://lookup.usegis.org/#ca-42-33-1410): Goleta, near N Glen Annie Rd and Cathedral Oaks Rd
+- [33-2400](https://lookup.usegis.org/#ca-42-33-2400): Goleta and Eastern Goleta Valley, near S Kellogg Ave and Thornwood Dr
+- [33-2402](https://lookup.usegis.org/#ca-42-33-2402): Goleta, along Kellogg Way
+- [33-2404](https://lookup.usegis.org/#ca-42-33-2404): Goleta, along Dearborn Pl
+- [33-2406](https://lookup.usegis.org/#ca-42-33-2406): Goleta, near Armitos Ave and Dearborn Pl
+- [33-2408](https://lookup.usegis.org/#ca-42-33-2408): Goleta, near Fairview Ave and N Fairview Ave
+- [33-2410](https://lookup.usegis.org/#ca-42-33-2410): Goleta, near Aero Camino and S La Patera Ln
+- [33-2412](https://lookup.usegis.org/#ca-42-33-2412): Goleta and Santa Barbara, near S Los Carneros Rd and Cll Koral
+- [33-3400](https://lookup.usegis.org/#ca-42-33-3400): Goleta, near McDonald Pl and Village Way
+- [33-3402](https://lookup.usegis.org/#ca-42-33-3402): Goleta, along Cll Real
+- [33-3404](https://lookup.usegis.org/#ca-42-33-3404): Goleta, near Del Norte Dr and Madera Dr
+- [33-3406](https://lookup.usegis.org/#ca-42-33-3406): Goleta, along Ellwood Ridge Rd
+- [33-3407](https://lookup.usegis.org/#ca-42-33-3407): Goleta, near Alameda Ave and Placer Dr
+- [33-3408](https://lookup.usegis.org/#ca-42-33-3408): Goleta, near Evergreen Dr and Brandon Dr
+- [33-4400](https://lookup.usegis.org/#ca-42-33-4400): Goleta, near Walking Path and Sweetwater Way
+- [33-4402](https://lookup.usegis.org/#ca-42-33-4402): Goleta, near Pacific Oaks Rd and Santa Felicia Dr
+- [33-4403](https://lookup.usegis.org/#ca-42-33-4403): Goleta, near Cannon Green Dr and Chapman Pl
+- [33-4404](https://lookup.usegis.org/#ca-42-33-4404): Goleta, near Sanderling Ln and Whimbrel Ln
+- [33-4406](https://lookup.usegis.org/#ca-42-33-4406): Goleta, near Daytona Dr and Santa Barbara Shores Dr
+- [33-4407](https://lookup.usegis.org/#ca-42-33-4407): Goleta, near Elderberry Dr and Kestrel Ln
+- [33-4408](https://lookup.usegis.org/#ca-42-33-4408): Goleta
+- [33-4410](https://lookup.usegis.org/#ca-42-33-4410): Goleta, near Hollister Ave
+- [33-4412](https://lookup.usegis.org/#ca-42-33-4412): Goleta, near Hollister Ave
+- [34-1400](https://lookup.usegis.org/#ca-42-34-1400): Solvang, near Vester Sted and Aarhus Dr
+- [34-1402](https://lookup.usegis.org/#ca-42-34-1402): Solvang, near Ash Ln and 5th St
+- [34-1404](https://lookup.usegis.org/#ca-42-34-1404): Solvang, near Aebeltoft Way and Coast Oak Dr
+- [34-1406](https://lookup.usegis.org/#ca-42-34-1406): Solvang, near Pistache Ave and Viking Way
+- [34-1408](https://lookup.usegis.org/#ca-42-34-1408): Solvang, near Fredensborg Way and Squire Ln
+- [34-1410](https://lookup.usegis.org/#ca-42-34-1410): Solvang, near Ringsted Dr and Skagen Dr
+- [34-1412](https://lookup.usegis.org/#ca-42-34-1412): Solvang, near Skagen Dr and Ringsted Dr
+- [34-1414](https://lookup.usegis.org/#ca-42-34-1414): Along Hornbeck Pl
+- [34-1416](https://lookup.usegis.org/#ca-42-34-1416): Solvang, near Creekside Pl and Nysted Dr
+- [34-1418](https://lookup.usegis.org/#ca-42-34-1418): Solvang, near Hornbeck Pl and Viborg Rd
+- [34-1420](https://lookup.usegis.org/#ca-42-34-1420): Along Skagen Dr
+- [34-1422](https://lookup.usegis.org/#ca-42-34-1422): Along Augustenborg Pl and Augustenburg Pl
+- [34-2400](https://lookup.usegis.org/#ca-42-34-2400): Solvang, near Valhalla Dr and Alisal Mesa Rd
+- [34-2402](https://lookup.usegis.org/#ca-42-34-2402): Solvang, near Windmill Ln and Old Mill Rd
+- [34-2404](https://lookup.usegis.org/#ca-42-34-2404): Solvang, near Village Ln and Kolding Ave
+- [34-2406](https://lookup.usegis.org/#ca-42-34-2406): Solvang, near Coyote Creek Rd
+- [34-2408](https://lookup.usegis.org/#ca-42-34-2408): Solvang, near Hillside Dr and Old Mission Dr
+- [34-2410](https://lookup.usegis.org/#ca-42-34-2410): Solvang, near Windharp Dr and Roskilde Rd
+- [34-3400](https://lookup.usegis.org/#ca-42-34-3400): Solvang, near Copenhagen Dr and Molle Way
+- [34-3402](https://lookup.usegis.org/#ca-42-34-3402): Solvang, near Fourth Pl and 4th Pl
+- [34-3404](https://lookup.usegis.org/#ca-42-34-3404): Solvang, near Laurel Ave and 2nd Pl
+- [34-3406](https://lookup.usegis.org/#ca-42-34-3406): Solvang, near Amber Way and Maple Ave
+- [34-4402](https://lookup.usegis.org/#ca-42-34-4402): Solvang, near Alisal Rd and Rincon Dr
+- [34-4404](https://lookup.usegis.org/#ca-42-34-4404): Solvang, near Rancho Alisal Dr and Fairway Dr
+- [34-4406](https://lookup.usegis.org/#ca-42-34-4406): Solvang, near Manzanita Dr and Willow Dr
+- [34-4408](https://lookup.usegis.org/#ca-42-34-4408): Solvang, near Elverhoy Way and Oster Sted
+- [34-4410](https://lookup.usegis.org/#ca-42-34-4410): Solvang, near Alta Vis and Sierra Vis
+- [35-1400](https://lookup.usegis.org/#ca-42-35-1400): Buellton, near Six Flags Cir and Zaca St
+- [35-1402](https://lookup.usegis.org/#ca-42-35-1402): Buellton, near Farmland Dr and Industrial Way
+- [35-1404](https://lookup.usegis.org/#ca-42-35-1404): Buellton, near Oak Tree Way and Twin Oak Dr
+- [35-2400](https://lookup.usegis.org/#ca-42-35-2400): Buellton, near Via Corona and Dogwood Dr
+- [35-3400](https://lookup.usegis.org/#ca-42-35-3400): Buellton, near H St and I St
+- [35-3402](https://lookup.usegis.org/#ca-42-35-3402): Buellton, near Ave of the Flags and Central Ave
+- [35-3404](https://lookup.usegis.org/#ca-42-35-3404): Buellton, near Downey Cir and Menlo Dr
+- [35-4400](https://lookup.usegis.org/#ca-42-35-4400): Buellton, along E State Rte 246
+- [35-4402](https://lookup.usegis.org/#ca-42-35-4402): Buellton, near Kendale Rd and Thumbelina Dr
+- [35-4404](https://lookup.usegis.org/#ca-42-35-4404): Buellton, near McMurray Rd and Valley Vineyard Cir
+- [36-1400](https://lookup.usegis.org/#ca-42-36-1400): Lompoc, near Rancho Lompoc Farm Rd and Klein Blvd
+- [36-1402](https://lookup.usegis.org/#ca-42-36-1402): Lompoc, near Harris Grade Rd and Purisima Rd
+- [36-1404](https://lookup.usegis.org/#ca-42-36-1404): Lompoc, near Riverside Dr and Calvert Ave
+- [36-1406](https://lookup.usegis.org/#ca-42-36-1406): Lompoc, near W Central Ave and W Barton Ave
+- [36-2400](https://lookup.usegis.org/#ca-42-36-2400): Lompoc, near W College Ave and W Airport Ave
+- [36-2402](https://lookup.usegis.org/#ca-42-36-2402): Lompoc, near W Cherry Ave and W North Ave
+- [36-2408](https://lookup.usegis.org/#ca-42-36-2408): Lompoc, near N G St and N F St
+- [36-2410](https://lookup.usegis.org/#ca-42-36-2410): Lompoc, near N J St and N I St
+- [36-2412](https://lookup.usegis.org/#ca-42-36-2412): Lompoc, near W Laurel Ave and W Maple Ave
+- [36-3400](https://lookup.usegis.org/#ca-42-36-3400): Lompoc, near Beattie Dr and Berkeley Dr
+- [36-3402](https://lookup.usegis.org/#ca-42-36-3402): Lompoc, near S A St and E Cypress Ave
+- [36-3406](https://lookup.usegis.org/#ca-42-36-3406): Lompoc, near N A St and E College Ave
+- [36-3410](https://lookup.usegis.org/#ca-42-36-3410): Lompoc, near E Lemon Ave and E Oak Ave
+- [36-3412](https://lookup.usegis.org/#ca-42-36-3412): Lompoc, near E Cherry Ave and N D St
+- [36-4400](https://lookup.usegis.org/#ca-42-36-4400): Lompoc, near W Olive Ave and W Cypress Ave
+- [36-4402](https://lookup.usegis.org/#ca-42-36-4402): Lompoc, near E Hickory Ave and E Olive Ave
+- [36-4404](https://lookup.usegis.org/#ca-42-36-4404): Lompoc, near N E St and F St
+- [36-4408](https://lookup.usegis.org/#ca-42-36-4408): Lompoc, near W Walnut Ave and Village Cir Dr
+- [36-4410](https://lookup.usegis.org/#ca-42-36-4410): Lompoc, near W Ocean Way and N Y St
+- [40-0400](https://lookup.usegis.org/#ca-42-40-0400): Sunset Valley Rd, Zaca Lake and Tunl Canon
+- [40-0402](https://lookup.usegis.org/#ca-42-40-0402): FS Rd 8N11 and Zaca Rd
+- [40-0404](https://lookup.usegis.org/#ca-42-40-0404): La Brea Canyon Rd, Colson Canyon Rd and Old Sierra Madre Rd
+- [40-0406](https://lookup.usegis.org/#ca-42-40-0406): Alisos Canyon Rd, Alisos Canyon and Dempsey Dr
+- [40-0408](https://lookup.usegis.org/#ca-42-40-0408): Twitchell Reservoir, Tepusquet Rd and Old Tepusquet Rd
+- [40-0410](https://lookup.usegis.org/#ca-42-40-0410): Sisquoc and Garey, near Cat Canyon Rd and Long Canyon Rd
+- [40-0412](https://lookup.usegis.org/#ca-42-40-0412): Sisquoc and Garey, near Whiterock Ln and Andrew St
+- [40-0414](https://lookup.usegis.org/#ca-42-40-0414): Garey, near Dominion Rd and Clark Ave
+- [40-0418](https://lookup.usegis.org/#ca-42-40-0418): Santa Maria, near Prell Rd and Telephone Rd
+- [40-0420](https://lookup.usegis.org/#ca-42-40-0420): Garey, near Santa Maria River and Foxen Canyon Rd
+- [40-0422](https://lookup.usegis.org/#ca-42-40-0422): Santa Maria, near Philbric Rd and E Stowell Rd
+- [40-0424](https://lookup.usegis.org/#ca-42-40-0424): E Main St and Rosemary Rd
+- [40-0426](https://lookup.usegis.org/#ca-42-40-0426): Along E Main St and Panther Dr
+- [40-0428](https://lookup.usegis.org/#ca-42-40-0428): Orcutt, near Quail Meadows Dr and N Ridge View Dr
+- [40-0430](https://lookup.usegis.org/#ca-42-40-0430): Orcutt and Santa Maria, near Morningside Dr and Founder Ave
+- [40-0432](https://lookup.usegis.org/#ca-42-40-0432): Orcutt, near Drake Dr and Lakeview Rd
+- [40-0434](https://lookup.usegis.org/#ca-42-40-0434): Orcutt and Santa Maria, near Goodwin Rd and W Waller Ln
+- [40-0436](https://lookup.usegis.org/#ca-42-40-0436): Rayville Ln
+- [40-0438](https://lookup.usegis.org/#ca-42-40-0438): Orcutt, near Harsin Ln and Siler Ln
+- [40-0440](https://lookup.usegis.org/#ca-42-40-0440): Orcutt, near Hillview Rd and Dahlia Pl
+- [40-0442](https://lookup.usegis.org/#ca-42-40-0442): Orcutt, along Foster Rd
+- [40-0444](https://lookup.usegis.org/#ca-42-40-0444): Orcutt, near Brookside Ave and Millstone Ave
+- [40-0446](https://lookup.usegis.org/#ca-42-40-0446): Orcutt, near Berwyn Dr and Cherry Hill Rd
+- [40-0448](https://lookup.usegis.org/#ca-42-40-0448): Orcutt, near Kenneth Ave and Harmony Ln
+- [40-0450](https://lookup.usegis.org/#ca-42-40-0450): Orcutt, near Lake Marie Dr and Glacier Ln
+- [40-0452](https://lookup.usegis.org/#ca-42-40-0452): Orcutt, near Clark and E Clark
+- [40-0500](https://lookup.usegis.org/#ca-42-40-0500): Orcutt, near Patterson Rd and Hummel Dr
+- [40-0552](https://lookup.usegis.org/#ca-42-40-0552): Orcutt, near Foxenwood Dr and Hartnell Rd
+- [40-0554](https://lookup.usegis.org/#ca-42-40-0554): Orcutt, near Oakhill Dr and W Rice Ranch Rd
+- [40-0560](https://lookup.usegis.org/#ca-42-40-0560): Orcutt, near Crescent Ave and Highland Dr
+- [40-0564](https://lookup.usegis.org/#ca-42-40-0564): Orcutt, near Black Oak Dr and Via Alta
+- [40-0568](https://lookup.usegis.org/#ca-42-40-0568): Orcutt, near Quail Canyon Rd and Richview Rd
+- [40-0570](https://lookup.usegis.org/#ca-42-40-0570): Presqu'ile Dr
+- [40-0574](https://lookup.usegis.org/#ca-42-40-0574): Los Alamos, near Cat Canyon Rd and Palmer Rd
+- [40-0576](https://lookup.usegis.org/#ca-42-40-0576): Los Alamos, near Peppertree Ln and Price Ranch Rd
+- [40-0580](https://lookup.usegis.org/#ca-42-40-0580): Los Alamos, near Augusta St and Shaw St
+- [40-0582](https://lookup.usegis.org/#ca-42-40-0582): Vandenberg AFB and Los Alamos, near San Antonio Dr and Graciosa Rd
+- [40-0584](https://lookup.usegis.org/#ca-42-40-0584): Bradley, Graciosa Rd and Stillwell
+- [40-0586](https://lookup.usegis.org/#ca-42-40-0586): Associated Rd, Airox Rd and Casmalia Rd
+- [40-0590](https://lookup.usegis.org/#ca-42-40-0590): Brown Rd, Point Sal Rd and Highway 1
+- [40-0594](https://lookup.usegis.org/#ca-42-40-0594): Casmalia, near Ntu Rd and Point Sal Rd
+- [40-0598](https://lookup.usegis.org/#ca-42-40-0598): Casmalia, near Santos St and Someo St
+- [40-0600](https://lookup.usegis.org/#ca-42-40-0600): Vandenberg AFB, near El Rancho Rd and W Lompoc Casmalia Rd
+- [40-0604](https://lookup.usegis.org/#ca-42-40-0604): Vandenberg AFB, near 26th St and California Blvd
+- [40-0606](https://lookup.usegis.org/#ca-42-40-0606): Vandenberg Village and Vandenberg AFB, near Santa Ynez River and 13th St
+- [40-0612](https://lookup.usegis.org/#ca-42-40-0612): Lompoc, near De Wolff Ave and Douglass Ave
+- [40-0614](https://lookup.usegis.org/#ca-42-40-0614): Harris Grade Rd and Rucker Rd
+- [40-0616](https://lookup.usegis.org/#ca-42-40-0616): Cll Lindero
+- [40-0618](https://lookup.usegis.org/#ca-42-40-0618): Mission Hills, near Rucker Rd
+- [40-0620](https://lookup.usegis.org/#ca-42-40-0620): Mission Hills, near Onstott Rd and Via Lato
+- [40-0622](https://lookup.usegis.org/#ca-42-40-0622): Mission Hills, near Harris Grade Rd and Courtney Dr
+- [40-0630](https://lookup.usegis.org/#ca-42-40-0630): Rucker Rd
+- [40-0632](https://lookup.usegis.org/#ca-42-40-0632): Vandenberg Village, near Constellation Rd and St Andrews Way
+- [47-2400](https://lookup.usegis.org/#ca-42-47-2400): Santa Maria, near Stonebridge Dr and Emerald Dr
+- [47-2402](https://lookup.usegis.org/#ca-42-47-2402): Santa Maria, near Stokes and Dena Way
+- [47-2404](https://lookup.usegis.org/#ca-42-47-2404): Santa Maria, near Magellan Dr and Carlotti Dr
+- [47-2406](https://lookup.usegis.org/#ca-42-47-2406): Santa Maria, near Seaward Dr and Borges Dr
+- [47-3400](https://lookup.usegis.org/#ca-42-47-3400): Santa Maria, near Foxenwood Cir and W Foster Rd
+- [47-3402](https://lookup.usegis.org/#ca-42-47-3402): Santa Maria and Orcutt, near Mitchell Rd and Skyway Dr
+- [47-3404](https://lookup.usegis.org/#ca-42-47-3404): Santa Maria, near Mercury Dr and Auto Park Dr
+- [47-3408](https://lookup.usegis.org/#ca-42-47-3408): Santa Maria
+- [47-3410](https://lookup.usegis.org/#ca-42-47-3410): Santa Maria, near Ocotillo Ave and Marlberry Dr
+- [47-3412](https://lookup.usegis.org/#ca-42-47-3412): Santa Maria, near Lorencita Dr and La Costa Dr
+- [47-3414](https://lookup.usegis.org/#ca-42-47-3414): Santa Maria, near Industrial Pkwy and W McCoy Ln
+- [47-3416](https://lookup.usegis.org/#ca-42-47-3416): Santa Maria, near Skyway Dr and Airpark Dr
+- [47-3420](https://lookup.usegis.org/#ca-42-47-3420): Santa Maria, near Dal Porto Ln and West St
+- [47-3422](https://lookup.usegis.org/#ca-42-47-3422): Santa Maria, near S Thornburg St and Lolita Ln
+- [47-3424](https://lookup.usegis.org/#ca-42-47-3424): Santa Maria, near Carmen Ln
+- [47-3426](https://lookup.usegis.org/#ca-42-47-3426): Santa Maria, near Newlove Dr and Sheila Ln
+- [47-3428](https://lookup.usegis.org/#ca-42-47-3428): Santa Maria, near Wallis Ave and Victoria Pl
+- [47-3430](https://lookup.usegis.org/#ca-42-47-3430): Santa Maria, near Yale Pl and Ronald Pl
+- [47-4400](https://lookup.usegis.org/#ca-42-47-4400): Santa Maria, near Greenacre Dr and Turtle Creek Dr
+- [47-4402](https://lookup.usegis.org/#ca-42-47-4402): Santa Maria and Orcutt, near Santa Maria Way and Blueridge Dr
+- [47-4404](https://lookup.usegis.org/#ca-42-47-4404): Santa Maria, near Bunfill Dr and Stardust Dr
+- [47-4406](https://lookup.usegis.org/#ca-42-47-4406): Santa Maria, near McCoy Ln and E Betteravia Rd
+- [47-4410](https://lookup.usegis.org/#ca-42-47-4410): Santa Maria, along E Betteravia Rd and Daniel Dr
+- [47-4412](https://lookup.usegis.org/#ca-42-47-4412): Santa Maria, near S Miller St and Miller St
+- [47-4414](https://lookup.usegis.org/#ca-42-47-4414): Santa Maria, near Sequoia Dr and Olive Dr
+- [47-4416](https://lookup.usegis.org/#ca-42-47-4416): Santa Maria, near E Enos Dr and Enos Dr
+- [47-4418](https://lookup.usegis.org/#ca-42-47-4418): Santa Maria, near E Stowell Rd and E Battles Rd
+- [47-4420](https://lookup.usegis.org/#ca-42-47-4420): Santa Maria, near Palisade Dr and Estes Dr
+- [47-4422](https://lookup.usegis.org/#ca-42-47-4422): Santa Maria, near Panther Dr and Fremont St
+- [47-4424](https://lookup.usegis.org/#ca-42-47-4424): Nicholson Ave
+- [47-4426](https://lookup.usegis.org/#ca-42-47-4426): Santa Maria
+- [50-0400](https://lookup.usegis.org/#ca-42-50-0400): Sandalwood Dr, Dutard St and Satinwood Rd
+- [50-0402](https://lookup.usegis.org/#ca-42-50-0402): Solomon Rd
+- [50-0404](https://lookup.usegis.org/#ca-42-50-0404): Black Rd, Dutard St and Highway 1
+- [50-0406](https://lookup.usegis.org/#ca-42-50-0406): Mahoney Rd and F St
+- [50-0408](https://lookup.usegis.org/#ca-42-50-0408): W Betteravia Rd, St No 1 and Ray Rd
+- [50-0410](https://lookup.usegis.org/#ca-42-50-0410): Sinton Rd
+- [50-0414](https://lookup.usegis.org/#ca-42-50-0414): Along Ray Rd
+- [50-0416](https://lookup.usegis.org/#ca-42-50-0416): Santa Maria Valley, Brown Rd and Ray Rd
+- [50-0418](https://lookup.usegis.org/#ca-42-50-0418): Guadalupe, near Conway Oil Rd
+- [50-0420](https://lookup.usegis.org/#ca-42-50-0420): Brown Rd, Point Sal Rd and W Main St
+- [50-0422](https://lookup.usegis.org/#ca-42-50-0422): W Main St and 8th St
+- [50-0426](https://lookup.usegis.org/#ca-42-50-0426): Peralta St, Santa Maria River and 8th St
+- [50-0428](https://lookup.usegis.org/#ca-42-50-0428): Guadalupe, near Simas Rd and Main St
+- [50-0430](https://lookup.usegis.org/#ca-42-50-0430): Highway 166
+- [50-0432](https://lookup.usegis.org/#ca-42-50-0432): Simas Rd
+- [50-0434](https://lookup.usegis.org/#ca-42-50-0434): W Betteravia Rd, Brown Rd and Ray Rd
+- [50-0436](https://lookup.usegis.org/#ca-42-50-0436): Sinton Rd and Ray Rd
+- [50-0438](https://lookup.usegis.org/#ca-42-50-0438): Santa Maria, near Ray Rd and Highway 166
+- [50-0440](https://lookup.usegis.org/#ca-42-50-0440): Bonita School Rd, Bonita Lateral Rd and Unnamed Farm Rd
+- [57-1400](https://lookup.usegis.org/#ca-42-57-1400): Santa Maria, near Preisker Ln and Hidden Pines Way
+- [57-1402](https://lookup.usegis.org/#ca-42-57-1402): Santa Maria, near Atlantic Pl and N Railroad Ave
+- [57-1404](https://lookup.usegis.org/#ca-42-57-1404): Santa Maria, near Blosser Rd
+- [57-1406](https://lookup.usegis.org/#ca-42-57-1406): Santa Maria, near Gaylene Dr and Kingston Dr
+- [57-1410](https://lookup.usegis.org/#ca-42-57-1410): Santa Maria, near N Oakley Ave and Lee Dr
+- [57-1412](https://lookup.usegis.org/#ca-42-57-1412): Santa Maria, near Mary Dr and Benwiley Ave
+- [57-1414](https://lookup.usegis.org/#ca-42-57-1414): Santa Maria, near Kathleen Ct and N Blosser Rd
+- [57-1416](https://lookup.usegis.org/#ca-42-57-1416): Santa Maria, near N Smith St and N Curryer St
+- [57-1418](https://lookup.usegis.org/#ca-42-57-1418): Santa Maria, near N Pine St and W Chapel St
+- [57-1420](https://lookup.usegis.org/#ca-42-57-1420): Santa Maria, near Barrett St and W Church St
+- [57-1422](https://lookup.usegis.org/#ca-42-57-1422): Santa Maria, near Boone and W Cook St
+- [57-1424](https://lookup.usegis.org/#ca-42-57-1424): Santa Maria, near Hanson Way and Blosser Rd
+- [57-1426](https://lookup.usegis.org/#ca-42-57-1426): Santa Maria, near Furukawa Way and Blosser Rd
+- [57-1428](https://lookup.usegis.org/#ca-42-57-1428): Santa Maria, near Knudsen Way and S Oakley Ct
+- [57-2400](https://lookup.usegis.org/#ca-42-57-2400): Santa Maria, near W Grant St and W Monroe St
+- [57-2402](https://lookup.usegis.org/#ca-42-57-2402): Santa Maria, near Lynne Dr and Grant St
+- [57-2404](https://lookup.usegis.org/#ca-42-57-2404): Santa Maria, near Vickie Ave and Christina St
+- [57-2406](https://lookup.usegis.org/#ca-42-57-2406): Santa Maria, near N McClelland St and N Bradley Rd
+- [57-2408](https://lookup.usegis.org/#ca-42-57-2408): Santa Maria, near E Mill St and Vine St
+- [57-2410](https://lookup.usegis.org/#ca-42-57-2410): Santa Maria, near N Lincoln St and Lincoln St
+- [57-2412](https://lookup.usegis.org/#ca-42-57-2412): Santa Maria, near N Thornburg St and Depot Dr
+- [57-2414](https://lookup.usegis.org/#ca-42-57-2414): Santa Maria, near Pleman Pl and N Elm Ave
+- [57-3400](https://lookup.usegis.org/#ca-42-57-3400): Santa Maria, near S Pine St and W Cook St
+- [57-3402](https://lookup.usegis.org/#ca-42-57-3402): Santa Maria, near W Church St and S Smith St
+- [57-3404](https://lookup.usegis.org/#ca-42-57-3404): Santa Maria, near Lemon St and S Smith St
+- [57-3406](https://lookup.usegis.org/#ca-42-57-3406): Santa Maria, near Orange St and W Jones St
+- [57-3408](https://lookup.usegis.org/#ca-42-57-3408): Santa Maria, near Morrison Ave and W Morrison Ave
+- [57-3410](https://lookup.usegis.org/#ca-42-57-3410): Santa Maria, near S Depot St and W Morrison Ave
+- [57-3412](https://lookup.usegis.org/#ca-42-57-3412): Santa Maria, near Pershing St and W Las Flores Way
+- [57-3414](https://lookup.usegis.org/#ca-42-57-3414): Santa Maria, near Biscayne St and Provance Ave
+- [57-3416](https://lookup.usegis.org/#ca-42-57-3416): Santa Maria, near W Stowell Rd and Prandini Way
+- [57-3418](https://lookup.usegis.org/#ca-42-57-3418): Santa Maria, near La Brea Ave and Almeria Ave
+- [57-3420](https://lookup.usegis.org/#ca-42-57-3420): Santa Maria, near Via Rosa and Carmen Ln
+- [57-3422](https://lookup.usegis.org/#ca-42-57-3422): Santa Maria, near Dan Blough Dr and Walker Ave
+- [57-3424](https://lookup.usegis.org/#ca-42-57-3424): Santa Maria, near Black Rd
+- [57-4400](https://lookup.usegis.org/#ca-42-57-4400): Santa Maria, near E El Camino St and E Hermosa St
+- [57-4402](https://lookup.usegis.org/#ca-42-57-4402): Santa Maria, near E Chapel St and Chapel St
+- [57-4404](https://lookup.usegis.org/#ca-42-57-4404): Santa Maria, near Cook St and Town Center E
+- [57-4406](https://lookup.usegis.org/#ca-42-57-4406): Santa Maria, near S Ranch St and Ranch St
+- [57-4408](https://lookup.usegis.org/#ca-42-57-4408): Santa Maria, near Arctic Ave and E Cook St
+- [57-4410](https://lookup.usegis.org/#ca-42-57-4410): Santa Maria, near Speed St and Palm Court Dr
+- [57-4412](https://lookup.usegis.org/#ca-42-57-4412): Santa Maria, near E Mariposa Way and Sierra Madre Ave
+- [58-8400](https://lookup.usegis.org/#ca-42-58-8400): Guadalupe, near Peralta St and Pacheco St
+- [58-8402](https://lookup.usegis.org/#ca-42-58-8402): Guadalupe, near Eleventh St and Olivera St
+- [58-8404](https://lookup.usegis.org/#ca-42-58-8404): Guadalupe, along Pioneer St
+- [58-8406](https://lookup.usegis.org/#ca-42-58-8406): Along Pioneer St
+- [58-8408](https://lookup.usegis.org/#ca-42-58-8408): Guadalupe, near Olivera St and Ninth St
+- [58-8410](https://lookup.usegis.org/#ca-42-58-8410): Guadalupe, near Escalante St and Gularte Ln
+- [58-8412](https://lookup.usegis.org/#ca-42-58-8412): Guadalupe, near Flower Ave and Holly St
+- [58-8414](https://lookup.usegis.org/#ca-42-58-8414): Guadalupe, near Obispo St and Cedar St
+- [58-8416](https://lookup.usegis.org/#ca-42-58-8416): Pacheco St, Olivera St and 9th St
+- [58-8418](https://lookup.usegis.org/#ca-42-58-8418): Guadalupe, near 6th St and 5th St
+- [58-8420](https://lookup.usegis.org/#ca-42-58-8420): Guadalupe, near Campodonico Ave and Tognazzini Ave
+- [58-8422](https://lookup.usegis.org/#ca-42-58-8422): Guadalupe, near Almaguer St and Pagaling Dr
+- [58-8424](https://lookup.usegis.org/#ca-42-58-8424): Guadalupe, near Egret Ln and Sandpiper Ln
+- [58-8426](https://lookup.usegis.org/#ca-42-58-8426): Guadalupe, near Snowy Plover Ln and Pacific Dunes Way
+- [58-8428](https://lookup.usegis.org/#ca-42-58-8428): Guadalupe, near Cll Cesar E Chavez and La Purisima St
+- [58-8430](https://lookup.usegis.org/#ca-42-58-8430): Guadalupe, near Amber St and Flower Ave
+- [58-8432](https://lookup.usegis.org/#ca-42-58-8432): Guadalupe, near Arroyo Seco Rd and Jalama Dr
 
 ---
 

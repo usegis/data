@@ -9,361 +9,361 @@ sources:
 
 Butte County, California, has 355 precincts:
 
-- [10001](https://lookup.usegis.org/#04-10001): Four Trees Rd, Big Bar Mountain Rd and 23N28
-- [10003](https://lookup.usegis.org/#04-10003): Berry Creek, near Milsap Bar Rd and French Creek Rd
-- [10004](https://lookup.usegis.org/#04-10004): Old La Porte Rd, Mill Rd and Fields Ridge Rd
-- [10005](https://lookup.usegis.org/#04-10005): Forbestown and Clipper Mills, near Lewis Ridge Rd and Moreville Ridge Rd
-- [10006](https://lookup.usegis.org/#04-10006): Forbestown, near Big Fir Rd and Hodgkins Ln
-- [10007](https://lookup.usegis.org/#04-10007): Berry Creek, near Island Bar Hill Rd and Dwr Access Rd
-- [10008](https://lookup.usegis.org/#04-10008): Berry Creek, near Sand Creek Dr and Cedar Ln
-- [10009](https://lookup.usegis.org/#04-10009): Berry Creek and Kelly Ridge, near Madrone Lake and Bald Rock Rd
-- [10010](https://lookup.usegis.org/#04-10010): Berry Creek, near Wilson Reservoir and Potters Ravine Dr
-- [10012](https://lookup.usegis.org/#04-10012): Kelly Ridge, near Kelly Ridge Rd and Lake Oroville
-- [10013](https://lookup.usegis.org/#04-10013): Kelly Ridge and Oroville East, near Silver Leaf Dr and Bidwell Canyon Rd
-- [10014](https://lookup.usegis.org/#04-10014): Kelly Ridge and Oroville East, near Oakcrest Dr and Gleness Dr
-- [10015](https://lookup.usegis.org/#04-10015): Oroville East and Kelly Ridge, near Heritage Rd and Canyon Dr
-- [10016](https://lookup.usegis.org/#04-10016): Oroville East, near Ward Blvd and Palermo Dr
-- [10017](https://lookup.usegis.org/#04-10017): Oroville East, near Oro Powerhouse Rd and Co Hwy B2
-- [10019](https://lookup.usegis.org/#04-10019): Oroville East, near Lake Forest Ave and Lakeland Blvd
-- [10020](https://lookup.usegis.org/#04-10020): Oroville East and Oroville, near Long Bar Rd and Colina Way
-- [10021](https://lookup.usegis.org/#04-10021): Oroville East, near Manila Way
-- [10022](https://lookup.usegis.org/#04-10022): Oroville East
-- [10023](https://lookup.usegis.org/#04-10023): Oroville East
-- [10024](https://lookup.usegis.org/#04-10024): Oroville East and Oroville, near Canyon Highlands Dr
-- [10025](https://lookup.usegis.org/#04-10025): Oroville Dam Blvd E, Long Bar Ct and Long Bar Rd
-- [10026](https://lookup.usegis.org/#04-10026): Oroville East, near Glenview Way
-- [10027](https://lookup.usegis.org/#04-10027): Oroville East, near Rusty Dusty Rd and Oro Dam Blvd E
-- [10028](https://lookup.usegis.org/#04-10028): Oroville East, near Arbol Ave and Buehler Ave
-- [10029](https://lookup.usegis.org/#04-10029): Oroville East and Oroville, near Inglewood Dr and Pinedale Ave
-- [10030](https://lookup.usegis.org/#04-10030): Along Greenbank Ave
-- [10031](https://lookup.usegis.org/#04-10031): Oroville East, near Hildale Ave and Yellow Hammer Dr
-- [10032](https://lookup.usegis.org/#04-10032): Oroville East, near Melrose Dr and Loma Vista Dr
-- [10033](https://lookup.usegis.org/#04-10033): Along Oro Quincy Hwy
-- [10034](https://lookup.usegis.org/#04-10034): Oroville East
-- [10035](https://lookup.usegis.org/#04-10035): Oroville East, near Skyline Blvd and La Mirada Ave
-- [10036](https://lookup.usegis.org/#04-10036): Oroville East, near Oakvale Ave and Gopher Rd
-- [10037](https://lookup.usegis.org/#04-10037): Oroville East, near Lariat Loop and Mount Ida Rd
-- [10038](https://lookup.usegis.org/#04-10038): Oroville East, near Miners Ranch Rd and Snake Rd
-- [10039](https://lookup.usegis.org/#04-10039): Oroville East, near Pioneer Trl
-- [10040](https://lookup.usegis.org/#04-10040): Oroville East, near Snake Rd and Dennis Dr
-- [10041](https://lookup.usegis.org/#04-10041): Palermo and Oroville East, near Foothill Blvd and Bryden Way
-- [10042](https://lookup.usegis.org/#04-10042): Oroville East, near Grimont Rd and Arts Ln
-- [10043](https://lookup.usegis.org/#04-10043): Oroville East, near Oro Bangor Hwy and Oroville Bangor Hwy
-- [10044](https://lookup.usegis.org/#04-10044): Oroville East, along Old Rd
-- [10045](https://lookup.usegis.org/#04-10045): Oroville East and South Oroville, near Forestview Dr and Alverda Dr
-- [10048](https://lookup.usegis.org/#04-10048): Along Oroville Bangor Hwy and Oro Bangor Hwy
-- [10049](https://lookup.usegis.org/#04-10049): Oroville East, near Edgemont Dr and Oroville Bangor Hwy
-- [10050](https://lookup.usegis.org/#04-10050): Fdr Ter, Seacrest Dr and Burmat Dr
-- [10051](https://lookup.usegis.org/#04-10051): Oroville East and South Oroville, near V-6 Rd and Oak Knoll Way
-- [10053](https://lookup.usegis.org/#04-10053): South Oroville, near V-7 Rd and 7th Rd
-- [10054](https://lookup.usegis.org/#04-10054): South Oroville, near Autrey Ln and Oak Knoll Way
-- [10055](https://lookup.usegis.org/#04-10055): South Oroville and Oroville, near Farley St and Rosita Way
-- [10056](https://lookup.usegis.org/#04-10056): Omega Ln and Ellis Ln
-- [10058](https://lookup.usegis.org/#04-10058): South Oroville, near Virginia Ave and Lincoln Blvd
-- [10061](https://lookup.usegis.org/#04-10061): Palermo and South Oroville, near Lincoln Blvd and Custer Ln
-- [10062](https://lookup.usegis.org/#04-10062): Oroville, near Kusel Rd
-- [10063](https://lookup.usegis.org/#04-10063): South Oroville, along Lincoln Blvd
-- [10064](https://lookup.usegis.org/#04-10064): South Oroville, near Vis del Cerro and Via Canela
-- [10065](https://lookup.usegis.org/#04-10065): Palermo and Oroville East, near Palermo Marysville Rd and Wheeler Ave
-- [10066](https://lookup.usegis.org/#04-10066): Oroville East and Palermo, near District Center Dr and Summit Ave
-- [10067](https://lookup.usegis.org/#04-10067): Palermo and South Oroville, near Pinecrest Rd and Stageline Rd
-- [10068](https://lookup.usegis.org/#04-10068): Palermo, near Stanley Dr and Rock Haven Ct
-- [10069](https://lookup.usegis.org/#04-10069): Palermo, near Messina Ave and Irwin Ave
-- [10070](https://lookup.usegis.org/#04-10070): Palermo, near Serene Ln and Dutch Dr
-- [10071](https://lookup.usegis.org/#04-10071): Palermo, near Power House Hill Rd and Lone Tree Rd
-- [10072](https://lookup.usegis.org/#04-10072): Palermo, near Crosa Countre Rd and Oro Country Club Rd
-- [10073](https://lookup.usegis.org/#04-10073): Palermo, near Fletcher Rd and Knob Hill Ave
-- [10074](https://lookup.usegis.org/#04-10074): Palermo, near Mission Olive Rd and Alta Airosa Dr
-- [10075](https://lookup.usegis.org/#04-10075): Robinson Mill and Oroville East, near Forbestown Rd and Mather Ln
-- [10076](https://lookup.usegis.org/#04-10076): Loafer Creek Rd, Miners Ranch Reservoir and Medley Ln
-- [10077](https://lookup.usegis.org/#04-10077): Along Forbestown Rd and Oro Quincy Hwy
-- [10078](https://lookup.usegis.org/#04-10078): Peak View Dr
-- [10079](https://lookup.usegis.org/#04-10079): Lake Wyandotte, Black Bart Rd and Hurleton Rd
-- [10080](https://lookup.usegis.org/#04-10080): Rackerby, near Purple Rocks Ln and Purple Rock Rd
-- [10081](https://lookup.usegis.org/#04-10081): Robinson Mill Rd
-- [10082](https://lookup.usegis.org/#04-10082): La Porte Rd, Kimmie Ln and Milligan Ln
-- [10083](https://lookup.usegis.org/#04-10083): Bangor and Rackerby, near Upham Rd and Darby Rd
-- [10084](https://lookup.usegis.org/#04-10084): Jan-Dar Rd, Oro Bangor Hwy and Oroville Bangor Hwy
-- [10085](https://lookup.usegis.org/#04-10085): Near Oro Bangor Hwy
-- [10086](https://lookup.usegis.org/#04-10086): Palermo and Bangor, near Dunstone Dr and Alta Airosa Dr
-- [10087](https://lookup.usegis.org/#04-10087): Bangor and Palermo, near Avacado Rd and Pleasant Grove Ln
-- [10088](https://lookup.usegis.org/#04-10088): Bangor, near Bangor Park Rd and Sunrise Hill Rd
-- [10089](https://lookup.usegis.org/#04-10089): Dunstone Dr, Laloma Way and Hammett Ln
-- [10090](https://lookup.usegis.org/#04-10090): Honcut and Palermo, near Palermo Honcut Hwy and Lower Honcut Rd
-- [10091](https://lookup.usegis.org/#04-10091): Palermo, near Reservoir Rd and Craig Ave
-- [10092](https://lookup.usegis.org/#04-10092): Watt Ln, Central House Rd and Middle Honcut Rd
-- [10095](https://lookup.usegis.org/#04-10095): Thermalito and Oroville, near Reppe Rd and Harlan Ave
-- [10096](https://lookup.usegis.org/#04-10096): Thermalito and Oroville, near Timothy Ave and Rabe Rd
-- [10097](https://lookup.usegis.org/#04-10097): Thermalito and Oroville, along Oro Dam Blvd W and Oroville Dam Blvd W
-- [10098](https://lookup.usegis.org/#04-10098): Thermalito and Oroville, near Stuart Ct and Pacific Heights Rd
-- [10099](https://lookup.usegis.org/#04-10099): Feather River Blvd and Merlo Ave
-- [11001](https://lookup.usegis.org/#04-11001): Oroville and Oroville East, near Highlands Blvd and Acacia Ave
-- [11002](https://lookup.usegis.org/#04-11002): Oroville and Oroville East, near Sycamore Reservoir and Lemon Hill Dr
-- [11003](https://lookup.usegis.org/#04-11003): Oroville and Oroville East, near Pine Oaks Rd and Glen Circle Dr
-- [11005](https://lookup.usegis.org/#04-11005): Oroville, near Baggett Marysville Rd and Baggett Palermo Rd
-- [11006](https://lookup.usegis.org/#04-11006): Oroville, near Baggett Palermo Rd and Baggett Marysville Rd
-- [11007](https://lookup.usegis.org/#04-11007): Oroville, near Ophir Rd and Palermo Marysville Rd
-- [11008](https://lookup.usegis.org/#04-11008): Oroville and Thermalito, near 21st St and 20th St
-- [11009](https://lookup.usegis.org/#04-11009): Oroville, near Fay Way and Medical Center Dr
-- [11010](https://lookup.usegis.org/#04-11010): Oroville, near Stauss Ave and Argonaut Ave
-- [11011](https://lookup.usegis.org/#04-11011): Oroville, near Brereton Way and Laurel Ave
-- [11012](https://lookup.usegis.org/#04-11012): Oroville, near Bridge St and Mitchell Ave
-- [11013](https://lookup.usegis.org/#04-11013): Oroville, near Washington Ave and Mitchell Ave
-- [11014](https://lookup.usegis.org/#04-11014): Oroville and Oroville East, near Robinson St and Arlin Rhine Dr
-- [11015](https://lookup.usegis.org/#04-11015): Oroville, near Cottonwood Cir and Veatch St
-- [11016](https://lookup.usegis.org/#04-11016): Oroville, along State Hwy 70
-- [11017](https://lookup.usegis.org/#04-11017): Oroville, near Feather River
-- [11018](https://lookup.usegis.org/#04-11018): Oroville, near S 5th Ave and S 7th Ave
-- [11019](https://lookup.usegis.org/#04-11019): Oroville, along Baggett Marysville Rd
-- [11020](https://lookup.usegis.org/#04-11020): Oroville, near Richter Ave and Greenville-Ft Wayne Aly
-- [11021](https://lookup.usegis.org/#04-11021): Oroville, near Wyandotte Ave
-- [11022](https://lookup.usegis.org/#04-11022): Oroville, near Lower Wyandotte Rd
-- [11023](https://lookup.usegis.org/#04-11023): Oroville, near Foothill Blvd
-- [11024](https://lookup.usegis.org/#04-11024): Oroville, near Glen Ave and Morningside Dr
-- [11025](https://lookup.usegis.org/#04-11025): Oroville, near Claremont Dr and L W Rd
-- [11026](https://lookup.usegis.org/#04-11026): Oroville, near V-8 Rd and Greemville St
-- [11027](https://lookup.usegis.org/#04-11027): Oroville, near Norton St and Center St
-- [11028](https://lookup.usegis.org/#04-11028): Oroville, near Oroville Dam Blvd E and Stanford Ave
-- [11029](https://lookup.usegis.org/#04-11029): Oroville and Thermalito, near Airport Park and Larkin Rd
-- [11030](https://lookup.usegis.org/#04-11030): Oroville, near Lower Wyandotte Rd
-- [11031](https://lookup.usegis.org/#04-11031): Oroville and South Oroville, near Myers St and Ithaca St
-- [11032](https://lookup.usegis.org/#04-11032): Oroville, near Sue Ellen Ct and Afterbay Dr
-- [11034](https://lookup.usegis.org/#04-11034): Oroville, near Vaquero Dr and Calle Vista Dr
-- [11035](https://lookup.usegis.org/#04-11035): Along V-C Ave and Vc Ave
-- [11036](https://lookup.usegis.org/#04-11036): Garden Ranch Ln, Oroville Garden Ranch Rd and Oro Garden Ranch Rd
-- [11037](https://lookup.usegis.org/#04-11037): Oroville, near Boynton Ave and Hammon Ave
-- [11038](https://lookup.usegis.org/#04-11038): Oroville, near Executive Pkwy and Rock Ridge Ln
-- [20001](https://lookup.usegis.org/#04-20001): Nord, near Wilson Landing Rd and Hamilton Nord Cana Hwy
-- [20002](https://lookup.usegis.org/#04-20002): Wookey Rd, Meridian Rd and Roney Trl
-- [20003](https://lookup.usegis.org/#04-20003): Rock Creek Dr, Indian Cliffs Dr and Nicalog Rd
-- [20004](https://lookup.usegis.org/#04-20004): Chico, near Keefer Rd and Songbird
-- [20005](https://lookup.usegis.org/#04-20005): Chico, near Spyglass Rd and Caribbean Way
-- [20006](https://lookup.usegis.org/#04-20006): Chico, near Bay Ave and Guynn Ave
-- [22001](https://lookup.usegis.org/#04-22001): Chico, near Hicks Ln and Marauder St
-- [22002](https://lookup.usegis.org/#04-22002): Chico, near Browns Valley Rd and Plummers Dr
-- [22003](https://lookup.usegis.org/#04-22003): Chico, near W Shasta Ave and Degarmo Dr
-- [22004](https://lookup.usegis.org/#04-22004): Chico, near Esplanade and Three Sevens Ln
-- [22005](https://lookup.usegis.org/#04-22005): Chico, near Esplanade and Independence Cir
-- [22006](https://lookup.usegis.org/#04-22006): Chico, near Godman Ave and Silverbell Rd
-- [22007](https://lookup.usegis.org/#04-22007): Chico, near Zinnia Dr and White Ave
-- [22008](https://lookup.usegis.org/#04-22008): Chico, near Pillsbury Rd and Lorinda Ln
-- [22009](https://lookup.usegis.org/#04-22009): Chico, near Lupin Ave and San Ramon Dr
-- [22010](https://lookup.usegis.org/#04-22010): Chico, near Jackie Dr and Pauletah Pl
-- [22011](https://lookup.usegis.org/#04-22011): Chico, near Arch Way and Lucy Way
-- [22012](https://lookup.usegis.org/#04-22012): Chico, near Cactus Ave and E Eaton Rd
-- [22013](https://lookup.usegis.org/#04-22013): Chico, near Panama Ave and Monterey St
-- [22014](https://lookup.usegis.org/#04-22014): Chico, near W Lindo Ave and Mission Ranch Blvd
-- [22015](https://lookup.usegis.org/#04-22015): Chico, near Moyer Way and Trenta Dr
-- [22016](https://lookup.usegis.org/#04-22016): Chico, near Sequoyah Ave and Herlax Cir
-- [22017](https://lookup.usegis.org/#04-22017): Chico, near Nord Ave
-- [22018](https://lookup.usegis.org/#04-22018): Chico, near Iroquois Ave
-- [22019](https://lookup.usegis.org/#04-22019): Chico, near W 10th Ave and W 9th Ave
-- [22020](https://lookup.usegis.org/#04-22020): Chico, near W 11th Ave and Dias Dr
-- [22021](https://lookup.usegis.org/#04-22021): Chico, along W East Ave
-- [22022](https://lookup.usegis.org/#04-22022): Chico, near Windsor Way and Regency Dr
-- [22023](https://lookup.usegis.org/#04-22023): Chico, near W Sacramento Ave and Carriage Ln
-- [22024](https://lookup.usegis.org/#04-22024): Chico, near Henshaw Ave and W Lassen Ave
-- [22025](https://lookup.usegis.org/#04-22025): Chico, along Henshaw Ave and Guynn Ave
-- [22026](https://lookup.usegis.org/#04-22026): Chico, near Almendia Dr and Wisteria Ln
-- [22027](https://lookup.usegis.org/#04-22027): Chico, near Donalli Ln and Oak Lawn Ave
-- [22028](https://lookup.usegis.org/#04-22028): Chico, near Grant Ave
-- [22029](https://lookup.usegis.org/#04-22029): Chico, near Meier Dr and Sir William Ct
-- [22030](https://lookup.usegis.org/#04-22030): Chico, near Lori Dr and Frances Dr
-- [22031](https://lookup.usegis.org/#04-22031): Chico, near Royal Dr and Royal Cir
-- [30001](https://lookup.usegis.org/#04-30001): Durham, near Estes Rd
-- [30002](https://lookup.usegis.org/#04-30002): Chico, near Centennial Ave and Falcon Pointe Dr
-- [30003](https://lookup.usegis.org/#04-30003): Chico, near Hostick Way and Centennial Ave
-- [32001](https://lookup.usegis.org/#04-32001): Chico, near Horseshoe Lake and Fenced Rd
-- [32002](https://lookup.usegis.org/#04-32002): Chico, near Upper Park Rd and Chico Canyon Rd
-- [32003](https://lookup.usegis.org/#04-32003): Chico, near Hooker Oak Ave and Redwood Cir
-- [32004](https://lookup.usegis.org/#04-32004): Chico, near Arlington Dr and Keri Ln
-- [32005](https://lookup.usegis.org/#04-32005): Chico, near Moraga Dr and Howard Dr
-- [32006](https://lookup.usegis.org/#04-32006): Chico, near Hahn Ln and W 8th St
-- [32007](https://lookup.usegis.org/#04-32007): Chico, near North Ave and Manzanita Ave
-- [32008](https://lookup.usegis.org/#04-32008): Chico, near Alba Ave and Tom Polk Ave
-- [32009](https://lookup.usegis.org/#04-32009): Chico, near Connors Ave and Arroyo Way
-- [32010](https://lookup.usegis.org/#04-32010): Chico, near Manzanita Ct and Parmac Rd
-- [32011](https://lookup.usegis.org/#04-32011): Chico, near Deveney St and Walnut St
-- [32012](https://lookup.usegis.org/#04-32012): Chico, near Neal Dow Ave and Downing Ave
-- [32013](https://lookup.usegis.org/#04-32013): Chico, near Terrace Dr and Lynn Ln
-- [32014](https://lookup.usegis.org/#04-32014): Chico, near Mountain View Ave and St Francis Dr
-- [32015](https://lookup.usegis.org/#04-32015): Chico, near Douglas Ln and Hawthorne Ave
-- [32016](https://lookup.usegis.org/#04-32016): Chico, near Otterson Dr and Park Ave
-- [32017](https://lookup.usegis.org/#04-32017): Chico, near Oak Vista Ave and Park View Ln
-- [32018](https://lookup.usegis.org/#04-32018): Chico, near Camellia Way
-- [32019](https://lookup.usegis.org/#04-32019): Chico, near Whitehall Pl and Budlee Pl
-- [32020](https://lookup.usegis.org/#04-32020): Chico, near S Park Dr and Peterson Memorial Way
-- [32021](https://lookup.usegis.org/#04-32021): Chico, near Columbus Ave and W 8th Ave
-- [32022](https://lookup.usegis.org/#04-32022): Chico, near Warner St and W 4th Ave
-- [32023](https://lookup.usegis.org/#04-32023): Chico, near Capshaw Ct and Smith Brothers Ct
-- [32024](https://lookup.usegis.org/#04-32024): Chico, near Greenwich Dr and N Cherry St
-- [32025](https://lookup.usegis.org/#04-32025): Chico, near W 4th Ave and W 6th Ave
-- [32026](https://lookup.usegis.org/#04-32026): Chico, near Oleander Ave and Laburnum Ave
-- [32027](https://lookup.usegis.org/#04-32027): Chico, near Woodland Ave and E 5th St
-- [32028](https://lookup.usegis.org/#04-32028): Chico, near Sheridan Ave and Vallombrosa Ave
-- [32029](https://lookup.usegis.org/#04-32029): Chico, near Heritage Ln and Pillsbury Rd
-- [32030](https://lookup.usegis.org/#04-32030): Chico, near Hobart St and W 2nd Ave
-- [32031](https://lookup.usegis.org/#04-32031): Chico, near Rancheria Dr and W 1st Ave
-- [32032](https://lookup.usegis.org/#04-32032): Chico, near W 1st Ave and Arcadian Ave
-- [32033](https://lookup.usegis.org/#04-32033): Chico, near Memorial Way and E Frances Willard Ave
-- [32034](https://lookup.usegis.org/#04-32034): Chico, near Olive St and E 7th St
-- [32035](https://lookup.usegis.org/#04-32035): Chico, near Woodland Ave and Cypress St
-- [32036](https://lookup.usegis.org/#04-32036): Chico, near Humboldt Ave and E 10th St
-- [32037](https://lookup.usegis.org/#04-32037): Chico, near E 16th St and E 19th St
-- [32038](https://lookup.usegis.org/#04-32038): Chico, near Humboldt Ave and Main St
-- [32039](https://lookup.usegis.org/#04-32039): Chico, near W 1st St and Cedar St
-- [32040](https://lookup.usegis.org/#04-32040): Chico, near W 6th St and W 2nd St
-- [32041](https://lookup.usegis.org/#04-32041): Chico, near E 1st St and Camellia Way
-- [32042](https://lookup.usegis.org/#04-32042): Chico, near Borman Way and E 1st Ave
-- [32043](https://lookup.usegis.org/#04-32043): Chico, near Stewart Ave and W 3rd St
-- [40001](https://lookup.usegis.org/#04-40001): Chico, near Pine Creek and Chico River Rd
-- [40002](https://lookup.usegis.org/#04-40002): Chico, near Lazy Trail Dr and Brandonbury Ln
-- [40003](https://lookup.usegis.org/#04-40003): Rose Ave, Webb Ave and Oak Park Ave
-- [40004](https://lookup.usegis.org/#04-40004): Chico, near Liberty Ln and Breslauer Ave
-- [40005](https://lookup.usegis.org/#04-40005): Durham and Chico, near Crouch Ave and River Rd
-- [40006](https://lookup.usegis.org/#04-40006): Durham and Chico, near Hegan Ln and Mc Intosh Ave
-- [40007](https://lookup.usegis.org/#04-40007): Durham, near Ord Ferry Rd and Eddy Lake
-- [40008](https://lookup.usegis.org/#04-40008): Durham, near Midway and Goodspeed St
-- [40009](https://lookup.usegis.org/#04-40009): Durham, near Gold Run Cnl and Nelson Rd
-- [40010](https://lookup.usegis.org/#04-40010): Openshaw Rd, Highway 149 and Falager Rd
-- [40011](https://lookup.usegis.org/#04-40011): Highway 149
-- [40012](https://lookup.usegis.org/#04-40012): Along Highway 149 and State Hwy 70
-- [40013](https://lookup.usegis.org/#04-40013): Little Cottonwood Creek, Cottonwood Rd and Nelson Ave
-- [40014](https://lookup.usegis.org/#04-40014): Oroville, near Thermalito Forebay and Garden Dr
-- [40016](https://lookup.usegis.org/#04-40016): Richvale and Durham, near Richvale Hwy and Highway 162
-- [40017](https://lookup.usegis.org/#04-40017): Richvale, near Rice Ave and Calrose Ave
-- [40018](https://lookup.usegis.org/#04-40018): Thermalito, near Thermalito Afterbay and Wilbur Rd
-- [40019](https://lookup.usegis.org/#04-40019): Thermalito, near Par Four Way
-- [40020](https://lookup.usegis.org/#04-40020): Near Larkin Rd
-- [40021](https://lookup.usegis.org/#04-40021): Tres Vias Rd
-- [40022](https://lookup.usegis.org/#04-40022): Along Tres Vias Rd
-- [40023](https://lookup.usegis.org/#04-40023): Thermalito, near Thermalito Forebay and Gold Country Ln
-- [40024](https://lookup.usegis.org/#04-40024): Thermalito, near Thermalito Forebay
-- [40025](https://lookup.usegis.org/#04-40025): Nelson Ave
-- [40026](https://lookup.usegis.org/#04-40026): Thermalito, near Tehama Ave and 16th St
-- [40027](https://lookup.usegis.org/#04-40027): Thermalito and Oroville, near Grand Ave and Thermalito Ave
-- [40028](https://lookup.usegis.org/#04-40028): Thermalito and Oroville, near Feather Ave and 14th St
-- [40029](https://lookup.usegis.org/#04-40029): Thermalito, near 18th St
-- [40030](https://lookup.usegis.org/#04-40030): Thermalito, near Pacific Heights Rd and Feather River
-- [40031](https://lookup.usegis.org/#04-40031): Biggs East Hwy, Watson Rd and E Rio Bonito Rd
-- [40032](https://lookup.usegis.org/#04-40032): Afton Rd, Biggs Princeton Rd and Teabach Ranch Rd
-- [40033](https://lookup.usegis.org/#04-40033): Biggs, near Schohr Ranch Rd and Farris Rd
-- [40034](https://lookup.usegis.org/#04-40034): Gridley, near W Liberty Rd and Colusa Hwy
-- [40035](https://lookup.usegis.org/#04-40035): E Gridley Rd, Ord Ranch Rd and Chambers Ln
-- [40036](https://lookup.usegis.org/#04-40036): Chandon Ave, Township Rd and Levee Rd
-- [42001](https://lookup.usegis.org/#04-42001): Chico, near Bruce Rd and Morning Rose Way
-- [42002](https://lookup.usegis.org/#04-42002): Chico, near Hartford Dr and Notre Dame Blvd
-- [42003](https://lookup.usegis.org/#04-42003): Chico, near Hunter Ct and Humboldt Rd
-- [42004](https://lookup.usegis.org/#04-42004): Chico, near Springfield Dr and Skymountain Cir
-- [42005](https://lookup.usegis.org/#04-42005): Chico, near Bar Triangle St and Talbert Dr
-- [42006](https://lookup.usegis.org/#04-42006): Chico, near Notre Dame Blvd and New Dawn Cir
-- [42007](https://lookup.usegis.org/#04-42007): Chico, near Fair St and Whitman Ave
-- [42008](https://lookup.usegis.org/#04-42008): Chico, near Pomona Ave and Warren St
-- [42009](https://lookup.usegis.org/#04-42009): Chico, near Glenn Haven Dr and Arbor Dr
-- [42010](https://lookup.usegis.org/#04-42010): Chico, near Victorian Park Dr and Hampshire Dr
-- [42011](https://lookup.usegis.org/#04-42011): Chico, near Bidwell Dr and Bidwell Ave
-- [42012](https://lookup.usegis.org/#04-42012): Chico, along Southgate Ln
-- [42013](https://lookup.usegis.org/#04-42013): Chico, along N Lindo Ave
-- [43001](https://lookup.usegis.org/#04-43001): Gridley, near Peach St and Heron Landing Way
-- [43002](https://lookup.usegis.org/#04-43002): Gridley, near Haskell St and Washington St
-- [43003](https://lookup.usegis.org/#04-43003): Gridley, near Oregon St and Maine St
-- [43004](https://lookup.usegis.org/#04-43004): Gridley, near Randolph Ave and Jay Dr
-- [44001](https://lookup.usegis.org/#04-44001): Biggs, near Aleut St and 2nd St
-- [50001](https://lookup.usegis.org/#04-50001): Butte Meadows, near Snag Lake and Philbrook Reservoir
-- [50002](https://lookup.usegis.org/#04-50002): Stirling City, near R Line and Head Dam Rd
-- [50003](https://lookup.usegis.org/#04-50003): Forest Ranch, near Garland Rd and Schott Rd
-- [50004](https://lookup.usegis.org/#04-50004): Cohasset, near Misty Buck Rd and Bear Lake
-- [50005](https://lookup.usegis.org/#04-50005): Richardson Springs Rd
-- [50006](https://lookup.usegis.org/#04-50006): Cohasset and Chico, near Richardson Springs Rd and Cohasset Rd
-- [50007](https://lookup.usegis.org/#04-50007): Ten Mile House Trl, Altatina Dr and Autumn Ln
-- [50008](https://lookup.usegis.org/#04-50008): Village Dr, Oak Grove Ln and Papya Rd
-- [50009](https://lookup.usegis.org/#04-50009): Siwini Rd, Wishingwell Rd and Nicholas Rd
-- [50010](https://lookup.usegis.org/#04-50010): Magalia, near Lovelock Rd and Powellton Rd
-- [50011](https://lookup.usegis.org/#04-50011): Magalia, near De Sabla Powerhouse Rd and Lake de Sabla
-- [50012](https://lookup.usegis.org/#04-50012): Magalia, near Paradise Lake and Steiffer Rd
-- [50013](https://lookup.usegis.org/#04-50013): Magalia and Paradise, near Magalia Reservoir and Merchants Bar Rd
-- [50014](https://lookup.usegis.org/#04-50014): Magalia, near Carnegie Rd and Bridgeport Cir
-- [50015](https://lookup.usegis.org/#04-50015): Magalia, near Wycliff Way and Creston Rd
-- [50016](https://lookup.usegis.org/#04-50016): Magalia, near Athens Way and S Park State Rte
-- [50017](https://lookup.usegis.org/#04-50017): Magalia and Butte Creek Canyon, near Nimshew Rd and Centerville Rd
-- [50018](https://lookup.usegis.org/#04-50018): Butte Creek Canyon and Magalia, near Butte Creek and Centerville Rd
-- [50019](https://lookup.usegis.org/#04-50019): Zinfandel Dr, Batt Rd and Hummer Rd
-- [50020](https://lookup.usegis.org/#04-50020): Chico, near Canyon Shadows Rd and Santos Ranch Rd
-- [50021](https://lookup.usegis.org/#04-50021): Delaney Dr
-- [50022](https://lookup.usegis.org/#04-50022): Coyote Way, Stilson Canyon Rd and Lazy S Ln
-- [50023](https://lookup.usegis.org/#04-50023): Chico, near Cramer Ln
-- [50024](https://lookup.usegis.org/#04-50024): Butte Creek Canyon, near Skyway Rd and Spanish Garden Dr
-- [50025](https://lookup.usegis.org/#04-50025): Magalia and Butte Creek Canyon, near Van Fossen Rd
-- [50026](https://lookup.usegis.org/#04-50026): Butte Creek Canyon and Paradise, near Kunkle Reservoir and Skyway Rd
-- [50027](https://lookup.usegis.org/#04-50027): Near Round Valley Ranch Rd
-- [50028](https://lookup.usegis.org/#04-50028): Concow, near Dean Rd and Merrill Rd
-- [50029](https://lookup.usegis.org/#04-50029): Along Mountain View Dr
-- [50030](https://lookup.usegis.org/#04-50030): Concow, near Concow Reservoir and P Line
-- [50031](https://lookup.usegis.org/#04-50031): Camp Creek Rd, Pulga Rd and Lynch Rd
-- [50032](https://lookup.usegis.org/#04-50032): Concow and Yankee Hill, near Nelson Bar Rd and Big Bend Rd
-- [50033](https://lookup.usegis.org/#04-50033): Berry Creek and Yankee Hill, near Surcease Mine Rd and Dark Canyon Rd
-- [50034](https://lookup.usegis.org/#04-50034): Butte Valley and Cherokee, near Littlefield Reservoir and Morgan Reservoir
-- [50035](https://lookup.usegis.org/#04-50035): Butte Valley, near W Branch Clear Creek and Little Dry Creek
-- [50036](https://lookup.usegis.org/#04-50036): Table Mountain Ranch Rd, Table Mountain Blvd and Table Mtn Overcrossing
-- [50037](https://lookup.usegis.org/#04-50037): Schirmer Rd, Table Mountain Blvd and Garden Dr
-- [50038](https://lookup.usegis.org/#04-50038): Oroville East and Oroville, near Thermalito Diversion Pool and Cherokee Rd
-- [50039](https://lookup.usegis.org/#04-50039): Oroville
-- [50040](https://lookup.usegis.org/#04-50040): Oroville East and Oroville, near Golden Feather Dr and Feather River
-- [51001](https://lookup.usegis.org/#04-51001): Oroville, near Table Mtn Cir
-- [51002](https://lookup.usegis.org/#04-51002): Oroville, near County Center Dr and Flying Cloud Dr
-- [51003](https://lookup.usegis.org/#04-51003): Oroville, near La Cresenta Dr and E Grand Ave
-- [51004](https://lookup.usegis.org/#04-51004): Oroville and Oroville East, near Riverview Ter and Mira Loma Dr
-- [51005](https://lookup.usegis.org/#04-51005): Oroville and Oroville East, near Oroview Dr and Grand Ave
-- [51006](https://lookup.usegis.org/#04-51006): Oroville, near 4th St and Plumas Ave
-- [51007](https://lookup.usegis.org/#04-51007): Oroville, near Nelson Ave and Thermalito Forebay
-- [51008](https://lookup.usegis.org/#04-51008): Oroville, near Golden Eagle Rd and Coarse Gold Rd
-- [51009](https://lookup.usegis.org/#04-51009): Oroville, near Hammon Park Dr and Fogg Ave
-- [51010](https://lookup.usegis.org/#04-51010): Oroville, near 5th St
-- [52001](https://lookup.usegis.org/#04-52001): Chico, near St Lawrence Ave and Valley Forge Dr
-- [52002](https://lookup.usegis.org/#04-52002): Chico, near Gallatin Gtwy and Rae Creek Dr
-- [52003](https://lookup.usegis.org/#04-52003): Chico, near Glacier Peak Ln and Rainier Ln
-- [52004](https://lookup.usegis.org/#04-52004): Chico, near Ridgewood Dr and Eaton Rd
-- [52005](https://lookup.usegis.org/#04-52005): Chico, near Keith Hopkins Pl and Turnbridge Welles
-- [52006](https://lookup.usegis.org/#04-52006): Chico, near Lexington Dr and Delaware Dr
-- [52007](https://lookup.usegis.org/#04-52007): Chico, near Shallow Springs Ter and Shadybrook Ln
-- [52008](https://lookup.usegis.org/#04-52008): Chico, near Coit Tower Way and Burlingame Dr
-- [52009](https://lookup.usegis.org/#04-52009): Chico, near El Monte Ave and Husa Ln
-- [52010](https://lookup.usegis.org/#04-52010): Chico, near Forest Creek Cir and Wild Oak Ln
-- [52011](https://lookup.usegis.org/#04-52011): Chico, near Native Oak Dr and Picholine Way
-- [52012](https://lookup.usegis.org/#04-52012): Chico, near Bruce Rd and Morrow Ln
-- [52013](https://lookup.usegis.org/#04-52013): Chico, near Vista Verde Ave and Alpine St
-- [55001](https://lookup.usegis.org/#04-55001): Paradise, near Revere Ct and Grand Ct
-- [55002](https://lookup.usegis.org/#04-55002): Paradise, near Burdaparadise Ln and Quail Way
-- [55003](https://lookup.usegis.org/#04-55003): Paradise, near Gate Ln and Moore Rd
-- [55004](https://lookup.usegis.org/#04-55004): Paradise, near Drayer Dr and Dean Rd
-- [55005](https://lookup.usegis.org/#04-55005): Paradise, near Montna Dr and Wagstaff Rd
-- [55006](https://lookup.usegis.org/#04-55006): Paradise, near Kilcrease Cir and Rocky Ln
-- [55007](https://lookup.usegis.org/#04-55007): Paradise, near Merrill Rd and Pentz Rd
-- [55008](https://lookup.usegis.org/#04-55008): Paradise, near Bille Rd and Roberts Rd
-- [55009](https://lookup.usegis.org/#04-55009): Paradise, near Berkshire Ave and Thomasson Ln
-- [55010](https://lookup.usegis.org/#04-55010): Paradise, near Lancaster Dr and Billie Rd
-- [55011](https://lookup.usegis.org/#04-55011): Paradise, near Stark Ln and Tara Ln
-- [55012](https://lookup.usegis.org/#04-55012): Paradise, near Castle Dr and Sunset Dr
-- [55013](https://lookup.usegis.org/#04-55013): Paradise, near Oliver Rd and Camellia Dr
-- [55014](https://lookup.usegis.org/#04-55014): Paradise, near Skyway and Maxwell Dr
-- [55015](https://lookup.usegis.org/#04-55015): Paradise, near Copeland Rd and Elliott Rd
-- [55016](https://lookup.usegis.org/#04-55016): Paradise, near Sylvan Way and Hazel Way
-- [55017](https://lookup.usegis.org/#04-55017): Paradise, near Canyon View Dr and Kibler Rd
-- [55018](https://lookup.usegis.org/#04-55018): Paradise, near Crestmoor Dr and Valley Ridge Dr
-- [55019](https://lookup.usegis.org/#04-55019): Paradise, near Crestview Dr and Boquest Blvd
-- [55020](https://lookup.usegis.org/#04-55020): Paradise, near Almond St and Brookside Ave
-- [55021](https://lookup.usegis.org/#04-55021): Paradise, near Buschmann Rd and S Stoneridge Cir
-- [55022](https://lookup.usegis.org/#04-55022): Paradise, near Newland Rd and Middle Libby Rd
-- [55023](https://lookup.usegis.org/#04-55023): Paradise, near Pentz Rd and Feather River Pl
-- [55024](https://lookup.usegis.org/#04-55024): Paradise, near Acorn Ridge Dr and Honey Run Rd
-- [55025](https://lookup.usegis.org/#04-55025): Paradise, near Circlewood Dr and Filbert St
-- [55026](https://lookup.usegis.org/#04-55026): Paradise, near Dottie Ln and Jeannie Ln
-- [55027](https://lookup.usegis.org/#04-55027): Paradise, near Stearns Rd and Drendel Cir
-- [55028](https://lookup.usegis.org/#04-55028): Paradise, near Wayland Rd and Old Clark Rd
-- [55029](https://lookup.usegis.org/#04-55029): Paradise, near Circle Ln and American Way
-- [55030](https://lookup.usegis.org/#04-55030): Paradise, near Edgewood Ln and S Libby Rd
-- [55031](https://lookup.usegis.org/#04-55031): Paradise, near De Mille Rd and Harrison Rd
-- [55032](https://lookup.usegis.org/#04-55032): Paradise, near Malibu Dr and Royal Canyon Ln
+- [10001](https://lookup.usegis.org/#ca-04-10001): Four Trees Rd, Big Bar Mountain Rd and 23N28
+- [10003](https://lookup.usegis.org/#ca-04-10003): Berry Creek, near Milsap Bar Rd and French Creek Rd
+- [10004](https://lookup.usegis.org/#ca-04-10004): Old La Porte Rd, Mill Rd and Fields Ridge Rd
+- [10005](https://lookup.usegis.org/#ca-04-10005): Forbestown and Clipper Mills, near Lewis Ridge Rd and Moreville Ridge Rd
+- [10006](https://lookup.usegis.org/#ca-04-10006): Forbestown, near Big Fir Rd and Hodgkins Ln
+- [10007](https://lookup.usegis.org/#ca-04-10007): Berry Creek, near Island Bar Hill Rd and Dwr Access Rd
+- [10008](https://lookup.usegis.org/#ca-04-10008): Berry Creek, near Sand Creek Dr and Cedar Ln
+- [10009](https://lookup.usegis.org/#ca-04-10009): Berry Creek and Kelly Ridge, near Madrone Lake and Bald Rock Rd
+- [10010](https://lookup.usegis.org/#ca-04-10010): Berry Creek, near Wilson Reservoir and Potters Ravine Dr
+- [10012](https://lookup.usegis.org/#ca-04-10012): Kelly Ridge, near Kelly Ridge Rd and Lake Oroville
+- [10013](https://lookup.usegis.org/#ca-04-10013): Kelly Ridge and Oroville East, near Silver Leaf Dr and Bidwell Canyon Rd
+- [10014](https://lookup.usegis.org/#ca-04-10014): Kelly Ridge and Oroville East, near Oakcrest Dr and Gleness Dr
+- [10015](https://lookup.usegis.org/#ca-04-10015): Oroville East and Kelly Ridge, near Heritage Rd and Canyon Dr
+- [10016](https://lookup.usegis.org/#ca-04-10016): Oroville East, near Ward Blvd and Palermo Dr
+- [10017](https://lookup.usegis.org/#ca-04-10017): Oroville East, near Oro Powerhouse Rd and Co Hwy B2
+- [10019](https://lookup.usegis.org/#ca-04-10019): Oroville East, near Lake Forest Ave and Lakeland Blvd
+- [10020](https://lookup.usegis.org/#ca-04-10020): Oroville East and Oroville, near Long Bar Rd and Colina Way
+- [10021](https://lookup.usegis.org/#ca-04-10021): Oroville East, near Manila Way
+- [10022](https://lookup.usegis.org/#ca-04-10022): Oroville East
+- [10023](https://lookup.usegis.org/#ca-04-10023): Oroville East
+- [10024](https://lookup.usegis.org/#ca-04-10024): Oroville East and Oroville, near Canyon Highlands Dr
+- [10025](https://lookup.usegis.org/#ca-04-10025): Oroville Dam Blvd E, Long Bar Ct and Long Bar Rd
+- [10026](https://lookup.usegis.org/#ca-04-10026): Oroville East, near Glenview Way
+- [10027](https://lookup.usegis.org/#ca-04-10027): Oroville East, near Rusty Dusty Rd and Oro Dam Blvd E
+- [10028](https://lookup.usegis.org/#ca-04-10028): Oroville East, near Arbol Ave and Buehler Ave
+- [10029](https://lookup.usegis.org/#ca-04-10029): Oroville East and Oroville, near Inglewood Dr and Pinedale Ave
+- [10030](https://lookup.usegis.org/#ca-04-10030): Along Greenbank Ave
+- [10031](https://lookup.usegis.org/#ca-04-10031): Oroville East, near Hildale Ave and Yellow Hammer Dr
+- [10032](https://lookup.usegis.org/#ca-04-10032): Oroville East, near Melrose Dr and Loma Vista Dr
+- [10033](https://lookup.usegis.org/#ca-04-10033): Along Oro Quincy Hwy
+- [10034](https://lookup.usegis.org/#ca-04-10034): Oroville East
+- [10035](https://lookup.usegis.org/#ca-04-10035): Oroville East, near Skyline Blvd and La Mirada Ave
+- [10036](https://lookup.usegis.org/#ca-04-10036): Oroville East, near Oakvale Ave and Gopher Rd
+- [10037](https://lookup.usegis.org/#ca-04-10037): Oroville East, near Lariat Loop and Mount Ida Rd
+- [10038](https://lookup.usegis.org/#ca-04-10038): Oroville East, near Miners Ranch Rd and Snake Rd
+- [10039](https://lookup.usegis.org/#ca-04-10039): Oroville East, near Pioneer Trl
+- [10040](https://lookup.usegis.org/#ca-04-10040): Oroville East, near Snake Rd and Dennis Dr
+- [10041](https://lookup.usegis.org/#ca-04-10041): Palermo and Oroville East, near Foothill Blvd and Bryden Way
+- [10042](https://lookup.usegis.org/#ca-04-10042): Oroville East, near Grimont Rd and Arts Ln
+- [10043](https://lookup.usegis.org/#ca-04-10043): Oroville East, near Oro Bangor Hwy and Oroville Bangor Hwy
+- [10044](https://lookup.usegis.org/#ca-04-10044): Oroville East, along Old Rd
+- [10045](https://lookup.usegis.org/#ca-04-10045): Oroville East and South Oroville, near Forestview Dr and Alverda Dr
+- [10048](https://lookup.usegis.org/#ca-04-10048): Along Oroville Bangor Hwy and Oro Bangor Hwy
+- [10049](https://lookup.usegis.org/#ca-04-10049): Oroville East, near Edgemont Dr and Oroville Bangor Hwy
+- [10050](https://lookup.usegis.org/#ca-04-10050): Fdr Ter, Seacrest Dr and Burmat Dr
+- [10051](https://lookup.usegis.org/#ca-04-10051): Oroville East and South Oroville, near V-6 Rd and Oak Knoll Way
+- [10053](https://lookup.usegis.org/#ca-04-10053): South Oroville, near V-7 Rd and 7th Rd
+- [10054](https://lookup.usegis.org/#ca-04-10054): South Oroville, near Autrey Ln and Oak Knoll Way
+- [10055](https://lookup.usegis.org/#ca-04-10055): South Oroville and Oroville, near Farley St and Rosita Way
+- [10056](https://lookup.usegis.org/#ca-04-10056): Omega Ln and Ellis Ln
+- [10058](https://lookup.usegis.org/#ca-04-10058): South Oroville, near Virginia Ave and Lincoln Blvd
+- [10061](https://lookup.usegis.org/#ca-04-10061): Palermo and South Oroville, near Lincoln Blvd and Custer Ln
+- [10062](https://lookup.usegis.org/#ca-04-10062): Oroville, near Kusel Rd
+- [10063](https://lookup.usegis.org/#ca-04-10063): South Oroville, along Lincoln Blvd
+- [10064](https://lookup.usegis.org/#ca-04-10064): South Oroville, near Vis del Cerro and Via Canela
+- [10065](https://lookup.usegis.org/#ca-04-10065): Palermo and Oroville East, near Palermo Marysville Rd and Wheeler Ave
+- [10066](https://lookup.usegis.org/#ca-04-10066): Oroville East and Palermo, near District Center Dr and Summit Ave
+- [10067](https://lookup.usegis.org/#ca-04-10067): Palermo and South Oroville, near Pinecrest Rd and Stageline Rd
+- [10068](https://lookup.usegis.org/#ca-04-10068): Palermo, near Stanley Dr and Rock Haven Ct
+- [10069](https://lookup.usegis.org/#ca-04-10069): Palermo, near Messina Ave and Irwin Ave
+- [10070](https://lookup.usegis.org/#ca-04-10070): Palermo, near Serene Ln and Dutch Dr
+- [10071](https://lookup.usegis.org/#ca-04-10071): Palermo, near Power House Hill Rd and Lone Tree Rd
+- [10072](https://lookup.usegis.org/#ca-04-10072): Palermo, near Crosa Countre Rd and Oro Country Club Rd
+- [10073](https://lookup.usegis.org/#ca-04-10073): Palermo, near Fletcher Rd and Knob Hill Ave
+- [10074](https://lookup.usegis.org/#ca-04-10074): Palermo, near Mission Olive Rd and Alta Airosa Dr
+- [10075](https://lookup.usegis.org/#ca-04-10075): Robinson Mill and Oroville East, near Forbestown Rd and Mather Ln
+- [10076](https://lookup.usegis.org/#ca-04-10076): Loafer Creek Rd, Miners Ranch Reservoir and Medley Ln
+- [10077](https://lookup.usegis.org/#ca-04-10077): Along Forbestown Rd and Oro Quincy Hwy
+- [10078](https://lookup.usegis.org/#ca-04-10078): Peak View Dr
+- [10079](https://lookup.usegis.org/#ca-04-10079): Lake Wyandotte, Black Bart Rd and Hurleton Rd
+- [10080](https://lookup.usegis.org/#ca-04-10080): Rackerby, near Purple Rocks Ln and Purple Rock Rd
+- [10081](https://lookup.usegis.org/#ca-04-10081): Robinson Mill Rd
+- [10082](https://lookup.usegis.org/#ca-04-10082): La Porte Rd, Kimmie Ln and Milligan Ln
+- [10083](https://lookup.usegis.org/#ca-04-10083): Bangor and Rackerby, near Upham Rd and Darby Rd
+- [10084](https://lookup.usegis.org/#ca-04-10084): Jan-Dar Rd, Oro Bangor Hwy and Oroville Bangor Hwy
+- [10085](https://lookup.usegis.org/#ca-04-10085): Near Oro Bangor Hwy
+- [10086](https://lookup.usegis.org/#ca-04-10086): Palermo and Bangor, near Dunstone Dr and Alta Airosa Dr
+- [10087](https://lookup.usegis.org/#ca-04-10087): Bangor and Palermo, near Avacado Rd and Pleasant Grove Ln
+- [10088](https://lookup.usegis.org/#ca-04-10088): Bangor, near Bangor Park Rd and Sunrise Hill Rd
+- [10089](https://lookup.usegis.org/#ca-04-10089): Dunstone Dr, Laloma Way and Hammett Ln
+- [10090](https://lookup.usegis.org/#ca-04-10090): Honcut and Palermo, near Palermo Honcut Hwy and Lower Honcut Rd
+- [10091](https://lookup.usegis.org/#ca-04-10091): Palermo, near Reservoir Rd and Craig Ave
+- [10092](https://lookup.usegis.org/#ca-04-10092): Watt Ln, Central House Rd and Middle Honcut Rd
+- [10095](https://lookup.usegis.org/#ca-04-10095): Thermalito and Oroville, near Reppe Rd and Harlan Ave
+- [10096](https://lookup.usegis.org/#ca-04-10096): Thermalito and Oroville, near Timothy Ave and Rabe Rd
+- [10097](https://lookup.usegis.org/#ca-04-10097): Thermalito and Oroville, along Oro Dam Blvd W and Oroville Dam Blvd W
+- [10098](https://lookup.usegis.org/#ca-04-10098): Thermalito and Oroville, near Stuart Ct and Pacific Heights Rd
+- [10099](https://lookup.usegis.org/#ca-04-10099): Feather River Blvd and Merlo Ave
+- [11001](https://lookup.usegis.org/#ca-04-11001): Oroville and Oroville East, near Highlands Blvd and Acacia Ave
+- [11002](https://lookup.usegis.org/#ca-04-11002): Oroville and Oroville East, near Sycamore Reservoir and Lemon Hill Dr
+- [11003](https://lookup.usegis.org/#ca-04-11003): Oroville and Oroville East, near Pine Oaks Rd and Glen Circle Dr
+- [11005](https://lookup.usegis.org/#ca-04-11005): Oroville, near Baggett Marysville Rd and Baggett Palermo Rd
+- [11006](https://lookup.usegis.org/#ca-04-11006): Oroville, near Baggett Palermo Rd and Baggett Marysville Rd
+- [11007](https://lookup.usegis.org/#ca-04-11007): Oroville, near Ophir Rd and Palermo Marysville Rd
+- [11008](https://lookup.usegis.org/#ca-04-11008): Oroville and Thermalito, near 21st St and 20th St
+- [11009](https://lookup.usegis.org/#ca-04-11009): Oroville, near Fay Way and Medical Center Dr
+- [11010](https://lookup.usegis.org/#ca-04-11010): Oroville, near Stauss Ave and Argonaut Ave
+- [11011](https://lookup.usegis.org/#ca-04-11011): Oroville, near Brereton Way and Laurel Ave
+- [11012](https://lookup.usegis.org/#ca-04-11012): Oroville, near Bridge St and Mitchell Ave
+- [11013](https://lookup.usegis.org/#ca-04-11013): Oroville, near Washington Ave and Mitchell Ave
+- [11014](https://lookup.usegis.org/#ca-04-11014): Oroville and Oroville East, near Robinson St and Arlin Rhine Dr
+- [11015](https://lookup.usegis.org/#ca-04-11015): Oroville, near Cottonwood Cir and Veatch St
+- [11016](https://lookup.usegis.org/#ca-04-11016): Oroville, along State Hwy 70
+- [11017](https://lookup.usegis.org/#ca-04-11017): Oroville, near Feather River
+- [11018](https://lookup.usegis.org/#ca-04-11018): Oroville, near S 5th Ave and S 7th Ave
+- [11019](https://lookup.usegis.org/#ca-04-11019): Oroville, along Baggett Marysville Rd
+- [11020](https://lookup.usegis.org/#ca-04-11020): Oroville, near Richter Ave and Greenville-Ft Wayne Aly
+- [11021](https://lookup.usegis.org/#ca-04-11021): Oroville, near Wyandotte Ave
+- [11022](https://lookup.usegis.org/#ca-04-11022): Oroville, near Lower Wyandotte Rd
+- [11023](https://lookup.usegis.org/#ca-04-11023): Oroville, near Foothill Blvd
+- [11024](https://lookup.usegis.org/#ca-04-11024): Oroville, near Glen Ave and Morningside Dr
+- [11025](https://lookup.usegis.org/#ca-04-11025): Oroville, near Claremont Dr and L W Rd
+- [11026](https://lookup.usegis.org/#ca-04-11026): Oroville, near V-8 Rd and Greemville St
+- [11027](https://lookup.usegis.org/#ca-04-11027): Oroville, near Norton St and Center St
+- [11028](https://lookup.usegis.org/#ca-04-11028): Oroville, near Oroville Dam Blvd E and Stanford Ave
+- [11029](https://lookup.usegis.org/#ca-04-11029): Oroville and Thermalito, near Airport Park and Larkin Rd
+- [11030](https://lookup.usegis.org/#ca-04-11030): Oroville, near Lower Wyandotte Rd
+- [11031](https://lookup.usegis.org/#ca-04-11031): Oroville and South Oroville, near Myers St and Ithaca St
+- [11032](https://lookup.usegis.org/#ca-04-11032): Oroville, near Sue Ellen Ct and Afterbay Dr
+- [11034](https://lookup.usegis.org/#ca-04-11034): Oroville, near Vaquero Dr and Calle Vista Dr
+- [11035](https://lookup.usegis.org/#ca-04-11035): Along V-C Ave and Vc Ave
+- [11036](https://lookup.usegis.org/#ca-04-11036): Garden Ranch Ln, Oroville Garden Ranch Rd and Oro Garden Ranch Rd
+- [11037](https://lookup.usegis.org/#ca-04-11037): Oroville, near Boynton Ave and Hammon Ave
+- [11038](https://lookup.usegis.org/#ca-04-11038): Oroville, near Executive Pkwy and Rock Ridge Ln
+- [20001](https://lookup.usegis.org/#ca-04-20001): Nord, near Wilson Landing Rd and Hamilton Nord Cana Hwy
+- [20002](https://lookup.usegis.org/#ca-04-20002): Wookey Rd, Meridian Rd and Roney Trl
+- [20003](https://lookup.usegis.org/#ca-04-20003): Rock Creek Dr, Indian Cliffs Dr and Nicalog Rd
+- [20004](https://lookup.usegis.org/#ca-04-20004): Chico, near Keefer Rd and Songbird
+- [20005](https://lookup.usegis.org/#ca-04-20005): Chico, near Spyglass Rd and Caribbean Way
+- [20006](https://lookup.usegis.org/#ca-04-20006): Chico, near Bay Ave and Guynn Ave
+- [22001](https://lookup.usegis.org/#ca-04-22001): Chico, near Hicks Ln and Marauder St
+- [22002](https://lookup.usegis.org/#ca-04-22002): Chico, near Browns Valley Rd and Plummers Dr
+- [22003](https://lookup.usegis.org/#ca-04-22003): Chico, near W Shasta Ave and Degarmo Dr
+- [22004](https://lookup.usegis.org/#ca-04-22004): Chico, near Esplanade and Three Sevens Ln
+- [22005](https://lookup.usegis.org/#ca-04-22005): Chico, near Esplanade and Independence Cir
+- [22006](https://lookup.usegis.org/#ca-04-22006): Chico, near Godman Ave and Silverbell Rd
+- [22007](https://lookup.usegis.org/#ca-04-22007): Chico, near Zinnia Dr and White Ave
+- [22008](https://lookup.usegis.org/#ca-04-22008): Chico, near Pillsbury Rd and Lorinda Ln
+- [22009](https://lookup.usegis.org/#ca-04-22009): Chico, near Lupin Ave and San Ramon Dr
+- [22010](https://lookup.usegis.org/#ca-04-22010): Chico, near Jackie Dr and Pauletah Pl
+- [22011](https://lookup.usegis.org/#ca-04-22011): Chico, near Arch Way and Lucy Way
+- [22012](https://lookup.usegis.org/#ca-04-22012): Chico, near Cactus Ave and E Eaton Rd
+- [22013](https://lookup.usegis.org/#ca-04-22013): Chico, near Panama Ave and Monterey St
+- [22014](https://lookup.usegis.org/#ca-04-22014): Chico, near W Lindo Ave and Mission Ranch Blvd
+- [22015](https://lookup.usegis.org/#ca-04-22015): Chico, near Moyer Way and Trenta Dr
+- [22016](https://lookup.usegis.org/#ca-04-22016): Chico, near Sequoyah Ave and Herlax Cir
+- [22017](https://lookup.usegis.org/#ca-04-22017): Chico, near Nord Ave
+- [22018](https://lookup.usegis.org/#ca-04-22018): Chico, near Iroquois Ave
+- [22019](https://lookup.usegis.org/#ca-04-22019): Chico, near W 10th Ave and W 9th Ave
+- [22020](https://lookup.usegis.org/#ca-04-22020): Chico, near W 11th Ave and Dias Dr
+- [22021](https://lookup.usegis.org/#ca-04-22021): Chico, along W East Ave
+- [22022](https://lookup.usegis.org/#ca-04-22022): Chico, near Windsor Way and Regency Dr
+- [22023](https://lookup.usegis.org/#ca-04-22023): Chico, near W Sacramento Ave and Carriage Ln
+- [22024](https://lookup.usegis.org/#ca-04-22024): Chico, near Henshaw Ave and W Lassen Ave
+- [22025](https://lookup.usegis.org/#ca-04-22025): Chico, along Henshaw Ave and Guynn Ave
+- [22026](https://lookup.usegis.org/#ca-04-22026): Chico, near Almendia Dr and Wisteria Ln
+- [22027](https://lookup.usegis.org/#ca-04-22027): Chico, near Donalli Ln and Oak Lawn Ave
+- [22028](https://lookup.usegis.org/#ca-04-22028): Chico, near Grant Ave
+- [22029](https://lookup.usegis.org/#ca-04-22029): Chico, near Meier Dr and Sir William Ct
+- [22030](https://lookup.usegis.org/#ca-04-22030): Chico, near Lori Dr and Frances Dr
+- [22031](https://lookup.usegis.org/#ca-04-22031): Chico, near Royal Dr and Royal Cir
+- [30001](https://lookup.usegis.org/#ca-04-30001): Durham, near Estes Rd
+- [30002](https://lookup.usegis.org/#ca-04-30002): Chico, near Centennial Ave and Falcon Pointe Dr
+- [30003](https://lookup.usegis.org/#ca-04-30003): Chico, near Hostick Way and Centennial Ave
+- [32001](https://lookup.usegis.org/#ca-04-32001): Chico, near Horseshoe Lake and Fenced Rd
+- [32002](https://lookup.usegis.org/#ca-04-32002): Chico, near Upper Park Rd and Chico Canyon Rd
+- [32003](https://lookup.usegis.org/#ca-04-32003): Chico, near Hooker Oak Ave and Redwood Cir
+- [32004](https://lookup.usegis.org/#ca-04-32004): Chico, near Arlington Dr and Keri Ln
+- [32005](https://lookup.usegis.org/#ca-04-32005): Chico, near Moraga Dr and Howard Dr
+- [32006](https://lookup.usegis.org/#ca-04-32006): Chico, near Hahn Ln and W 8th St
+- [32007](https://lookup.usegis.org/#ca-04-32007): Chico, near North Ave and Manzanita Ave
+- [32008](https://lookup.usegis.org/#ca-04-32008): Chico, near Alba Ave and Tom Polk Ave
+- [32009](https://lookup.usegis.org/#ca-04-32009): Chico, near Connors Ave and Arroyo Way
+- [32010](https://lookup.usegis.org/#ca-04-32010): Chico, near Manzanita Ct and Parmac Rd
+- [32011](https://lookup.usegis.org/#ca-04-32011): Chico, near Deveney St and Walnut St
+- [32012](https://lookup.usegis.org/#ca-04-32012): Chico, near Neal Dow Ave and Downing Ave
+- [32013](https://lookup.usegis.org/#ca-04-32013): Chico, near Terrace Dr and Lynn Ln
+- [32014](https://lookup.usegis.org/#ca-04-32014): Chico, near Mountain View Ave and St Francis Dr
+- [32015](https://lookup.usegis.org/#ca-04-32015): Chico, near Douglas Ln and Hawthorne Ave
+- [32016](https://lookup.usegis.org/#ca-04-32016): Chico, near Otterson Dr and Park Ave
+- [32017](https://lookup.usegis.org/#ca-04-32017): Chico, near Oak Vista Ave and Park View Ln
+- [32018](https://lookup.usegis.org/#ca-04-32018): Chico, near Camellia Way
+- [32019](https://lookup.usegis.org/#ca-04-32019): Chico, near Whitehall Pl and Budlee Pl
+- [32020](https://lookup.usegis.org/#ca-04-32020): Chico, near S Park Dr and Peterson Memorial Way
+- [32021](https://lookup.usegis.org/#ca-04-32021): Chico, near Columbus Ave and W 8th Ave
+- [32022](https://lookup.usegis.org/#ca-04-32022): Chico, near Warner St and W 4th Ave
+- [32023](https://lookup.usegis.org/#ca-04-32023): Chico, near Capshaw Ct and Smith Brothers Ct
+- [32024](https://lookup.usegis.org/#ca-04-32024): Chico, near Greenwich Dr and N Cherry St
+- [32025](https://lookup.usegis.org/#ca-04-32025): Chico, near W 4th Ave and W 6th Ave
+- [32026](https://lookup.usegis.org/#ca-04-32026): Chico, near Oleander Ave and Laburnum Ave
+- [32027](https://lookup.usegis.org/#ca-04-32027): Chico, near Woodland Ave and E 5th St
+- [32028](https://lookup.usegis.org/#ca-04-32028): Chico, near Sheridan Ave and Vallombrosa Ave
+- [32029](https://lookup.usegis.org/#ca-04-32029): Chico, near Heritage Ln and Pillsbury Rd
+- [32030](https://lookup.usegis.org/#ca-04-32030): Chico, near Hobart St and W 2nd Ave
+- [32031](https://lookup.usegis.org/#ca-04-32031): Chico, near Rancheria Dr and W 1st Ave
+- [32032](https://lookup.usegis.org/#ca-04-32032): Chico, near W 1st Ave and Arcadian Ave
+- [32033](https://lookup.usegis.org/#ca-04-32033): Chico, near Memorial Way and E Frances Willard Ave
+- [32034](https://lookup.usegis.org/#ca-04-32034): Chico, near Olive St and E 7th St
+- [32035](https://lookup.usegis.org/#ca-04-32035): Chico, near Woodland Ave and Cypress St
+- [32036](https://lookup.usegis.org/#ca-04-32036): Chico, near Humboldt Ave and E 10th St
+- [32037](https://lookup.usegis.org/#ca-04-32037): Chico, near E 16th St and E 19th St
+- [32038](https://lookup.usegis.org/#ca-04-32038): Chico, near Humboldt Ave and Main St
+- [32039](https://lookup.usegis.org/#ca-04-32039): Chico, near W 1st St and Cedar St
+- [32040](https://lookup.usegis.org/#ca-04-32040): Chico, near W 6th St and W 2nd St
+- [32041](https://lookup.usegis.org/#ca-04-32041): Chico, near E 1st St and Camellia Way
+- [32042](https://lookup.usegis.org/#ca-04-32042): Chico, near Borman Way and E 1st Ave
+- [32043](https://lookup.usegis.org/#ca-04-32043): Chico, near Stewart Ave and W 3rd St
+- [40001](https://lookup.usegis.org/#ca-04-40001): Chico, near Pine Creek and Chico River Rd
+- [40002](https://lookup.usegis.org/#ca-04-40002): Chico, near Lazy Trail Dr and Brandonbury Ln
+- [40003](https://lookup.usegis.org/#ca-04-40003): Rose Ave, Webb Ave and Oak Park Ave
+- [40004](https://lookup.usegis.org/#ca-04-40004): Chico, near Liberty Ln and Breslauer Ave
+- [40005](https://lookup.usegis.org/#ca-04-40005): Durham and Chico, near Crouch Ave and River Rd
+- [40006](https://lookup.usegis.org/#ca-04-40006): Durham and Chico, near Hegan Ln and Mc Intosh Ave
+- [40007](https://lookup.usegis.org/#ca-04-40007): Durham, near Ord Ferry Rd and Eddy Lake
+- [40008](https://lookup.usegis.org/#ca-04-40008): Durham, near Midway and Goodspeed St
+- [40009](https://lookup.usegis.org/#ca-04-40009): Durham, near Gold Run Cnl and Nelson Rd
+- [40010](https://lookup.usegis.org/#ca-04-40010): Openshaw Rd, Highway 149 and Falager Rd
+- [40011](https://lookup.usegis.org/#ca-04-40011): Highway 149
+- [40012](https://lookup.usegis.org/#ca-04-40012): Along Highway 149 and State Hwy 70
+- [40013](https://lookup.usegis.org/#ca-04-40013): Little Cottonwood Creek, Cottonwood Rd and Nelson Ave
+- [40014](https://lookup.usegis.org/#ca-04-40014): Oroville, near Thermalito Forebay and Garden Dr
+- [40016](https://lookup.usegis.org/#ca-04-40016): Richvale and Durham, near Richvale Hwy and Highway 162
+- [40017](https://lookup.usegis.org/#ca-04-40017): Richvale, near Rice Ave and Calrose Ave
+- [40018](https://lookup.usegis.org/#ca-04-40018): Thermalito, near Thermalito Afterbay and Wilbur Rd
+- [40019](https://lookup.usegis.org/#ca-04-40019): Thermalito, near Par Four Way
+- [40020](https://lookup.usegis.org/#ca-04-40020): Near Larkin Rd
+- [40021](https://lookup.usegis.org/#ca-04-40021): Tres Vias Rd
+- [40022](https://lookup.usegis.org/#ca-04-40022): Along Tres Vias Rd
+- [40023](https://lookup.usegis.org/#ca-04-40023): Thermalito, near Thermalito Forebay and Gold Country Ln
+- [40024](https://lookup.usegis.org/#ca-04-40024): Thermalito, near Thermalito Forebay
+- [40025](https://lookup.usegis.org/#ca-04-40025): Nelson Ave
+- [40026](https://lookup.usegis.org/#ca-04-40026): Thermalito, near Tehama Ave and 16th St
+- [40027](https://lookup.usegis.org/#ca-04-40027): Thermalito and Oroville, near Grand Ave and Thermalito Ave
+- [40028](https://lookup.usegis.org/#ca-04-40028): Thermalito and Oroville, near Feather Ave and 14th St
+- [40029](https://lookup.usegis.org/#ca-04-40029): Thermalito, near 18th St
+- [40030](https://lookup.usegis.org/#ca-04-40030): Thermalito, near Pacific Heights Rd and Feather River
+- [40031](https://lookup.usegis.org/#ca-04-40031): Biggs East Hwy, Watson Rd and E Rio Bonito Rd
+- [40032](https://lookup.usegis.org/#ca-04-40032): Afton Rd, Biggs Princeton Rd and Teabach Ranch Rd
+- [40033](https://lookup.usegis.org/#ca-04-40033): Biggs, near Schohr Ranch Rd and Farris Rd
+- [40034](https://lookup.usegis.org/#ca-04-40034): Gridley, near W Liberty Rd and Colusa Hwy
+- [40035](https://lookup.usegis.org/#ca-04-40035): E Gridley Rd, Ord Ranch Rd and Chambers Ln
+- [40036](https://lookup.usegis.org/#ca-04-40036): Chandon Ave, Township Rd and Levee Rd
+- [42001](https://lookup.usegis.org/#ca-04-42001): Chico, near Bruce Rd and Morning Rose Way
+- [42002](https://lookup.usegis.org/#ca-04-42002): Chico, near Hartford Dr and Notre Dame Blvd
+- [42003](https://lookup.usegis.org/#ca-04-42003): Chico, near Hunter Ct and Humboldt Rd
+- [42004](https://lookup.usegis.org/#ca-04-42004): Chico, near Springfield Dr and Skymountain Cir
+- [42005](https://lookup.usegis.org/#ca-04-42005): Chico, near Bar Triangle St and Talbert Dr
+- [42006](https://lookup.usegis.org/#ca-04-42006): Chico, near Notre Dame Blvd and New Dawn Cir
+- [42007](https://lookup.usegis.org/#ca-04-42007): Chico, near Fair St and Whitman Ave
+- [42008](https://lookup.usegis.org/#ca-04-42008): Chico, near Pomona Ave and Warren St
+- [42009](https://lookup.usegis.org/#ca-04-42009): Chico, near Glenn Haven Dr and Arbor Dr
+- [42010](https://lookup.usegis.org/#ca-04-42010): Chico, near Victorian Park Dr and Hampshire Dr
+- [42011](https://lookup.usegis.org/#ca-04-42011): Chico, near Bidwell Dr and Bidwell Ave
+- [42012](https://lookup.usegis.org/#ca-04-42012): Chico, along Southgate Ln
+- [42013](https://lookup.usegis.org/#ca-04-42013): Chico, along N Lindo Ave
+- [43001](https://lookup.usegis.org/#ca-04-43001): Gridley, near Peach St and Heron Landing Way
+- [43002](https://lookup.usegis.org/#ca-04-43002): Gridley, near Haskell St and Washington St
+- [43003](https://lookup.usegis.org/#ca-04-43003): Gridley, near Oregon St and Maine St
+- [43004](https://lookup.usegis.org/#ca-04-43004): Gridley, near Randolph Ave and Jay Dr
+- [44001](https://lookup.usegis.org/#ca-04-44001): Biggs, near Aleut St and 2nd St
+- [50001](https://lookup.usegis.org/#ca-04-50001): Butte Meadows, near Snag Lake and Philbrook Reservoir
+- [50002](https://lookup.usegis.org/#ca-04-50002): Stirling City, near R Line and Head Dam Rd
+- [50003](https://lookup.usegis.org/#ca-04-50003): Forest Ranch, near Garland Rd and Schott Rd
+- [50004](https://lookup.usegis.org/#ca-04-50004): Cohasset, near Misty Buck Rd and Bear Lake
+- [50005](https://lookup.usegis.org/#ca-04-50005): Richardson Springs Rd
+- [50006](https://lookup.usegis.org/#ca-04-50006): Cohasset and Chico, near Richardson Springs Rd and Cohasset Rd
+- [50007](https://lookup.usegis.org/#ca-04-50007): Ten Mile House Trl, Altatina Dr and Autumn Ln
+- [50008](https://lookup.usegis.org/#ca-04-50008): Village Dr, Oak Grove Ln and Papya Rd
+- [50009](https://lookup.usegis.org/#ca-04-50009): Siwini Rd, Wishingwell Rd and Nicholas Rd
+- [50010](https://lookup.usegis.org/#ca-04-50010): Magalia, near Lovelock Rd and Powellton Rd
+- [50011](https://lookup.usegis.org/#ca-04-50011): Magalia, near De Sabla Powerhouse Rd and Lake de Sabla
+- [50012](https://lookup.usegis.org/#ca-04-50012): Magalia, near Paradise Lake and Steiffer Rd
+- [50013](https://lookup.usegis.org/#ca-04-50013): Magalia and Paradise, near Magalia Reservoir and Merchants Bar Rd
+- [50014](https://lookup.usegis.org/#ca-04-50014): Magalia, near Carnegie Rd and Bridgeport Cir
+- [50015](https://lookup.usegis.org/#ca-04-50015): Magalia, near Wycliff Way and Creston Rd
+- [50016](https://lookup.usegis.org/#ca-04-50016): Magalia, near Athens Way and S Park State Rte
+- [50017](https://lookup.usegis.org/#ca-04-50017): Magalia and Butte Creek Canyon, near Nimshew Rd and Centerville Rd
+- [50018](https://lookup.usegis.org/#ca-04-50018): Butte Creek Canyon and Magalia, near Butte Creek and Centerville Rd
+- [50019](https://lookup.usegis.org/#ca-04-50019): Zinfandel Dr, Batt Rd and Hummer Rd
+- [50020](https://lookup.usegis.org/#ca-04-50020): Chico, near Canyon Shadows Rd and Santos Ranch Rd
+- [50021](https://lookup.usegis.org/#ca-04-50021): Delaney Dr
+- [50022](https://lookup.usegis.org/#ca-04-50022): Coyote Way, Stilson Canyon Rd and Lazy S Ln
+- [50023](https://lookup.usegis.org/#ca-04-50023): Chico, near Cramer Ln
+- [50024](https://lookup.usegis.org/#ca-04-50024): Butte Creek Canyon, near Skyway Rd and Spanish Garden Dr
+- [50025](https://lookup.usegis.org/#ca-04-50025): Magalia and Butte Creek Canyon, near Van Fossen Rd
+- [50026](https://lookup.usegis.org/#ca-04-50026): Butte Creek Canyon and Paradise, near Kunkle Reservoir and Skyway Rd
+- [50027](https://lookup.usegis.org/#ca-04-50027): Near Round Valley Ranch Rd
+- [50028](https://lookup.usegis.org/#ca-04-50028): Concow, near Dean Rd and Merrill Rd
+- [50029](https://lookup.usegis.org/#ca-04-50029): Along Mountain View Dr
+- [50030](https://lookup.usegis.org/#ca-04-50030): Concow, near Concow Reservoir and P Line
+- [50031](https://lookup.usegis.org/#ca-04-50031): Camp Creek Rd, Pulga Rd and Lynch Rd
+- [50032](https://lookup.usegis.org/#ca-04-50032): Concow and Yankee Hill, near Nelson Bar Rd and Big Bend Rd
+- [50033](https://lookup.usegis.org/#ca-04-50033): Berry Creek and Yankee Hill, near Surcease Mine Rd and Dark Canyon Rd
+- [50034](https://lookup.usegis.org/#ca-04-50034): Butte Valley and Cherokee, near Littlefield Reservoir and Morgan Reservoir
+- [50035](https://lookup.usegis.org/#ca-04-50035): Butte Valley, near W Branch Clear Creek and Little Dry Creek
+- [50036](https://lookup.usegis.org/#ca-04-50036): Table Mountain Ranch Rd, Table Mountain Blvd and Table Mtn Overcrossing
+- [50037](https://lookup.usegis.org/#ca-04-50037): Schirmer Rd, Table Mountain Blvd and Garden Dr
+- [50038](https://lookup.usegis.org/#ca-04-50038): Oroville East and Oroville, near Thermalito Diversion Pool and Cherokee Rd
+- [50039](https://lookup.usegis.org/#ca-04-50039): Oroville
+- [50040](https://lookup.usegis.org/#ca-04-50040): Oroville East and Oroville, near Golden Feather Dr and Feather River
+- [51001](https://lookup.usegis.org/#ca-04-51001): Oroville, near Table Mtn Cir
+- [51002](https://lookup.usegis.org/#ca-04-51002): Oroville, near County Center Dr and Flying Cloud Dr
+- [51003](https://lookup.usegis.org/#ca-04-51003): Oroville, near La Cresenta Dr and E Grand Ave
+- [51004](https://lookup.usegis.org/#ca-04-51004): Oroville and Oroville East, near Riverview Ter and Mira Loma Dr
+- [51005](https://lookup.usegis.org/#ca-04-51005): Oroville and Oroville East, near Oroview Dr and Grand Ave
+- [51006](https://lookup.usegis.org/#ca-04-51006): Oroville, near 4th St and Plumas Ave
+- [51007](https://lookup.usegis.org/#ca-04-51007): Oroville, near Nelson Ave and Thermalito Forebay
+- [51008](https://lookup.usegis.org/#ca-04-51008): Oroville, near Golden Eagle Rd and Coarse Gold Rd
+- [51009](https://lookup.usegis.org/#ca-04-51009): Oroville, near Hammon Park Dr and Fogg Ave
+- [51010](https://lookup.usegis.org/#ca-04-51010): Oroville, near 5th St
+- [52001](https://lookup.usegis.org/#ca-04-52001): Chico, near St Lawrence Ave and Valley Forge Dr
+- [52002](https://lookup.usegis.org/#ca-04-52002): Chico, near Gallatin Gtwy and Rae Creek Dr
+- [52003](https://lookup.usegis.org/#ca-04-52003): Chico, near Glacier Peak Ln and Rainier Ln
+- [52004](https://lookup.usegis.org/#ca-04-52004): Chico, near Ridgewood Dr and Eaton Rd
+- [52005](https://lookup.usegis.org/#ca-04-52005): Chico, near Keith Hopkins Pl and Turnbridge Welles
+- [52006](https://lookup.usegis.org/#ca-04-52006): Chico, near Lexington Dr and Delaware Dr
+- [52007](https://lookup.usegis.org/#ca-04-52007): Chico, near Shallow Springs Ter and Shadybrook Ln
+- [52008](https://lookup.usegis.org/#ca-04-52008): Chico, near Coit Tower Way and Burlingame Dr
+- [52009](https://lookup.usegis.org/#ca-04-52009): Chico, near El Monte Ave and Husa Ln
+- [52010](https://lookup.usegis.org/#ca-04-52010): Chico, near Forest Creek Cir and Wild Oak Ln
+- [52011](https://lookup.usegis.org/#ca-04-52011): Chico, near Native Oak Dr and Picholine Way
+- [52012](https://lookup.usegis.org/#ca-04-52012): Chico, near Bruce Rd and Morrow Ln
+- [52013](https://lookup.usegis.org/#ca-04-52013): Chico, near Vista Verde Ave and Alpine St
+- [55001](https://lookup.usegis.org/#ca-04-55001): Paradise, near Revere Ct and Grand Ct
+- [55002](https://lookup.usegis.org/#ca-04-55002): Paradise, near Burdaparadise Ln and Quail Way
+- [55003](https://lookup.usegis.org/#ca-04-55003): Paradise, near Gate Ln and Moore Rd
+- [55004](https://lookup.usegis.org/#ca-04-55004): Paradise, near Drayer Dr and Dean Rd
+- [55005](https://lookup.usegis.org/#ca-04-55005): Paradise, near Montna Dr and Wagstaff Rd
+- [55006](https://lookup.usegis.org/#ca-04-55006): Paradise, near Kilcrease Cir and Rocky Ln
+- [55007](https://lookup.usegis.org/#ca-04-55007): Paradise, near Merrill Rd and Pentz Rd
+- [55008](https://lookup.usegis.org/#ca-04-55008): Paradise, near Bille Rd and Roberts Rd
+- [55009](https://lookup.usegis.org/#ca-04-55009): Paradise, near Berkshire Ave and Thomasson Ln
+- [55010](https://lookup.usegis.org/#ca-04-55010): Paradise, near Lancaster Dr and Billie Rd
+- [55011](https://lookup.usegis.org/#ca-04-55011): Paradise, near Stark Ln and Tara Ln
+- [55012](https://lookup.usegis.org/#ca-04-55012): Paradise, near Castle Dr and Sunset Dr
+- [55013](https://lookup.usegis.org/#ca-04-55013): Paradise, near Oliver Rd and Camellia Dr
+- [55014](https://lookup.usegis.org/#ca-04-55014): Paradise, near Skyway and Maxwell Dr
+- [55015](https://lookup.usegis.org/#ca-04-55015): Paradise, near Copeland Rd and Elliott Rd
+- [55016](https://lookup.usegis.org/#ca-04-55016): Paradise, near Sylvan Way and Hazel Way
+- [55017](https://lookup.usegis.org/#ca-04-55017): Paradise, near Canyon View Dr and Kibler Rd
+- [55018](https://lookup.usegis.org/#ca-04-55018): Paradise, near Crestmoor Dr and Valley Ridge Dr
+- [55019](https://lookup.usegis.org/#ca-04-55019): Paradise, near Crestview Dr and Boquest Blvd
+- [55020](https://lookup.usegis.org/#ca-04-55020): Paradise, near Almond St and Brookside Ave
+- [55021](https://lookup.usegis.org/#ca-04-55021): Paradise, near Buschmann Rd and S Stoneridge Cir
+- [55022](https://lookup.usegis.org/#ca-04-55022): Paradise, near Newland Rd and Middle Libby Rd
+- [55023](https://lookup.usegis.org/#ca-04-55023): Paradise, near Pentz Rd and Feather River Pl
+- [55024](https://lookup.usegis.org/#ca-04-55024): Paradise, near Acorn Ridge Dr and Honey Run Rd
+- [55025](https://lookup.usegis.org/#ca-04-55025): Paradise, near Circlewood Dr and Filbert St
+- [55026](https://lookup.usegis.org/#ca-04-55026): Paradise, near Dottie Ln and Jeannie Ln
+- [55027](https://lookup.usegis.org/#ca-04-55027): Paradise, near Stearns Rd and Drendel Cir
+- [55028](https://lookup.usegis.org/#ca-04-55028): Paradise, near Wayland Rd and Old Clark Rd
+- [55029](https://lookup.usegis.org/#ca-04-55029): Paradise, near Circle Ln and American Way
+- [55030](https://lookup.usegis.org/#ca-04-55030): Paradise, near Edgewood Ln and S Libby Rd
+- [55031](https://lookup.usegis.org/#ca-04-55031): Paradise, near De Mille Rd and Harrison Rd
+- [55032](https://lookup.usegis.org/#ca-04-55032): Paradise, near Malibu Dr and Royal Canyon Ln
 
 ---
 
