@@ -1039,4 +1039,4 @@ described by the town and streets it covers, from the Census street map.
 
 ---
 
-[All counties](../GIS_DATA.md) · [Disclaimer](https://lookup.usegis.org/disclaimer.html#41) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Disclaimer](https://lookup.usegis.org/disclaimer.html#41) · [Privacy](../../privacy.md)
