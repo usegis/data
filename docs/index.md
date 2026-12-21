@@ -6,6 +6,7 @@ Where the street ranges and precinct outlines behind the [precinct lookup](https
 
 - [All counties](ca/index.md): where each county's precincts and addresses come from, with a page for each county listing its sources and every precinct.
 - [Sources](ca/sources.md): how the files are built, and what a county can share to make them better.
+- [Street ranges from an election system](street-ranges.md): the one small file that gives a county's own answer for every address, and how to make it.
 
 ## Other States
 

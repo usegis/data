@@ -85,6 +85,11 @@ for zipcode, ranges in streets.items():
 Here, `addresses.csv` has the columns `number`, `street`, `zip` and `precinct`, with the street written as
 `precinct-lookup`'s `normalizeStreet()` writes it (`OAK CT`, not `Oak Court`), so it matches what people type.
 
+A county's election system can write its street ranges out directly, in the format described in
+[Street ranges from an election system](https://usegis.org/data/street-ranges), and the
+[street-ranges](https://github.com/usegis/street-ranges#converting-a-street-extract-to-ranges) converter makes that
+file from a DFM street extract (`SGMJ001`).
+
 Counties that don't publish their addresses this way are built from their precinct maps, their address points and
 Census street ranges. Each county's `DISCLAIMER.txt` names the sources behind its files.
 

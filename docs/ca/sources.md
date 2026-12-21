@@ -135,7 +135,7 @@ Three things any county office can do with what it already has:
 
 1. **Post your street guide.** Elections systems keep each street's house-number ranges with
    their precinct, and can export them as a spreadsheet. Posted on the county website, it's all
-   a lookup needs.
+   a lookup needs. [Street ranges from an election system](../street-ranges.md) describes the file.
 2. **Share your 9-1-1 address points.** Dispatch keeps every address with its location. A copy
    as a spreadsheet, with latitude and longitude, works as well as any GIS layer.
 3. **Put a spreadsheet on a map.** A list with latitude and longitude columns becomes a public
