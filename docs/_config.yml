@@ -1,1 +1,3 @@
 title: UseGIS data
+# A page is served without .html (ca/fresno), and its .md links are written the same way; index pages stay ca/.
+permalink: /:title
