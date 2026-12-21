@@ -1,0 +1,2128 @@
+# Tulare County
+
+These files show which voting precinct each Tulare County address is in. Try them in the [precinct
+lookup](https://lookup.usegis.org/).
+
+## Where the data comes from
+
+The precinct map is a file from the county, October 2026, from a records request, which the lookup uses but doesn't
+post. The addresses are the county's public address points.
+
+- **County GIS:** https://services2.arcgis.com (TulareCounty)
+- **Precinct map:** a file from the county, October 2026; used to build the lookup, not posted
+- **Addresses:** [map layer](https://services2.arcgis.com/bYBANhmQGwSSLC0l/ArcGIS/rest/services/SiteStructureAddressPoints/FeatureServer/0)
+
+How well it matches: 99.9% of the county's address points (144,567 of 144,587).
+
+## Download
+
+Tulare's files are [`ca-54.zip`](https://github.com/usegis/data/releases/latest/download/ca-54.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Tulare County, and the zip includes the county's disclaimer.
+
+## Precincts
+
+Tulare County has 2,098 precincts. Each links to the precinct on the map and is described by the town and streets it
+covers, from the Census street map (TIGER 2026).
+
+- [1021001](https://lookup.usegis.org/#54-1021001): Exeter, near Mary Ct
+- [1021002](https://lookup.usegis.org/#54-1021002): Exeter, near Patricia Ave and Janet Dr
+- [1021003](https://lookup.usegis.org/#54-1021003): Exeter, near Belmont Ave and S Belmont
+- [1021004](https://lookup.usegis.org/#54-1021004): Exeter, near Rd 188 and Woods Ave
+- [1021005](https://lookup.usegis.org/#54-1021005): Exeter, near Carissa Ct and Benjamin Ct
+- [1021006](https://lookup.usegis.org/#54-1021006): Exeter, near N Albert Ave and Willow
+- [1021007](https://lookup.usegis.org/#54-1021007): Exeter, near N Orange Ave and Quince Ave
+- [1021008](https://lookup.usegis.org/#54-1021008): Exeter, near Maaske Dr and W Palm St
+- [1021009](https://lookup.usegis.org/#54-1021009): Exeter, near W Palm St and N Quince Ave
+- [1022001](https://lookup.usegis.org/#54-1022001): Exeter, near S Belmont Rd
+- [1022002](https://lookup.usegis.org/#54-1022002): Exeter, near Westwood Dr and Fairway Dr
+- [1022003](https://lookup.usegis.org/#54-1022003): Exeter, near Waldo Ave and S Orange Ave
+- [1022004](https://lookup.usegis.org/#54-1022004): Exeter, near Co Rd J30 and Powell Ave
+- [1022005](https://lookup.usegis.org/#54-1022005): Exeter, near Partridge Ct and Powell Ave
+- [1022006](https://lookup.usegis.org/#54-1022006): Exeter, near Olivewood Dr and Pheasant Ct
+- [1022007](https://lookup.usegis.org/#54-1022007): Exeter, near Sherwood St and Davis Ave
+- [1022008](https://lookup.usegis.org/#54-1022008): Exeter, near Park Place Dr and Sheffield Ave
+- [1022009](https://lookup.usegis.org/#54-1022009): Exeter, near Davis St and Birdsong Ct
+- [1022010](https://lookup.usegis.org/#54-1022010): Exeter, near Powell Ave and Joyner Ave
+- [1022011](https://lookup.usegis.org/#54-1022011): Exeter, near Co Hwy J30 and Powell Ave
+- [1022012](https://lookup.usegis.org/#54-1022012): Exeter, near W Chestnut St
+- [1022013](https://lookup.usegis.org/#54-1022013): Exeter, near S Filbert Rd and S Quince Ave
+- [1022014](https://lookup.usegis.org/#54-1022014): Exeter, near Filbert St and S Quince Ave
+- [1022015](https://lookup.usegis.org/#54-1022015): Exeter, near Orange Ave
+- [1022016](https://lookup.usegis.org/#54-1022016): Exeter, near W Maple St and S Orange Ave
+- [1022018](https://lookup.usegis.org/#54-1022018): Exeter, along Rd 184 and W Myer Ave
+- [1023001](https://lookup.usegis.org/#54-1023001): Exeter, near Glenn View Ct and Richmond Ct
+- [1023002](https://lookup.usegis.org/#54-1023002): Exeter, near Leta Mae Ct and Meadow Ave
+- [1023005](https://lookup.usegis.org/#54-1023005): Exeter, near N Quince Ave and Hannah Ave
+- [1023006](https://lookup.usegis.org/#54-1023006): Exeter, near Cambridge St and E Windsor Ct
+- [1023007](https://lookup.usegis.org/#54-1023007): Old Line Ct and Cambridge St
+- [1023008](https://lookup.usegis.org/#54-1023008): Exeter, near Orchard St and N B St
+- [1023009](https://lookup.usegis.org/#54-1023009): Exeter, near Old Line Ave and Atwood Ave
+- [1023010](https://lookup.usegis.org/#54-1023010): Exeter, near Monarch Cir
+- [1023011](https://lookup.usegis.org/#54-1023011): Exeter, near Valencia Dr and Sierra Dr
+- [1023012](https://lookup.usegis.org/#54-1023012): Exeter, along N Filbert Rd
+- [1024002](https://lookup.usegis.org/#54-1024002): Exeter, near Visalia Rd and N G St
+- [1024003](https://lookup.usegis.org/#54-1024003): Exeter, near W Pine St and W Palm St
+- [1024004](https://lookup.usegis.org/#54-1024004): Exeter, near S G St
+- [1024005](https://lookup.usegis.org/#54-1024005): Exeter, near H St and Chestnut St
+- [1024006](https://lookup.usegis.org/#54-1024006): Exeter, near E Cedar St and S E St
+- [1024007](https://lookup.usegis.org/#54-1024007): Exeter, near E Pine St and N F St
+- [1024008](https://lookup.usegis.org/#54-1024008): Exeter, near E Palm St and N D St
+- [1024009](https://lookup.usegis.org/#54-1024009): Exeter, near N C St and E Palm St
+- [1024010](https://lookup.usegis.org/#54-1024010): Exeter, near Peach Dr and Peach St
+- [1024011](https://lookup.usegis.org/#54-1024011): Exeter, near N A St and E Palm St
+- [1024012](https://lookup.usegis.org/#54-1024012): Exeter, near Dolores Ave and E Palm Dr
+- [1024013](https://lookup.usegis.org/#54-1024013): Exeter, near Portola Ave and San Juan Ave
+- [1024014](https://lookup.usegis.org/#54-1024014): Exeter, near E Maple St and C St
+- [1024015](https://lookup.usegis.org/#54-1024015): Exeter, near E Chestnut St and C St
+- [1024016](https://lookup.usegis.org/#54-1024016): Exeter, near S D St and E Maple St
+- [1024017](https://lookup.usegis.org/#54-1024017): Exeter, near E Maple St and S E St
+- [1025001](https://lookup.usegis.org/#54-1025001): Exeter, near Village St and Glenn Ave
+- [1025002](https://lookup.usegis.org/#54-1025002): Exeter, near Blossom Ct and Gearey Ave
+- [1025003](https://lookup.usegis.org/#54-1025003): Exeter, near Industrial Dr and W Glaze Ave
+- [1025004](https://lookup.usegis.org/#54-1025004): Exeter, near Prospect Ave and E Firebaugh Ave
+- [1025005](https://lookup.usegis.org/#54-1025005): Exeter, near E Clarence St and Co Hwy J30
+- [1025006](https://lookup.usegis.org/#54-1025006): Exeter, near Clarence St and E Clarence St
+- [1025007](https://lookup.usegis.org/#54-1025007): Exeter, near Channing Way and 1st St
+- [1025008](https://lookup.usegis.org/#54-1025008): Exeter, near N Crespi Ave and San Juan Ave
+- [1025009](https://lookup.usegis.org/#54-1025009): Exeter, near Crane Ave and Co Rd J30
+- [1030001](https://lookup.usegis.org/#54-1030001): Lindsay, near W Apia St and N Olive Ave
+- [1030002](https://lookup.usegis.org/#54-1030002): Lindsay, near E Hickory St and Sindlinger St
+- [1030003](https://lookup.usegis.org/#54-1030003): Lindsay, near Parkside Ave and Bond Way
+- [1030004](https://lookup.usegis.org/#54-1030004): Lindsay, near Gale Hill Ave and Mandarin St
+- [1030006](https://lookup.usegis.org/#54-1030006): Lindsay, near N Sweetbriar Ave and N Elmwood Ave
+- [1030007](https://lookup.usegis.org/#54-1030007): Lindsay, near Princeton Ave and Yale Ave
+- [1030008](https://lookup.usegis.org/#54-1030008): Lindsay, near Hickory St and Sycamore Ave
+- [1030009](https://lookup.usegis.org/#54-1030009): Lindsay, along Maple Ave
+- [1030010](https://lookup.usegis.org/#54-1030010): Lindsay, near E Tulare Rd and N Foothill Ave
+- [1030011](https://lookup.usegis.org/#54-1030011): Lindsay, near Fairhaven and Clintwood Dr
+- [1030012](https://lookup.usegis.org/#54-1030012): Lindsay, near E Tulare Rd and N Stanford Ave
+- [1030013](https://lookup.usegis.org/#54-1030013): Lindsay, near Alma Ave and Rd 214
+- [1030014](https://lookup.usegis.org/#54-1030014): Lindsay, near W Honolulu St and Locke St
+- [1030015](https://lookup.usegis.org/#54-1030015): Lindsay, near E Samoa St and E Honolulu St
+- [1030016](https://lookup.usegis.org/#54-1030016): Lindsay, near S Cambridge Ave and Lindero Ave
+- [1030017](https://lookup.usegis.org/#54-1030017): Lindsay, near N Gale Hill Ave and Wormer Ct
+- [1030018](https://lookup.usegis.org/#54-1030018): Lindsay, near S Mirage Ave
+- [1030019](https://lookup.usegis.org/#54-1030019): Lindsay, near W Tulare Rd
+- [1030020](https://lookup.usegis.org/#54-1030020): Lindsay, near Maple Valley Way and Unimproved Agr Rd Prrd
+- [1030021](https://lookup.usegis.org/#54-1030021): Lindsay, near W Hermosa St and W Tulare Rd
+- [1030023](https://lookup.usegis.org/#54-1030023): Lindsay, near Alameda Cir and Ono City Pkwy
+- [1030024](https://lookup.usegis.org/#54-1030024): Lindsay, near E Alameda St and Hamlin Way
+- [1030025](https://lookup.usegis.org/#54-1030025): Lindsay, near E Hermosa St and Denver St
+- [1030027](https://lookup.usegis.org/#54-1030027): Lindsay, near N Harvard Ave and N Stanford Ave
+- [1030028](https://lookup.usegis.org/#54-1030028): Lindsay, near N Harvard Ave
+- [1030029](https://lookup.usegis.org/#54-1030029): S Harvard Ave, K Ave and Valencia St
+- [1030030](https://lookup.usegis.org/#54-1030030): Along S Harvard Ave and Valencia St
+- [1030031](https://lookup.usegis.org/#54-1030031): Lindsay, along E Lindmore St and S Harvard Ave
+- [1030032](https://lookup.usegis.org/#54-1030032): Lindsay, near E Honolulu St
+- [1030033](https://lookup.usegis.org/#54-1030033): Lindsay, near W Lewis St and S Elmwood Ave
+- [1030034](https://lookup.usegis.org/#54-1030034): Ono City Pkwy
+- [1030035](https://lookup.usegis.org/#54-1030035): Lindsay, near W Tulare Rd
+- [1064001](https://lookup.usegis.org/#54-1064001): Visalia, near W Crystal Ave and W Modoc Dr
+- [1064002](https://lookup.usegis.org/#54-1064002): Visalia, near N Giddings Ave and Quail Dr
+- [1064003](https://lookup.usegis.org/#54-1064003): Visalia, near W Robin Dr and Wren Dr
+- [1064004](https://lookup.usegis.org/#54-1064004): Visalia, near N Oak Park Ct and N Sowell Ct
+- [1064005](https://lookup.usegis.org/#54-1064005): Visalia, near N Mooney Blvd and W Prospect Ave
+- [1064006](https://lookup.usegis.org/#54-1064006): Visalia, near W McHughes Ave and Leslie Ct
+- [1064007](https://lookup.usegis.org/#54-1064007): Visalia, near W Prospect Ave and N Turner St
+- [1064008](https://lookup.usegis.org/#54-1064008): Visalia, near E Ferguson St and N Court St
+- [1064009](https://lookup.usegis.org/#54-1064009): Visalia, near Divisadero St and N Leslie St
+- [1064010](https://lookup.usegis.org/#54-1064010): Visalia, near N Jacob St and N Conyer St
+- [1064011](https://lookup.usegis.org/#54-1064011): Visalia, near N Stevenson St and N Highland St
+- [1064012](https://lookup.usegis.org/#54-1064012): Visalia, near NE 2nd Ave and NE 3rd Ave
+- [1064013](https://lookup.usegis.org/#54-1064013): Visalia, near W Murray Ave and W Switzer Ave
+- [1064016](https://lookup.usegis.org/#54-1064016): Visalia, near W Vine St and W Clinton Ave
+- [1064017](https://lookup.usegis.org/#54-1064017): Visalia, near E Dove Ave and E Robin Ave
+- [1065001](https://lookup.usegis.org/#54-1065001): Visalia, near N Liberty St and N Clark St
+- [1065002](https://lookup.usegis.org/#54-1065002): Visalia, near N Edison St and N Burke St
+- [1065003](https://lookup.usegis.org/#54-1065003): Visalia, near E St Johns Pkwy and E Babcock Ave
+- [1065004](https://lookup.usegis.org/#54-1065004): Visalia, near N Virmargo St and N Green St
+- [1065005](https://lookup.usegis.org/#54-1065005): Visalia, near N Lovers Ln and N McAuliff St
+- [1065006](https://lookup.usegis.org/#54-1065006): Visalia, near Madera Ct and E Four Creeks Ct
+- [1065007](https://lookup.usegis.org/#54-1065007): Visalia, near E Houston Ave and Ivanhoe Dr
+- [1065008](https://lookup.usegis.org/#54-1065008): Visalia, near N Santa Fe St and E Race Ave
+- [1065010](https://lookup.usegis.org/#54-1065010): Visalia, near E Houston Ave and Ivanhoe Dr
+- [1065011](https://lookup.usegis.org/#54-1065011): Visalia, near N Manzanita St and N Mc Auliff St
+- [1065012](https://lookup.usegis.org/#54-1065012): Visalia, near E Grove Ave and E Sycamore Ave
+- [1065013](https://lookup.usegis.org/#54-1065013): Visalia, near E Manzanita Dr and Millcreek Pkwy
+- [1065015](https://lookup.usegis.org/#54-1065015): Visalia, near E Stapp Dr and E Stapp Ave
+- [1065016](https://lookup.usegis.org/#54-1065016): Visalia, near Sol St and Arroyo St
+- [1065017](https://lookup.usegis.org/#54-1065017): Visalia, near 5th Ave E and Mineral King Ave
+- [1065018](https://lookup.usegis.org/#54-1065018): Visalia, near N Alder St and Alder St
+- [1065019](https://lookup.usegis.org/#54-1065019): Visalia, near E Comstock St and N Comstock St
+- [1065020](https://lookup.usegis.org/#54-1065020): Visalia, near W Race Ave and NE 1st Ave
+- [1065021](https://lookup.usegis.org/#54-1065021): Visalia, near N Floral St and W Goshen Ave
+- [1065022](https://lookup.usegis.org/#54-1065022): Visalia
+- [1080001](https://lookup.usegis.org/#54-1080001): Farmersville, near Co Rd 164 and Farmersville Rd
+- [1080002](https://lookup.usegis.org/#54-1080002): Farmersville, near Mathew Ave and Teddy St
+- [1080003](https://lookup.usegis.org/#54-1080003): Farmersville, near June Ave and Carolyn St
+- [1080004](https://lookup.usegis.org/#54-1080004): Farmersville, near W Petunia St and W Garrett Ave
+- [1080005](https://lookup.usegis.org/#54-1080005): Farmersville, near W Front St and W Ash St
+- [1080006](https://lookup.usegis.org/#54-1080006): Farmersville, near S Farmersville Blvd and S Ventura Ave
+- [1080007](https://lookup.usegis.org/#54-1080007): Farmersville, near E Front St and N Brundage Ave
+- [1080012](https://lookup.usegis.org/#54-1080012): W Walnut St and W Walnut Ave
+- [1990001](https://lookup.usegis.org/#54-1990001): Lemon Cove, near Douglas Ave and Douglas Dr
+- [1990002](https://lookup.usegis.org/#54-1990002): Highway 198
+- [1990003](https://lookup.usegis.org/#54-1990003): Lemon Cove
+- [1990004](https://lookup.usegis.org/#54-1990004): Lemon Cove, near Goodale Ln and Moffet Dr
+- [1990007](https://lookup.usegis.org/#54-1990007): Cottage P O Dr and 7th Ave
+- [1990008](https://lookup.usegis.org/#54-1990008): Cottage P O Dr and 7th Ave
+- [1990009](https://lookup.usegis.org/#54-1990009): Boston Ave, Ave 318 and Cottage P O Dr
+- [1990010](https://lookup.usegis.org/#54-1990010): Close Ave, Carson Ave and Ave 320
+- [1990011](https://lookup.usegis.org/#54-1990011): Lemon Cove, near Ave 319 and White Way
+- [1990014](https://lookup.usegis.org/#54-1990014): Lindcove, near Carson Ave and Ave 314
+- [1990015](https://lookup.usegis.org/#54-1990015): Ave 314, Rd 212 and Rd 216
+- [1990016](https://lookup.usegis.org/#54-1990016): Along Highway 245 and Ave 314
+- [1990017](https://lookup.usegis.org/#54-1990017): Highway 245, Rd 204 and Rd 208
+- [1990018](https://lookup.usegis.org/#54-1990018): Exeter Blvd and Co Rd J27
+- [1990019](https://lookup.usegis.org/#54-1990019): Ribier Dr, Exeter Blvd and Co Rd J27
+- [1990020](https://lookup.usegis.org/#54-1990020): Ave 310 and 314
+- [1990021](https://lookup.usegis.org/#54-1990021): Rd 308, Ave 300 and Rd 212
+- [1990022](https://lookup.usegis.org/#54-1990022): Ave 300, Rd 220 and Ave 304
+- [1990023](https://lookup.usegis.org/#54-1990023): Sunrise Meadow Dr, Sierra Sunrise Dr and Mehrten Dr
+- [1990025](https://lookup.usegis.org/#54-1990025): Palm Dr, Fritz Dr and Powell Dr
+- [1990026](https://lookup.usegis.org/#54-1990026): Fritz Dr, Vic Dr and Gordon Dr
+- [1990028](https://lookup.usegis.org/#54-1990028): Ave 294 and Ave 296
+- [1990030](https://lookup.usegis.org/#54-1990030): High Sierra Dr and Valley View Dr
+- [1990031](https://lookup.usegis.org/#54-1990031): Badger Hill Ave, Eaton Rd and Rd 217
+- [1990032](https://lookup.usegis.org/#54-1990032): Highway 198
+- [1990033](https://lookup.usegis.org/#54-1990033): Ave 300, Rd 210 and Ave 304
+- [1990034](https://lookup.usegis.org/#54-1990034): Ave 306, Highway 198 and Rd 200
+- [1990035](https://lookup.usegis.org/#54-1990035): Lort Dr, Drive 184B and Exeter Blvd
+- [1990036](https://lookup.usegis.org/#54-1990036): Along Lort Dr and Drive 184B
+- [1990037](https://lookup.usegis.org/#54-1990037): Lort Dr, Drive 184B and Rd 180
+- [1990038](https://lookup.usegis.org/#54-1990038): 9th Ave E and Rd 176
+- [1990039](https://lookup.usegis.org/#54-1990039): Along 9th Ave E and Ave 308
+- [1990040](https://lookup.usegis.org/#54-1990040): Ave 309 and Highway 216
+- [1990041](https://lookup.usegis.org/#54-1990041): Highway 216
+- [1990043](https://lookup.usegis.org/#54-1990043): Along Ivanhoe Dr and Sol Rd
+- [1990044](https://lookup.usegis.org/#54-1990044): Sol Rd and E Race Ave
+- [1990045](https://lookup.usegis.org/#54-1990045): E Race Ave
+- [1990049](https://lookup.usegis.org/#54-1990049): Near E Duran Ave
+- [1990050](https://lookup.usegis.org/#54-1990050): Rd 182 and Ave 304
+- [1990053](https://lookup.usegis.org/#54-1990053): Rd 154, Mineral King Ave and 6th Ave E
+- [1990054](https://lookup.usegis.org/#54-1990054): Mineral King Ave and Highway 198
+- [1990055](https://lookup.usegis.org/#54-1990055): 5th Ave E, Rd 158 and Co Hwy J23
+- [1990056](https://lookup.usegis.org/#54-1990056): R D 160, Ave 308 and Highway 216
+- [1990057](https://lookup.usegis.org/#54-1990057): Rd 170, 9th Ave E and Ave 308
+- [1990058](https://lookup.usegis.org/#54-1990058): Ave 304
+- [1990060](https://lookup.usegis.org/#54-1990060): Ave 304
+- [1990061](https://lookup.usegis.org/#54-1990061): 7th Ave E, 9th Ave E and 296th Ave
+- [1990062](https://lookup.usegis.org/#54-1990062): Ave 295C and Drive 164
+- [1990063](https://lookup.usegis.org/#54-1990063): Ave 296, Drive 182 and N Filbert Rd
+- [1990064](https://lookup.usegis.org/#54-1990064): Ave 300, Drive 196 and Ave 296
+- [1990065](https://lookup.usegis.org/#54-1990065): Ave 300, Exeter Blvd and Co Rd J27
+- [1990066](https://lookup.usegis.org/#54-1990066): N Gill Rd and Highway 198
+- [1990067](https://lookup.usegis.org/#54-1990067): N Spruce Rd, Ave 292 and E Marinette Ave
+- [1990068](https://lookup.usegis.org/#54-1990068): N Gill Rd
+- [1990069](https://lookup.usegis.org/#54-1990069): E Palm Dr, E Marinette Ave and N Gill Rd
+- [1990070](https://lookup.usegis.org/#54-1990070): Ave 295, E Marinette Ave and Ave 288
+- [1990071](https://lookup.usegis.org/#54-1990071): Highway 65
+- [1990072](https://lookup.usegis.org/#54-1990072): N Filbert Rd, W Marinette Ave and Ave 294
+- [1990073](https://lookup.usegis.org/#54-1990073): N Filbert Rd, N Belmont Rd and Rd 192
+- [1990077](https://lookup.usegis.org/#54-1990077): N Elberta Rd, N Anderson Rd and N Belmont Rd
+- [1990078](https://lookup.usegis.org/#54-1990078): Near W Marinette Ave
+- [1990079](https://lookup.usegis.org/#54-1990079): W Marinette Ave, W 288 Ave and Ave 288
+- [1990080](https://lookup.usegis.org/#54-1990080): 288
+- [1990081](https://lookup.usegis.org/#54-1990081): Farmersville, near 288 and 168
+- [1990083](https://lookup.usegis.org/#54-1990083): Farmersville, near Teresa St and Ave 291
+- [1990085](https://lookup.usegis.org/#54-1990085): Ave 295
+- [1990086](https://lookup.usegis.org/#54-1990086): Linnell Camp, near Walnut 288 Ave and 6th Ave E
+- [1990089](https://lookup.usegis.org/#54-1990089): Linnell Camp and Farmersville, near Outer Dr and Inner Dr
+- [1990090](https://lookup.usegis.org/#54-1990090): Farmersville, near N Mariposa Ave
+- [1990091](https://lookup.usegis.org/#54-1990091): Palm Dr
+- [1990093](https://lookup.usegis.org/#54-1990093): Farmersville, near Outside Creek and Santa Rosa St
+- [1990094](https://lookup.usegis.org/#54-1990094): Farmersville, near E Visalia Rd and Visalia Rd
+- [1990095](https://lookup.usegis.org/#54-1990095): Co Hwy J20, Ave 278 and N Anderson Rd
+- [1990096](https://lookup.usegis.org/#54-1990096): S Anderson Rd, S Cornucopia Rd and Ave 277
+- [1990097](https://lookup.usegis.org/#54-1990097): S Belmont Rd, W Firebaugh Ave and Ave 276
+- [1990098](https://lookup.usegis.org/#54-1990098): Perkins Ln, S Anderson Rd and S Cornucopia Rd
+- [1990099](https://lookup.usegis.org/#54-1990099): W Myer Ave, Belmont Rd and S Belmont Rd
+- [1990100](https://lookup.usegis.org/#54-1990100): W Balaam Ave, Balaam Ave and S Filbert Rd
+- [1990101](https://lookup.usegis.org/#54-1990101): Along Highway 65 and W Glaze Ave
+- [1990103](https://lookup.usegis.org/#54-1990103): Along E List Ave
+- [1990104](https://lookup.usegis.org/#54-1990104): Along 14th Ave E and S Spruce Rd
+- [1990105](https://lookup.usegis.org/#54-1990105): 14th Ave E and S Spruce Rd
+- [1990106](https://lookup.usegis.org/#54-1990106): E List Ave, E Firebaugh Ave and Ave 276
+- [1990107](https://lookup.usegis.org/#54-1990107): Tooleville, near S Spruce Rd and E Alfred Ave
+- [1990108](https://lookup.usegis.org/#54-1990108): 3rd St
+- [1990109](https://lookup.usegis.org/#54-1990109): N Gill Rd
+- [1990110](https://lookup.usegis.org/#54-1990110): Wirht Ave, N Spruce Rd and Ave 282
+- [1990111](https://lookup.usegis.org/#54-1990111): Valley View Dr, High Sierra Dr and Rd 210
+- [1990112](https://lookup.usegis.org/#54-1990112): Rocky Hill Dr, E Myer Dr and Ave 272
+- [1990113](https://lookup.usegis.org/#54-1990113): Rd 216
+- [1990114](https://lookup.usegis.org/#54-1990114): E Myer Ave, Ave 268 and Orange Belt Hwy
+- [1990115](https://lookup.usegis.org/#54-1990115): Ave 262, N Spruce Ave and E Myer Ave
+- [1990116](https://lookup.usegis.org/#54-1990116): S Filbert Rd, Ave 258 and Rd 188
+- [1990118](https://lookup.usegis.org/#54-1990118): Ave 264 and Rd 184
+- [1990119](https://lookup.usegis.org/#54-1990119): Outside Creek and Rd 180
+- [1990120](https://lookup.usegis.org/#54-1990120): Ave 246, E Cartmill Ave and Oakdale Ave
+- [1990121](https://lookup.usegis.org/#54-1990121): Hypericum, near Farmersville Blvd and Co Hwy J23
+- [1990122](https://lookup.usegis.org/#54-1990122): Ave 248
+- [1990123](https://lookup.usegis.org/#54-1990123): Near Ave 256
+- [1990124](https://lookup.usegis.org/#54-1990124): Ave 256
+- [1990125](https://lookup.usegis.org/#54-1990125): Along Rd 204
+- [1990126](https://lookup.usegis.org/#54-1990126): Sycamore Ave, N Spruce Ave and Rd 204
+- [1990127](https://lookup.usegis.org/#54-1990127): Tonyville, near Ave 256
+- [1990129](https://lookup.usegis.org/#54-1990129): Near Ave 256
+- [1990130](https://lookup.usegis.org/#54-1990130): E Myer Dr, Ave 272 and Rd 228
+- [1990131](https://lookup.usegis.org/#54-1990131): Along Yokohl Valley Rd
+- [1990133](https://lookup.usegis.org/#54-1990133): Pear Ave and Rd 244
+- [1990135](https://lookup.usegis.org/#54-1990135): Burr Dr, Strathmore St and Ave 248
+- [1990136](https://lookup.usegis.org/#54-1990136): Foothill Rd, I Ave and Foothill Ave
+- [1990138](https://lookup.usegis.org/#54-1990138): Orange Belt Hwy
+- [1990139](https://lookup.usegis.org/#54-1990139): Tonyville, near Brooks Ave and Ballon Ave
+- [1990140](https://lookup.usegis.org/#54-1990140): Tonyville, near Ave 256 and Willow Ave
+- [1990141](https://lookup.usegis.org/#54-1990141): Ave 252
+- [1990142](https://lookup.usegis.org/#54-1990142): Along Cairns Ave and Rd 196
+- [1990143](https://lookup.usegis.org/#54-1990143): Belmont Rd, Spriggs Ave and Ave 242
+- [1990144](https://lookup.usegis.org/#54-1990144): Co Hwy J23 and Rd 168
+- [1990145](https://lookup.usegis.org/#54-1990145): Ave 234
+- [1990146](https://lookup.usegis.org/#54-1990146): Elm Ave, Ave 237 and Birch Ave
+- [1990147](https://lookup.usegis.org/#54-1990147): Elm Ave, Acacia Ave and N Spruce Ave
+- [1990148](https://lookup.usegis.org/#54-1990148): Ave 241, Ivy Ave and Acacia Ave
+- [1990149](https://lookup.usegis.org/#54-1990149): Pine Ave, Ave 239 and Ave 237
+- [1990150](https://lookup.usegis.org/#54-1990150): Ash Ave, Oak Ave and Maple Ave
+- [1990151](https://lookup.usegis.org/#54-1990151): Acacia Ave, Ave 242 and Black Dr
+- [1990152](https://lookup.usegis.org/#54-1990152): Redwood Ave, Ave 247 and Chestnut Ave
+- [1990154](https://lookup.usegis.org/#54-1990154): Along Ave 240 and W Palm Ave
+- [1990155](https://lookup.usegis.org/#54-1990155): W Palm Ave, Palm St and Rd 214
+- [1990156](https://lookup.usegis.org/#54-1990156): W Fir St
+- [1990159](https://lookup.usegis.org/#54-1990159): Along Parkside Ave and E Sierra View St
+- [1990162](https://lookup.usegis.org/#54-1990162): Parkside Ave, Rd 218 and N Bellah Ave
+- [1990164](https://lookup.usegis.org/#54-1990164): Near Bellah Ave
+- [1990165](https://lookup.usegis.org/#54-1990165): Bellah Ave and E Fir St
+- [1990166](https://lookup.usegis.org/#54-1990166): Lindsay, near Rd 218 and N Bellah Ave
+- [1990167](https://lookup.usegis.org/#54-1990167): Rancho Vista Ave
+- [1990168](https://lookup.usegis.org/#54-1990168): Ave 247, Chestnut Ave and Redwood Ave
+- [1990169](https://lookup.usegis.org/#54-1990169): Rd 214, Sequoia Ave and W Palm Ave
+- [1990172](https://lookup.usegis.org/#54-1990172): Lindsay, near Page Ave and Lafayette Ave
+- [1990173](https://lookup.usegis.org/#54-1990173): Hillcrest Dr, N Harvard Ave and N Foothill Ave
+- [1990174](https://lookup.usegis.org/#54-1990174): E Fir St
+- [1990175](https://lookup.usegis.org/#54-1990175): Along I Ave and Foothill Ave
+- [1990176](https://lookup.usegis.org/#54-1990176): Strathmore St
+- [1990177](https://lookup.usegis.org/#54-1990177): El Rancho, near Hall Ave
+- [1990178](https://lookup.usegis.org/#54-1990178): El Rancho, near Holmes St and E Fir St
+- [1990179](https://lookup.usegis.org/#54-1990179): Along N Strathmore Ave
+- [1990181](https://lookup.usegis.org/#54-1990181): N Strathmore Ave
+- [1990182](https://lookup.usegis.org/#54-1990182): N Strathmore Ave and Strathmore St
+- [1990183](https://lookup.usegis.org/#54-1990183): Near E Tulare Rd
+- [1990184](https://lookup.usegis.org/#54-1990184): N Strathmore Ave and Ave 232
+- [1990185](https://lookup.usegis.org/#54-1990185): Round Valley Dr, Ave 230 and E Apricot Ave
+- [1990186](https://lookup.usegis.org/#54-1990186): Plum Ave, Ave 234 and Ave 236
+- [1990187](https://lookup.usegis.org/#54-1990187): Rd 258
+- [1990188](https://lookup.usegis.org/#54-1990188): Holworthy Dr, Ave 220 and 2nd Ave
+- [1990190](https://lookup.usegis.org/#54-1990190): Peach Ave, Rd 242 and Pear Ave
+- [1990191](https://lookup.usegis.org/#54-1990191): E Honolulu St
+- [1990192](https://lookup.usegis.org/#54-1990192): Apple Ave, Peach Ave and Rd 242
+- [1990193](https://lookup.usegis.org/#54-1990193): E Lindmore St, Rd 236 and Round Valley Dr
+- [1990194](https://lookup.usegis.org/#54-1990194): Along Ave 226
+- [1990195](https://lookup.usegis.org/#54-1990195): Peach Ave, Rd 242 and Ave 226
+- [1990198](https://lookup.usegis.org/#54-1990198): Near Ave 220
+- [1990199](https://lookup.usegis.org/#54-1990199): Along Rd 252 and B Ave
+- [1990200](https://lookup.usegis.org/#54-1990200): Adams Ave, B Ave and Rd 252
+- [1990201](https://lookup.usegis.org/#54-1990201): Ave 216, 2nd Ave and Citrus St
+- [1990203](https://lookup.usegis.org/#54-1990203): Along D Ave and Rd 244
+- [1990204](https://lookup.usegis.org/#54-1990204): D Ave, Ave 220 and E Waddell St
+- [1990205](https://lookup.usegis.org/#54-1990205): 1st Ave, Ave 224 and E Lindmore St
+- [1990206](https://lookup.usegis.org/#54-1990206): Ave 220, E Waddell St and 2nd Ave
+- [1990207](https://lookup.usegis.org/#54-1990207): Ave 220, E Waddell St and S Foothill Ave
+- [1990208](https://lookup.usegis.org/#54-1990208): E Lindmore St, E Honolulu St and Round Valley Dr
+- [1990209](https://lookup.usegis.org/#54-1990209): 1st Ave, Valencia St and Ave 224
+- [1990210](https://lookup.usegis.org/#54-1990210): Co Hwy J29, Co Rd J29 and E Lindmore St
+- [1990211](https://lookup.usegis.org/#54-1990211): Lindsay Blvd, E Citrus St and Rd 216
+- [1990212](https://lookup.usegis.org/#54-1990212): Lindsay, near Lindsay Blvd and W Lindmore St
+- [1990213](https://lookup.usegis.org/#54-1990213): Lindsay, near S Fremont Dr and Canna Ave
+- [1990214](https://lookup.usegis.org/#54-1990214): Lindsay, near W Mariposa St and Ave 228
+- [1990215](https://lookup.usegis.org/#54-1990215): Bardsley Ave, Webb Ave and Violet Ave
+- [1990216](https://lookup.usegis.org/#54-1990216): 1st Ave, T Ave and Ave 224
+- [1990217](https://lookup.usegis.org/#54-1990217): E Prosperity Ave, Prosperity Ave and Ave 240
+- [1990218](https://lookup.usegis.org/#54-1990218): Co Hwy J15
+- [1990219](https://lookup.usegis.org/#54-1990219): Along Ave 208 and 5th Ave
+- [1990220](https://lookup.usegis.org/#54-1990220): Near 5th Ave
+- [1990221](https://lookup.usegis.org/#54-1990221): Ave 212, 4th Ave and Rd 184
+- [1990222](https://lookup.usegis.org/#54-1990222): Ave 218, W Waddell St and Lilac Ave
+- [1990223](https://lookup.usegis.org/#54-1990223): W Citrus Ave, W Citrus St and 3rd Ave
+- [1990224](https://lookup.usegis.org/#54-1990224): E Citrus St, Hall Ave and Co Rd J29
+- [1990225](https://lookup.usegis.org/#54-1990225): El Mirador Hwy, Ave 212 and Rd 244
+- [1990226](https://lookup.usegis.org/#54-1990226): C Ave, B Ave and Rd 248
+- [1990227](https://lookup.usegis.org/#54-1990227): El Mirador Hwy, 3rd Ave and Citrus St
+- [1990228](https://lookup.usegis.org/#54-1990228): Adams Ave, Rd 254 and B Ave
+- [1990229](https://lookup.usegis.org/#54-1990229): Adams Ave, B Ave and Rd 254
+- [1990230](https://lookup.usegis.org/#54-1990230): Rd 250, El Mirador Hwy and C Ave
+- [1990231](https://lookup.usegis.org/#54-1990231): 5th Ave and Ave 208
+- [1990233](https://lookup.usegis.org/#54-1990233): S Strathmore Ave, 6th Ave and Ave 204
+- [1990235](https://lookup.usegis.org/#54-1990235): 7th Ave and Rd 244
+- [1990236](https://lookup.usegis.org/#54-1990236): Along Ave 204 and 6th Ave
+- [1990237](https://lookup.usegis.org/#54-1990237): Ave 200, C Ave and Rd 250
+- [1990238](https://lookup.usegis.org/#54-1990238): Near Ave 200
+- [1990239](https://lookup.usegis.org/#54-1990239): Rd 254, Frazier Hwy and Lynch Dr
+- [1990240](https://lookup.usegis.org/#54-1990240): Ave 196
+- [1990241](https://lookup.usegis.org/#54-1990241): Co Rd J28 and D Ave
+- [1990242](https://lookup.usegis.org/#54-1990242): Rd 244
+- [1990243](https://lookup.usegis.org/#54-1990243): 9th Ave and Strathmore Rd
+- [1990244](https://lookup.usegis.org/#54-1990244): Near Frazier Hwy
+- [1990245](https://lookup.usegis.org/#54-1990245): F Ave and Ave 196
+- [1990246](https://lookup.usegis.org/#54-1990246): Ave 192, 9th Ave and Strathmore Rd
+- [1990247](https://lookup.usegis.org/#54-1990247): D Ave, Ave 188 and Rd 236
+- [1990248](https://lookup.usegis.org/#54-1990248): Along Ave 190
+- [1990249](https://lookup.usegis.org/#54-1990249): Near Rd 236
+- [1990250](https://lookup.usegis.org/#54-1990250): Ave 190, F Ave and Ave 188
+- [1990251](https://lookup.usegis.org/#54-1990251): Along Ave 190 and Ave 192
+- [1990252](https://lookup.usegis.org/#54-1990252): 9th Ave, Rd 234 and 8th Ave
+- [1990253](https://lookup.usegis.org/#54-1990253): Newcomb Dr, Orange Belt Dr and Ave 188
+- [1990254](https://lookup.usegis.org/#54-1990254): H Ave, Rd 228 and Olive Dr
+- [1990255](https://lookup.usegis.org/#54-1990255): Strathmore, near H Ave and 9th Ave
+- [1990256](https://lookup.usegis.org/#54-1990256): Strathmore, near Co Hwy J29 and 9th Ave
+- [1990257](https://lookup.usegis.org/#54-1990257): Strathmore, near Rea and Rea Rd
+- [1990258](https://lookup.usegis.org/#54-1990258): Strathmore, along Co Rd J29 and Ave 194
+- [1990259](https://lookup.usegis.org/#54-1990259): Strathmore, near Co Rd J29 and H Ave
+- [1990260](https://lookup.usegis.org/#54-1990260): New State Hwy 65, Westwood St and I Ave
+- [1990261](https://lookup.usegis.org/#54-1990261): Along 9th Ave and Westwood St
+- [1990263](https://lookup.usegis.org/#54-1990263): Strathmore, along Westwood St and Rd 224
+- [1990264](https://lookup.usegis.org/#54-1990264): Ave 194
+- [1990265](https://lookup.usegis.org/#54-1990265): Strathmore, near 8th Ave and Ave 194
+- [1990266](https://lookup.usegis.org/#54-1990266): Strathmore, near Richardson Rd and 8th Ave
+- [1990267](https://lookup.usegis.org/#54-1990267): Strathmore, near Taylor Rd and Rd 231
+- [1990268](https://lookup.usegis.org/#54-1990268): Strathmore, near Avenue 196 Tay St and Tay Street Avenue 196
+- [1990269](https://lookup.usegis.org/#54-1990269): Strathmore, near H Ave and Rd 228
+- [1990270](https://lookup.usegis.org/#54-1990270): Strathmore, along H Ave and Rd 228
+- [1990271](https://lookup.usegis.org/#54-1990271): Strathmore, along Co Rd J28
+- [1990272](https://lookup.usegis.org/#54-1990272): Co Rd J28, Ave 196 and Westwood St
+- [1990273](https://lookup.usegis.org/#54-1990273): Along Rd 226
+- [1990274](https://lookup.usegis.org/#54-1990274): Strathmore, near Guthrie Dr and Ave 197
+- [1990275](https://lookup.usegis.org/#54-1990275): Strathmore, near Frazier Hwy
+- [1990276](https://lookup.usegis.org/#54-1990276): Strathmore, near Ave 196
+- [1990277](https://lookup.usegis.org/#54-1990277): Strathmore, near Rd 232
+- [1990278](https://lookup.usegis.org/#54-1990278): Strathmore, near Rd 232
+- [1990279](https://lookup.usegis.org/#54-1990279): Strathmore, near Ave 198
+- [1990280](https://lookup.usegis.org/#54-1990280): Strathmore, near Harper Ave and Preston Ave
+- [1990281](https://lookup.usegis.org/#54-1990281): Strathmore, near Westwood St and I Ave
+- [1990282](https://lookup.usegis.org/#54-1990282): Strathmore, near Co Rd J29
+- [1990283](https://lookup.usegis.org/#54-1990283): Strathmore, near Rd 230
+- [1990284](https://lookup.usegis.org/#54-1990284): 7th Ave and Ave 200
+- [1990285](https://lookup.usegis.org/#54-1990285): El Mirador Hwy, Ave 212 and Rd 232
+- [1990286](https://lookup.usegis.org/#54-1990286): Westwood St, I Ave and Rd 224
+- [1990287](https://lookup.usegis.org/#54-1990287): Co Hwy J29, S Strathmore Ave and Orange Belt Dr
+- [1990288](https://lookup.usegis.org/#54-1990288): 5th Ave, Co Hwy J29 and Harvard Ave
+- [1990289](https://lookup.usegis.org/#54-1990289): Meredith Dr, Ave 206 and Rd 222
+- [1990290](https://lookup.usegis.org/#54-1990290): Strathmore, near Frazier Hwy and Rd 222
+- [1990291](https://lookup.usegis.org/#54-1990291): Near Ave 200
+- [1990292](https://lookup.usegis.org/#54-1990292): Ave 212
+- [1990293](https://lookup.usegis.org/#54-1990293): Along Rd 196 and Cairns Ave
+- [1990294](https://lookup.usegis.org/#54-1990294): Ave 208, Ave 212 and Cairns Ave
+- [1990295](https://lookup.usegis.org/#54-1990295): 5th Ave, Belmont Rd and 4th Ave
+- [1990296](https://lookup.usegis.org/#54-1990296): Rd 173, V Ave and 5th Ave
+- [1990297](https://lookup.usegis.org/#54-1990297): Ave 200
+- [1990298](https://lookup.usegis.org/#54-1990298): Strathmore Rd, Fifth Standard Paralell S and Ave 192
+- [1990299](https://lookup.usegis.org/#54-1990299): Ave 198 and Rd 164
+- [1990300](https://lookup.usegis.org/#54-1990300): Strathmore Rd, Fifth Standard Paralell S and Ave 192
+- [1990301](https://lookup.usegis.org/#54-1990301): U Ave, 7th Ave and Ave 200
+- [1990302](https://lookup.usegis.org/#54-1990302): Oklahoma Ave, 8th Ave and Rd 186
+- [1990303](https://lookup.usegis.org/#54-1990303): Heber Ave, Ave 206 and Ave 202
+- [1990304](https://lookup.usegis.org/#54-1990304): Ave 196, Ave 204 and Co Hwy J27
+- [1990305](https://lookup.usegis.org/#54-1990305): S Spruce Ave, 5th Ave and Rd 204
+- [1990306](https://lookup.usegis.org/#54-1990306): 6th Ave, N Ave and Ave 204
+- [1990307](https://lookup.usegis.org/#54-1990307): L Ave, M Ave and 7th Ave
+- [1990308](https://lookup.usegis.org/#54-1990308): Along Co Rd J28 and N Ave
+- [1990309](https://lookup.usegis.org/#54-1990309): Plainview, near Cairns Ave and 9th Ave
+- [1990310](https://lookup.usegis.org/#54-1990310): Plainview, near Strathmore Rd and Ave 192
+- [1990311](https://lookup.usegis.org/#54-1990311): Plainview, near Ave 195
+- [1990312](https://lookup.usegis.org/#54-1990312): Plainview, near Vista Ave
+- [1990313](https://lookup.usegis.org/#54-1990313): Plainview, near Ave 195 and Oklahoma Ave
+- [1990314](https://lookup.usegis.org/#54-1990314): Plainview, near 9th Ave and Rd 198
+- [1990315](https://lookup.usegis.org/#54-1990315): Frazier Hwy, P Ave and Rd 200
+- [1990316](https://lookup.usegis.org/#54-1990316): Co Rd J28, 9th Ave and Ave 196
+- [1990317](https://lookup.usegis.org/#54-1990317): Strathmore Rd, Ave 192 and Ave 196
+- [1990318](https://lookup.usegis.org/#54-1990318): Olive Dr, Ave 188 and Welcome Ave
+- [1990319](https://lookup.usegis.org/#54-1990319): Along Rockford Ave and S Spruce Ave
+- [1990320](https://lookup.usegis.org/#54-1990320): S Spruce Ave and Rd 204
+- [1990321](https://lookup.usegis.org/#54-1990321): Plainview, near P Ave and Oettle Grade
+- [1990322](https://lookup.usegis.org/#54-1990322): Welcome Ave, Co Hwy J-27 and R Ave
+- [1990323](https://lookup.usegis.org/#54-1990323): T Ave and Rd 180
+- [1990324](https://lookup.usegis.org/#54-1990324): Ave 188
+- [1990325](https://lookup.usegis.org/#54-1990325): Bliss Ln, Co Hwy J15 and Welcome Ave
+- [1990326](https://lookup.usegis.org/#54-1990326): Ave 184, Woodville Rd and Welcome Ave
+- [1990327](https://lookup.usegis.org/#54-1990327): Along Rd 200 and P Ave
+- [1990328](https://lookup.usegis.org/#54-1990328): P Ave and Rd 200
+- [1990329](https://lookup.usegis.org/#54-1990329): Ave 180
+- [1990330](https://lookup.usegis.org/#54-1990330): Welcome Ave, S Spruce Ave and Ave 184
+- [1990331](https://lookup.usegis.org/#54-1990331): Rd 216
+- [1990332](https://lookup.usegis.org/#54-1990332): Rd 216
+- [1990333](https://lookup.usegis.org/#54-1990333): Rd 216
+- [1990334](https://lookup.usegis.org/#54-1990334): Ave 180, Rockford Ave and Alta Robles Ave
+- [1990335](https://lookup.usegis.org/#54-1990335): Ave 180
+- [1990336](https://lookup.usegis.org/#54-1990336): Alta Robles Ave, Ave 176 and Rd 204
+- [1990337](https://lookup.usegis.org/#54-1990337): Rd 202
+- [1990338](https://lookup.usegis.org/#54-1990338): Ave 180
+- [1990339](https://lookup.usegis.org/#54-1990339): Alta Robles Ave and Ave 176
+- [1990342](https://lookup.usegis.org/#54-1990342): Woodville Rd, Rd 184 and Rd 180
+- [1990343](https://lookup.usegis.org/#54-1990343): Ave 180 and Rd 172
+- [1990344](https://lookup.usegis.org/#54-1990344): Near Rd 168
+- [1990346](https://lookup.usegis.org/#54-1990346): Bliss Ln, Cloverdale and Ave 168
+- [1990347](https://lookup.usegis.org/#54-1990347): Ave 172 and Ave 176
+- [1990348](https://lookup.usegis.org/#54-1990348): Woodville
+- [1990349](https://lookup.usegis.org/#54-1990349): Woodville, near Cloverdale Rd and South Ave
+- [1990351](https://lookup.usegis.org/#54-1990351): Woodville, near Ave 172
+- [1990352](https://lookup.usegis.org/#54-1990352): Woodville, near Camara Ln and Rd 164
+- [1990354](https://lookup.usegis.org/#54-1990354): Woodville, near Hudson Ave and Ave 167
+- [1990355](https://lookup.usegis.org/#54-1990355): Woodville, near Fulton St and Reed Ave
+- [1990357](https://lookup.usegis.org/#54-1990357): Woodville, near Ave 167 and Oak Ave
+- [1990358](https://lookup.usegis.org/#54-1990358): Ave 166
+- [1990359](https://lookup.usegis.org/#54-1990359): Woodville, near Rd 168
+- [1990360](https://lookup.usegis.org/#54-1990360): Rd 168
+- [1990361](https://lookup.usegis.org/#54-1990361): Woodville, near Rd 168
+- [1990362](https://lookup.usegis.org/#54-1990362): Woodville
+- [1990363](https://lookup.usegis.org/#54-1990363): Ave 168, Woodville Rd and Rd 176
+- [1990364](https://lookup.usegis.org/#54-1990364): Woodville Farm Labor Camp, near Acacia Dr and Ave 160
+- [1990365](https://lookup.usegis.org/#54-1990365): Rd 192, Oettle Grade and Co Hwy J27
+- [1990366](https://lookup.usegis.org/#54-1990366): Alta Robles Ave, Ave 172 and Ave 176
+- [1990367](https://lookup.usegis.org/#54-1990367): Jarrard Ave and Rd 204
+- [1990368](https://lookup.usegis.org/#54-1990368): Jarrard Ave, Ave 164 and Rd 204
+- [1990369](https://lookup.usegis.org/#54-1990369): Ave 168 and Rd 200
+- [1990370](https://lookup.usegis.org/#54-1990370): Jarrard Ave and Ave 168
+- [1990371](https://lookup.usegis.org/#54-1990371): Ave 164 and Tule River
+- [1990372](https://lookup.usegis.org/#54-1990372): Tule River
+- [1990373](https://lookup.usegis.org/#54-1990373): Madland Dr, Drive 208 and Tule River
+- [1990374](https://lookup.usegis.org/#54-1990374): Near Rd 200
+- [1990375](https://lookup.usegis.org/#54-1990375): Poplar-Cotton Center, near Oettle Grade and Olive St
+- [1990376](https://lookup.usegis.org/#54-1990376): Along Ave 160 and Co Hwy J27
+- [1990377](https://lookup.usegis.org/#54-1990377): Ave 158 and Rd 182
+- [1990378](https://lookup.usegis.org/#54-1990378): Rd 184
+- [1990379](https://lookup.usegis.org/#54-1990379): Ave 160, Rd 176 and Rd 172
+- [1990380](https://lookup.usegis.org/#54-1990380): Woodville Rd
+- [1990381](https://lookup.usegis.org/#54-1990381): Olive St, Rd 168 and Rd 160
+- [1990382](https://lookup.usegis.org/#54-1990382): Ave 124
+- [1990383](https://lookup.usegis.org/#54-1990383): Macomber Rd, 120 Ave and Rd 164
+- [1990384](https://lookup.usegis.org/#54-1990384): Ave 128, Ave 124 and Hesse Rd
+- [1990385](https://lookup.usegis.org/#54-1990385): Rd 168
+- [1990386](https://lookup.usegis.org/#54-1990386): Hesse Rd, Rd 184 and Ave 124
+- [1990387](https://lookup.usegis.org/#54-1990387): Macomber Rd
+- [1990388](https://lookup.usegis.org/#54-1990388): Oettle Grade, Co Hwy J27 and Hesse Rd
+- [1990389](https://lookup.usegis.org/#54-1990389): Rd 206, Rd 202 and Hesse Ave
+- [1990390](https://lookup.usegis.org/#54-1990390): Teapot Dome Ave
+- [1990391](https://lookup.usegis.org/#54-1990391): Near Macomber Rd
+- [1990392](https://lookup.usegis.org/#54-1990392): Rd 192 and Ave 132
+- [1990393](https://lookup.usegis.org/#54-1990393): W Scranton Ave and Ave 136
+- [1990394](https://lookup.usegis.org/#54-1990394): Ave 148 and Rd 200
+- [1990395](https://lookup.usegis.org/#54-1990395): Highway 190 and Rd 196
+- [1990396](https://lookup.usegis.org/#54-1990396): Along Oettle Grade and Rd 200
+- [1990397](https://lookup.usegis.org/#54-1990397): Poplar-Cotton Center, near Oettle Grade and Co Hwy J27
+- [1990399](https://lookup.usegis.org/#54-1990399): Poplar-Cotton Center
+- [1990400](https://lookup.usegis.org/#54-1990400): Ave 152, W Scranton Ave and Ave 136
+- [1990401](https://lookup.usegis.org/#54-1990401): Poplar-Cotton Center
+- [1990402](https://lookup.usegis.org/#54-1990402): Poplar-Cotton Center, near State Hwy 190
+- [1990403](https://lookup.usegis.org/#54-1990403): Poplar-Cotton Center, near State Hwy 190
+- [1990404](https://lookup.usegis.org/#54-1990404): Poplar-Cotton Center, near Cook St
+- [1990405](https://lookup.usegis.org/#54-1990405): Along Rd 194
+- [1990406](https://lookup.usegis.org/#54-1990406): Poplar-Cotton Center, near Rd 194
+- [1990409](https://lookup.usegis.org/#54-1990409): Poplar-Cotton Center, near Cook St and Wilson Ln
+- [1990410](https://lookup.usegis.org/#54-1990410): Along Rd 196
+- [1990411](https://lookup.usegis.org/#54-1990411): Along Rd 193
+- [1990412](https://lookup.usegis.org/#54-1990412): Poplar-Cotton Center, near Tobias Rd and Rd 193
+- [1990413](https://lookup.usegis.org/#54-1990413): Poplar-Cotton Center, near Rd 191 and Kilroy Rd
+- [1990414](https://lookup.usegis.org/#54-1990414): Poplar-Cotton Center, near Ave 145
+- [1990415](https://lookup.usegis.org/#54-1990415): Poplar-Cotton Center, near Walker and Tule Ave
+- [1990418](https://lookup.usegis.org/#54-1990418): Poplar-Cotton Center, along Ave 146
+- [1990419](https://lookup.usegis.org/#54-1990419): Rd 196
+- [1990420](https://lookup.usegis.org/#54-1990420): Along Olive St
+- [1990421](https://lookup.usegis.org/#54-1990421): Poplar-Cotton Center, near Ave 148
+- [1990422](https://lookup.usegis.org/#54-1990422): Poplar-Cotton Center, near Ave 151
+- [1990423](https://lookup.usegis.org/#54-1990423): Along Ave 150
+- [1990424](https://lookup.usegis.org/#54-1990424): Poplar-Cotton Center, near Co Hwy J27
+- [1990425](https://lookup.usegis.org/#54-1990425): Poplar-Cotton Center, near Ave 151 and Ave 150
+- [1990426](https://lookup.usegis.org/#54-1990426): Along Ave 150
+- [1990427](https://lookup.usegis.org/#54-1990427): Along Ave 150
+- [1990428](https://lookup.usegis.org/#54-1990428): Poplar-Cotton Center
+- [1990429](https://lookup.usegis.org/#54-1990429): Poplar-Cotton Center, near Ave 151
+- [1990430](https://lookup.usegis.org/#54-1990430): Poplar-Cotton Center
+- [1990431](https://lookup.usegis.org/#54-1990431): Poplar-Cotton Center, along Oettle Grade
+- [1990432](https://lookup.usegis.org/#54-1990432): Poplar-Cotton Center
+- [1990433](https://lookup.usegis.org/#54-1990433): Poplar-Cotton Center, near Rd 184
+- [1990434](https://lookup.usegis.org/#54-1990434): Ave 208 and Highway 65
+- [1990435](https://lookup.usegis.org/#54-1990435): Tower Rd, Lipson Ave and Oak Ranch Dr
+- [1990436](https://lookup.usegis.org/#54-1990436): Turney Ave, Ave 180 and Rd 220
+- [1990437](https://lookup.usegis.org/#54-1990437): Ave 334, Rd 248 and Ave 326
+- [1990438](https://lookup.usegis.org/#54-1990438): Near Ave 324
+- [1990439](https://lookup.usegis.org/#54-1990439): Fritz Dr
+- [1990440](https://lookup.usegis.org/#54-1990440): Rd 176 and Ave 120
+- [1990442](https://lookup.usegis.org/#54-1990442): Near Ave 256
+- [1990444](https://lookup.usegis.org/#54-1990444): Along S Spruce Rd
+- [1990445](https://lookup.usegis.org/#54-1990445): E List Ave
+- [1990446](https://lookup.usegis.org/#54-1990446): Near S Kaweah Ave
+- [1990447](https://lookup.usegis.org/#54-1990447): Exeter, near Tuohy Ave and W Glaze Ave
+- [1990448](https://lookup.usegis.org/#54-1990448): Ave 216
+- [1990449](https://lookup.usegis.org/#54-1990449): T Ave, 6th Ave and Rd 180
+- [1990450](https://lookup.usegis.org/#54-1990450): Poppy Ave, Rd 203 and Magnolia Ave
+- [1990451](https://lookup.usegis.org/#54-1990451): Poppy Ave and Rd 203
+- [1990452](https://lookup.usegis.org/#54-1990452): C Ave, Rd 248 and Rd 246
+- [1990453](https://lookup.usegis.org/#54-1990453): Farmersville, near Co Hwy J20 and Visalia 280 Ave
+- [1990454](https://lookup.usegis.org/#54-1990454): Ave 216 and 3rd Ave
+- [1990456](https://lookup.usegis.org/#54-1990456): Rd 201, Rose Ave and W Hermosa St
+- [1990457](https://lookup.usegis.org/#54-1990457): T Ave and Rd 180
+- [1990458](https://lookup.usegis.org/#54-1990458): Sycamore Ave, Rd 258 and Rd 200
+- [1990459](https://lookup.usegis.org/#54-1990459): Ave 260, Ave 258 and Rd 208
+- [1990460](https://lookup.usegis.org/#54-1990460): Apple Ave and Rd 238
+- [1990461](https://lookup.usegis.org/#54-1990461): F Ave, E Waddell St and 2nd Ave
+- [1990462](https://lookup.usegis.org/#54-1990462): F Ave, D Ave and 6th Ave
+- [1990463](https://lookup.usegis.org/#54-1990463): Rd 232
+- [1990464](https://lookup.usegis.org/#54-1990464): Frazier Hwy and Rd 236
+- [1990465](https://lookup.usegis.org/#54-1990465): Ave 295D, W Marinette Ave and N Anderson
+- [1990466](https://lookup.usegis.org/#54-1990466): 10th Ave E, Ave 295E and N Anderson Rd
+- [1990468](https://lookup.usegis.org/#54-1990468): Foothill Rd, Foothill Ave and Ave 250
+- [1990469](https://lookup.usegis.org/#54-1990469): Lemon Cove, near Ave 334 and Kaweah River
+- [1990470](https://lookup.usegis.org/#54-1990470): Lemon Cove, near Sandidge Rd and Ave 330
+- [1990471](https://lookup.usegis.org/#54-1990471): Along Yokohl Dr and M-296
+- [1990472](https://lookup.usegis.org/#54-1990472): Along Fritz Dr
+- [1990473](https://lookup.usegis.org/#54-1990473): Hamilton Dr, Hill Dr and Vails Dr
+- [1990474](https://lookup.usegis.org/#54-1990474): Near Highway 198
+- [1990475](https://lookup.usegis.org/#54-1990475): Lindsay, near Cedar Ave and N Spruce Ave
+- [1990476](https://lookup.usegis.org/#54-1990476): M Ave, N Ave and Rd 212
+- [1990477](https://lookup.usegis.org/#54-1990477): Near 9th Ave
+- [1990478](https://lookup.usegis.org/#54-1990478): Ave 172, Jarrard Ave and Rd 204
+- [1990479](https://lookup.usegis.org/#54-1990479): Rd 246, 6th Ave and Ave 204
+- [1990480](https://lookup.usegis.org/#54-1990480): Ave 192
+- [1990481](https://lookup.usegis.org/#54-1990481): McAuliff Rd, Ave 313 and 148 Rd
+- [1990482](https://lookup.usegis.org/#54-1990482): Highway 216
+- [1990484](https://lookup.usegis.org/#54-1990484): Along Westwood St and Rd 224
+- [1990485](https://lookup.usegis.org/#54-1990485): Near Ave 196
+- [1990486](https://lookup.usegis.org/#54-1990486): Gordon Dr, Gray Dr and Jim Dr
+- [1990487](https://lookup.usegis.org/#54-1990487): Farmersville Blvd and Highway 137
+- [1990490](https://lookup.usegis.org/#54-1990490): Highway 137
+- [1990492](https://lookup.usegis.org/#54-1990492): S Strathmore Ave and Round Valley Dr
+- [1990493](https://lookup.usegis.org/#54-1990493): Orange Belt Hwy and Rd 228
+- [1990494](https://lookup.usegis.org/#54-1990494): S Strathmore Ave, E Citrus St and 3rd Ave
+- [1990495](https://lookup.usegis.org/#54-1990495): Along Co Rd J29 and S Strathmore Ave
+- [1990496](https://lookup.usegis.org/#54-1990496): K Ave and Rd 220
+- [1990497](https://lookup.usegis.org/#54-1990497): 9th Ave and Westwood St
+- [1990498](https://lookup.usegis.org/#54-1990498): Olive Dr
+- [2051001](https://lookup.usegis.org/#54-2051001): Tulare, near Clinton Ave and Enterprise St
+- [2051002](https://lookup.usegis.org/#54-2051002): Tulare, along Rd 84 and Enterprise St
+- [2051004](https://lookup.usegis.org/#54-2051004): Tulare, along Enterprise St and Ave 208
+- [2051005](https://lookup.usegis.org/#54-2051005): Tulare, near La Dawna St and Martinho Ave
+- [2051006](https://lookup.usegis.org/#54-2051006): Tulare, near S E St and Lemonwood Ave
+- [2051007](https://lookup.usegis.org/#54-2051007): Tulare, near 88 Rd and Rd 84
+- [2051008](https://lookup.usegis.org/#54-2051008): Tulare, near Marin St and Mendocino St S
+- [2051010](https://lookup.usegis.org/#54-2051010): Santa Fe Trl
+- [2051011](https://lookup.usegis.org/#54-2051011): Tulare, near S Pratt St and W Paige Ave
+- [2051012](https://lookup.usegis.org/#54-2051012): Tulare, near S Enterprise St and Ave 216
+- [2051013](https://lookup.usegis.org/#54-2051013): Tulare, near Madalyn Ave and Santa Cruz Dr
+- [2051014](https://lookup.usegis.org/#54-2051014): Tulare, near W Bardsley Ave and W Paige Ave
+- [2051015](https://lookup.usegis.org/#54-2051015): Tulare, near S Larkin St and W Owens Ave
+- [2051016](https://lookup.usegis.org/#54-2051016): Tulare, near W Alpine Pl and W Alpine Ave
+- [2051017](https://lookup.usegis.org/#54-2051017): Tulare, near W Prosperity Ave
+- [2051018](https://lookup.usegis.org/#54-2051018): Tulare, near Yellowstone St and White St
+- [2051019](https://lookup.usegis.org/#54-2051019): Tulare, near S Howard St and S Santa Clara St
+- [2051020](https://lookup.usegis.org/#54-2051020): Tulare, near S Warren St and S Lansing St
+- [2051021](https://lookup.usegis.org/#54-2051021): Along W Prosperity Ave
+- [2051022](https://lookup.usegis.org/#54-2051022): Tulare, along Killette Rd
+- [2051023](https://lookup.usegis.org/#54-2051023): Tulare
+- [2051024](https://lookup.usegis.org/#54-2051024): Tulare, near W Tulare Ave
+- [2051025](https://lookup.usegis.org/#54-2051025): Along 88 Rd
+- [2051026](https://lookup.usegis.org/#54-2051026): Tulare, near Justice Ave and Potomac St
+- [2051027](https://lookup.usegis.org/#54-2051027): Tulare, near Tulare Dr and W Cross Ave
+- [2051028](https://lookup.usegis.org/#54-2051028): Tulare, near Randle Ct and N Haven Ct
+- [2051029](https://lookup.usegis.org/#54-2051029): Tulare, near Olema Ave and Topanga St
+- [2052001](https://lookup.usegis.org/#54-2052001): Tulare, near N E St and W Cross Ave
+- [2052002](https://lookup.usegis.org/#54-2052002): Tulare, near N J St and N E St
+- [2052003](https://lookup.usegis.org/#54-2052003): Tulare, near W Owens Ave and S E St
+- [2052004](https://lookup.usegis.org/#54-2052004): Tulare, near W Kern Ave and W Tulare St
+- [2052005](https://lookup.usegis.org/#54-2052005): Tulare, near W Cross Ave and W Maple Ave
+- [2052006](https://lookup.usegis.org/#54-2052006): Tulare, near W Prosperity Ave
+- [2052007](https://lookup.usegis.org/#54-2052007): Tulare, near Atwood Dr and N Atwood Dr
+- [2052008](https://lookup.usegis.org/#54-2052008): Tulare, near S G St and S F St
+- [2052009](https://lookup.usegis.org/#54-2052009): Tulare, near W King Ave and W San Joaquin Ave
+- [2052010](https://lookup.usegis.org/#54-2052010): Tulare, near S B St and W Kern Ave
+- [2052011](https://lookup.usegis.org/#54-2052011): Tulare, near N I St and N J St
+- [2052012](https://lookup.usegis.org/#54-2052012): Tulare, near S G St and S F St
+- [2052013](https://lookup.usegis.org/#54-2052013): Tulare, near N Petaluma St and Belmont St
+- [2052015](https://lookup.usegis.org/#54-2052015): Tulare, near Russell Ave and Northridge St
+- [2052016](https://lookup.usegis.org/#54-2052016): Tulare, near W Prosperity Ave and N A St
+- [2052017](https://lookup.usegis.org/#54-2052017): Tulare, near N I St and W San Joaquin Ave
+- [2052018](https://lookup.usegis.org/#54-2052018): Tulare, near S H St and Highway 137
+- [2052019](https://lookup.usegis.org/#54-2052019): Tulare, near W Kern Ave and W Tulare St
+- [2052020](https://lookup.usegis.org/#54-2052020): Tulare, near S J St and W Kern St
+- [2052021](https://lookup.usegis.org/#54-2052021): Tulare, near Welch Dr and N Beatrice Dr
+- [2052022](https://lookup.usegis.org/#54-2052022): Tulare, near Grove Dr and Hartley Ct
+- [2052023](https://lookup.usegis.org/#54-2052023): Tulare, near N J St and Serr Ct
+- [2052024](https://lookup.usegis.org/#54-2052024): Tulare, near Alcott St and W Lynn Ave
+- [2052025](https://lookup.usegis.org/#54-2052025): Tulare, near W Cartmill Ave and M St
+- [2052026](https://lookup.usegis.org/#54-2052026): Tulare, along W Cartmill Ave and N Oaks St
+- [2053001](https://lookup.usegis.org/#54-2053001): Tulare, near Olson Ave and S K St
+- [2053002](https://lookup.usegis.org/#54-2053002): Tulare, near S K St
+- [2053003](https://lookup.usegis.org/#54-2053003): Tulare, near E Rankin Rd and S K St
+- [2053005](https://lookup.usegis.org/#54-2053005): Tulare, near E Foster Dr and Holliday St
+- [2053006](https://lookup.usegis.org/#54-2053006): Tulare, along State Hwy 99 N
+- [2053007](https://lookup.usegis.org/#54-2053007): Tulare, near Industrial Ave and S K St
+- [2053008](https://lookup.usegis.org/#54-2053008): Tulare, near Martin Luther King Jr Ave and E Elm Ave
+- [2053009](https://lookup.usegis.org/#54-2053009): Tulare, near S I St and E Paige Ave
+- [2053010](https://lookup.usegis.org/#54-2053010): Tulare, near Levin Ave and E Levin Ave
+- [2053011](https://lookup.usegis.org/#54-2053011): Tulare, near Tex Dr and Laspina St
+- [2053013](https://lookup.usegis.org/#54-2053013): Tulare, near Stockham Ave and Cardoza Dr
+- [2053014](https://lookup.usegis.org/#54-2053014): Tulare, near E Ventura Ave and E Inyo Ave
+- [2053015](https://lookup.usegis.org/#54-2053015): Tulare, near W Cedar Ave and S H St
+- [2053017](https://lookup.usegis.org/#54-2053017): Tulare, near E Owens Ave and E Owens St
+- [2053021](https://lookup.usegis.org/#54-2053021): Tulare, near S Whitney St and E Alpine Ave
+- [2053022](https://lookup.usegis.org/#54-2053022): Tulare, near S Cardoza St and Dayton St
+- [2053024](https://lookup.usegis.org/#54-2053024): Tulare, near E Cerritos Ave and S Balboa St
+- [2053025](https://lookup.usegis.org/#54-2053025): Tulare, near S Blackstone St and E Paige Ave
+- [2053027](https://lookup.usegis.org/#54-2053027): Tulare, near S L St and E Kern Ave
+- [2053028](https://lookup.usegis.org/#54-2053028): Tulare, near E Continental Ave and S Blackstone St
+- [2053029](https://lookup.usegis.org/#54-2053029): Tulare, near Hosfield Rd and Hosfield Dr
+- [2053030](https://lookup.usegis.org/#54-2053030): Tulare, along State Hwy 99 N
+- [2053031](https://lookup.usegis.org/#54-2053031): Tulare, near S K St
+- [2053032](https://lookup.usegis.org/#54-2053032): Tulare, near S N St and E Kern Ave
+- [2053033](https://lookup.usegis.org/#54-2053033): Tulare, near N Canby St and N Lane St
+- [2053034](https://lookup.usegis.org/#54-2053034): Tulare, near S Canby Ln and S Spruce St
+- [2053035](https://lookup.usegis.org/#54-2053035): Tulare, near Spruce St and Sunset Ave
+- [2053036](https://lookup.usegis.org/#54-2053036): Tulare, near S Blackstone Ave and Orange Cir
+- [2053037](https://lookup.usegis.org/#54-2053037): Tulare, near S Salida Pl and E Kern Ave
+- [2053038](https://lookup.usegis.org/#54-2053038): Tulare, near S Vista Ave and Magnolia St
+- [2053039](https://lookup.usegis.org/#54-2053039): Tulare, near Tahoe Ave and Tuolumne Ave
+- [2054001](https://lookup.usegis.org/#54-2054001): Tulare, near Bolton Ave and Dorset St
+- [2054002](https://lookup.usegis.org/#54-2054002): Tulare, near Diamante Dr and La Paloma Dr
+- [2054003](https://lookup.usegis.org/#54-2054003): Tulare, along Ave 248
+- [2054004](https://lookup.usegis.org/#54-2054004): Tulare, near Pso del Lago and Riesling St
+- [2054005](https://lookup.usegis.org/#54-2054005): Tulare, near E Prosperity Ave and Brentwood St
+- [2054006](https://lookup.usegis.org/#54-2054006): Tulare, near E Fairview Ave and E Richard Smith Ave
+- [2054007](https://lookup.usegis.org/#54-2054007): Tulare, near E Coelho Ave and N Jefferson St
+- [2054008](https://lookup.usegis.org/#54-2054008): Tulare, near E Finch Ave and E Boyer Dr
+- [2054009](https://lookup.usegis.org/#54-2054009): E Hillcrest Ave
+- [2054010](https://lookup.usegis.org/#54-2054010): Tulare, near Hillman St and E Merritt Ave
+- [2054011](https://lookup.usegis.org/#54-2054011): Tulare, near Horizon Dr
+- [2054012](https://lookup.usegis.org/#54-2054012): Tulare, near Retherford St and N Gem St
+- [2054013](https://lookup.usegis.org/#54-2054013): N Hillman St, Blackstone St and N Blackstone St
+- [2054014](https://lookup.usegis.org/#54-2054014): Tulare, near E Cartmill Ave and Retherford St
+- [2054015](https://lookup.usegis.org/#54-2054015): Tulare, near Rd 100
+- [2054016](https://lookup.usegis.org/#54-2054016): Tulare, near N Oaks St
+- [2054017](https://lookup.usegis.org/#54-2054017): Tulare, near N Adams St and Hoover Ave
+- [2054018](https://lookup.usegis.org/#54-2054018): Tulare, near Presidential Dr and N Oaks St
+- [2054019](https://lookup.usegis.org/#54-2054019): Tulare, near E Berkeley Ave and E Berkeley Dr
+- [2054020](https://lookup.usegis.org/#54-2054020): Tulare, near E Chevy Chase Dr and Cherry Ct
+- [2054021](https://lookup.usegis.org/#54-2054021): Tulare, near Chevy Chase St and Chevy Chase Dr
+- [2054022](https://lookup.usegis.org/#54-2054022): Tulare, near E Mercedes Ave and E Prosperity Ave
+- [2054023](https://lookup.usegis.org/#54-2054023): Tulare, near E Gannon Dr and N Dickran Dr
+- [2054024](https://lookup.usegis.org/#54-2054024): Tulare, near N Manor Dr and N N Pl
+- [2054025](https://lookup.usegis.org/#54-2054025): Tulare, near N Cherry St and N Gem St
+- [2054026](https://lookup.usegis.org/#54-2054026): Tulare, near N Cherry St and E Prosperity Ave
+- [2054027](https://lookup.usegis.org/#54-2054027): Tulare, near N Blackstone Ave and E Lyndale Dr
+- [2054028](https://lookup.usegis.org/#54-2054028): Tulare, near Auburn St and N Gem St
+- [2054029](https://lookup.usegis.org/#54-2054029): Tulare, near Manor St and N O St
+- [2054030](https://lookup.usegis.org/#54-2054030): Tulare, near N M St and N Pl
+- [2054031](https://lookup.usegis.org/#54-2054031): Tulare, near N N St and N M St
+- [2054032](https://lookup.usegis.org/#54-2054032): Tulare, near E San Joaquin St and N K St
+- [2054033](https://lookup.usegis.org/#54-2054033): Tulare, near N O St and E San Joaquin Ave
+- [2054034](https://lookup.usegis.org/#54-2054034): Tulare, near N Madden St and E King Ave
+- [2054035](https://lookup.usegis.org/#54-2054035): Tulare, near Academy Ave and E Pine Dr
+- [2054036](https://lookup.usegis.org/#54-2054036): Tulare, near E Sycamore Ave and Highway 137
+- [2054037](https://lookup.usegis.org/#54-2054037): Tulare, near M St and Congressional Ct
+- [2054039](https://lookup.usegis.org/#54-2054039): Tulare, near E King St and N O St
+- [2054040](https://lookup.usegis.org/#54-2054040): Tulare, near E Sycamore Ave
+- [2054041](https://lookup.usegis.org/#54-2054041): Tulare, near Bella Oaks Dr and Firestone Dr
+- [2055001](https://lookup.usegis.org/#54-2055001): Tulare, near Wagon Wheel Ave and McClure St
+- [2055002](https://lookup.usegis.org/#54-2055002): Tulare, near S Irwin St and E Bridger Ave
+- [2055003](https://lookup.usegis.org/#54-2055003): Tulare, near Goble Ct and Mt Whitney Ave
+- [2055004](https://lookup.usegis.org/#54-2055004): Tulare, near S Moraine St and S Latimer St
+- [2055005](https://lookup.usegis.org/#54-2055005): Tulare, near S Mark St and S Amber St
+- [2055006](https://lookup.usegis.org/#54-2055006): Tulare, near E Alpine Ave and S Kazarian St
+- [2055007](https://lookup.usegis.org/#54-2055007): Tulare, near S Aronian St and E Eastbrook Ave
+- [2055008](https://lookup.usegis.org/#54-2055008): Tulare, near S Silva St
+- [2055009](https://lookup.usegis.org/#54-2055009): Tulare, near N Laspina St and Lincoln St
+- [2055010](https://lookup.usegis.org/#54-2055010): Tulare, near Spyglass St and Muirfield Ave
+- [2055011](https://lookup.usegis.org/#54-2055011): Tulare, near Hoyt Ave and Ryan Ave
+- [2055012](https://lookup.usegis.org/#54-2055012): Tulare, near Seaside Ave and Bellport Ave
+- [2055013](https://lookup.usegis.org/#54-2055013): Tulare, near Alpine Ave and Kelty Meadow Ave
+- [2055014](https://lookup.usegis.org/#54-2055014): Tulare, along Morrison St and E Bardsley Ave
+- [2055015](https://lookup.usegis.org/#54-2055015): Tulare, near Tecopa Ave and Clover Meadow Ave
+- [2055016](https://lookup.usegis.org/#54-2055016): Tulare, near Windsong Dr and Roundhouse St
+- [2055017](https://lookup.usegis.org/#54-2055017): Tulare, near Softwind Dr and Brightside St
+- [2055019](https://lookup.usegis.org/#54-2055019): Tulare, near Jensen Rd and E Bardsley Ave
+- [2055020](https://lookup.usegis.org/#54-2055020): Tulare, near Oakmore St and Ave 228
+- [2055021](https://lookup.usegis.org/#54-2055021): Tulare, near S Oakmore St and Rd 124
+- [2055022](https://lookup.usegis.org/#54-2055022): E Prosperity Ave, Prosperity Ave and Ave 240
+- [2990000](https://lookup.usegis.org/#54-2990000): Along Rd 156
+- [2990001](https://lookup.usegis.org/#54-2990001): Near Rd 132
+- [2990002](https://lookup.usegis.org/#54-2990002): Caldwell Ave 260, Mariposa Ave and Oakdale Ave
+- [2990003](https://lookup.usegis.org/#54-2990003): Co Rd J15, Ave 256 and Rd 140
+- [2990004](https://lookup.usegis.org/#54-2990004): Oakdale Ave and Rd 132
+- [2990005](https://lookup.usegis.org/#54-2990005): Tulare, near E Oakdale Ave and E Pacific Ave
+- [2990006](https://lookup.usegis.org/#54-2990006): Tulare, near S Demaree St and Akers Rd
+- [2990007](https://lookup.usegis.org/#54-2990007): Rd 92B, E Oakdale Ave and Ave 264
+- [2990008](https://lookup.usegis.org/#54-2990008): J St
+- [2990009](https://lookup.usegis.org/#54-2990009): Co Rd 262, W Oakdale Ave and Tagus Blvd
+- [2990010](https://lookup.usegis.org/#54-2990010): Elster Ave, Killette Rd and N West St
+- [2990011](https://lookup.usegis.org/#54-2990011): Zumwalt Ave, W Cartmill Ave and N Enterprise St
+- [2990012](https://lookup.usegis.org/#54-2990012): Laurel Ave, Ave 236 and Ave 252
+- [2990013](https://lookup.usegis.org/#54-2990013): Jackson Ave, Ave 256 and Ave 252
+- [2990014](https://lookup.usegis.org/#54-2990014): Idaho Ave, Rd 36 and Jackson Ave
+- [2990015](https://lookup.usegis.org/#54-2990015): Jackson Ave, Ave 256 and Rd 28
+- [2990016](https://lookup.usegis.org/#54-2990016): Tulare Ave, 4th and Ave 232
+- [2990017](https://lookup.usegis.org/#54-2990017): Cartmill Ave, Rd 48 and 240 Ave
+- [2990018](https://lookup.usegis.org/#54-2990018): Bardsley Ave and Ave 224
+- [2990019](https://lookup.usegis.org/#54-2990019): Tulare Ave, Ave 232 and Rd 56
+- [2990020](https://lookup.usegis.org/#54-2990020): Paige Rd N, Co Hwy J25 and Rd 68
+- [2990021](https://lookup.usegis.org/#54-2990021): W Tulare Ave and Prosperity Ave
+- [2990022](https://lookup.usegis.org/#54-2990022): Tulare, near N Enterprise St and Ave 236B
+- [2990023](https://lookup.usegis.org/#54-2990023): Along W Pleasant Ave and Cromley St
+- [2990026](https://lookup.usegis.org/#54-2990026): Tulare, near Tulare Santa Fe Trl and N Enterprise St
+- [2990027](https://lookup.usegis.org/#54-2990027): Along W Inyo Ave and Tulare Santa Fe Trl
+- [2990028](https://lookup.usegis.org/#54-2990028): S Palm St
+- [2990029](https://lookup.usegis.org/#54-2990029): W Soults Dr
+- [2990030](https://lookup.usegis.org/#54-2990030): Haven St, W Crescent Dr and W Soults Dr
+- [2990031](https://lookup.usegis.org/#54-2990031): Highway 137, Rd 76 and Ave 224
+- [2990033](https://lookup.usegis.org/#54-2990033): S Enterprise St, W Paige Ave and Rd 76
+- [2990034](https://lookup.usegis.org/#54-2990034): Tulare, near S West St and W Bardsley Ave
+- [2990035](https://lookup.usegis.org/#54-2990035): Tulare, near Paige Ave and Rd 96
+- [2990036](https://lookup.usegis.org/#54-2990036): Matheny and Tulare, near W Wade Ave and E Wade Ave
+- [2990037](https://lookup.usegis.org/#54-2990037): Ave 190, Octol Ave and Rd 72
+- [2990039](https://lookup.usegis.org/#54-2990039): Along 88 Rd
+- [2990042](https://lookup.usegis.org/#54-2990042): Fogal Rd, Clinton Ave and Paige Rd N
+- [2990043](https://lookup.usegis.org/#54-2990043): Wilbur Rd, Rd 52 and Paige Ave
+- [2990044](https://lookup.usegis.org/#54-2990044): California Ave, Rd 44 and Paige Ave
+- [2990045](https://lookup.usegis.org/#54-2990045): Inyo Ave, Bardsley Ave and Ave 224
+- [2990046](https://lookup.usegis.org/#54-2990046): Waukena, near Rd 28 and 176 Ave
+- [2990047](https://lookup.usegis.org/#54-2990047): California Ave and Rd 44
+- [2990048](https://lookup.usegis.org/#54-2990048): Waukena Rd, 42 Rd and Octol Ave
+- [2990049](https://lookup.usegis.org/#54-2990049): Waukena Rd, Wilbur Rd and Rd 60
+- [2990050](https://lookup.usegis.org/#54-2990050): Ave 194, Paige Rd N and Waukena Rd
+- [2990051](https://lookup.usegis.org/#54-2990051): Matheny, near S Pratt St and W Addie Ave
+- [2990052](https://lookup.usegis.org/#54-2990052): Rd 96, Ave 198 and Ave 194
+- [2990053](https://lookup.usegis.org/#54-2990053): Along S Pratt St
+- [2990054](https://lookup.usegis.org/#54-2990054): Matheny, near Bates Slough and E Addie Ave
+- [2990058](https://lookup.usegis.org/#54-2990058): Hosfield Rd, Hosfield Dr and Commercial Ave
+- [2990059](https://lookup.usegis.org/#54-2990059): Along Oakdale Ave and Spacer Dr
+- [2990060](https://lookup.usegis.org/#54-2990060): Fifth Standard Paralell S, Oakdale Ave and Ave 200
+- [2990061](https://lookup.usegis.org/#54-2990061): Fifth Standard Paralell S, Ave 200 and Rd 124
+- [2990062](https://lookup.usegis.org/#54-2990062): Ave 208, Ave 204 and Oakdale Ave
+- [2990063](https://lookup.usegis.org/#54-2990063): Hansen Rd, Rd 152 and 216 Ave
+- [2990064](https://lookup.usegis.org/#54-2990064): Turner Dr, Tuolumne Ave and Rd 124
+- [2990065](https://lookup.usegis.org/#54-2990065): Tulare, near Mooney Plvd and State Hwy 63
+- [2990066](https://lookup.usegis.org/#54-2990066): Bliss Ln, Mariposa Ave and Rd 148
+- [2990069](https://lookup.usegis.org/#54-2990069): Ave 210, Angling Rd and Ave 224
+- [2990071](https://lookup.usegis.org/#54-2990071): East Tulare Villa, near Munson Rd and Ave 228
+- [2990072](https://lookup.usegis.org/#54-2990072): East Tulare Villa, near Allen Rd and Brian Rd
+- [2990073](https://lookup.usegis.org/#54-2990073): Rd 140, Highway 137 and Ave 228
+- [2990074](https://lookup.usegis.org/#54-2990074): Isley Dr, Rd 126 and Colony Ave
+- [2990075](https://lookup.usegis.org/#54-2990075): Red Bud Dr, Jan Ct and Highway 137
+- [2990076](https://lookup.usegis.org/#54-2990076): Mariposa Ave and Rd 148
+- [2990077](https://lookup.usegis.org/#54-2990077): Rd 152, E Prosperity Ave and Prosperity Ave
+- [2990078](https://lookup.usegis.org/#54-2990078): E Cartmill Ave, E Prosperity Ave and Prosperity Ave
+- [2990079](https://lookup.usegis.org/#54-2990079): 132 Rd, Ave 245 and E Cartmill Ave
+- [2990080](https://lookup.usegis.org/#54-2990080): Along N Oakmore St
+- [2990081](https://lookup.usegis.org/#54-2990081): Tulare, near Cartmill and E Cartmill Ave
+- [2990082](https://lookup.usegis.org/#54-2990082): Tulare, near Lewis Ln and N Oakmore St
+- [2990083](https://lookup.usegis.org/#54-2990083): Ranch Acre Rd and N Oakmore St
+- [2990084](https://lookup.usegis.org/#54-2990084): Ave 180, Ave 186 and Strathmore Rd
+- [2990085](https://lookup.usegis.org/#54-2990085): Octol Ave, Ave 184 and Ave 176
+- [2990086](https://lookup.usegis.org/#54-2990086): Rd 112
+- [2990087](https://lookup.usegis.org/#54-2990087): Ave 228 and Highway 137
+- [2990088](https://lookup.usegis.org/#54-2990088): Co Rd 112, I Dr and Rankin Rd
+- [2990089](https://lookup.usegis.org/#54-2990089): Near Ave 184
+- [2990091](https://lookup.usegis.org/#54-2990091): Near Ave 184
+- [2990093](https://lookup.usegis.org/#54-2990093): 196 Ave and Ave 192
+- [2990094](https://lookup.usegis.org/#54-2990094): Rd 48, Ave 176 and Octol Ave
+- [2990095](https://lookup.usegis.org/#54-2990095): Rd 64, Octol Ave and Elk Bayou Rd
+- [2990096](https://lookup.usegis.org/#54-2990096): Rd 96
+- [2990097](https://lookup.usegis.org/#54-2990097): Pratt St, I St and Octol Ave
+- [2990098](https://lookup.usegis.org/#54-2990098): 172 Ave, Ave 172 and Ave 176
+- [2990099](https://lookup.usegis.org/#54-2990099): Near Rd 128
+- [2990101](https://lookup.usegis.org/#54-2990101): Rd 144
+- [2990102](https://lookup.usegis.org/#54-2990102): Along Rd 136 and Rd 144
+- [2990103](https://lookup.usegis.org/#54-2990103): Co Hwy J15, Ave 168 and Rd 144
+- [2990104](https://lookup.usegis.org/#54-2990104): Ave 160, Ave 164 and Ave 168
+- [2990105](https://lookup.usegis.org/#54-2990105): Ave 164, Tule River and Thompson Rd
+- [2990106](https://lookup.usegis.org/#54-2990106): Ave 160
+- [2990107](https://lookup.usegis.org/#54-2990107): Rd 80, S I Dr and Ave 160
+- [2990108](https://lookup.usegis.org/#54-2990108): Ave 170, Rd 19 and 156 Ave
+- [2990109](https://lookup.usegis.org/#54-2990109): Rd 16, 4th Ave and Rd 24
+- [2990110](https://lookup.usegis.org/#54-2990110): Along Elk Bayou Rd and Ave 144
+- [2990112](https://lookup.usegis.org/#54-2990112): Ave 160, Rd 72 and Rd 80
+- [2990114](https://lookup.usegis.org/#54-2990114): Elk Bayou Rd
+- [2990115](https://lookup.usegis.org/#54-2990115): Tipton, near Ave 152 and Wesling Rd
+- [2990117](https://lookup.usegis.org/#54-2990117): N Wesling Rd and Wesling Rd
+- [2990119](https://lookup.usegis.org/#54-2990119): Tipton
+- [2990121](https://lookup.usegis.org/#54-2990121): Tipton, near Hamlin Rd and Klindera Ave
+- [2990122](https://lookup.usegis.org/#54-2990122): Tipton, near S Callison Rd and S Evans Rd
+- [2990123](https://lookup.usegis.org/#54-2990123): Tipton, near Callison Rd and Highway 99
+- [2990124](https://lookup.usegis.org/#54-2990124): Hesse Rd, Macomber Rd and Ave 120
+- [2990125](https://lookup.usegis.org/#54-2990125): Tipton and Pixley, near Ave 144 and Elk Bayou Rd
+- [2990126](https://lookup.usegis.org/#54-2990126): Ave 144, Rd 72 and Ave 120
+- [2990127](https://lookup.usegis.org/#54-2990127): Ave 144, Popular Ave and Highway 43
+- [2990128](https://lookup.usegis.org/#54-2990128): Rd 16, 4th Ave and Rd 24
+- [2990129](https://lookup.usegis.org/#54-2990129): Co Rte J33, Rd 40 and Rd 32
+- [2990131](https://lookup.usegis.org/#54-2990131): Pixley, near Ave 104 and Ave 108
+- [2990132](https://lookup.usegis.org/#54-2990132): Ave 104 and Rd 64
+- [2990133](https://lookup.usegis.org/#54-2990133): Bayou Vista Side Ditch, Highway 43 and Ave 108
+- [2990136](https://lookup.usegis.org/#54-2990136): W Terra Bella Ave, Ave 96 and N Eucalyptus St
+- [2990137](https://lookup.usegis.org/#54-2990137): Pixley, along Rd 120 and N Airport St
+- [2990138](https://lookup.usegis.org/#54-2990138): E Stanford Ave and Park St
+- [2990139](https://lookup.usegis.org/#54-2990139): Pixley, near N Park Dr and E Stanford Ave
+- [2990140](https://lookup.usegis.org/#54-2990140): Near E Stanford Ave
+- [2990141](https://lookup.usegis.org/#54-2990141): Along N Elm St and Wright Ave
+- [2990142](https://lookup.usegis.org/#54-2990142): E Stanford Ave, N School St and Ave 112
+- [2990143](https://lookup.usegis.org/#54-2990143): Pixley, near Ave 116 and E Orrland Ave
+- [2990144](https://lookup.usegis.org/#54-2990144): E Terra Bella Ave, Co Rd J24 and Ave 96
+- [2990145](https://lookup.usegis.org/#54-2990145): Rd 151, E Terra Bella Ave and Ave 88
+- [2990146](https://lookup.usegis.org/#54-2990146): Along E Court Ave and School St
+- [2990148](https://lookup.usegis.org/#54-2990148): Pixley, near N Park Dr and N Elm St
+- [2990150](https://lookup.usegis.org/#54-2990150): Pixley, near N Park Dr
+- [2990151](https://lookup.usegis.org/#54-2990151): Pixley, near N Elm St
+- [2990152](https://lookup.usegis.org/#54-2990152): Pixley, near School St
+- [2990153](https://lookup.usegis.org/#54-2990153): Pixley, near S Elm St and E Joanne Ave
+- [2990154](https://lookup.usegis.org/#54-2990154): Pixley, near E Terra Bella Ave
+- [2990155](https://lookup.usegis.org/#54-2990155): Pixley, near S Maple St
+- [2990156](https://lookup.usegis.org/#54-2990156): Pixley, near Maple St and S Maple St
+- [2990157](https://lookup.usegis.org/#54-2990157): Pixley, near Ash St and Bradbury Ave
+- [2990158](https://lookup.usegis.org/#54-2990158): Pixley, along Market St and Main St
+- [2990159](https://lookup.usegis.org/#54-2990159): Pixley, near N Cedar St and Ave 118
+- [2990161](https://lookup.usegis.org/#54-2990161): Pixley, near W Compton Ave and Ellsworth St
+- [2990162](https://lookup.usegis.org/#54-2990162): Pixley, near S Airport St
+- [2990163](https://lookup.usegis.org/#54-2990163): Pixley, near S Airport St
+- [2990164](https://lookup.usegis.org/#54-2990164): Pixley, near S Ash St
+- [2990165](https://lookup.usegis.org/#54-2990165): Pixley, near W Terra Bella St and S Main St
+- [2990166](https://lookup.usegis.org/#54-2990166): Pixley, near W Bradbury Ave and Bradbury Ave
+- [2990167](https://lookup.usegis.org/#54-2990167): Pixley, near S Airport St
+- [2990168](https://lookup.usegis.org/#54-2990168): Pixley, near W Terra Bella St and S Ash St
+- [2990169](https://lookup.usegis.org/#54-2990169): Pixley, near S Elm St
+- [2990171](https://lookup.usegis.org/#54-2990171): 116 Rd, Ave 80 and Rd 120
+- [2990172](https://lookup.usegis.org/#54-2990172): Teviston, near S Elm St and Rd 128
+- [2990173](https://lookup.usegis.org/#54-2990173): Teviston, near S Elm St and Rd 128
+- [2990174](https://lookup.usegis.org/#54-2990174): Teviston
+- [2990175](https://lookup.usegis.org/#54-2990175): Teviston, near Rd 134
+- [2990176](https://lookup.usegis.org/#54-2990176): Teviston, near Rd 132 and Ave 80
+- [2990177](https://lookup.usegis.org/#54-2990177): Diagonal 130 B and Ave 80
+- [2990178](https://lookup.usegis.org/#54-2990178): Teviston, near Bishop Dr and Rd 126
+- [2990179](https://lookup.usegis.org/#54-2990179): Teviston, near Rd 131 and Williams Ave
+- [2990180](https://lookup.usegis.org/#54-2990180): Teviston, near Ave 80
+- [2990181](https://lookup.usegis.org/#54-2990181): Earlimart and Teviston, near Deer Creek Ave and Kramer Rd
+- [2990182](https://lookup.usegis.org/#54-2990182): Teviston, near Bishop St and Bishop Dr
+- [2990183](https://lookup.usegis.org/#54-2990183): Teviston, near Diagonal 130 B
+- [2990184](https://lookup.usegis.org/#54-2990184): 80 Ave, Alila Ave and W Alila Ave
+- [2990186](https://lookup.usegis.org/#54-2990186): Pixley, near W Alila Ave and Ave 88
+- [2990187](https://lookup.usegis.org/#54-2990187): Ave 88
+- [2990193](https://lookup.usegis.org/#54-2990193): Ave 72, Rd 32 and Rd 16
+- [2990195](https://lookup.usegis.org/#54-2990195): Along Ave 68
+- [2990198](https://lookup.usegis.org/#54-2990198): Highway 43, Rd 84 and Rd 64
+- [2990200](https://lookup.usegis.org/#54-2990200): Teviston, near Pixley National Wildlife Ref and Deer Creek Ave
+- [2990201](https://lookup.usegis.org/#54-2990201): Along Schott St
+- [2990202](https://lookup.usegis.org/#54-2990202): W Sierra Ave, Ave 56 and Rd 112
+- [2990205](https://lookup.usegis.org/#54-2990205): Ave 69, Stoil Rd and Spa Ave
+- [2990206](https://lookup.usegis.org/#54-2990206): Ave 68
+- [2990213](https://lookup.usegis.org/#54-2990213): Rd 30, Ave 38 and Rd 38
+- [2990214](https://lookup.usegis.org/#54-2990214): Alpaugh, near Knox Rd and Billing Rd
+- [2990215](https://lookup.usegis.org/#54-2990215): Alpaugh, near Ave 50 and Ave 54
+- [2990216](https://lookup.usegis.org/#54-2990216): Ave 28, Rd 40 and Country Line Ave
+- [2990219](https://lookup.usegis.org/#54-2990219): Rd Nr56B, W Sierra Ave and Ave 56
+- [2990223](https://lookup.usegis.org/#54-2990223): Rd 85 and Ave 40
+- [2990224](https://lookup.usegis.org/#54-2990224): Allensworth, near Young Rd and Ave 39
+- [2990225](https://lookup.usegis.org/#54-2990225): Allensworth, near Grant Dr and Young Rd
+- [2990229](https://lookup.usegis.org/#54-2990229): Road 84 County Rd, Highway 43 and Ave 8
+- [2990230](https://lookup.usegis.org/#54-2990230): Near Ave 24
+- [2990231](https://lookup.usegis.org/#54-2990231): Howard Rd, Rd 112 and 40 Ave
+- [2990232](https://lookup.usegis.org/#54-2990232): Co Rd J22, Rd 85 and W Sierra Ave
+- [2990235](https://lookup.usegis.org/#54-2990235): Along W Sierra Ave
+- [2990236](https://lookup.usegis.org/#54-2990236): Earlimart, near W Sierra Rd and Main Ave
+- [2990237](https://lookup.usegis.org/#54-2990237): Earlimart, near Bobbi Ave and Andrea Ave
+- [2990238](https://lookup.usegis.org/#54-2990238): Earlimart, near S Elm Rd and Elm Rd
+- [2990239](https://lookup.usegis.org/#54-2990239): E Washington Ave
+- [2990241](https://lookup.usegis.org/#54-2990241): Earlimart, near S Church Rd and E School Ave
+- [2990242](https://lookup.usegis.org/#54-2990242): Earlimart, near N Market Ave and S State Rd
+- [2990244](https://lookup.usegis.org/#54-2990244): Earlimart, near Fruit
+- [2990245](https://lookup.usegis.org/#54-2990245): W White Rock Ave, W Sierra Ave and 48 Ave
+- [2990246](https://lookup.usegis.org/#54-2990246): Earlimart, near Rossi Rd and S Valente Rd
+- [2990248](https://lookup.usegis.org/#54-2990248): E Spruce Ave, Spruce Ave and S Church Rd
+- [2990249](https://lookup.usegis.org/#54-2990249): Earlimart, near Dietz Rd and Kramer Rd
+- [2990250](https://lookup.usegis.org/#54-2990250): Ave 32, 28 Ave and Rd 156
+- [2990251](https://lookup.usegis.org/#54-2990251): Rd 360, Rd 148 and Rd 152
+- [2990252](https://lookup.usegis.org/#54-2990252): White Rock Ave, Albany St and Highway 99
+- [2990253](https://lookup.usegis.org/#54-2990253): Along Ave 8
+- [2990254](https://lookup.usegis.org/#54-2990254): W Scranton Ave, Ave 136 and Rd 160
+- [2990255](https://lookup.usegis.org/#54-2990255): Near E Prosperity Ave
+- [2990256](https://lookup.usegis.org/#54-2990256): Bliss Ln, Ave 256 and Mariposa Ave
+- [2990257](https://lookup.usegis.org/#54-2990257): Co Rd J22, 60 Ave and Ave 52
+- [2990258](https://lookup.usegis.org/#54-2990258): Ave 40, 28 Ave and 42 Ave
+- [2990259](https://lookup.usegis.org/#54-2990259): Ave 16, Rd 152 and Rd 156
+- [2990260](https://lookup.usegis.org/#54-2990260): Ave 8, Rd 156 and Ave 4
+- [2990261](https://lookup.usegis.org/#54-2990261): W Tollin Rd and Killette Rd
+- [2990262](https://lookup.usegis.org/#54-2990262): Near N West St
+- [2990264](https://lookup.usegis.org/#54-2990264): Pixley, near N Airport St and W Orrland Ave
+- [2990265](https://lookup.usegis.org/#54-2990265): Park St, Ave 116 and Rd 124
+- [2990266](https://lookup.usegis.org/#54-2990266): Co Rd J24, S Airport St and Rd 120
+- [2990267](https://lookup.usegis.org/#54-2990267): Pixley, near Alila Ave and W Alila Ave
+- [2990268](https://lookup.usegis.org/#54-2990268): Teviston, near Alila Ave and Rd 134
+- [2990269](https://lookup.usegis.org/#54-2990269): E Sierra Ave, Ave 92 and Rd 134
+- [2990270](https://lookup.usegis.org/#54-2990270): Pixley, near Main St and N Park Dr
+- [2990271](https://lookup.usegis.org/#54-2990271): Pixley, near Ellsworth Ave and S Spani Way
+- [2990272](https://lookup.usegis.org/#54-2990272): Pixley, near S Walnut St and Walnut St
+- [2990273](https://lookup.usegis.org/#54-2990273): Pixley, near Court Ave
+- [2990274](https://lookup.usegis.org/#54-2990274): Along Rd 132
+- [2990275](https://lookup.usegis.org/#54-2990275): Tulare, near Clinton Ave
+- [2990276](https://lookup.usegis.org/#54-2990276): Matheny, near E Beacon Ave and S Casa St
+- [2990277](https://lookup.usegis.org/#54-2990277): Near Ave 184
+- [2990278](https://lookup.usegis.org/#54-2990278): Rd 112, Octol Ave and Ave 184
+- [2990279](https://lookup.usegis.org/#54-2990279): Highway 137, Bardsley Ave and Ave 224
+- [2990280](https://lookup.usegis.org/#54-2990280): Wilbur Rd, Highway 137 and Rd 52
+- [2990281](https://lookup.usegis.org/#54-2990281): Rd 60 and Co Rd 60
+- [2990282](https://lookup.usegis.org/#54-2990282): Spacer Dr, 200 Ave and Ave 200
+- [2990284](https://lookup.usegis.org/#54-2990284): Tulare, near E Cross Ave and Ranch Acre Rd
+- [3061001](https://lookup.usegis.org/#54-3061001): Visalia, near W Riggin Ave and W Oriole Ct
+- [3061002](https://lookup.usegis.org/#54-3061002): Visalia, near W Oakridge Ct and N Parkwood St
+- [3061003](https://lookup.usegis.org/#54-3061003): Visalia, near Lakewood Dr and N Rova St
+- [3061004](https://lookup.usegis.org/#54-3061004): Visalia, near Prospect and N Fulgham St
+- [3061005](https://lookup.usegis.org/#54-3061005): Visalia, near W Douglas Ave and W Allen Ave
+- [3061006](https://lookup.usegis.org/#54-3061006): Visalia, near W Nicholas Dr and Hurley Ave
+- [3061007](https://lookup.usegis.org/#54-3061007): Visalia, near Riverway Dr and River Way
+- [3061008](https://lookup.usegis.org/#54-3061008): Visalia, near Mill Creek Dr and W Border Links Dr
+- [3061009](https://lookup.usegis.org/#54-3061009): Visalia, near Green Acres Dr and N Sunset Dr
+- [3061010](https://lookup.usegis.org/#54-3061010): Visalia, near S Demaree St and W College Ct
+- [3061011](https://lookup.usegis.org/#54-3061011): Visalia, near S Whitney Dr and S Redwood St
+- [3061012](https://lookup.usegis.org/#54-3061012): Visalia, near S Shady St and W Meadow Ave
+- [3061013](https://lookup.usegis.org/#54-3061013): Visalia, near W Royal Oaks Ave and Dartmouth Ave
+- [3061014](https://lookup.usegis.org/#54-3061014): Visalia, near S Royal Oaks Dr and W Royal Oaks Dr
+- [3061015](https://lookup.usegis.org/#54-3061015): Visalia, near W Pryor Ave and W Cutler Ave
+- [3061016](https://lookup.usegis.org/#54-3061016): Visalia, near W Country Ct and W Evergreen Ave
+- [3061017](https://lookup.usegis.org/#54-3061017): Visalia, near W Caldwell Ave and W Monte Vista Ct
+- [3061018](https://lookup.usegis.org/#54-3061018): Visalia, near S Woodland St
+- [3061019](https://lookup.usegis.org/#54-3061019): Visalia, near S Jackie St and W Monte Vista Ave
+- [3061020](https://lookup.usegis.org/#54-3061020): Visalia, near S Sallee St and W Beech Ave
+- [3062002](https://lookup.usegis.org/#54-3062002): Visalia, near W Harvard Ave and W Princeton Ave
+- [3062003](https://lookup.usegis.org/#54-3062003): Visalia, near W Paradise Ave and W Princeton Ave
+- [3062004](https://lookup.usegis.org/#54-3062004): Visalia, near S Grant St and W Tammy Ave
+- [3062005](https://lookup.usegis.org/#54-3062005): Visalia, near S Bardo St and E Rose Ave
+- [3062006](https://lookup.usegis.org/#54-3062006): Visalia, near S Fairway St and S Central St
+- [3062008](https://lookup.usegis.org/#54-3062008): Visalia, near S Hall St and S Divisadero St
+- [3062009](https://lookup.usegis.org/#54-3062009): Visalia, near W Evans Ave and S Giddings St
+- [3062010](https://lookup.usegis.org/#54-3062010): Visalia, near S Jacob St and S Conyer Ct
+- [3062011](https://lookup.usegis.org/#54-3062011): Visalia, near S Locust St and S Encina St
+- [3062012](https://lookup.usegis.org/#54-3062012): Visalia, near S Kloth Dr and E Ashland Ave
+- [3062013](https://lookup.usegis.org/#54-3062013): Visalia, near E Monte Verde Ave and E Mesa Ct
+- [3062014](https://lookup.usegis.org/#54-3062014): Visalia, near Beech Dr and S Mary Dr
+- [3062015](https://lookup.usegis.org/#54-3062015): Visalia, near E Victor Ave and E La Vida Ave
+- [3062016](https://lookup.usegis.org/#54-3062016): Visalia, near E Caldwell Ave and E Loyola Ave
+- [3062017](https://lookup.usegis.org/#54-3062017): Visalia, near E Chestnut Ct and S Michael St
+- [3062020](https://lookup.usegis.org/#54-3062020): Visalia, near W Sunnyside Ave and W Whitendale Ave
+- [3062021](https://lookup.usegis.org/#54-3062021): Visalia, near W Victor Ave and W Dorothea Ave
+- [3062022](https://lookup.usegis.org/#54-3062022): Visalia, near S Dans St and S Demaree St
+- [3062023](https://lookup.usegis.org/#54-3062023): Visalia, near W Packwood Dr and W Cameron Ave
+- [3062024](https://lookup.usegis.org/#54-3062024): Visalia, near W Cameron Ave and S Stonebro0K St
+- [3062025](https://lookup.usegis.org/#54-3062025): Visalia, near W Mid Valley Ave and Mid Valley Ave
+- [3062026](https://lookup.usegis.org/#54-3062026): Visalia, near Ave 272 and Ave 268
+- [3062027](https://lookup.usegis.org/#54-3062027): Visalia, near Ave 268 and Highway 63
+- [3062028](https://lookup.usegis.org/#54-3062028): Visalia, near W Whispering Pines Ct and S Giddings St
+- [3062029](https://lookup.usegis.org/#54-3062029): Visalia, near S Grant St and W Howard Ave
+- [3062030](https://lookup.usegis.org/#54-3062030): Visalia, near E Beech Dr and E Evergreen Ct
+- [3062031](https://lookup.usegis.org/#54-3062031): Visalia, near Cherry Ave and Cherry
+- [3062032](https://lookup.usegis.org/#54-3062032): Visalia, near E Princeton Ave and S Pinkham St
+- [3062033](https://lookup.usegis.org/#54-3062033): Visalia, near E Hillcrest Ave and S Sol St
+- [3062034](https://lookup.usegis.org/#54-3062034): Visalia, near W Kimball Ave and Watson
+- [3062035](https://lookup.usegis.org/#54-3062035): Visalia, near W Green Oaks Dr and W Westwood Dr
+- [3062036](https://lookup.usegis.org/#54-3062036): Visalia, near Harter Ct and S Garden St
+- [3062037](https://lookup.usegis.org/#54-3062037): Visalia, near E Cherry Ave and E Walnut Ave
+- [3062038](https://lookup.usegis.org/#54-3062038): Visalia, near S Kennedy St and Ben Maddox Way
+- [3063001](https://lookup.usegis.org/#54-3063001): Visalia, near Ave 320
+- [3063002](https://lookup.usegis.org/#54-3063002): Visalia, near Alta Ave and Ave 320
+- [3063003](https://lookup.usegis.org/#54-3063003): Visalia, along Alta Ave
+- [3063004](https://lookup.usegis.org/#54-3063004): Visalia, near Alta Ave
+- [3063005](https://lookup.usegis.org/#54-3063005): Visalia, near Ave 312
+- [3063006](https://lookup.usegis.org/#54-3063006): Visalia, near Plaza Dr and N Plaza Dr
+- [3063007](https://lookup.usegis.org/#54-3063007): Visalia, near W Doe Ave and Co Rd J19
+- [3063008](https://lookup.usegis.org/#54-3063008): Visalia, near Rd 89 and N Shirk Rd
+- [3063009](https://lookup.usegis.org/#54-3063009): Visalia, near N Shirk St and N Roeben St
+- [3063010](https://lookup.usegis.org/#54-3063010): Visalia, near W Riggin Ave and Perez
+- [3063011](https://lookup.usegis.org/#54-3063011): Visalia, near W Sweet Dr and W Elowin Dr
+- [3063012](https://lookup.usegis.org/#54-3063012): Visalia, along Rasmussen Ave
+- [3063013](https://lookup.usegis.org/#54-3063013): Visalia, near N Century St and W Legacy Ave
+- [3063014](https://lookup.usegis.org/#54-3063014): Visalia, near W Goshen Ave and Kelsey St
+- [3063015](https://lookup.usegis.org/#54-3063015): Visalia, near W Pershing Ave and W Grove Ct
+- [3063016](https://lookup.usegis.org/#54-3063016): N Marcin St
+- [3063017](https://lookup.usegis.org/#54-3063017): Visalia, near W Logan Ave and N Lindsay St
+- [3063018](https://lookup.usegis.org/#54-3063018): Visalia, near W Hillsdale Ave and Ave F
+- [3063019](https://lookup.usegis.org/#54-3063019): Visalia, near W Airport Dr and S Plaza St
+- [3063021](https://lookup.usegis.org/#54-3063021): Visalia, near Molenstraat and Brussels Ct
+- [3063022](https://lookup.usegis.org/#54-3063022): Visalia, near W Cypress Ave and W Noble Ave
+- [3063023](https://lookup.usegis.org/#54-3063023): Visalia, near S Savannah St and S Augusta Ct
+- [3063024](https://lookup.usegis.org/#54-3063024): Visalia, near W Tempe Ave and S Tommy St
+- [3063025](https://lookup.usegis.org/#54-3063025): Visalia, near S Crenshaw St and W Dartmouth Ave
+- [3063026](https://lookup.usegis.org/#54-3063026): Visalia, near W Judy Ave and S Julieann Ln
+- [3063027](https://lookup.usegis.org/#54-3063027): Visalia, near W Iris Ave and W Meadow Ave
+- [3063028](https://lookup.usegis.org/#54-3063028): Visalia, near W Caldwell Ave and Ave 288
+- [3063030](https://lookup.usegis.org/#54-3063030): Visalia, near S Jacques St and Savannah St
+- [3063031](https://lookup.usegis.org/#54-3063031): Visalia, near SW Cottonwood Cir and SE Cottonwood Cir
+- [3063032](https://lookup.usegis.org/#54-3063032): Visalia, near S Crenshaw St and Kent St
+- [3063033](https://lookup.usegis.org/#54-3063033): Visalia, near S Memory St and W Cherry Ave
+- [3063034](https://lookup.usegis.org/#54-3063034): Visalia, near S Peppertree Ct and S Aspen St
+- [3063035](https://lookup.usegis.org/#54-3063035): Visalia, near W Caldwell Ave and Akers Rd
+- [3063036](https://lookup.usegis.org/#54-3063036): Visalia, near W Redding Ave and W Concord Ave
+- [3063037](https://lookup.usegis.org/#54-3063037): Visalia, near W Rialto Ave and W Packwood Ave
+- [3063038](https://lookup.usegis.org/#54-3063038): Visalia, near S Chinowth St and S Fontana St
+- [3063040](https://lookup.usegis.org/#54-3063040): Visalia, near Plaza Dr and Crowley Ave
+- [3063041](https://lookup.usegis.org/#54-3063041): Visalia, near W Mineral King Ave and N Carl Dr
+- [3063042](https://lookup.usegis.org/#54-3063042): Visalia, near Rd 48
+- [3063043](https://lookup.usegis.org/#54-3063043): Visalia, near S Pride Ct and W Redding Ct
+- [3064001](https://lookup.usegis.org/#54-3064001): Visalia, near N Fairway St and Alley
+- [3064002](https://lookup.usegis.org/#54-3064002): Visalia, near Alley and W Burrel Ave
+- [3064003](https://lookup.usegis.org/#54-3064003): Visalia, near N Johnson St and N Jacob St
+- [3064006](https://lookup.usegis.org/#54-3064006): Visalia, near S Conyer St and W Kaweah Ave
+- [3064007](https://lookup.usegis.org/#54-3064007): Visalia, near W Beverly Dr and W Myrtle Ave
+- [3064008](https://lookup.usegis.org/#54-3064008): Visalia, near Oak Park St and W Westcott Ave
+- [3064009](https://lookup.usegis.org/#54-3064009): Visalia, near W Main St and S Giddings St
+- [3064010](https://lookup.usegis.org/#54-3064010): Visalia, near W Acequia and S Stevenson St
+- [3065001](https://lookup.usegis.org/#54-3065001): Visalia, near E Center Ave and E Acequia Ave
+- [3065002](https://lookup.usegis.org/#54-3065002): Visalia, near E Main St and E Mineral King Ave
+- [3065003](https://lookup.usegis.org/#54-3065003): Puiwate Rd, E Goshen Ave and Lovers Ln
+- [3065004](https://lookup.usegis.org/#54-3065004): Visalia, near E Noble Ave and E Myrtle Ave
+- [3065005](https://lookup.usegis.org/#54-3065005): Visalia, near S Edison St and Santa Fe St
+- [3065006](https://lookup.usegis.org/#54-3065006): Visalia, near S Pinkham Rd and E Noble Ave
+- [3065007](https://lookup.usegis.org/#54-3065007): Visalia, near E Meadow Ave and E Noble Ave
+- [3065010](https://lookup.usegis.org/#54-3065010): Visalia, near S Huntington St and E Castleview Ave
+- [3065011](https://lookup.usegis.org/#54-3065011): Visalia, near S Hillcrest Dr and S Ben Maddox Way
+- [3065012](https://lookup.usegis.org/#54-3065012): E Tulare Ave
+- [3065013](https://lookup.usegis.org/#54-3065013): Visalia, near S Pinkham St
+- [3065014](https://lookup.usegis.org/#54-3065014): Visalia, near E Cambridge Ave and S Cotta St
+- [3065015](https://lookup.usegis.org/#54-3065015): Visalia, near S Bridge St and S Garden St
+- [3065016](https://lookup.usegis.org/#54-3065016): Visalia, near S Locust St and S Encina St
+- [3065017](https://lookup.usegis.org/#54-3065017): Visalia, near W Murray Ave and S Floral St
+- [3065021](https://lookup.usegis.org/#54-3065021): Visalia, near S Garden St and S Court St
+- [3065022](https://lookup.usegis.org/#54-3065022): Visalia, near S Watson St and S Court St
+- [3065023](https://lookup.usegis.org/#54-3065023): Visalia, near S Liberty St and E Tulare Ave
+- [3065024](https://lookup.usegis.org/#54-3065024): Visalia, near E Myrtle Ave and E Kaweah Ave
+- [3065025](https://lookup.usegis.org/#54-3065025): Visalia, near W Howard Ave and W Feemster Ave
+- [3065026](https://lookup.usegis.org/#54-3065026): Visalia, near S Willis St and W Acequia
+- [3065027](https://lookup.usegis.org/#54-3065027): Visalia, near S Watson St
+- [3990000](https://lookup.usegis.org/#54-3990000): Along Ave 320 and N Demaree Rd
+- [3990001](https://lookup.usegis.org/#54-3990001): N Akers St and Rd 100
+- [3990002](https://lookup.usegis.org/#54-3990002): Rd 89 and Ave 320
+- [3990007](https://lookup.usegis.org/#54-3990007): W Ferguson Ave and N Demaree St
+- [3990014](https://lookup.usegis.org/#54-3990014): Visalia, near Rd 92 and Rd 88
+- [3990015](https://lookup.usegis.org/#54-3990015): Camp Dr
+- [3990017](https://lookup.usegis.org/#54-3990017): Visalia, near Rd 92 and W Noble Ave
+- [3990018](https://lookup.usegis.org/#54-3990018): Visalia, near S Shirk Rd and S Roeben Rd
+- [3990020](https://lookup.usegis.org/#54-3990020): Highway 198
+- [3990022](https://lookup.usegis.org/#54-3990022): Co Rd J25, Rd 68 and Highway 198
+- [3990024](https://lookup.usegis.org/#54-3990024): Ave 304, 1st Ave and Rd 48
+- [3990025](https://lookup.usegis.org/#54-3990025): Hanford Armonia Rd, Rd 48 and Rd 44
+- [3990026](https://lookup.usegis.org/#54-3990026): 17th Ave W, Ave 290 and Rd 56
+- [3990027](https://lookup.usegis.org/#54-3990027): Frontage Rd and Highway 198
+- [3990028](https://lookup.usegis.org/#54-3990028): Visalia, near Highway 99
+- [3990030](https://lookup.usegis.org/#54-3990030): Near Houston Ave
+- [3990031](https://lookup.usegis.org/#54-3990031): Houston Ave, Ave 280 and Ave 272
+- [3990032](https://lookup.usegis.org/#54-3990032): 1st Ave, Houston Ave and Rd 44
+- [3990033](https://lookup.usegis.org/#54-3990033): Rd 48
+- [3990034](https://lookup.usegis.org/#54-3990034): Rd 56
+- [3990035](https://lookup.usegis.org/#54-3990035): Rd 60, Co Rd 60 and Rd 56
+- [3990036](https://lookup.usegis.org/#54-3990036): Ave 272, N Colpien Rd and Rd 80
+- [3990037](https://lookup.usegis.org/#54-3990037): Drive 88, S Shirk Rd and Ave 276
+- [3990039](https://lookup.usegis.org/#54-3990039): Rd 94, 94 and Ave 264
+- [3990041](https://lookup.usegis.org/#54-3990041): Rd 100
+- [3990042](https://lookup.usegis.org/#54-3990042): Co Rd J25, Rd 68 and Rd 76
+- [3990043](https://lookup.usegis.org/#54-3990043): Caldwell and S Shirk Rd
+- [3990045](https://lookup.usegis.org/#54-3990045): Along S Akers St
+- [3990048](https://lookup.usegis.org/#54-3990048): Visalia, near W Visalia Pkwy and 100 Rd
+- [3990049](https://lookup.usegis.org/#54-3990049): Akers Rd and Rd 108
+- [3990050](https://lookup.usegis.org/#54-3990050): Liberty Rd, 108 Rd and Harrison Rd
+- [3990051](https://lookup.usegis.org/#54-3990051): 108 Rd, Ave 272 and Rd 108
+- [3990052](https://lookup.usegis.org/#54-3990052): Visalia, near Rd 108 and S Dans St
+- [3990055](https://lookup.usegis.org/#54-3990055): W James Ave and S Divisadero St
+- [3990057](https://lookup.usegis.org/#54-3990057): Ave 274, W Visalia Pkwy and Ave 271
+- [3990058](https://lookup.usegis.org/#54-3990058): Mulanax Dr, Liberty Rd and Ave 264
+- [3990059](https://lookup.usegis.org/#54-3990059): Rd 132
+- [3990060](https://lookup.usegis.org/#54-3990060): Outside Creek Rd, Ave 266 and Ave 264
+- [3990062](https://lookup.usegis.org/#54-3990062): Rd 156
+- [3990063](https://lookup.usegis.org/#54-3990063): Visalia, near E Caldwell Ave and Co Rd J15
+- [3990064](https://lookup.usegis.org/#54-3990064): Water Ave, Oscar Ave and Rd 150
+- [3990065](https://lookup.usegis.org/#54-3990065): 156 Rd, 280 Ave and Co Rd J20
+- [3990066](https://lookup.usegis.org/#54-3990066): E Caldwell Ave, 156 Rd and S Lovers Ln
+- [3990067](https://lookup.usegis.org/#54-3990067): Visalia, near E Judy Ave and Ave 288
+- [3990068](https://lookup.usegis.org/#54-3990068): Noble Ave, 6th Ave E and Ave 292
+- [3990069](https://lookup.usegis.org/#54-3990069): Visalia, near S Rio Linda St
+- [3990071](https://lookup.usegis.org/#54-3990071): Rd 60, Co Rd 60 and Highway 198
+- [3990073](https://lookup.usegis.org/#54-3990073): Tagus Ranch, Tagus Rd and Tagus Ranch Rd
+- [3990074](https://lookup.usegis.org/#54-3990074): Oakmore Way, Rd 124 and Liberty Rd
+- [3990075](https://lookup.usegis.org/#54-3990075): Ave 304
+- [3990076](https://lookup.usegis.org/#54-3990076): Rd 52, Rd 56 and Highway 198
+- [3990077](https://lookup.usegis.org/#54-3990077): Goshen
+- [3990079](https://lookup.usegis.org/#54-3990079): S Mariposa Ave, Co Hwy J20 and Ave 280
+- [3990080](https://lookup.usegis.org/#54-3990080): 280 Ave, Co Rd J20 and Rd 148
+- [3990081](https://lookup.usegis.org/#54-3990081): Ave 280 and Ave 272
+- [3990082](https://lookup.usegis.org/#54-3990082): Co Rd J20
+- [3990083](https://lookup.usegis.org/#54-3990083): Oscar Ave, Water Ave and Rd 150
+- [3990084](https://lookup.usegis.org/#54-3990084): Goshen, near Rd 68
+- [3990088](https://lookup.usegis.org/#54-3990088): Visalia, near Drive 85 and Aviation Way
+- [3990089](https://lookup.usegis.org/#54-3990089): Ave 271, Oakmore Way and Visalia Pkwy
+- [3990090](https://lookup.usegis.org/#54-3990090): Outside Creek Rd, Co Rd J15 and Ave 266
+- [3990091](https://lookup.usegis.org/#54-3990091): Oakmore Way and Rd 124
+- [3990092](https://lookup.usegis.org/#54-3990092): Along Rd 92
+- [4011001](https://lookup.usegis.org/#54-4011001): Dinuba, near S Milsap Ave and S Myrtle Ave
+- [4011002](https://lookup.usegis.org/#54-4011002): Dinuba, near E Meadow Ln and E Terrace Ln
+- [4011003](https://lookup.usegis.org/#54-4011003): Dinuba, near E Mountain View Way and E Olive Way
+- [4011005](https://lookup.usegis.org/#54-4011005): Dinuba, near El Paso Ave and Fort Worth Ave
+- [4011006](https://lookup.usegis.org/#54-4011006): Dinuba, near S Evans Dr and E Kamm Ave
+- [4011007](https://lookup.usegis.org/#54-4011007): Dinuba, near Ave 406 and S College Ave
+- [4011008](https://lookup.usegis.org/#54-4011008): Dinuba, near Golden Way and Asa Gray Way
+- [4011009](https://lookup.usegis.org/#54-4011009): Dinuba, near E Golden Way and S Umbrella St
+- [4011010](https://lookup.usegis.org/#54-4011010): Dinuba, near Sierra Way
+- [4011011](https://lookup.usegis.org/#54-4011011): Dinuba, near E Sierra Way and E Academy Way
+- [4012001](https://lookup.usegis.org/#54-4012001): Dinuba, near Lois Ln and E Marshall Ave
+- [4012002](https://lookup.usegis.org/#54-4012002): Dinuba, near E Tulare St and N H St
+- [4012003](https://lookup.usegis.org/#54-4012003): Dinuba, near S Uruapan Way and W Ventura St
+- [4012005](https://lookup.usegis.org/#54-4012005): Dinuba, near S Caile St and S Johnson Ave
+- [4012006](https://lookup.usegis.org/#54-4012006): Dinuba
+- [4012007](https://lookup.usegis.org/#54-4012007): Dinuba, near Grace Ln and S Wright St
+- [4012008](https://lookup.usegis.org/#54-4012008): Dinuba, near E Whittaker Way and E Sierra Way
+- [4012009](https://lookup.usegis.org/#54-4012009): Dinuba, near E Magnolia Way and E Park Way
+- [4012011](https://lookup.usegis.org/#54-4012011): Dinuba, near E Kamm Ave and Vassar Ave
+- [4012012](https://lookup.usegis.org/#54-4012012): Dinuba, near E Kern St and S South K St
+- [4013001](https://lookup.usegis.org/#54-4013001): Dinuba, near E Millard Way and Edwards Pl
+- [4013002](https://lookup.usegis.org/#54-4013002): Dinuba, near E Gerald Ave and N Charles St
+- [4013003](https://lookup.usegis.org/#54-4013003): Dinuba, near Randle Rd
+- [4013004](https://lookup.usegis.org/#54-4013004): Dinuba, near S Palm Dr and S Gloria Ave
+- [4013005](https://lookup.usegis.org/#54-4013005): Dinuba, near E Roe Ave and N Cedar Ln
+- [4013006](https://lookup.usegis.org/#54-4013006): Dinuba, near E Davis Dr and E Sequoia Dr
+- [4013007](https://lookup.usegis.org/#54-4013007): Dinuba, near Clora Ann Ave and Lauren Ave
+- [4013008](https://lookup.usegis.org/#54-4013008): Dinuba, near N Sycamore Dr and E Linzmeier Dr
+- [4013009](https://lookup.usegis.org/#54-4013009): Dinuba, near Hayes Ave and Briarwood Dr
+- [4013010](https://lookup.usegis.org/#54-4013010): Dinuba, near E Franzen Way and Randle Rd
+- [4013011](https://lookup.usegis.org/#54-4013011): Dinuba, near N Newton Dr and E Linzmeier Dr
+- [4013012](https://lookup.usegis.org/#54-4013012): Dinuba, near N Perry Ave and N Garden Dr
+- [4013013](https://lookup.usegis.org/#54-4013013): Dinuba, near E Millwood Dr and E Saginaw Ave
+- [4013014](https://lookup.usegis.org/#54-4013014): Dinuba, near N Crawford Ave and E North Way
+- [4014001](https://lookup.usegis.org/#54-4014001): Dinuba, near N Lillie Ave and W Kelly Dr
+- [4014002](https://lookup.usegis.org/#54-4014002): Dinuba, near Ashley Ave and Sarah Ln
+- [4014003](https://lookup.usegis.org/#54-4014003): Dinuba, near Euclid Ave and N Euclid Ave
+- [4014004](https://lookup.usegis.org/#54-4014004): Dinuba, near N Arkona Ave and W Franklin Way
+- [4014005](https://lookup.usegis.org/#54-4014005): Dinuba, near Ridge Creek Estates Way and Ridge Creek Dr
+- [4014006](https://lookup.usegis.org/#54-4014006): Dinuba, near W Kamm Ave and Samanthe Way
+- [4014008](https://lookup.usegis.org/#54-4014008): Dinuba, near Surabian Dr and Monte Vista Dr
+- [4014009](https://lookup.usegis.org/#54-4014009): Dinuba, near Rd 70 and W Sierra Way
+- [4014013](https://lookup.usegis.org/#54-4014013): Dinuba, near Bare Oak Ave and Apricot St
+- [4014014](https://lookup.usegis.org/#54-4014014): Dinuba, near Nutcracker Ave and Crimson Way
+- [4014015](https://lookup.usegis.org/#54-4014015): Dinuba, near W Nebraska Ave and Lavender Ave
+- [4015001](https://lookup.usegis.org/#54-4015001): Dinuba, near E Nebraska Ave and Griggs Ave
+- [4015002](https://lookup.usegis.org/#54-4015002): Dinuba, near E Ramblewood Ct and Ramblewood Ct
+- [4015003](https://lookup.usegis.org/#54-4015003): Dinuba, near E Bel Aire Dr and E Sequoia Dr
+- [4015004](https://lookup.usegis.org/#54-4015004): Dinuba, near Hollow Way and E Hollow Way
+- [4015005](https://lookup.usegis.org/#54-4015005): Dinuba, near N McKinley Ave and E Sunset Dr
+- [4015006](https://lookup.usegis.org/#54-4015006): Dinuba, near N Lincoln Ave and E North Way
+- [4015007](https://lookup.usegis.org/#54-4015007): Dinuba, near N Villa Ave and N Vermont Ave
+- [4015008](https://lookup.usegis.org/#54-4015008): Dinuba, near N Nichols Ave
+- [4015009](https://lookup.usegis.org/#54-4015009): Dinuba, near N McKinley Ct and Lincoln Ave
+- [4015010](https://lookup.usegis.org/#54-4015010): Dinuba, near N Eaton Ave and N Villa St
+- [4015011](https://lookup.usegis.org/#54-4015011): Dinuba, near N Lincoln Ave
+- [4015012](https://lookup.usegis.org/#54-4015012): Dinuba, near Village Dr and Northridge Dr
+- [4015013](https://lookup.usegis.org/#54-4015013): Dinuba, near Autumn Dr and Brookside Dr
+- [4015014](https://lookup.usegis.org/#54-4015014): Dinuba, near N Oak Dr and E Northridge Dr
+- [4015015](https://lookup.usegis.org/#54-4015015): Dinuba, near Chestnut Ln and Birch Ln
+- [4015017](https://lookup.usegis.org/#54-4015017): Dinuba, near E Saginaw Ave and N Bates Ave
+- [4015018](https://lookup.usegis.org/#54-4015018): Dinuba, near N Euclid Ave and Viscaya Ave
+- [4015019](https://lookup.usegis.org/#54-4015019): Dinuba, near Brent Rd and Arno Rd
+- [4015020](https://lookup.usegis.org/#54-4015020): Dinuba, near W Wayside Dr and W North Way
+- [4015021](https://lookup.usegis.org/#54-4015021): Dinuba, near N Bates Ave and N Nichols Ave
+- [4061001](https://lookup.usegis.org/#54-4061001): Visalia, near Newton and W Taylor Ave
+- [4061002](https://lookup.usegis.org/#54-4061002): Visalia, near N Carson St and W Glendale Ave
+- [4061003](https://lookup.usegis.org/#54-4061003): Visalia, near W Oakridge Ave and N Leila St
+- [4061004](https://lookup.usegis.org/#54-4061004): Visalia, near N Vickie St and N Silvervale St
+- [4061005](https://lookup.usegis.org/#54-4061005): Visalia, near W Connelly Ave and W Stewart Ave
+- [4064001](https://lookup.usegis.org/#54-4064001): Visalia, near Mooney Blvd and N County Center St
+- [4064002](https://lookup.usegis.org/#54-4064002): Visalia, near N Crowe Ct and W Lark Ave
+- [4064003](https://lookup.usegis.org/#54-4064003): Visalia, near N Linda Vista St and N Crowe St
+- [4064004](https://lookup.usegis.org/#54-4064004): Visalia, near County Center and Shady St
+- [4064005](https://lookup.usegis.org/#54-4064005): Visalia, near River Way Dr and W Riggin Ave
+- [4064006](https://lookup.usegis.org/#54-4064006): Visalia, near NE Riverway Dr and E Newton Ave
+- [4064007](https://lookup.usegis.org/#54-4064007): Visalia, near E Glendale Ave and E Shannon Pkwy
+- [4064008](https://lookup.usegis.org/#54-4064008): Visalia, near E Sedona Ave and E Porter Ave
+- [4064009](https://lookup.usegis.org/#54-4064009): Visalia, near River Way Dr and W Sedona Ave
+- [4064010](https://lookup.usegis.org/#54-4064010): Visalia, along Pratt Rd and Mooney Blvd
+- [4064011](https://lookup.usegis.org/#54-4064011): Visalia, along Rd 124 and River Way Dr
+- [4064012](https://lookup.usegis.org/#54-4064012): Visalia, near W Robin Ave and N Zachary St
+- [4070001](https://lookup.usegis.org/#54-4070001): Woodlake, near W Bravo Ave and Rd 200
+- [4070002](https://lookup.usegis.org/#54-4070002): Woodlake, near W Ropes Ave and Ave 342
+- [4070003](https://lookup.usegis.org/#54-4070003): Woodlake, near N Cypress St and Ave 346
+- [4070004](https://lookup.usegis.org/#54-4070004): Woodlake, near N Cypress St and N Walnut St
+- [4070005](https://lookup.usegis.org/#54-4070005): Woodlake, near E Wutchumna Ave and Summit Ave
+- [4070006](https://lookup.usegis.org/#54-4070006): Woodlake, near Bravo Lake and S Magnolia St
+- [4070007](https://lookup.usegis.org/#54-4070007): Woodlake, near Pomegranate St and E Lakeview Ave
+- [4070008](https://lookup.usegis.org/#54-4070008): Woodlake, along S Valencia Blvd
+- [4070009](https://lookup.usegis.org/#54-4070009): Woodlake, near Deltha Ave and Highway 245
+- [4070010](https://lookup.usegis.org/#54-4070010): Woodlake, along E Naranjo Blvd and State Hwy 216
+- [4070011](https://lookup.usegis.org/#54-4070011): Woodlake, near Mulberry St and W Greenwood Ave
+- [4070012](https://lookup.usegis.org/#54-4070012): W Ropes Ave and Ave 342
+- [4070013](https://lookup.usegis.org/#54-4070013): Woodlake, near Cajon Ave
+- [4070014](https://lookup.usegis.org/#54-4070014): Woodlake, near W Tule Ave and N Acacia St
+- [4070015](https://lookup.usegis.org/#54-4070015): Woodlake, near Mullberry St and Mulberry St
+- [4070016](https://lookup.usegis.org/#54-4070016): Woodlake, near Tejon Ave and N Cypress St
+- [4070017](https://lookup.usegis.org/#54-4070017): Woodlake, along State Hwy 216 and W Naranjo Blvd
+- [4990000](https://lookup.usegis.org/#54-4990000): American Ave, E American Ave and Ave 480
+- [4990001](https://lookup.usegis.org/#54-4990001): Sand Creek Dr
+- [4990003](https://lookup.usegis.org/#54-4990003): Ave 464, Ave 472 and Ave 468
+- [4990004](https://lookup.usegis.org/#54-4990004): Ave 460 and Sand Creek Dr
+- [4990005](https://lookup.usegis.org/#54-4990005): Sand Creek Rd, Ave 456 and Sand Creek Dr
+- [4990006](https://lookup.usegis.org/#54-4990006): Dr 152, Negro Creek Dr and Negro Creek Rd
+- [4990007](https://lookup.usegis.org/#54-4990007): Dr 152, Cleveland Ranch Rd and Negro Creek Rd
+- [4990008](https://lookup.usegis.org/#54-4990008): Ave 450
+- [4990009](https://lookup.usegis.org/#54-4990009): Ave 452, View Dr and Ave 450
+- [4990010](https://lookup.usegis.org/#54-4990010): Filer Rd and Rd 143
+- [4990011](https://lookup.usegis.org/#54-4990011): Negro Creek Rd, Johnson Dr and Dr 152
+- [4990012](https://lookup.usegis.org/#54-4990012): Ave 440 and Rd 136
+- [4990013](https://lookup.usegis.org/#54-4990013): Ave 440, Roller Dr and Highway 63
+- [4990014](https://lookup.usegis.org/#54-4990014): Ave 444, Ave 440 and S Hills Valley Rd
+- [4990015](https://lookup.usegis.org/#54-4990015): Hill Valley Rd, Ave 432 and Rd 124
+- [4990016](https://lookup.usegis.org/#54-4990016): Highway 63 and Rd 132
+- [4990017](https://lookup.usegis.org/#54-4990017): Ave 432 and Rd 132
+- [4990018](https://lookup.usegis.org/#54-4990018): Ave 428, Ave 436 and Rd 142
+- [4990019](https://lookup.usegis.org/#54-4990019): Dr 152, Negro Creek Rd and Ave 420
+- [4990020](https://lookup.usegis.org/#54-4990020): Boyd Dr, Ave 420 and Rd 166
+- [4990021](https://lookup.usegis.org/#54-4990021): Ave 420, Rd 154 and Rd 144
+- [4990022](https://lookup.usegis.org/#54-4990022): Ave 420, Ave 424 and Rd 144
+- [4990023](https://lookup.usegis.org/#54-4990023): Ave 428 and Rd 134
+- [4990024](https://lookup.usegis.org/#54-4990024): Near Ave 432
+- [4990025](https://lookup.usegis.org/#54-4990025): Near Ave 432
+- [4990026](https://lookup.usegis.org/#54-4990026): Ave 420
+- [4990027](https://lookup.usegis.org/#54-4990027): East Orosi, near Georgia St and Hollister Rd
+- [4990028](https://lookup.usegis.org/#54-4990028): East Orosi, near Ione Rd and Rd 140
+- [4990029](https://lookup.usegis.org/#54-4990029): East Orosi, near Kentucky St and Fruitvale Ave
+- [4990030](https://lookup.usegis.org/#54-4990030): East Orosi, near Fruitvale Ave and Rd 138
+- [4990031](https://lookup.usegis.org/#54-4990031): East Orosi, near Rd 136
+- [4990032](https://lookup.usegis.org/#54-4990032): Orosi, near Rd 130
+- [4990033](https://lookup.usegis.org/#54-4990033): Rd 124
+- [4990035](https://lookup.usegis.org/#54-4990035): Floral Ave and E Floral Ave
+- [4990036](https://lookup.usegis.org/#54-4990036): Floral Ave, E Floral Ave and Rd 114
+- [4990037](https://lookup.usegis.org/#54-4990037): Tout Ditch, Ave 424 and Rd 120
+- [4990038](https://lookup.usegis.org/#54-4990038): Orosi, near Ave 419 and Rd 124
+- [4990039](https://lookup.usegis.org/#54-4990039): Orosi, near Rd 126 and Barton Ave
+- [4990040](https://lookup.usegis.org/#54-4990040): Orosi, near Clyde Ave and Miller Rd
+- [4990041](https://lookup.usegis.org/#54-4990041): Ave 412
+- [4990042](https://lookup.usegis.org/#54-4990042): Ave 412, Rd 150 and Ave 408
+- [4990043](https://lookup.usegis.org/#54-4990043): Cutler, near Ave 400 and Ave 404
+- [4990044](https://lookup.usegis.org/#54-4990044): Ave 400
+- [4990045](https://lookup.usegis.org/#54-4990045): Cutler, near Ave 400 and Highway 63
+- [4990046](https://lookup.usegis.org/#54-4990046): Cutler, near Rosalie Ave and Robert Rd
+- [4990047](https://lookup.usegis.org/#54-4990047): Cutler, along Ave 404
+- [4990048](https://lookup.usegis.org/#54-4990048): Cutler, near Johnston Rd and Ave 403
+- [4990049](https://lookup.usegis.org/#54-4990049): Ave 402 and Rufus Dr
+- [4990050](https://lookup.usegis.org/#54-4990050): Cutler, near 1st Dr and Orosi Dr
+- [4990051](https://lookup.usegis.org/#54-4990051): Cutler, near Rd 124
+- [4990052](https://lookup.usegis.org/#54-4990052): Cutler, near Highway 201 and Rd 120
+- [4990053](https://lookup.usegis.org/#54-4990053): Ave 404
+- [4990054](https://lookup.usegis.org/#54-4990054): Near Ave 408
+- [4990055](https://lookup.usegis.org/#54-4990055): Orosi, near Kamm Ave and Rd 120
+- [4990056](https://lookup.usegis.org/#54-4990056): Orosi and Cutler, near Ave 408 and Rd 124
+- [4990057](https://lookup.usegis.org/#54-4990057): Orosi, near Albert Ave and Highway 63
+- [4990058](https://lookup.usegis.org/#54-4990058): Orosi, along Highway 63 and Rd 128
+- [4990059](https://lookup.usegis.org/#54-4990059): Orosi, near Albert Ave
+- [4990060](https://lookup.usegis.org/#54-4990060): Orosi, near Ira Ave and Edward Ave
+- [4990061](https://lookup.usegis.org/#54-4990061): Orosi, near Rd 124
+- [4990062](https://lookup.usegis.org/#54-4990062): Orosi, near Olympic St and Aceves Ave
+- [4990063](https://lookup.usegis.org/#54-4990063): Orosi, near Wilma St and Aceves Ave
+- [4990064](https://lookup.usegis.org/#54-4990064): Orosi, near Ave 413 and David Rd
+- [4990065](https://lookup.usegis.org/#54-4990065): Orosi, near Rd 130 and Ave 414
+- [4990066](https://lookup.usegis.org/#54-4990066): Orosi, near Risley Ave and Ave 415
+- [4990067](https://lookup.usegis.org/#54-4990067): Orosi, near Colony St and Stewart St
+- [4990068](https://lookup.usegis.org/#54-4990068): Orosi, near Badger Ave and Twin Peaks Ct
+- [4990069](https://lookup.usegis.org/#54-4990069): Rd 114
+- [4990070](https://lookup.usegis.org/#54-4990070): Rd 109, Rd 114 and E Nebraska Ave
+- [4990071](https://lookup.usegis.org/#54-4990071): E Nebraska Ave, Rd 104 and Ave 424
+- [4990072](https://lookup.usegis.org/#54-4990072): Ave 416 and Rd 114
+- [4990073](https://lookup.usegis.org/#54-4990073): Rd 116 and Ave 416
+- [4990074](https://lookup.usegis.org/#54-4990074): Ave 408, Kamm Ave and Rd 112
+- [4990075](https://lookup.usegis.org/#54-4990075): Rd 112
+- [4990076](https://lookup.usegis.org/#54-4990076): Along Rd 112
+- [4990077](https://lookup.usegis.org/#54-4990077): Rd 108
+- [4990078](https://lookup.usegis.org/#54-4990078): Sultana, near Boone Ave and Rd 106
+- [4990079](https://lookup.usegis.org/#54-4990079): Rd 104 and Ave 404
+- [4990080](https://lookup.usegis.org/#54-4990080): Ave 408 and Kamm Ave
+- [4990081](https://lookup.usegis.org/#54-4990081): Sultana, near Rd 105
+- [4990082](https://lookup.usegis.org/#54-4990082): Rd 96, Rd 100 and Ave 416
+- [4990083](https://lookup.usegis.org/#54-4990083): Along Rd 104
+- [4990084](https://lookup.usegis.org/#54-4990084): E Nebraska Ave and Ave 424
+- [4990087](https://lookup.usegis.org/#54-4990087): Rd 96
+- [4990089](https://lookup.usegis.org/#54-4990089): Sultana, near Sultana Rd and Rd 104
+- [4990090](https://lookup.usegis.org/#54-4990090): Sultana, near Sultana Rd
+- [4990091](https://lookup.usegis.org/#54-4990091): Sultana, near Court Ave and Rd 103
+- [4990092](https://lookup.usegis.org/#54-4990092): Ave 412
+- [4990093](https://lookup.usegis.org/#54-4990093): Ave 404 and Highway 201
+- [4990094](https://lookup.usegis.org/#54-4990094): Along Ave 412
+- [4990095](https://lookup.usegis.org/#54-4990095): Ave 412
+- [4990096](https://lookup.usegis.org/#54-4990096): Ave 406, Ave 404 and Highway 201
+- [4990097](https://lookup.usegis.org/#54-4990097): Kamm Ave, Randle Ave and Ave 408
+- [4990098](https://lookup.usegis.org/#54-4990098): Ave 412
+- [4990099](https://lookup.usegis.org/#54-4990099): Sierra Way, Ave 416 and Ave 412
+- [4990100](https://lookup.usegis.org/#54-4990100): Rd 92, N Crawford Ave and Ave 420
+- [4990101](https://lookup.usegis.org/#54-4990101): N Crawford Ave, E Floral Ave and E Nebraska Ave
+- [4990102](https://lookup.usegis.org/#54-4990102): Union Dr, Union Ave and Floral
+- [4990103](https://lookup.usegis.org/#54-4990103): El Monte Mobile Village, near Rd 68 and Parkstone Ave
+- [4990105](https://lookup.usegis.org/#54-4990105): Ave 430, Pederson Ave and Englehart Ave
+- [4990106](https://lookup.usegis.org/#54-4990106): Rd 64
+- [4990107](https://lookup.usegis.org/#54-4990107): Along Ave 424
+- [4990108](https://lookup.usegis.org/#54-4990108): Ave 424
+- [4990109](https://lookup.usegis.org/#54-4990109): Rd 62, Ave 426 and Ave 430
+- [4990110](https://lookup.usegis.org/#54-4990110): Rd 52, Ave 424 and Rd 48
+- [4990111](https://lookup.usegis.org/#54-4990111): Mac Donough Ave, Kings River and Rd 38
+- [4990112](https://lookup.usegis.org/#54-4990112): Floral Ave and Ave 432
+- [4990113](https://lookup.usegis.org/#54-4990113): Dinuba, near Rd 70 and Sierra Way
+- [4990115](https://lookup.usegis.org/#54-4990115): Rd 66, Ave 404 and Rd 64
+- [4990116](https://lookup.usegis.org/#54-4990116): Ave 410, Kamm Ave and Kings River
+- [4990117](https://lookup.usegis.org/#54-4990117): Kings River, Johnson Ave and Rd 38
+- [4990118](https://lookup.usegis.org/#54-4990118): Kings River, Rd 28 and Highway 201
+- [4990119](https://lookup.usegis.org/#54-4990119): Jasper Dr, Kings River and Rd 40
+- [4990120](https://lookup.usegis.org/#54-4990120): Along Ave 400
+- [4990121](https://lookup.usegis.org/#54-4990121): Highway 201
+- [4990122](https://lookup.usegis.org/#54-4990122): Rd 74, Ave 404 and Rd 64
+- [4990123](https://lookup.usegis.org/#54-4990123): Crawford Ave and Rd 88
+- [4990124](https://lookup.usegis.org/#54-4990124): Rd 74, Co Hwy J38 and Ave 384
+- [4990125](https://lookup.usegis.org/#54-4990125): Delft Colony, near Dodge Ave and Lawrence Ave
+- [4990126](https://lookup.usegis.org/#54-4990126): Along Ave 400 and Rd 56
+- [4990127](https://lookup.usegis.org/#54-4990127): Rd 48
+- [4990128](https://lookup.usegis.org/#54-4990128): Rd 33, River View Ct and Rd 34
+- [4990129](https://lookup.usegis.org/#54-4990129): Ave 396, Kings River Dr and Kings River
+- [4990130](https://lookup.usegis.org/#54-4990130): Rd 20 and Highway 201
+- [4990131](https://lookup.usegis.org/#54-4990131): 24th Ave, Lindquist St and Mariposa St
+- [4990132](https://lookup.usegis.org/#54-4990132): Rd 12, Clarkson Dr and 18th Ave
+- [4990133](https://lookup.usegis.org/#54-4990133): E Kamm Ave and Co Rte J40
+- [4990134](https://lookup.usegis.org/#54-4990134): Kings River, Ave 396 and Ave 392
+- [4990135](https://lookup.usegis.org/#54-4990135): Kings River
+- [4990136](https://lookup.usegis.org/#54-4990136): Ward Dr, Avenue 384 Dr and Diagonal 27
+- [4990137](https://lookup.usegis.org/#54-4990137): Gilbert Dr, Fairway Ave and Kings River
+- [4990138](https://lookup.usegis.org/#54-4990138): Ave 390 and Ave 384
+- [4990139](https://lookup.usegis.org/#54-4990139): Co Hwy J38, Ave 390 and Rd 34
+- [4990140](https://lookup.usegis.org/#54-4990140): Ave 384 and Ave 388
+- [4990141](https://lookup.usegis.org/#54-4990141): Rd 48 and Ave 392
+- [4990142](https://lookup.usegis.org/#54-4990142): London, near Brewer Dr and Dodge Ave
+- [4990143](https://lookup.usegis.org/#54-4990143): London, near Co Hwy J38
+- [4990144](https://lookup.usegis.org/#54-4990144): London, near Ave 377 and Pound Rd
+- [4990145](https://lookup.usegis.org/#54-4990145): London, near Rd 58 and Pound Rd
+- [4990146](https://lookup.usegis.org/#54-4990146): London, near Hunter Rd and Kate Rd
+- [4990147](https://lookup.usegis.org/#54-4990147): London
+- [4990148](https://lookup.usegis.org/#54-4990148): Rd 60
+- [4990149](https://lookup.usegis.org/#54-4990149): Co Rd J19, Elkhorn Ave and Co Rte J36
+- [4990150](https://lookup.usegis.org/#54-4990150): 32 Rd, N 4th Ave and Ave 376
+- [4990151](https://lookup.usegis.org/#54-4990151): N 4th Ave, Rd 20 and 4th Ave
+- [4990152](https://lookup.usegis.org/#54-4990152): Traver, near Highway 99 and Co Rd 60
+- [4990153](https://lookup.usegis.org/#54-4990153): Traver and London, near Ave 360 and Canal Dr
+- [4990154](https://lookup.usegis.org/#54-4990154): Co Rd J19
+- [4990158](https://lookup.usegis.org/#54-4990158): Rd 60, Co Rd 60 and Ave 320
+- [4990159](https://lookup.usegis.org/#54-4990159): West Goshen, near 1st Ave
+- [4990161](https://lookup.usegis.org/#54-4990161): Goshen, near Featherstone Rd and Oak Crest Ave
+- [4990162](https://lookup.usegis.org/#54-4990162): Ave 320
+- [4990163](https://lookup.usegis.org/#54-4990163): Goshen, near Camp Dr
+- [4990164](https://lookup.usegis.org/#54-4990164): Goshen, near Harvest Ave and Effie Dr
+- [4990165](https://lookup.usegis.org/#54-4990165): Goshen and Visalia, near Rasmussen Ave and Ave 305
+- [4990166](https://lookup.usegis.org/#54-4990166): Goshen, near Ave 304
+- [4990167](https://lookup.usegis.org/#54-4990167): Goshen and Visalia, near Bradham Dr and W Goshen Ave
+- [4990171](https://lookup.usegis.org/#54-4990171): Goshen, along Robinson Rd
+- [4990172](https://lookup.usegis.org/#54-4990172): Goshen, along Rd 76 and Rasmussen Ave
+- [4990173](https://lookup.usegis.org/#54-4990173): Goshen, near Ave 310 and Eagle St
+- [4990174](https://lookup.usegis.org/#54-4990174): Goshen, near W Riggin Ave and Ave 312
+- [4990175](https://lookup.usegis.org/#54-4990175): Ave 328, Rd 76 and Ave 320
+- [4990176](https://lookup.usegis.org/#54-4990176): Co Rd J19, Monson Ditch and Co Rd J34
+- [4990177](https://lookup.usegis.org/#54-4990177): Ave 360, Elkhorn Ave and Co Rte J36
+- [4990178](https://lookup.usegis.org/#54-4990178): Crawford Ave, Ave 388 and Rd 88
+- [4990179](https://lookup.usegis.org/#54-4990179): Rd 96
+- [4990180](https://lookup.usegis.org/#54-4990180): Ave 392
+- [4990181](https://lookup.usegis.org/#54-4990181): Monson, along Rd 104 and Monson Dr
+- [4990182](https://lookup.usegis.org/#54-4990182): Monson, near Rd 116 and Rd 118
+- [4990183](https://lookup.usegis.org/#54-4990183): Ave 392, Ave 396 and Rd 120
+- [4990184](https://lookup.usegis.org/#54-4990184): Monson, near Monson Dr and Ave 388
+- [4990185](https://lookup.usegis.org/#54-4990185): Rd 118, Ave 384 and Rd 116
+- [4990186](https://lookup.usegis.org/#54-4990186): Monson, near Simpson Rd and Rd 108
+- [4990187](https://lookup.usegis.org/#54-4990187): Highway 63
+- [4990188](https://lookup.usegis.org/#54-4990188): Ave 352 and Highway 63
+- [4990190](https://lookup.usegis.org/#54-4990190): Patterson Tract, near Ave 340 and Sequoia Home
+- [4990191](https://lookup.usegis.org/#54-4990191): Saint Johns River
+- [4990192](https://lookup.usegis.org/#54-4990192): Patterson Tract, near Saint Johns River and Rd 326
+- [4990193](https://lookup.usegis.org/#54-4990193): N Demaree Rd, Saint Johns River and Rd 108
+- [4990195](https://lookup.usegis.org/#54-4990195): Along River Way Dr
+- [4990196](https://lookup.usegis.org/#54-4990196): Cutler, near Highway 63
+- [4990197](https://lookup.usegis.org/#54-4990197): Cutler, near Lee Rd and Highway 63
+- [4990198](https://lookup.usegis.org/#54-4990198): Swanson Ave, Rd 8 and Ave 388
+- [4990199](https://lookup.usegis.org/#54-4990199): Co Hwy J38, Dodge Ave and Highway 63
+- [4990201](https://lookup.usegis.org/#54-4990201): Visalia, near Karolina Dr and Levee Dr
+- [4990202](https://lookup.usegis.org/#54-4990202): Rd 132 and Co Hwy J15
+- [4990203](https://lookup.usegis.org/#54-4990203): Patterson Tract, near Marlin Ave and Sierra View Rd
+- [4990204](https://lookup.usegis.org/#54-4990204): Patterson Tract, near Ave 326 and Rd 118
+- [4990205](https://lookup.usegis.org/#54-4990205): Patterson Tract, near Co Rd J34 and Grandview Ave
+- [4990206](https://lookup.usegis.org/#54-4990206): Patterson Tract, near Ave 324
+- [4990207](https://lookup.usegis.org/#54-4990207): Taurusa Rd, Rd 132 and Ave 328
+- [4990208](https://lookup.usegis.org/#54-4990208): Patterson Tract, near Sequoia Home and Ave 328
+- [4990209](https://lookup.usegis.org/#54-4990209): Taurusa Rd and Ave 336
+- [4990210](https://lookup.usegis.org/#54-4990210): Highway 63 and Ave 336
+- [4990211](https://lookup.usegis.org/#54-4990211): Grandview Rd and Highway 63
+- [4990213](https://lookup.usegis.org/#54-4990213): Lincoln Rd, Saint Johns River and Rd 120
+- [4990214](https://lookup.usegis.org/#54-4990214): Highway 201, Ave 388 and Rd 136
+- [4990215](https://lookup.usegis.org/#54-4990215): Rd 144
+- [4990217](https://lookup.usegis.org/#54-4990217): Ave 392
+- [4990219](https://lookup.usegis.org/#54-4990219): Near Highway 201
+- [4990221](https://lookup.usegis.org/#54-4990221): Seville, along Ave 384
+- [4990222](https://lookup.usegis.org/#54-4990222): Near Highway 201
+- [4990224](https://lookup.usegis.org/#54-4990224): Near Piedra Ave
+- [4990225](https://lookup.usegis.org/#54-4990225): Rd 156
+- [4990226](https://lookup.usegis.org/#54-4990226): Seville, near Rd 156
+- [4990228](https://lookup.usegis.org/#54-4990228): Seville, near Rd 152
+- [4990229](https://lookup.usegis.org/#54-4990229): Seville, near Rd 153 and Ave 381
+- [4990231](https://lookup.usegis.org/#54-4990231): Along Rd 152
+- [4990232](https://lookup.usegis.org/#54-4990232): Highway 201, Rd 144 and Ave 388
+- [4990233](https://lookup.usegis.org/#54-4990233): Yettem, along Rd 124A and Rd 140
+- [4990234](https://lookup.usegis.org/#54-4990234): Yettem
+- [4990235](https://lookup.usegis.org/#54-4990235): Yettem, along Ave 384 and Rd 124A
+- [4990236](https://lookup.usegis.org/#54-4990236): Rd 152
+- [4990239](https://lookup.usegis.org/#54-4990239): Rd 140
+- [4990240](https://lookup.usegis.org/#54-4990240): Ave 148 and Rd 144
+- [4990241](https://lookup.usegis.org/#54-4990241): Piedra Ave and Ave 376
+- [4990242](https://lookup.usegis.org/#54-4990242): Piedra Ave and Ave 376
+- [4990243](https://lookup.usegis.org/#54-4990243): Along Rd 156
+- [4990244](https://lookup.usegis.org/#54-4990244): 356 Ave, Avenue 360 Ave and Rd 156
+- [4990245](https://lookup.usegis.org/#54-4990245): 364 Ave, Ave 356 and Ave 360
+- [4990246](https://lookup.usegis.org/#54-4990246): Ave 364, Rd 150 and Ave 148
+- [4990249](https://lookup.usegis.org/#54-4990249): Elkhorn Ave, Co Rte J36 and Ave 368
+- [4990250](https://lookup.usegis.org/#54-4990250): Ave 352, Rd 132 and Ave 360
+- [4990251](https://lookup.usegis.org/#54-4990251): Near Ave 352
+- [4990252](https://lookup.usegis.org/#54-4990252): Ave 344, Ave 352 and Rd 148
+- [4990253](https://lookup.usegis.org/#54-4990253): Taurusa Rd, Rd 132 and Dairy Ave
+- [4990254](https://lookup.usegis.org/#54-4990254): Rd 150, Rd 156 and Rd 152
+- [4990255](https://lookup.usegis.org/#54-4990255): Ave 331, Ave 336 and Rd 132
+- [4990256](https://lookup.usegis.org/#54-4990256): Rd 138, Ave 328 and Ray Ct
+- [4990257](https://lookup.usegis.org/#54-4990257): Co Hwy J15 and Rd 132
+- [4990259](https://lookup.usegis.org/#54-4990259): El Rio Dr, Rd 166 and Ave 320
+- [4990260](https://lookup.usegis.org/#54-4990260): Ivanhoe, near Kibler Ave and Highway 216
+- [4990261](https://lookup.usegis.org/#54-4990261): 152 Rd and Ave 324
+- [4990262](https://lookup.usegis.org/#54-4990262): Ivanhoe, near Co Rd J34 and Kibler Ave
+- [4990263](https://lookup.usegis.org/#54-4990263): Rd 156
+- [4990264](https://lookup.usegis.org/#54-4990264): Rd 155
+- [4990265](https://lookup.usegis.org/#54-4990265): Ivanhoe, along Ave 328 and Rd 152
+- [4990266](https://lookup.usegis.org/#54-4990266): Ivanhoe, near Ave 330 and 330 Ave
+- [4990267](https://lookup.usegis.org/#54-4990267): Rd 152
+- [4990269](https://lookup.usegis.org/#54-4990269): 158 Rd, 162 Rd and Ave 340
+- [4990270](https://lookup.usegis.org/#54-4990270): Ave 332
+- [4990271](https://lookup.usegis.org/#54-4990271): Ivanhoe, near Live Oak Dr and Rd 159
+- [4990272](https://lookup.usegis.org/#54-4990272): Ivanhoe, near Ave 332
+- [4990276](https://lookup.usegis.org/#54-4990276): Ivanhoe, near Rd 160
+- [4990277](https://lookup.usegis.org/#54-4990277): Ivanhoe, near Rd 160
+- [4990278](https://lookup.usegis.org/#54-4990278): Ave 336, Ave 332 and Rd 162
+- [4990279](https://lookup.usegis.org/#54-4990279): Rd 161
+- [4990280](https://lookup.usegis.org/#54-4990280): Ivanhoe, along Millwood Dr and Ave 328
+- [4990281](https://lookup.usegis.org/#54-4990281): Ivanhoe, near Beechwood Ave and Jasmine Ave
+- [4990282](https://lookup.usegis.org/#54-4990282): Ivanhoe, near 327 Ave and Highway 216
+- [4990283](https://lookup.usegis.org/#54-4990283): Ivanhoe, near Rd 164 and 164 Rd
+- [4990284](https://lookup.usegis.org/#54-4990284): Rd 168 and Ave 332
+- [4990285](https://lookup.usegis.org/#54-4990285): Ave 324
+- [4990288](https://lookup.usegis.org/#54-4990288): Drive 168B, Charter Oak Dr and Ave 315
+- [4990289](https://lookup.usegis.org/#54-4990289): Drive 180A, Fisher Dr and Ave 318
+- [4990290](https://lookup.usegis.org/#54-4990290): 328th Ave and Seville Ave
+- [4990291](https://lookup.usegis.org/#54-4990291): Ave 336, Ave 326 and Highway 216
+- [4990292](https://lookup.usegis.org/#54-4990292): Ave 344, 340 Ave and Rd 172
+- [4990293](https://lookup.usegis.org/#54-4990293): Ave 352, Ave 348 and Rd 176
+- [4990294](https://lookup.usegis.org/#54-4990294): Rd 172 and Ave 352
+- [4990295](https://lookup.usegis.org/#54-4990295): Rd 164
+- [4990296](https://lookup.usegis.org/#54-4990296): Near Rd 164
+- [4990297](https://lookup.usegis.org/#54-4990297): Ave 380, Rd 167 and Ave 386
+- [4990298](https://lookup.usegis.org/#54-4990298): Rd 176
+- [4990299](https://lookup.usegis.org/#54-4990299): Ave 362, Paloma Dr and Ave 356
+- [4990300](https://lookup.usegis.org/#54-4990300): Rd 144
+- [4990301](https://lookup.usegis.org/#54-4990301): Cottonwood Dr, Rd 182 and Rd 180
+- [4990303](https://lookup.usegis.org/#54-4990303): Near Ave 356
+- [4990304](https://lookup.usegis.org/#54-4990304): 180 Rd
+- [4990307](https://lookup.usegis.org/#54-4990307): Near Ave 370
+- [4990308](https://lookup.usegis.org/#54-4990308): Ave 380 and Rd 184
+- [4990310](https://lookup.usegis.org/#54-4990310): Rd 166, Rd 162 and Rd 168
+- [4990311](https://lookup.usegis.org/#54-4990311): Co Rte J40 and Ave 416
+- [4990312](https://lookup.usegis.org/#54-4990312): Near Ave 416
+- [4990313](https://lookup.usegis.org/#54-4990313): Drive 152, Negro Creek Dr and Minnehaha Creek
+- [4990314](https://lookup.usegis.org/#54-4990314): Mira Vista Dr and Stone Corral Fire Rd
+- [4990315](https://lookup.usegis.org/#54-4990315): Stone Corral Fire Rd, Mira Vista Dr and Rd 197
+- [4990316](https://lookup.usegis.org/#54-4990316): Mira Vista Dr, Stone Corral Fire Rd and Rd 176
+- [4990317](https://lookup.usegis.org/#54-4990317): Ave 394 and Rd 176
+- [4990318](https://lookup.usegis.org/#54-4990318): Near Friant Kern Canal
+- [4990319](https://lookup.usegis.org/#54-4990319): Near Ave 388
+- [4990321](https://lookup.usegis.org/#54-4990321): Friant Kern Canal
+- [4990323](https://lookup.usegis.org/#54-4990323): Along Highway 201
+- [4990325](https://lookup.usegis.org/#54-4990325): Woodlake, near Ave 344 and Rd 192
+- [4990326](https://lookup.usegis.org/#54-4990326): Along Millwood Dr and Rd 188
+- [4990327](https://lookup.usegis.org/#54-4990327): Rd 196 and Ave 332
+- [4990328](https://lookup.usegis.org/#54-4990328): Rd 196
+- [4990329](https://lookup.usegis.org/#54-4990329): Ave 322, Saint Johns River and Ave 332
+- [4990330](https://lookup.usegis.org/#54-4990330): Inyo Ave, Blair Rd and Rd 200
+- [4990332](https://lookup.usegis.org/#54-4990332): Along State Hwy 216 and Millwood Dr
+- [4990333](https://lookup.usegis.org/#54-4990333): 196 Rd and Cottonwood Dr
+- [4990334](https://lookup.usegis.org/#54-4990334): Millwood Dr, Ave 348 and Rd 204
+- [4990337](https://lookup.usegis.org/#54-4990337): Along Rd 204 and Blair Rd
+- [4990338](https://lookup.usegis.org/#54-4990338): 10th Ave N, Ave 336 and Blair Rd
+- [4990343](https://lookup.usegis.org/#54-4990343): Woodlake, near Ave 348 and Rd 204
+- [4990345](https://lookup.usegis.org/#54-4990345): W Cajon Ave, Ave 352 and Co Rd J27
+- [4990346](https://lookup.usegis.org/#54-4990346): Along Olivera Dr and W Cajon Ave
+- [4990347](https://lookup.usegis.org/#54-4990347): Millwood Dr, Co Rd J27 and Ave 354
+- [4990348](https://lookup.usegis.org/#54-4990348): Ave 368 and Ave 376
+- [4990349](https://lookup.usegis.org/#54-4990349): Kaweah River, Sentinel Dr and Dry Creek Dr
+- [4990350](https://lookup.usegis.org/#54-4990350): Along E Wutchumna Ave
+- [4990353](https://lookup.usegis.org/#54-4990353): Webb St, Saint Johns St and E Lakeview Ave
+- [4990354](https://lookup.usegis.org/#54-4990354): Near E Naranjo Blvd
+- [4990356](https://lookup.usegis.org/#54-4990356): Along Rd 222 and Rd 220
+- [4990358](https://lookup.usegis.org/#54-4990358): Woodlake, near Bravo Lake
+- [4990359](https://lookup.usegis.org/#54-4990359): Ave 337, Riverside Ave and Saint Johns St
+- [4990360](https://lookup.usegis.org/#54-4990360): Ave 332, Main Dr and Rd 214
+- [4990361](https://lookup.usegis.org/#54-4990361): Curtis Dr, Highway 245 and Rd 222
+- [4990362](https://lookup.usegis.org/#54-4990362): Ropes Ave, Rd 222 and Ave 342
+- [4990363](https://lookup.usegis.org/#54-4990363): Dry Creek Dr and Co Hwy J21
+- [4990364](https://lookup.usegis.org/#54-4990364): Wildhog Canyon, Whitaker Forest Rd and Co Hwy 465
+- [4990365](https://lookup.usegis.org/#54-4990365): Co Hwy 469, Co Hwy 69 and Highway 180
+- [4990366](https://lookup.usegis.org/#54-4990366): Wilsonia, near Park Rd and Sierra Ln
+- [4990368](https://lookup.usegis.org/#54-4990368): Hartland, near Eshom Valley Dr and Wortman Mills Rd
+- [4990379](https://lookup.usegis.org/#54-4990379): N Fork Dr and Shepard's Saddle Rd
+- [4990380](https://lookup.usegis.org/#54-4990380): Near N Fork Dr
+- [4990384](https://lookup.usegis.org/#54-4990384): Three Rivers, near N Fork Dr
+- [4990385](https://lookup.usegis.org/#54-4990385): Three Rivers, near N Fork Dr
+- [4990387](https://lookup.usegis.org/#54-4990387): Three Rivers, along N Fork Dr
+- [4990388](https://lookup.usegis.org/#54-4990388): Three Rivers, near Hammond Dr and Oak Grove Dr
+- [4990389](https://lookup.usegis.org/#54-4990389): Three Rivers, near Dinely Dr and Diney Dr
+- [4990390](https://lookup.usegis.org/#54-4990390): Three Rivers, near Cherokee Oaks Dr and Craig Ranch Rd
+- [4990391](https://lookup.usegis.org/#54-4990391): Three Rivers, near Edison Rd and Washburn Dr
+- [4990392](https://lookup.usegis.org/#54-4990392): Three Rivers
+- [4990395](https://lookup.usegis.org/#54-4990395): Three Rivers, near N Kaweah River Dr and Redstone Ln
+- [4990396](https://lookup.usegis.org/#54-4990396): Three Rivers, near N Fork Dr and Highway 198
+- [4990398](https://lookup.usegis.org/#54-4990398): Three Rivers
+- [4990399](https://lookup.usegis.org/#54-4990399): Three Rivers, near Lake Kaweah
+- [4990403](https://lookup.usegis.org/#54-4990403): Lake Kaweah and Highway 198
+- [4990406](https://lookup.usegis.org/#54-4990406): Long Dr, Kaweah River and Lake Kaweah
+- [4990413](https://lookup.usegis.org/#54-4990413): Fire Cntrl Rd 319, Mountain Rd 319 and Grouse Valley Rd
+- [4990414](https://lookup.usegis.org/#54-4990414): Three Rivers and Silver City, near Mineral King Rd and Mosquito Lakes
+- [4990416](https://lookup.usegis.org/#54-4990416): Three Rivers, near Hamilton Lake and Shepard's Saddle Rd
+- [4990417](https://lookup.usegis.org/#54-4990417): Wolveton Rd, Lion Lake and Pear Lake
+- [4990421](https://lookup.usegis.org/#54-4990421): Along Lomitas Dr and State Hwy 216
+- [4990426](https://lookup.usegis.org/#54-4990426): El Nogal Ave, Perry Dr and Rd 138
+- [4990428](https://lookup.usegis.org/#54-4990428): Rd 52 and Ave 320
+- [4990429](https://lookup.usegis.org/#54-4990429): Goshen, near Ave 308 and Rd 64
+- [4990430](https://lookup.usegis.org/#54-4990430): Goshen, near Rd 64
+- [4990431](https://lookup.usegis.org/#54-4990431): Goshen
+- [4990432](https://lookup.usegis.org/#54-4990432): West Goshen, near Ave 308 and Markham Rd
+- [4990433](https://lookup.usegis.org/#54-4990433): Highway 216, Co Hwy J21 and Kaweah River
+- [4990434](https://lookup.usegis.org/#54-4990434): Fresno Rd, Rd 146 and Ave 438
+- [4990435](https://lookup.usegis.org/#54-4990435): Rd 162, Highway 201 and Ave 380
+- [4990436](https://lookup.usegis.org/#54-4990436): Ave 356
+- [4990438](https://lookup.usegis.org/#54-4990438): Along Ave 320
+- [4990439](https://lookup.usegis.org/#54-4990439): Co Rd J34, Co Rd 60 and Ave 328
+- [4990440](https://lookup.usegis.org/#54-4990440): Near Piedra Ave
+- [4990441](https://lookup.usegis.org/#54-4990441): Near Piedra Ave
+- [4990443](https://lookup.usegis.org/#54-4990443): 380 Ave, Ave 370 and Piedra Ave
+- [4990444](https://lookup.usegis.org/#54-4990444): Piedra Ave and Ave 376
+- [4990445](https://lookup.usegis.org/#54-4990445): Ave 364, Rd 196 and Highway 201
+- [4990446](https://lookup.usegis.org/#54-4990446): Along State Hwy 216 and Ave 344
+- [4990447](https://lookup.usegis.org/#54-4990447): Rd 68 and Ave 320
+- [4990451](https://lookup.usegis.org/#54-4990451): Near E Naranjo Blvd
+- [4990453](https://lookup.usegis.org/#54-4990453): Ave 432
+- [4990454](https://lookup.usegis.org/#54-4990454): Near Rd 104
+- [4990455](https://lookup.usegis.org/#54-4990455): Along Rd 108
+- [4990456](https://lookup.usegis.org/#54-4990456): Ave 416 and Rd 108
+- [4990457](https://lookup.usegis.org/#54-4990457): Ave 396, Ave 392 and Rd 136
+- [4990458](https://lookup.usegis.org/#54-4990458): Ave 404
+- [4990459](https://lookup.usegis.org/#54-4990459): Boyd Dr
+- [4990460](https://lookup.usegis.org/#54-4990460): Co Rte J40 and Ave 416
+- [4990461](https://lookup.usegis.org/#54-4990461): Ave 404
+- [4990462](https://lookup.usegis.org/#54-4990462): Rd 118
+- [4990463](https://lookup.usegis.org/#54-4990463): Orosi, near Ella Ave and Rd 127
+- [4990464](https://lookup.usegis.org/#54-4990464): Orosi, near Ella Ave and Ave 416
+- [4990466](https://lookup.usegis.org/#54-4990466): Delft Colony
+- [4990467](https://lookup.usegis.org/#54-4990467): Ave 392, Highway 63 and Highway 201
+- [4990468](https://lookup.usegis.org/#54-4990468): Orosi, near Ave 416
+- [4990469](https://lookup.usegis.org/#54-4990469): Orosi, near Ave 422 and Highway 63
+- [4990470](https://lookup.usegis.org/#54-4990470): Near Rd 136
+- [4990471](https://lookup.usegis.org/#54-4990471): East Orosi, near Rd 142 and Illinois Dr
+- [4990472](https://lookup.usegis.org/#54-4990472): Ave 404 and Highway 201
+- [4990473](https://lookup.usegis.org/#54-4990473): Ave 308
+- [4990474](https://lookup.usegis.org/#54-4990474): Ave 408, Ave 410 and Rd 30
+- [4990475](https://lookup.usegis.org/#54-4990475): Saint Johns River, Exeter Blvd and Co Rd J27
+- [4990476](https://lookup.usegis.org/#54-4990476): Ivanhoe, near Mills Dr and Rd 148
+- [4990477](https://lookup.usegis.org/#54-4990477): Rd 114
+- [4990478](https://lookup.usegis.org/#54-4990478): Sultana, near Rd 103
+- [4990479](https://lookup.usegis.org/#54-4990479): Sultana, near Ave 416 and Rd 100
+- [4990480](https://lookup.usegis.org/#54-4990480): Along E Nebraska Ave and Ave 424
+- [4990481](https://lookup.usegis.org/#54-4990481): Rd 120 and Ave 396
+- [4990482](https://lookup.usegis.org/#54-4990482): Alta Ave, Ave 328 and Co Rd J19
+- [4990483](https://lookup.usegis.org/#54-4990483): Monson Ditch, Sequoia Home and Saint Johns River
+- [4990484](https://lookup.usegis.org/#54-4990484): Rd 148 and Rd 152
+- [4990485](https://lookup.usegis.org/#54-4990485): Saint Johns River, Ave 384 and Rd 124
+- [4990486](https://lookup.usegis.org/#54-4990486): Grandview Rd and Rd 108
+- [4990487](https://lookup.usegis.org/#54-4990487): Delft Colony
+- [4990488](https://lookup.usegis.org/#54-4990488): Delft Colony
+- [4990489](https://lookup.usegis.org/#54-4990489): Rd 196 and 196 Rd
+- [4990490](https://lookup.usegis.org/#54-4990490): Dinuba Blvd, Ave 384 and Rd 84
+- [4990491](https://lookup.usegis.org/#54-4990491): Elkhorn Ave, Dodge Ave and Co Rte J36
+- [4990492](https://lookup.usegis.org/#54-4990492): Orosi, near Rd 120 and Ave 414
+- [4990494](https://lookup.usegis.org/#54-4990494): S Hills Valley Rd, Co Hwy J19 and Hill Valley Rd
+- [4990495](https://lookup.usegis.org/#54-4990495): Near State Hwy 63
+- [4990496](https://lookup.usegis.org/#54-4990496): Wells St, Saint Johns St and Lakeview Ave
+- [4990497](https://lookup.usegis.org/#54-4990497): Rd 166
+- [4990498](https://lookup.usegis.org/#54-4990498): Ave 325, Drive 168A and Rd 168
+- [5041001](https://lookup.usegis.org/#54-5041001): Porterville, near N Westwood Rd and Sycamore St
+- [5041002](https://lookup.usegis.org/#54-5041002): Porterville, near N Dogwood St and Ave 154
+- [5041003](https://lookup.usegis.org/#54-5041003): Porterville, near S Elderwood St and S Dogwood St
+- [5041004](https://lookup.usegis.org/#54-5041004): Porterville, along S Dogwood St
+- [5041005](https://lookup.usegis.org/#54-5041005): Porterville, near S Dogwood St and S Jennifer Dr
+- [5041006](https://lookup.usegis.org/#54-5041006): Porterville, near N Argyle St and Lombardi St
+- [5041007](https://lookup.usegis.org/#54-5041007): Porterville
+- [5041008](https://lookup.usegis.org/#54-5041008): Porterville, near W Putnam Ct and Tomah Ave
+- [5041009](https://lookup.usegis.org/#54-5041009): Porterville, near W Garden Ave and N Westwood Rd
+- [5041010](https://lookup.usegis.org/#54-5041010): N Silver Maple Way and W Garden Ct
+- [5041011](https://lookup.usegis.org/#54-5041011): Taylor Way
+- [5041012](https://lookup.usegis.org/#54-5041012): 152 Ave and W Olive Ave
+- [5041013](https://lookup.usegis.org/#54-5041013): Porterville, near S Lombardi St and S Red Oak St
+- [5041014](https://lookup.usegis.org/#54-5041014): Porterville, near W Della Ave and W Garden Ln
+- [5041015](https://lookup.usegis.org/#54-5041015): Porterville, near Balmoral Dr and W Cleveland Ave
+- [5041016](https://lookup.usegis.org/#54-5041016): Porterville, near Mathew St and W Aurora Ave
+- [5041017](https://lookup.usegis.org/#54-5041017): Porterville, along N Walch St
+- [5041018](https://lookup.usegis.org/#54-5041018): Porterville, near W Morton Ave and N Rose Ln
+- [5041019](https://lookup.usegis.org/#54-5041019): Porterville, near W Cherry Ave and Mathew St
+- [5041020](https://lookup.usegis.org/#54-5041020): Porterville, near W Tomah Ave and N Salisbury St
+- [5041021](https://lookup.usegis.org/#54-5041021): Porterville, near N Patsy Cir and N York St
+- [5041022](https://lookup.usegis.org/#54-5041022): Porterville, near N Lindale St and W Putnam Ave
+- [5041023](https://lookup.usegis.org/#54-5041023): Porterville, near Dameron St and W Olive Ave
+- [5041024](https://lookup.usegis.org/#54-5041024): Porterville, near N Olive Terrace St and N Olive Ter
+- [5041025](https://lookup.usegis.org/#54-5041025): Porterville, near N Porter Rd and N Indiana St
+- [5041026](https://lookup.usegis.org/#54-5041026): Porterville, near W Morton Ave and N Johnson Pl
+- [5041027](https://lookup.usegis.org/#54-5041027): Porterville, near N Pearson Dr and N Conley St
+- [5041028](https://lookup.usegis.org/#54-5041028): Porterville, near Carmelita St and W Putnam Ave
+- [5041029](https://lookup.usegis.org/#54-5041029): Porterville, near W Morton Ave and W Putnam Ave
+- [5041030](https://lookup.usegis.org/#54-5041030): Porterville, near W Belleview Ct and W Aurora Ct
+- [5041031](https://lookup.usegis.org/#54-5041031): Porterville, near Cleveland Ave and W Putnam Ave
+- [5041032](https://lookup.usegis.org/#54-5041032): Porterville, near W Grand Ave and N Palm St
+- [5042001](https://lookup.usegis.org/#54-5042001): Porterville, near N Rose St and W Northgrand Ave
+- [5042002](https://lookup.usegis.org/#54-5042002): Porterville, near W Chelsea Way and Shelly Ln
+- [5042003](https://lookup.usegis.org/#54-5042003): Porterville, near N Boyles St and Westside St
+- [5042004](https://lookup.usegis.org/#54-5042004): Along W Merrill Ave
+- [5042005](https://lookup.usegis.org/#54-5042005): Porterville, near W 174 Linda Vista Ave
+- [5042006](https://lookup.usegis.org/#54-5042006): Porterville, near Linda Vista Ave and W Linda Vista Ave
+- [5042007](https://lookup.usegis.org/#54-5042007): Porterville, near N Douglas St and W Linda Vista Ave
+- [5042008](https://lookup.usegis.org/#54-5042008): N Main St
+- [5042009](https://lookup.usegis.org/#54-5042009): Porterville
+- [5042010](https://lookup.usegis.org/#54-5042010): Porterville, near N Newcomb St
+- [5042011](https://lookup.usegis.org/#54-5042011): Porterville, near W Median Ave and Pamela Ct
+- [5042012](https://lookup.usegis.org/#54-5042012): N Lotas St
+- [5042013](https://lookup.usegis.org/#54-5042013): Porterville, near N Lotas Way and W Pioneer Ave
+- [5042014](https://lookup.usegis.org/#54-5042014): Porterville, near W Northgrand Ave and N Prospect St
+- [5042015](https://lookup.usegis.org/#54-5042015): Porterville, near N Cobb St and N Prospect St
+- [5042016](https://lookup.usegis.org/#54-5042016): Porterville, near W Jean Ave and San Lucia Ave
+- [5042017](https://lookup.usegis.org/#54-5042017): Porterville, near N Milo St and W Pioneer Ave
+- [5042018](https://lookup.usegis.org/#54-5042018): Along W Westfield Ave
+- [5042019](https://lookup.usegis.org/#54-5042019): Porterville, near Sandra Ln and W Gerry Ln
+- [5042020](https://lookup.usegis.org/#54-5042020): Porterville, near W Westfield Ave
+- [5042021](https://lookup.usegis.org/#54-5042021): Porterville, near W Westfield Ave and N Villa St
+- [5042022](https://lookup.usegis.org/#54-5042022): Porterville, near N Howland St and N Jaye St
+- [5042023](https://lookup.usegis.org/#54-5042023): Porterville, near N Lihu St and W Ruma Rancho Ave
+- [5042024](https://lookup.usegis.org/#54-5042024): Porterville, near N Sunnyside St and N El Granito St
+- [5042025](https://lookup.usegis.org/#54-5042025): Porterville, near N Hawaii St and N E Ave
+- [5042026](https://lookup.usegis.org/#54-5042026): Porterville, near N 4th St and N 3rd St
+- [5042027](https://lookup.usegis.org/#54-5042027): Porterville, near N Woods St and McComb Ave
+- [5042028](https://lookup.usegis.org/#54-5042028): Porterville, near N Main St and W Mountain View Ave
+- [5042029](https://lookup.usegis.org/#54-5042029): Jaye St and N Main St
+- [5042031](https://lookup.usegis.org/#54-5042031): Porterville, near N Highland Dr and N Scenic Dr
+- [5042032](https://lookup.usegis.org/#54-5042032): W Mountain View Ave and Ave 178
+- [5042033](https://lookup.usegis.org/#54-5042033): Porterville, near Ave 162 and N Williford Dr
+- [5043001](https://lookup.usegis.org/#54-5043001): Porterville, near W River Springs Ave and S Parkwest St
+- [5043003](https://lookup.usegis.org/#54-5043003): Porterville, near W Lloyd Ave and W Date Ave
+- [5043004](https://lookup.usegis.org/#54-5043004): Porterville, near S Lotas St
+- [5043005](https://lookup.usegis.org/#54-5043005): Porterville, near S Greenwood St and S Chestnut St
+- [5043006](https://lookup.usegis.org/#54-5043006): Porterville, near W Roby Ave and W Slaughter Ave
+- [5043007](https://lookup.usegis.org/#54-5043007): Porterville, near 152 Ave and S Cobb St
+- [5043008](https://lookup.usegis.org/#54-5043008): Porterville, near Victory St and S Prospect St
+- [5043009](https://lookup.usegis.org/#54-5043009): Porterville, near S Cloverleaf St and W Parkway Dr
+- [5043010](https://lookup.usegis.org/#54-5043010): Porterville, near S Wisconsin St and W Joan Ave
+- [5043013](https://lookup.usegis.org/#54-5043013): Porterville, near S Jaye St and S Kessing St
+- [5043014](https://lookup.usegis.org/#54-5043014): Porterville, near S Hockett St and W Orange Ave
+- [5043015](https://lookup.usegis.org/#54-5043015): Porterville, near Poplar Rd and W Springville Ave
+- [5043016](https://lookup.usegis.org/#54-5043016): Porterville, near Poplar Rd and Highway 190
+- [5043017](https://lookup.usegis.org/#54-5043017): Porterville, near Melinda Ave and S Jaye St
+- [5043018](https://lookup.usegis.org/#54-5043018): W Gibbons Ave
+- [5043020](https://lookup.usegis.org/#54-5043020): Porterville, near S 236 Prospect Rd
+- [5043025](https://lookup.usegis.org/#54-5043025): Porterville, near Hope Ave and Hope Dr
+- [5043027](https://lookup.usegis.org/#54-5043027): Porterville, near Rd 232
+- [5043028](https://lookup.usegis.org/#54-5043028): Porterville, near W Scranton Ave and Ave 136
+- [5043029](https://lookup.usegis.org/#54-5043029): Porterville, along Rd 216 and Teapot Dome Ave
+- [5043030](https://lookup.usegis.org/#54-5043030): Porterville, along Hesse Ave
+- [5043031](https://lookup.usegis.org/#54-5043031): Porterville, near E College Ave and Mc Gee Ave
+- [5043032](https://lookup.usegis.org/#54-5043032): Porterville, near E Yates Ave and E Yates
+- [5043033](https://lookup.usegis.org/#54-5043033): Porterville, near E Yates Ave and E Yates
+- [5043034](https://lookup.usegis.org/#54-5043034): Porterville, near S Kessing St and W Gibbons Ave
+- [5043035](https://lookup.usegis.org/#54-5043035): Porterville, near Date Ave and River Springs Dr
+- [5044001](https://lookup.usegis.org/#54-5044001): Porterville, near N Jennifer Way and W Porter Creek Ave
+- [5044002](https://lookup.usegis.org/#54-5044002): Porterville, near N Red Oak St and Silver Maple St
+- [5044003](https://lookup.usegis.org/#54-5044003): Porterville, near N Westwood St
+- [5044004](https://lookup.usegis.org/#54-5044004): Porterville, near Kings Cross Way and White Chapel Way
+- [5044005](https://lookup.usegis.org/#54-5044005): Porterville, near Kanai Ave and N Delta St
+- [5044006](https://lookup.usegis.org/#54-5044006): Porterville, near Balmayne Dr and Henderson Ave
+- [5044007](https://lookup.usegis.org/#54-5044007): Porterville, near White Chapel Ln and Balmayne Pl
+- [5044008](https://lookup.usegis.org/#54-5044008): Porterville, near W Fairhaven Ave and Mathew Pl
+- [5044009](https://lookup.usegis.org/#54-5044009): Porterville, near W Fairhaven Ave and N Park West Dr
+- [5044010](https://lookup.usegis.org/#54-5044010): Porterville, near W Memory Ln and W Grand Ave
+- [5044011](https://lookup.usegis.org/#54-5044011): W Henderson Ave
+- [5044012](https://lookup.usegis.org/#54-5044012): Porterville, near N Prospect St and N 232 Newcomb St
+- [5044013](https://lookup.usegis.org/#54-5044013): Porterville, near N Indiana St and N Porter Rd
+- [5044014](https://lookup.usegis.org/#54-5044014): Porterville, near Dexter Ave and N Village Green St
+- [5044015](https://lookup.usegis.org/#54-5044015): Porterville, near W Green Acres Dr and W Ruma Rancho Ct
+- [5044017](https://lookup.usegis.org/#54-5044017): Porterville, near N Lombardi St and N Westwood St
+- [5044018](https://lookup.usegis.org/#54-5044018): Porterville, near Pamela Ave and Brian Ave
+- [5044019](https://lookup.usegis.org/#54-5044019): Porterville, near Salisbury St and W Castle Ave
+- [5044020](https://lookup.usegis.org/#54-5044020): Porterville, near Greenfield St and York St
+- [5044021](https://lookup.usegis.org/#54-5044021): Porterville, near W Wall Ave and W Monache Ave
+- [5044022](https://lookup.usegis.org/#54-5044022): Porterville, near N Greenfield Dr and W Bel Aire Ave
+- [5044023](https://lookup.usegis.org/#54-5044023): Porterville, near N Carmelo St and W Julieann Ave
+- [5045001](https://lookup.usegis.org/#54-5045001): Porterville, near N Plano St and E Henderson Ave
+- [5045003](https://lookup.usegis.org/#54-5045003): Porterville, near N 2nd St and N Main St
+- [5045004](https://lookup.usegis.org/#54-5045004): Porterville, near N Murry St and N Henrahan St
+- [5045005](https://lookup.usegis.org/#54-5045005): Porterville, near E Orange Ave and E Locust Ave
+- [5045006](https://lookup.usegis.org/#54-5045006): Porterville, near N Sierra St and N Martin St
+- [5045007](https://lookup.usegis.org/#54-5045007): Porterville, near Ruth St and N Crestview St
+- [5045008](https://lookup.usegis.org/#54-5045008): Porterville, near N Hillcrest St and N Conner St
+- [5045009](https://lookup.usegis.org/#54-5045009): N Conner St
+- [5045010](https://lookup.usegis.org/#54-5045010): Porterville, near N Conner St
+- [5045011](https://lookup.usegis.org/#54-5045011): Porterville, near Tulsa St and E Olive Ave
+- [5045012](https://lookup.usegis.org/#54-5045012): Porterville, near E Dixie Dr and S Doree St
+- [5045013](https://lookup.usegis.org/#54-5045013): Porterville, near S Corona Dr and E Isham Ave
+- [5045014](https://lookup.usegis.org/#54-5045014): Porterville, along E Date Ave
+- [5045015](https://lookup.usegis.org/#54-5045015): Porterville, near S Park St
+- [5045016](https://lookup.usegis.org/#54-5045016): Porterville, near Presidio Ave and Rio Vista Ave
+- [5045017](https://lookup.usegis.org/#54-5045017): Porterville, near S Plano Rd and E Date Ave
+- [5045018](https://lookup.usegis.org/#54-5045018): Porterville, near E Vandalia Ave and Chase Ave
+- [5045019](https://lookup.usegis.org/#54-5045019): Porterville, near N 4th St and N Plano Rd
+- [5045020](https://lookup.usegis.org/#54-5045020): Porterville, near Ave 162
+- [5045021](https://lookup.usegis.org/#54-5045021): Porterville, near E Putnam Ave and E Cleveland Ave
+- [5045022](https://lookup.usegis.org/#54-5045022): Porterville, near S Esther St and S Park Pl
+- [5045023](https://lookup.usegis.org/#54-5045023): Porterville, near Frontage Rd and Poplar Ave
+- [5045024](https://lookup.usegis.org/#54-5045024): Porterville, near Vandalia Ave and E Poplar Rd
+- [5045025](https://lookup.usegis.org/#54-5045025): Porterville, along State Hwy 190 and E Poplar Ave
+- [5045026](https://lookup.usegis.org/#54-5045026): Porterville, near S Ruth St and Pettis St
+- [5045027](https://lookup.usegis.org/#54-5045027): Porterville, near Rd 265 and Blue Heron Pkwy
+- [5045028](https://lookup.usegis.org/#54-5045028): Porterville, near E Worth Ave and Ave 140
+- [5045029](https://lookup.usegis.org/#54-5045029): Porterville, near S Circle Dr and Orange Dr
+- [5045030](https://lookup.usegis.org/#54-5045030): Porterville, near Highway 190
+- [5045032](https://lookup.usegis.org/#54-5045032): Porterville
+- [5045034](https://lookup.usegis.org/#54-5045034): Porterville, near S Bennet St and Bennett St
+- [5045036](https://lookup.usegis.org/#54-5045036): Porterville, near N Kessing St and W Olive Ave
+- [5045037](https://lookup.usegis.org/#54-5045037): Porterville, near W Willow Ave and N Hockett St
+- [5045038](https://lookup.usegis.org/#54-5045038): Porterville, near Frontage Rd and Poplar Ave
+- [5045041](https://lookup.usegis.org/#54-5045041): Porterville, near E River Ave
+- [5045042](https://lookup.usegis.org/#54-5045042): Porterville, near Sunwood St and N Sierra Vista St
+- [5045043](https://lookup.usegis.org/#54-5045043): Porterville, near Park View Ave and N Henry St
+- [5045044](https://lookup.usegis.org/#54-5045044): Porterville, near E Morton Ave and E Thurman Ave
+- [5045045](https://lookup.usegis.org/#54-5045045): Porterville, near E Morton Ave and E Cleveland Ave
+- [5990000](https://lookup.usegis.org/#54-5990000): Rd 184
+- [5990001](https://lookup.usegis.org/#54-5990001): Rd 160, 120 Ave and Rd 164
+- [5990002](https://lookup.usegis.org/#54-5990002): Ave 110, Ave 104 and Ave 112
+- [5990003](https://lookup.usegis.org/#54-5990003): Co Rd J24, Rd 176 and E Terra Bella Ave
+- [5990004](https://lookup.usegis.org/#54-5990004): Avenue 80 County Rd, Ave 80 and Ave 84
+- [5990005](https://lookup.usegis.org/#54-5990005): Ave 88 and Rd 164
+- [5990006](https://lookup.usegis.org/#54-5990006): Ave 48, Ave 52 and Ave 60
+- [5990007](https://lookup.usegis.org/#54-5990007): 172 Rd, Rd 160 and 42 Ave
+- [5990008](https://lookup.usegis.org/#54-5990008): Ave 24, Ave 12 and Rd 172
+- [5990009](https://lookup.usegis.org/#54-5990009): Jovista, near Ave 8 and Ave 4
+- [5990010](https://lookup.usegis.org/#54-5990010): Rodriguez Camp and Richgrove, near Kyle Rd and Rd 192
+- [5990012](https://lookup.usegis.org/#54-5990012): Richgrove, near Dooley Dr and Wheatland Dr
+- [5990013](https://lookup.usegis.org/#54-5990013): Richgrove, near Richgrove Dr
+- [5990014](https://lookup.usegis.org/#54-5990014): Grove Dr, County Line Rd and Rd 212
+- [5990018](https://lookup.usegis.org/#54-5990018): Ave 24, Ave 12 and Rd 200
+- [5990019](https://lookup.usegis.org/#54-5990019): 180 Rd, 42 and Co Hwy J27
+- [5990021](https://lookup.usegis.org/#54-5990021): Rd 208, Rd 216 and Ave 32
+- [5990022](https://lookup.usegis.org/#54-5990022): 187, Rd 192 and Ave 56
+- [5990023](https://lookup.usegis.org/#54-5990023): Ave 74, Ave 80 and E Terra Bella Ave
+- [5990024](https://lookup.usegis.org/#54-5990024): Rd 188, Ave 120 and Ave 116
+- [5990025](https://lookup.usegis.org/#54-5990025): Along Ave 112 and Rd 200
+- [5990026](https://lookup.usegis.org/#54-5990026): Rd 200 and Rd 204
+- [5990027](https://lookup.usegis.org/#54-5990027): Ave 104
+- [5990028](https://lookup.usegis.org/#54-5990028): Rd 192, E Terra Bella Ave and Ave 96
+- [5990029](https://lookup.usegis.org/#54-5990029): Ave 88, Ave 96 and Privet
+- [5990030](https://lookup.usegis.org/#54-5990030): Near Ave 80
+- [5990031](https://lookup.usegis.org/#54-5990031): Near Ave 80
+- [5990032](https://lookup.usegis.org/#54-5990032): Ave 80
+- [5990033](https://lookup.usegis.org/#54-5990033): Along Rd 200
+- [5990035](https://lookup.usegis.org/#54-5990035): Co Rd J22, Rd 208 and Sierra Ave
+- [5990036](https://lookup.usegis.org/#54-5990036): Co Rte J35, Richgrove Dr and Ave 8
+- [5990037](https://lookup.usegis.org/#54-5990037): Rd 240, Ave 2 and Zimmerman Rd
+- [5990039](https://lookup.usegis.org/#54-5990039): Ducor, near Divizich Ave and Zimmerman Rd
+- [5990041](https://lookup.usegis.org/#54-5990041): Fountain Springs Ave
+- [5990042](https://lookup.usegis.org/#54-5990042): Ducor, near Ducor Ave and Ave 55
+- [5990044](https://lookup.usegis.org/#54-5990044): Ave 56, Ave 60 and Rd 244
+- [5990045](https://lookup.usegis.org/#54-5990045): Ducor, near Ave 58 and Carlisle Rd
+- [5990046](https://lookup.usegis.org/#54-5990046): Ducor, near Fountain Springs Ave and Fig Ave
+- [5990048](https://lookup.usegis.org/#54-5990048): Co Hwy 35, Rd 232 and Ave 56
+- [5990049](https://lookup.usegis.org/#54-5990049): Ave 68
+- [5990050](https://lookup.usegis.org/#54-5990050): Ave 74, Co Hwy 35 and Ave 72
+- [5990051](https://lookup.usegis.org/#54-5990051): Norwood Rd, Rd 236 and Ave 64
+- [5990052](https://lookup.usegis.org/#54-5990052): Rd 240, Pvt Ave 62 and Torri Ln
+- [5990054](https://lookup.usegis.org/#54-5990054): Near Rd 248
+- [5990056](https://lookup.usegis.org/#54-5990056): Ave 66 and Ave 68
+- [5990058](https://lookup.usegis.org/#54-5990058): Ave 70, Ave 68 and Rd 260
+- [5990059](https://lookup.usegis.org/#54-5990059): Near Ave 72
+- [5990061](https://lookup.usegis.org/#54-5990061): Near Ave 80
+- [5990062](https://lookup.usegis.org/#54-5990062): Rd 260, Ave 70 and Ave 78
+- [5990063](https://lookup.usegis.org/#54-5990063): Rd 260
+- [5990064](https://lookup.usegis.org/#54-5990064): Ave 76 and Rd 252
+- [5990066](https://lookup.usegis.org/#54-5990066): Near Rd 248
+- [5990067](https://lookup.usegis.org/#54-5990067): Rd 236, Rd 240 and Ave 80
+- [5990068](https://lookup.usegis.org/#54-5990068): Terra Bella, near Ave 95 and Co Rd J24
+- [5990069](https://lookup.usegis.org/#54-5990069): Terra Bella, near Rd 233 and Ave 84
+- [5990070](https://lookup.usegis.org/#54-5990070): Near Rd 234
+- [5990071](https://lookup.usegis.org/#54-5990071): Rd 234
+- [5990072](https://lookup.usegis.org/#54-5990072): Rd 238, 3rd St and Ave 88
+- [5990073](https://lookup.usegis.org/#54-5990073): Ave 76, Ave 78 and Rd 248
+- [5990074](https://lookup.usegis.org/#54-5990074): Rd 256, Ave 78 and Rd 252
+- [5990075](https://lookup.usegis.org/#54-5990075): Rd 252
+- [5990076](https://lookup.usegis.org/#54-5990076): Ave 88
+- [5990082](https://lookup.usegis.org/#54-5990082): Blu Trailer Ave, Rd 268 and Rd 272
+- [5990083](https://lookup.usegis.org/#54-5990083): Near Old Stage Coach Rd
+- [5990085](https://lookup.usegis.org/#54-5990085): M-109
+- [5990087](https://lookup.usegis.org/#54-5990087): Rd 256, Cypress Ave and Ave 92
+- [5990088](https://lookup.usegis.org/#54-5990088): Rd 252 and Ave 84
+- [5990090](https://lookup.usegis.org/#54-5990090): Rd 244
+- [5990091](https://lookup.usegis.org/#54-5990091): Terra Bella, near Ave 86 and Ave 82
+- [5990092](https://lookup.usegis.org/#54-5990092): Terra Bella, near Terrabella Ave and Rd 234
+- [5990093](https://lookup.usegis.org/#54-5990093): Rd 240, Ave 93 and Terra Bella Ave
+- [5990094](https://lookup.usegis.org/#54-5990094): Terra Bella, near Terra Bella Ave and Ave 95
+- [5990095](https://lookup.usegis.org/#54-5990095): Terra Bella, near Ave 92
+- [5990096](https://lookup.usegis.org/#54-5990096): Along Rd 248
+- [5990097](https://lookup.usegis.org/#54-5990097): Terra Bella, near Rd 248
+- [5990103](https://lookup.usegis.org/#54-5990103): Near Ave 96
+- [5990104](https://lookup.usegis.org/#54-5990104): Co Rd J24
+- [5990106](https://lookup.usegis.org/#54-5990106): Old Stage Coach Rd, Old Stage Rd and Ave 100
+- [5990108](https://lookup.usegis.org/#54-5990108): Rd 256 and Ave 104
+- [5990109](https://lookup.usegis.org/#54-5990109): Along M-109 and Ave 104
+- [5990111](https://lookup.usegis.org/#54-5990111): Ave 100
+- [5990112](https://lookup.usegis.org/#54-5990112): Ave 102
+- [5990113](https://lookup.usegis.org/#54-5990113): Near Co Rd J24
+- [5990114](https://lookup.usegis.org/#54-5990114): Terra Bella, near Ave 100
+- [5990115](https://lookup.usegis.org/#54-5990115): Ave 100
+- [5990116](https://lookup.usegis.org/#54-5990116): Terra Bella, near Ave 100 and Orange Belt Dr
+- [5990117](https://lookup.usegis.org/#54-5990117): Along Co Rd J24 and Rd 240
+- [5990118](https://lookup.usegis.org/#54-5990118): Terra Bella, near Ave 96 and Co Rd J24
+- [5990120](https://lookup.usegis.org/#54-5990120): Terra Bella, near Clemens Dr and Ave 96
+- [5990121](https://lookup.usegis.org/#54-5990121): Terra Bella, near Rd 208 and Highway 65
+- [5990122](https://lookup.usegis.org/#54-5990122): Near Rd 216
+- [5990125](https://lookup.usegis.org/#54-5990125): Rd 216
+- [5990126](https://lookup.usegis.org/#54-5990126): Along Rd 216
+- [5990127](https://lookup.usegis.org/#54-5990127): Near Ave 104
+- [5990128](https://lookup.usegis.org/#54-5990128): Rd 240
+- [5990129](https://lookup.usegis.org/#54-5990129): Near Rd 248
+- [5990130](https://lookup.usegis.org/#54-5990130): Along Ave 102
+- [5990131](https://lookup.usegis.org/#54-5990131): Near Rd 248
+- [5990132](https://lookup.usegis.org/#54-5990132): Ave 102
+- [5990133](https://lookup.usegis.org/#54-5990133): Near Rd 256
+- [5990134](https://lookup.usegis.org/#54-5990134): Ave 104
+- [5990135](https://lookup.usegis.org/#54-5990135): Along Ave 106
+- [5990136](https://lookup.usegis.org/#54-5990136): Along Ave 106
+- [5990137](https://lookup.usegis.org/#54-5990137): Ave 106, Rd 236 and Ave 104
+- [5990139](https://lookup.usegis.org/#54-5990139): Ave 106 and Ave 108
+- [5990140](https://lookup.usegis.org/#54-5990140): Rd 248 and Ave 108
+- [5990141](https://lookup.usegis.org/#54-5990141): M-109, Ave 108 and Rd 268
+- [5990142](https://lookup.usegis.org/#54-5990142): Near Rd 256
+- [5990143](https://lookup.usegis.org/#54-5990143): Near Rd 261
+- [5990144](https://lookup.usegis.org/#54-5990144): Along Ave 108 and Rd 252
+- [5990145](https://lookup.usegis.org/#54-5990145): Rd 252
+- [5990146](https://lookup.usegis.org/#54-5990146): Along Ave 108
+- [5990147](https://lookup.usegis.org/#54-5990147): Along Ave 108
+- [5990149](https://lookup.usegis.org/#54-5990149): Ave 112, Rd 224 and Highway 65
+- [5990150](https://lookup.usegis.org/#54-5990150): Porterville, near W Teapot Dome Ave and Drive 234 Svc Rd
+- [5990151](https://lookup.usegis.org/#54-5990151): Orange Belt Dr, Rd 244 and W Teapot Dome Ave
+- [5990153](https://lookup.usegis.org/#54-5990153): Ave 116, 256 Rd and Rd 256
+- [5990155](https://lookup.usegis.org/#54-5990155): Ave 124
+- [5990156](https://lookup.usegis.org/#54-5990156): Along Rd 272
+- [5990159](https://lookup.usegis.org/#54-5990159): Rd 264, Holcomb St and Rd 272
+- [5990161](https://lookup.usegis.org/#54-5990161): Deer Creek Dr, Rd 296 and Ave 120
+- [5990162](https://lookup.usegis.org/#54-5990162): Along Rd 296
+- [5990163](https://lookup.usegis.org/#54-5990163): Near Ave 120
+- [5990165](https://lookup.usegis.org/#54-5990165): Indian Reservation Dr
+- [5990166](https://lookup.usegis.org/#54-5990166): Along Ave 138
+- [5990167](https://lookup.usegis.org/#54-5990167): Ave 140
+- [5990168](https://lookup.usegis.org/#54-5990168): Rd 284, Ave 138 and Highway 190
+- [5990169](https://lookup.usegis.org/#54-5990169): Along Rd 284
+- [5990170](https://lookup.usegis.org/#54-5990170): Worth Dr, Ave 146 and Success Dr
+- [5990171](https://lookup.usegis.org/#54-5990171): Highway 190
+- [5990172](https://lookup.usegis.org/#54-5990172): 272 Rd, Indian Reservation Dr and Reservation Rd
+- [5990173](https://lookup.usegis.org/#54-5990173): Ave 138
+- [5990174](https://lookup.usegis.org/#54-5990174): Success Dr and Highway 190
+- [5990175](https://lookup.usegis.org/#54-5990175): East Porterville, near Rd 284
+- [5990176](https://lookup.usegis.org/#54-5990176): Near Worth Dr
+- [5990177](https://lookup.usegis.org/#54-5990177): East Porterville, along Worth Dr and Ave 146
+- [5990178](https://lookup.usegis.org/#54-5990178): East Porterville, near Worth Dr
+- [5990179](https://lookup.usegis.org/#54-5990179): Near Worth Dr
+- [5990181](https://lookup.usegis.org/#54-5990181): East Porterville, near Rd 274 and Success Dr
+- [5990183](https://lookup.usegis.org/#54-5990183): East Porterville, near S Doyle St and S Randy St
+- [5990187](https://lookup.usegis.org/#54-5990187): Rd 268
+- [5990188](https://lookup.usegis.org/#54-5990188): Along E Teapot Dome Ave
+- [5990189](https://lookup.usegis.org/#54-5990189): Mentz Ave, E Teapot Dome Ave and S Leggett St
+- [5990190](https://lookup.usegis.org/#54-5990190): Near S Crestview St
+- [5990191](https://lookup.usegis.org/#54-5990191): Mentz Ave
+- [5990192](https://lookup.usegis.org/#54-5990192): Along E Scranton Ave and Ave 136
+- [5990194](https://lookup.usegis.org/#54-5990194): Porterville, near Martin St and Hill Dr
+- [5990195](https://lookup.usegis.org/#54-5990195): Porterville, near E Poplar Rd
+- [5990197](https://lookup.usegis.org/#54-5990197): East Porterville and Porterville, near S Conner St and E Springville Ave
+- [5990198](https://lookup.usegis.org/#54-5990198): East Porterville, near E Crabtree Ave and E Success Dr
+- [5990199](https://lookup.usegis.org/#54-5990199): East Porterville, near S Alta Vista St and Alta Vista St
+- [5990200](https://lookup.usegis.org/#54-5990200): East Porterville, near E Roby Ave
+- [5990201](https://lookup.usegis.org/#54-5990201): Ave 150, Rd 280 and Rd 278
+- [5990202](https://lookup.usegis.org/#54-5990202): Highway 65
+- [5990204](https://lookup.usegis.org/#54-5990204): East Porterville, near S Holcomb St and E Olive Ave
+- [5990205](https://lookup.usegis.org/#54-5990205): East Porterville, near S Tulsa Rd and S Tulsa St
+- [5990206](https://lookup.usegis.org/#54-5990206): East Porterville and Porterville, near E River Ave and Cleo Ave
+- [5990210](https://lookup.usegis.org/#54-5990210): Along S 252 Plano Rd
+- [5990211](https://lookup.usegis.org/#54-5990211): Porterville, near Rd 252 and S 252 Plano Rd
+- [5990212](https://lookup.usegis.org/#54-5990212): S Crestview St, Rd 258 and Scranton Ave
+- [5990213](https://lookup.usegis.org/#54-5990213): S Main St, E Gibbons Ave and S 4th St
+- [5990214](https://lookup.usegis.org/#54-5990214): Along S Main St and W 128 Teapot Dome Ave
+- [5990215](https://lookup.usegis.org/#54-5990215): S Indiana St
+- [5990216](https://lookup.usegis.org/#54-5990216): Porterville, near Highway 65
+- [5990217](https://lookup.usegis.org/#54-5990217): W Gibbons Ave and S F St
+- [5990218](https://lookup.usegis.org/#54-5990218): Porterville, near Crystal St and Halsey St
+- [5990219](https://lookup.usegis.org/#54-5990219): Porterville, near S Newcomb St and S Westwood St
+- [5990222](https://lookup.usegis.org/#54-5990222): Teapot Dome Ave
+- [5990224](https://lookup.usegis.org/#54-5990224): Ave 128, Rockford Rd and Teapot Dome Ave
+- [5990225](https://lookup.usegis.org/#54-5990225): Along West St
+- [5990227](https://lookup.usegis.org/#54-5990227): Near Rd 208
+- [5990228](https://lookup.usegis.org/#54-5990228): S Westwood St, S Westwood Rd and Rd 216
+- [5990230](https://lookup.usegis.org/#54-5990230): Porterville, near S Beverly St and Tule River
+- [5990232](https://lookup.usegis.org/#54-5990232): Porterville, near S Newcomb St and 152 Ave
+- [5990235](https://lookup.usegis.org/#54-5990235): Along Ave 144 and Poplar Ave
+- [5990236](https://lookup.usegis.org/#54-5990236): Rd 216
+- [5990237](https://lookup.usegis.org/#54-5990237): Tule River
+- [5990238](https://lookup.usegis.org/#54-5990238): 152 Ave
+- [5990239](https://lookup.usegis.org/#54-5990239): Along W Olive Ave
+- [5990240](https://lookup.usegis.org/#54-5990240): 216 Ave
+- [5990241](https://lookup.usegis.org/#54-5990241): Rockford Ave
+- [5990243](https://lookup.usegis.org/#54-5990243): 216 Ave
+- [5990244](https://lookup.usegis.org/#54-5990244): W Olive Ave and Tule River
+- [5990245](https://lookup.usegis.org/#54-5990245): W Henderson Ave
+- [5990246](https://lookup.usegis.org/#54-5990246): Porterville, near Castle Way and Ave 160
+- [5990248](https://lookup.usegis.org/#54-5990248): Porterville, near N Westwood St
+- [5990250](https://lookup.usegis.org/#54-5990250): N Mathew St
+- [5990252](https://lookup.usegis.org/#54-5990252): Near W Castle Ave
+- [5990253](https://lookup.usegis.org/#54-5990253): Along W Northgrand Ave and W Castle Ave
+- [5990254](https://lookup.usegis.org/#54-5990254): Walch Ct
+- [5990255](https://lookup.usegis.org/#54-5990255): N Cason Ln
+- [5990256](https://lookup.usegis.org/#54-5990256): Along W Northgrand Ave
+- [5990257](https://lookup.usegis.org/#54-5990257): Los Robles Ave, Castle Way and Porter Slough Ditch
+- [5990258](https://lookup.usegis.org/#54-5990258): Rockford Ave
+- [5990259](https://lookup.usegis.org/#54-5990259): Rd 208, Los Robles Ave and Rd 216
+- [5990260](https://lookup.usegis.org/#54-5990260): Alta Robles Ave and Ave 176
+- [5990261](https://lookup.usegis.org/#54-5990261): N Westwood St and W Northgrand Ave
+- [5990262](https://lookup.usegis.org/#54-5990262): W Northgrand Ave
+- [5990263](https://lookup.usegis.org/#54-5990263): Rd 224
+- [5990264](https://lookup.usegis.org/#54-5990264): Along W Linda Vista Ave and N Newcomb St
+- [5990265](https://lookup.usegis.org/#54-5990265): W Mountain View Ave, Ave 178 and W Linda Vista Ave
+- [5990266](https://lookup.usegis.org/#54-5990266): Along W Mountain View Ave and Ave 178
+- [5990269](https://lookup.usegis.org/#54-5990269): Rd 232
+- [5990270](https://lookup.usegis.org/#54-5990270): Along Orange Belt Dr and N Main St
+- [5990271](https://lookup.usegis.org/#54-5990271): Near Orange Belt Dr
+- [5990272](https://lookup.usegis.org/#54-5990272): Porterville, near W Mountain View Ave and Ave 178
+- [5990273](https://lookup.usegis.org/#54-5990273): W Linda Vista Ave
+- [5990274](https://lookup.usegis.org/#54-5990274): Along Rd 238 and W Mountain View Ave
+- [5990275](https://lookup.usegis.org/#54-5990275): Near Johns Dr
+- [5990279](https://lookup.usegis.org/#54-5990279): W Northgrand Ave
+- [5990281](https://lookup.usegis.org/#54-5990281): Porterville, near N Main St
+- [5990282](https://lookup.usegis.org/#54-5990282): E Pioneer Ave
+- [5990285](https://lookup.usegis.org/#54-5990285): Along N G St
+- [5990291](https://lookup.usegis.org/#54-5990291): Along N Plano St and Ave 162
+- [5990292](https://lookup.usegis.org/#54-5990292): W Reid Ave, N Scenic Dr and N G St
+- [5990293](https://lookup.usegis.org/#54-5990293): W Baker St, W Baker Ave and N Lime St
+- [5990297](https://lookup.usegis.org/#54-5990297): Near S Crestview St
+- [5990300](https://lookup.usegis.org/#54-5990300): East Porterville, near E Success Dr and S Maurer St
+- [5990302](https://lookup.usegis.org/#54-5990302): East Porterville and Porterville, near E Date Ave
+- [5990303](https://lookup.usegis.org/#54-5990303): Hillcrest Rd, E Putnam Ave and Ruth St
+- [5990306](https://lookup.usegis.org/#54-5990306): N Plano St, E Westfield Ave and E Mulberry Ave
+- [5990307](https://lookup.usegis.org/#54-5990307): Frazier Dike, N Plano St and Rd 256
+- [5990308](https://lookup.usegis.org/#54-5990308): N Lime St
+- [5990309](https://lookup.usegis.org/#54-5990309): Rd 248 and Ave 188
+- [5990311](https://lookup.usegis.org/#54-5990311): Lynch Dr and Rd 256
+- [5990312](https://lookup.usegis.org/#54-5990312): Co Rd J28, Frazier Hwy and Lynch Dr
+- [5990313](https://lookup.usegis.org/#54-5990313): 6th Ave, 7th Ave and Ave 204
+- [5990314](https://lookup.usegis.org/#54-5990314): Lynch Dr, Rd 256 and El Mirador Hwy
+- [5990315](https://lookup.usegis.org/#54-5990315): Rd 254, Ave 218 and Rd 258
+- [5990316](https://lookup.usegis.org/#54-5990316): Rd 276, Meadow Lark Ln and Co Rd J28
+- [5990319](https://lookup.usegis.org/#54-5990319): Along Yokohl Dr and M-296
+- [5990323](https://lookup.usegis.org/#54-5990323): Springville, near Bear Creek Rd and Balch Park Rd
+- [5990324](https://lookup.usegis.org/#54-5990324): Mountain Road 189 and Rio Vista Rd
+- [5990325](https://lookup.usegis.org/#54-5990325): Near Hwy 190
+- [5990326](https://lookup.usegis.org/#54-5990326): Springville, near Tule River Dr and Shingle Mill Rd N
+- [5990327](https://lookup.usegis.org/#54-5990327): Co Hwy J28 and Ave 176
+- [5990328](https://lookup.usegis.org/#54-5990328): Springville, near Rd 320 and Oak Hill Ln
+- [5990329](https://lookup.usegis.org/#54-5990329): Springville, near Mount Road 172A and Mountain Road 172A
+- [5990330](https://lookup.usegis.org/#54-5990330): Along Co Rd J28 and Ave 176
+- [5990331](https://lookup.usegis.org/#54-5990331): Along Ave 176
+- [5990333](https://lookup.usegis.org/#54-5990333): Highway 190, Lake Success and Ave 160
+- [5990335](https://lookup.usegis.org/#54-5990335): Along Pleasant Oak Dr and Pleasant Oaks Dr
+- [5990336](https://lookup.usegis.org/#54-5990336): Mountain Road 161
+- [5990337](https://lookup.usegis.org/#54-5990337): Mustang Dr, Rabbit Hill Dr and Cattle Dr
+- [5990342](https://lookup.usegis.org/#54-5990342): Near Success Valley Dr
+- [5990343](https://lookup.usegis.org/#54-5990343): Globe Dr, Tule Oak Dr and Mountain Road 161
+- [5990345](https://lookup.usegis.org/#54-5990345): Cow Mountain Rd, Mountain Road 172A and Globe Dr
+- [5990347](https://lookup.usegis.org/#54-5990347): Co Rte M127, Co Rd J42 and Indian Svc Rd
+- [5990349](https://lookup.usegis.org/#54-5990349): Success Valley Dr, Lake Success and Reservation Rd
+- [5990350](https://lookup.usegis.org/#54-5990350): Reservation Rd
+- [5990351](https://lookup.usegis.org/#54-5990351): Mountain Road 112, Rd 296 and Mount Rd118
+- [5990352](https://lookup.usegis.org/#54-5990352): Deer Creek Rd, M-112 and Mountain Road 112
+- [5990353](https://lookup.usegis.org/#54-5990353): Posey, near Old Stage Rd and Mount Rd 109
+- [5990355](https://lookup.usegis.org/#54-5990355): Pine Flat and California Hot Springs, near M-52 and Old Control Rd
+- [5990356](https://lookup.usegis.org/#54-5990356): McClenney Tract and Panorama Heights, near Sugarloaf Dr and Sandy Creek Fire Rd
+- [5990360](https://lookup.usegis.org/#54-5990360): Camp Nelson and Pierpoint, near Redwood Dr and Wishon Dr
+- [5990361](https://lookup.usegis.org/#54-5990361): Camp Nelson, near Linder Dr and Nelson Dr
+- [5990362](https://lookup.usegis.org/#54-5990362): Alpine Dr, Pine View Dr and Redwood Dr
+- [5990363](https://lookup.usegis.org/#54-5990363): Near Redwood Dr
+- [5990364](https://lookup.usegis.org/#54-5990364): Sequoia Crest, near Alder Dr and Chinquapin Dr
+- [5990366](https://lookup.usegis.org/#54-5990366): Ponderosa, near Peppermint Dr and Meadow Ln
+- [5990367](https://lookup.usegis.org/#54-5990367): Ponderosa, near Lloyd Rd and Maggie Lakes
+- [5990370](https://lookup.usegis.org/#54-5990370): Chimney Basin Rd, Canebrake Rd and Long Valley Rd
+- [5990371](https://lookup.usegis.org/#54-5990371): Kennedy Meadows, near Long Canyon Trl and Sacatar Ranch Rd
+- [5990380](https://lookup.usegis.org/#54-5990380): Ave 4 and Rd 168
+- [5990381](https://lookup.usegis.org/#54-5990381): Johns Dr, Ave 181 and Rd 243
+- [5990382](https://lookup.usegis.org/#54-5990382): Rd 228
+- [5990383](https://lookup.usegis.org/#54-5990383): Ave 182, Highway 65 and Rd 232
+- [5990384](https://lookup.usegis.org/#54-5990384): Rockford Ave and Tule River
+- [5990385](https://lookup.usegis.org/#54-5990385): Near Rockford Ave
+- [5990386](https://lookup.usegis.org/#54-5990386): Cedar Rd, Magnolia Rd and Daisy Ave
+- [5990387](https://lookup.usegis.org/#54-5990387): Ave 152, Rd 208 and Rockford Rd
+- [5990388](https://lookup.usegis.org/#54-5990388): Rd 176, Rd 160 and Ave 74
+- [5990389](https://lookup.usegis.org/#54-5990389): M-109
+- [5990391](https://lookup.usegis.org/#54-5990391): Along Reservation Rd and Indian Reservation Dr
+- [5990392](https://lookup.usegis.org/#54-5990392): Lake Success
+- [5990393](https://lookup.usegis.org/#54-5990393): Rd 248 and Ave 184
+- [5990395](https://lookup.usegis.org/#54-5990395): Rd M-1, Mount Road 33 and Rd M-14
+- [5990396](https://lookup.usegis.org/#54-5990396): Success Dr, Rd 284 and Highway 190
+- [5990397](https://lookup.usegis.org/#54-5990397): S Hillcrest St, E Teapot Dome Ave and Mentz Ave
+- [5990398](https://lookup.usegis.org/#54-5990398): S Plano St and E Teapot Dome Ave
+- [5990399](https://lookup.usegis.org/#54-5990399): Near Ave 120
+- [5990400](https://lookup.usegis.org/#54-5990400): 124 Ave, Rd 252 and S Plano St
+- [5990401](https://lookup.usegis.org/#54-5990401): Near Old Stage Coach Rd
+- [5990402](https://lookup.usegis.org/#54-5990402): Ave 100
+- [5990404](https://lookup.usegis.org/#54-5990404): Near Ave 88
+- [5990405](https://lookup.usegis.org/#54-5990405): Rd 264, Holcomb St and Rd 270
+- [5990406](https://lookup.usegis.org/#54-5990406): Rd 267 and Ave 72
+- [5990407](https://lookup.usegis.org/#54-5990407): Ave 74
+- [5990408](https://lookup.usegis.org/#54-5990408): Rd 252
+- [5990411](https://lookup.usegis.org/#54-5990411): Rd 272 and Co Rd J24
+- [5990412](https://lookup.usegis.org/#54-5990412): Along Ave 120 and Deer Creek Dr
+- [5990413](https://lookup.usegis.org/#54-5990413): Ave 70
+- [5990414](https://lookup.usegis.org/#54-5990414): Rd 267, Ave 70 and Ave 72
+- [5990416](https://lookup.usegis.org/#54-5990416): Yokohl Valley Dr
+- [5990417](https://lookup.usegis.org/#54-5990417): Co Rte 276, Mountain Rd 276 and Upper Grouse Valley Rd
+- [5990418](https://lookup.usegis.org/#54-5990418): Porterville, along State Hwy 190
+- [5990419](https://lookup.usegis.org/#54-5990419): Ducor, near Carlisle Rd
+- [5990420](https://lookup.usegis.org/#54-5990420): Rd 261, Ave 102 and Rd 264
+- [5990421](https://lookup.usegis.org/#54-5990421): Rd 262, Ave 98 and Rd 260
+- [5990422](https://lookup.usegis.org/#54-5990422): East Porterville and Porterville, near E Springville Ave and Success Dr
+- [5990423](https://lookup.usegis.org/#54-5990423): East Porterville and Porterville, near S Starks St and Stark
+- [5990424](https://lookup.usegis.org/#54-5990424): Ave 182, Rd 224 and Westwood St
+- [5990425](https://lookup.usegis.org/#54-5990425): N Main St and Orange Belt Dr
+- [5990426](https://lookup.usegis.org/#54-5990426): Rd 216, Teapot Dome Ave and Rockford Rd
+- [5990428](https://lookup.usegis.org/#54-5990428): Co Hwy J27, Ave 104 and Ave 112
+- [5990430](https://lookup.usegis.org/#54-5990430): Ave 40, Co Rte J44 and Ave 42
+- [5990431](https://lookup.usegis.org/#54-5990431): East Porterville, near Worth Dr
+- [5990432](https://lookup.usegis.org/#54-5990432): Ave 112
+- [5990434](https://lookup.usegis.org/#54-5990434): W Gibbons Ave
+- [5990437](https://lookup.usegis.org/#54-5990437): Ave 182
+- [5990438](https://lookup.usegis.org/#54-5990438): Porter Slough Ditch
+- [5990439](https://lookup.usegis.org/#54-5990439): East Porterville, near Worth Dr
+- [5990440](https://lookup.usegis.org/#54-5990440): S Plano St, E Scranton Ave and E Worth Ave
+- [5990442](https://lookup.usegis.org/#54-5990442): Ave 128, Rd 248 and W Teapot Dome Ave
+- [5990443](https://lookup.usegis.org/#54-5990443): Along Rd 256
+- [5990444](https://lookup.usegis.org/#54-5990444): Ave 84
+- [5990446](https://lookup.usegis.org/#54-5990446): Along Ave 58
+- [5990447](https://lookup.usegis.org/#54-5990447): Ducor, near Rd 236
+- [5990448](https://lookup.usegis.org/#54-5990448): Ave 60, Rd 256 and Rd 248
+- [5990449](https://lookup.usegis.org/#54-5990449): Co Rd J22, Rd 272 and M-109
+- [5990450](https://lookup.usegis.org/#54-5990450): Terra Bella, near Terra Bella Ave and Ave 95
+
+---
+
+[All counties](../gis-data.md) · [Privacy](../../privacy.md)

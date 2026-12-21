@@ -1,0 +1,1865 @@
+# Kern County
+
+These files show which voting precinct each Kern County address is in. Try them in the [precinct
+lookup](https://lookup.usegis.org/).
+
+## Where the data comes from
+
+The precinct map is the county's public layer. Kern has no countywide public address layer, so the addresses are pieced
+together: Bakersfield's address points, parcels from Ridgecrest, Shafter, Delano, Tehachapi and Arvin, and the county's
+road ranges for everything else. About 79% of voters are in precincts with real addresses; road ranges are rougher, so
+the lookup is about 96% right overall. Site addresses on the county's own parcel layer would cover the whole county.
+
+- **County GIS:** https://services5.arcgis.com
+- **Precinct map:** [map layer](https://services5.arcgis.com/Y8jwjGUWbRjuqpG5/arcgis/rest/services/Precinct_Boundaries_gdb/FeatureServer/0) (12/26)
+- **Addresses:** [map layer](https://gis.bakersfieldcity.us/webmaps/rest/services/General/Addresses/MapServer/0) (Bakersfield)
+- **Parcels:** [map layer](https://services7.arcgis.com/CIKEHhFZvmGqSSdD/arcgis/rest/services/Ridgecrest_Parcels/FeatureServer/0) (Ridgecrest)
+- **Parcels:** [map layer](https://services1.arcgis.com/4usxdjWKL0Lq9x6D/arcgis/rest/services/Shafter_Parcels_2026/FeatureServer/0) (Shafter)
+- **Parcels:** [map layer](https://services3.arcgis.com/DBTMLM7aNO6MIQcc/arcgis/rest/services/delano_tax_parcels_smartgov_2025/FeatureServer/1) (Delano)
+- **Parcels:** [map layer](https://services5.arcgis.com/Ocbw5yCqFWsnoj5b/arcgis/rest/services/2026FinalParcels/FeatureServer/0) (Tehachapi, Arvin)
+- **Road ranges:** [map layer](https://services5.arcgis.com/Y8jwjGUWbRjuqpG5/arcgis/rest/services/Centerline_Roads/FeatureServer/0)
+
+How well it matches: ~96%, an estimate: about 79% of voters are in precincts with real addresses (99.98%); the rest have
+only road ranges, about 72% right in the towns checked before their parcels.
+
+## Download
+
+Kern's files are [`ca-15.zip`](https://github.com/usegis/data/releases/latest/download/ca-15.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Kern County, and the zip includes the county's disclaimer.
+
+## Precincts
+
+Kern County has 1,827 precincts. Each links to the precinct on the map, with its name from the county in bold, and is
+described by the town and streets it covers, from the Census street map (TIGER 2026).
+
+- [10010](https://lookup.usegis.org/#15-10010): **Abbott 1**, Redrock Inyokern Rd, Red Rock Canyon Rd and Highway 14
+- [10015](https://lookup.usegis.org/#15-10015): **Adele**, Pyramid Rd, Eastmont Rd and Highway 178
+- [10080](https://lookup.usegis.org/#15-10080): **Airport 5**, Spectrum Pkwy, Industry Parkway Dr and Bentrott Way
+- [10084](https://lookup.usegis.org/#15-10084): **Airport 8**, Oildale, along Airport Dr and Petrol Rd
+- [10085](https://lookup.usegis.org/#15-10085): **Alfred**, River Rd, Levee Dr and Bison Dr
+- [10087](https://lookup.usegis.org/#15-10087): **Airport 11**, Oildale, near Ortiz Ct and Petrol Rd
+- [10088](https://lookup.usegis.org/#15-10088): **Airport 12**, Along Ortiz Ct
+- [10089](https://lookup.usegis.org/#15-10089): **Almond 89**, Delano, near Scheitlin Ave and Highway 99
+- [10090](https://lookup.usegis.org/#15-10090): **Almond - IT**, Delano, near Davis Ave and Garzoli Ave
+- [10091](https://lookup.usegis.org/#15-10091): **Almond 1 - IT**, Elmo Hwy, Browning Rd and Driver Rd
+- [10226](https://lookup.usegis.org/#15-10226): **Bake 102**, Bakersfield, near Levanto St and Isola Comacina Dr
+- [11134](https://lookup.usegis.org/#15-11134): **Ball**, Rivergrove, near River Acres Dr and Adolphus Ave
+- [11150](https://lookup.usegis.org/#15-11150): **Beech 50**, Poplar Ave
+- [11151](https://lookup.usegis.org/#15-11151): **Pop**, Shafter, near Foxen Spring Dr and Manhattan St
+- [11152](https://lookup.usegis.org/#15-11152): **Beech**, San Diego St, Orange Ave E and Poplar Ave
+- [11153](https://lookup.usegis.org/#15-11153): **Beech 1**, Smith Corner and Cherokee Strip, near Orange Ave E and San Diego St
+- [11154](https://lookup.usegis.org/#15-11154): **Beech 2**, S Beech Ave, Ashley Emili Ln and Beech Ave
+- [11155](https://lookup.usegis.org/#15-11155): **Bella Vista**, Weldon, near Forest Trail Route 34E31 and Forest Trail Route 34E34
+- [11156](https://lookup.usegis.org/#15-11156): **Beech 3**, Near S Beech Ave
+- [11170](https://lookup.usegis.org/#15-11170): **Benner**, Benner Ave, Benner St and Wasco Pond Rd
+- [11171](https://lookup.usegis.org/#15-11171): **Benner 1 - IT**, Benner Ave, Benner St and Billings Ave
+- [11172](https://lookup.usegis.org/#15-11172): **Benner 2**, Wasco Pond Rd, W Cecil Way and Highway 43
+- [11173](https://lookup.usegis.org/#15-11173): **Benner 3 - T**, Melcher Rd, Mettler Ave and Casey Ave
+- [11174](https://lookup.usegis.org/#15-11174): **Benner 4**, Along Schuster Rd and Mettler Ave
+- [11175](https://lookup.usegis.org/#15-11175): **Benner 5**, Along Sherwood Ave
+- [11190](https://lookup.usegis.org/#15-11190): **Bodfish**, Bodfish, near Caliente Bodfish Rd and Rim Rd
+- [11194](https://lookup.usegis.org/#15-11194): **Borel 4**, Bakersfield, near Rancho Viejo Dr and Claro de Luna Dr
+- [11195](https://lookup.usegis.org/#15-11195): **Borel 1**, Laramie Ave, Riverton St and Marseilles Ct
+- [11196](https://lookup.usegis.org/#15-11196): **Borel 2**, Seventh Standard Rd
+- [11197](https://lookup.usegis.org/#15-11197): **Borel 3**, 7th Standard Rd, Golden State Hwy and Seventh Standard Rd
+- [11200](https://lookup.usegis.org/#15-11200): **Boyd**, Kimberlina Rd, Highway 43 and Wasco Ave
+- [11201](https://lookup.usegis.org/#15-11201): **Boyd 1**, Along Central Valley Hwy and Dresser Ave
+- [11202](https://lookup.usegis.org/#15-11202): **Bravo**, Cherry Ave, Coberly Rd and S Beech Ave
+- [11203](https://lookup.usegis.org/#15-11203): **Breckenridge**, Tarina, near Co Rte 218 and Breckenridge Rd
+- [11209](https://lookup.usegis.org/#15-11209): **Browning 1**, Airport Ave, Driver Rd and Woollomes Ave
+- [11290](https://lookup.usegis.org/#15-11290): **Calloway**, McCombs Ave, Calloway Cnl and Root Ave
+- [11291](https://lookup.usegis.org/#15-11291): **Camden**, Dresser Ave, Kimberlina Rd and Merced Ave
+- [11292](https://lookup.usegis.org/#15-11292): **Camden 2**, Jumper St, Kimberlina Rd and Jumper Ave
+- [11387](https://lookup.usegis.org/#15-11387): **Cherry 4**, Near Imperial St
+- [11390](https://lookup.usegis.org/#15-11390): **China Lake**, Ridgecrest, near Snort Access Rd and Range Access Rd
+- [11462](https://lookup.usegis.org/#15-11462): **Choctaw**, Rivergrove, near Round Mountain Rd and Uplands of the Kern Dr
+- [11466](https://lookup.usegis.org/#15-11466): **Citrus 2**, View St, Comanche Dr and Cliff Ave
+- [11488](https://lookup.usegis.org/#15-11488): **Colony 8**, Filburn Ave, Filburn St and Root Ave
+- [11530](https://lookup.usegis.org/#15-11530): **Delano 1**, Delano, near Lincoln Ln and Cesar Chavez Ln
+- [11539](https://lookup.usegis.org/#15-11539): **Delano 39**, Near Garces Hwy
+- [11540](https://lookup.usegis.org/#15-11540): **Delano 2 - IT**, Delano, near County Line Road (Ave 0) and Co Rte J44
+- [11541](https://lookup.usegis.org/#15-11541): **Delano 18**, Delano, near Wasco Pond Rd
+- [11542](https://lookup.usegis.org/#15-11542): **Delano 19**, Delano, near Woollomes Ave
+- [11543](https://lookup.usegis.org/#15-11543): **Delano 20**, Delano, along Woollomes Ave
+- [11544](https://lookup.usegis.org/#15-11544): **Delano 21**, Delano, near Timmons Ave and Almond Tree Way
+- [11545](https://lookup.usegis.org/#15-11545): **Delano 22**, Delano, near W Cecil Way and Lytle Ave
+- [11546](https://lookup.usegis.org/#15-11546): **Delano 23**, Delano, near 15th Ave and Belmont St
+- [11547](https://lookup.usegis.org/#15-11547): **Delano 24**, Delano
+- [11548](https://lookup.usegis.org/#15-11548): **Delano 25**, Delano, near 5th Dr and Salem St
+- [11549](https://lookup.usegis.org/#15-11549): **Delano 26**, Delano, near Ave Castro and Ave Ruiz
+- [11550](https://lookup.usegis.org/#15-11550): **Delano 3 - IT**, Delano, near Randolph St and Norwalk St
+- [11551](https://lookup.usegis.org/#15-11551): **Delano 27**, Delano, near W Cecil Ave and Cll Fernandez
+- [11552](https://lookup.usegis.org/#15-11552): **Delano 28 - IT**, Delano, near Lamplight Ln and Meadow Ave
+- [11553](https://lookup.usegis.org/#15-11553): **Delano 29 - IT**, Delano, near York St and Chaparral Dr
+- [11557](https://lookup.usegis.org/#15-11557): **Delano 32**, Delano, near Asti St and Kernell Ave
+- [11560](https://lookup.usegis.org/#15-11560): **Delano 4 - IT**, Delano, near N El Dorado Cir and N Cabrillo Way
+- [11570](https://lookup.usegis.org/#15-11570): **Delano 5 - IT**, Delano, near Girard St and 19th Pl
+- [11580](https://lookup.usegis.org/#15-11580): **Delano 6 - I**, Delano, near Thomas Way and Oxford St
+- [11590](https://lookup.usegis.org/#15-11590): **Delano 7**, Delano, near Del Sol Pkwy and Diaz Ave
+- [11600](https://lookup.usegis.org/#15-11600): **Delano 8 - IT**, Delano, near Fremont St and Glenwood St
+- [11610](https://lookup.usegis.org/#15-11610): **Delano 9**, Delano, near High St and S High St
+- [11620](https://lookup.usegis.org/#15-11620): **Delano 10 - IT**, Delano, near Via Tuscania Ave and Val Verde Ln
+- [11621](https://lookup.usegis.org/#15-11621): **Delano 11**, Delano, near Austin St and Clinton St
+- [11622](https://lookup.usegis.org/#15-11622): **Delano 12**, Delano, near Browning Rd
+- [11625](https://lookup.usegis.org/#15-11625): **Delano 13 - IT**, Delano, near Patton St and Oleander St
+- [11626](https://lookup.usegis.org/#15-11626): **Delano 14 - IT**, Delano, near Morningside Way and Heather Way
+- [11627](https://lookup.usegis.org/#15-11627): **Delano 15**, Delano, near Garzoli Ave
+- [11628](https://lookup.usegis.org/#15-11628): **Delano 16 - IT**, Delano, near County Line Rd and Bellagio St
+- [11630](https://lookup.usegis.org/#15-11630): **Delmac 1 - IT**, Hronis St, Bassett Ave and Zachary Ave
+- [11632](https://lookup.usegis.org/#15-11632): **Delmac 2 - IT**, Lake Woolholmes, Reed Rd and Famoso Porterville Hwy
+- [11656](https://lookup.usegis.org/#15-11656): **Desert**, Los Angeles Aqueduct Rd, Cow Heaven Canyon Rd and Horse Canyon Rd
+- [11683](https://lookup.usegis.org/#15-11683): **Driver 1**, Slater Rd, Highway 99 and Dresser Ave
+- [11684](https://lookup.usegis.org/#15-11684): **Driver 2**, Rd 5037, Rd 5039 and Rd 5035
+- [11689](https://lookup.usegis.org/#15-11689): **Drummond**, Inyokern, near Pollock St and N Oriole St
+- [11690](https://lookup.usegis.org/#15-11690): **Enzo**, China Lake Acres, near N Mercury St and Graaf Ave
+- [11702](https://lookup.usegis.org/#15-11702): **Dyer 2**, Mount Poso Conservation Plant Rd, Famoso-Woody Rd and Granite Rd
+- [11703](https://lookup.usegis.org/#15-11703): **Dyer 3**, Bronze Hill Rd, Gretlein Rd and Bur Clover Rd
+- [11707](https://lookup.usegis.org/#15-11707): **Dyer 7**, Famosa Rd, Famoso-Woody Rd and Garcia Rd
+- [11719](https://lookup.usegis.org/#15-11719): **Emily**, Kernville and Lake Isabella, near Lake Isabella and Sierra Way
+- [11721](https://lookup.usegis.org/#15-11721): **Erskine**, Lake Isabella, near Erskine Creek Rd and Morella Rd
+- [11723](https://lookup.usegis.org/#15-11723): **Etchart**, Near Snow Rd
+- [11725](https://lookup.usegis.org/#15-11725): **Evans 1**, Lake Isabella and Wofford Heights, near Old State Rd and Sawmill Rd
+- [11752](https://lookup.usegis.org/#15-11752): **Famoso 52**, Mc Combs Rd, Phillips Rd and Driver Rd
+- [11753](https://lookup.usegis.org/#15-11753): **Browning**, McFarland
+- [11754](https://lookup.usegis.org/#15-11754): **Famoso**, Calloway Cnl, S Garzoli Ave and Whisler Rd
+- [11755](https://lookup.usegis.org/#15-11755): **Famoso 1**, Famoso Porterville Hwy, Driver Rd and Famoso-Woody Rd
+- [11756](https://lookup.usegis.org/#15-11756): **Famoso 2 - IT**, Fay Ridge Rd, Quality Rd and Mc Farland Woody Rd
+- [11757](https://lookup.usegis.org/#15-11757): **Famoso 3**, Sherwood Ave
+- [11758](https://lookup.usegis.org/#15-11758): **Famoso 4**, Stradley Ave, Hiett Ave and Sherwood Ave
+- [11759](https://lookup.usegis.org/#15-11759): **Famoso 5**, Kimberlina Rd
+- [11762](https://lookup.usegis.org/#15-11762): **Fay Ranch**, Weldon and Onyx, near Fay Ranch Rd and Reservation Rd
+- [11814](https://lookup.usegis.org/#15-11814): **Forest**, Glennville, near Raljon Lake and Democrat Rd
+- [11838](https://lookup.usegis.org/#15-11838): **Friant 2**, Dresser Ave
+- [11840](https://lookup.usegis.org/#15-11840): **Friant 4**, Merced Ave, Fresno Ave and Cherry Ave
+- [11853](https://lookup.usegis.org/#15-11853): **Garden 2**, Martin Ave, Mayer Ave and Koch Rd
+- [11854](https://lookup.usegis.org/#15-11854): **Garden 4**, Imperial St, Scaroni Ave and Wasco Ave
+- [11855](https://lookup.usegis.org/#15-11855): **Garden 5**, Bussell Rd, Cannon St and Snow Rd
+- [11856](https://lookup.usegis.org/#15-11856): **Garden 6**, Plumwood St, Bussell Rd and Stockdale Hwy
+- [11857](https://lookup.usegis.org/#15-11857): **Garden 7**, Rosa Way, Coberly Rd and Creek Rd
+- [11864](https://lookup.usegis.org/#15-11864): **Garden 14**, Near Highway 43
+- [11865](https://lookup.usegis.org/#15-11865): **Garden 15**, Stockdale Hwy
+- [11866](https://lookup.usegis.org/#15-11866): **Garden 16**, Trask St
+- [11867](https://lookup.usegis.org/#15-11867): **Garden 17**, Near Stockdale Hwy
+- [11870](https://lookup.usegis.org/#15-11870): **Garlock 1**, Mesquite Canyon Rd, Charlie Rd and Inyokern Hwy Rd 587
+- [11873](https://lookup.usegis.org/#15-11873): **Garlock 3**, Garlock Rd
+- [11915](https://lookup.usegis.org/#15-11915): **Green 1**, Rosedale, near Howze Ave and Superior Rd
+- [11937](https://lookup.usegis.org/#15-11937): **Haggard**, Along Round Mountain Rd
+- [11940](https://lookup.usegis.org/#15-11940): **Havilah 1**, King Solomon Mine Rd, Heritage Way and Kendall Rd
+- [11941](https://lookup.usegis.org/#15-11941): **Havilah 2**, Saddle Springs Rd, Piute Mountain Rd and Sequoia Rd
+- [11943](https://lookup.usegis.org/#15-11943): **Havilah 4**, Co Rte 214, Kern Canyon Rd and Breckenridge Rd
+- [11944](https://lookup.usegis.org/#15-11944): **Havilah 5**, Stage Coach Dr, Quail Canyon Rd and Piute Meadows Rd
+- [11945](https://lookup.usegis.org/#15-11945): **Hiett - IT**, Delano, near Garces Hwy and Brutton St
+- [11947](https://lookup.usegis.org/#15-11947): **Havilah 7**, Lazelle St, Breckinridge Ave and Breckenridge Ave
+- [11950](https://lookup.usegis.org/#15-11950): **Hiett 50**, Casey Ave, Co Hwy 44 and Ave O
+- [11983](https://lookup.usegis.org/#15-11983): **Industrial 1**, Lucadia Ave, Quinn Rd and Petrol Rd
+- [11984](https://lookup.usegis.org/#15-11984): **Industrial 2**, Industrial Farm Rd, Lerdo Hwy and Quality Rd
+- [11985](https://lookup.usegis.org/#15-11985): **Industrial 3**, Near Coffee Rd
+- [11987](https://lookup.usegis.org/#15-11987): **Industrial 5**, Near Highway 65
+- [11989](https://lookup.usegis.org/#15-11989): **Inyo 2**, Inyokern, near Three Flags Hwy
+- [11990](https://lookup.usegis.org/#15-11990): **Inyokern 1**, Inyokern, near Doren St and Janice St
+- [11991](https://lookup.usegis.org/#15-11991): **Inyokern 2**, Leliter Rd, Solo Rd and Seibenthal Rd
+- [11992](https://lookup.usegis.org/#15-11992): **Inyokern 3**, Willcox Ave, N Black Mountain Blvd and Black Mountain Blvd
+- [11993](https://lookup.usegis.org/#15-11993): **Inyokern 4**, Along Oriole St
+- [11995](https://lookup.usegis.org/#15-11995): **Inyokern 6**, China Lake Acres, near Anita Ave and W Ward Ave
+- [11996](https://lookup.usegis.org/#15-11996): **Inyokern 7**, Inyokern, near Freeman Rd and Red Rock Canyon Rd
+- [11997](https://lookup.usegis.org/#15-11997): **Inyokern 8**, Along Ward Ave and Sunset
+- [12000](https://lookup.usegis.org/#15-12000): **Inyokern 10**, Sun Pl and Calsilco Ave
+- [12001](https://lookup.usegis.org/#15-12001): **Inyokern 11**, Star Pl, Pluto St and Calsilco Ave
+- [12005](https://lookup.usegis.org/#15-12005): **Inyokern 15**, Inyokern, near Ridgecrest Blvd and Argus
+- [12006](https://lookup.usegis.org/#15-12006): **Inyokern 16**, Inyokern and China Lake Acres, near Sunset and Ward Ave
+- [12010](https://lookup.usegis.org/#15-12010): **James 1**, Emigrant Pass Rd, Oilfield Rd and Oilfields Rd
+- [12011](https://lookup.usegis.org/#15-12011): **James 2**, Oildale, near Black Gold Rd and Gusher Ct
+- [12014](https://lookup.usegis.org/#15-12014): **James 4**, Highway 65 and James Rd
+- [12040](https://lookup.usegis.org/#15-12040): **Jawbone 1**, Abbott Dr, Redrock Randsburg Rd and Saltdale Rd
+- [12042](https://lookup.usegis.org/#15-12042): **Jawbone 2**, Cantil Rd, Redrock Randsburg Rd and Rogers Rd
+- [12049](https://lookup.usegis.org/#15-12049): **Joaquin 49**, McFarland, near Elmo Hwy and Perkins Ave
+- [12050](https://lookup.usegis.org/#15-12050): **Joaquin 7**, McFarland, near Taylor Ave
+- [12051](https://lookup.usegis.org/#15-12051): **Jay**, Near Snow Rd
+- [12052](https://lookup.usegis.org/#15-12052): **Joaquin 0**, McFarland, near Taylor Ave and Hanawalt Ave
+- [12053](https://lookup.usegis.org/#15-12053): **Joaquin**, Perkins Ave
+- [12054](https://lookup.usegis.org/#15-12054): **Joaquin 1**, Liebengood St, E Perkins Ave and Famoso Porterville Hwy
+- [12055](https://lookup.usegis.org/#15-12055): **Joaquin 2 - IT**, McFarland, near Peterson Rd and Elmo Hwy
+- [12056](https://lookup.usegis.org/#15-12056): **Joaquin 3**, McFarland, near Whisler Rd and Driver Rd
+- [12057](https://lookup.usegis.org/#15-12057): **Joaquin 4**, Near Hanawalt Ave
+- [12058](https://lookup.usegis.org/#15-12058): **Joaquin 5**, Along Stradley Ave and Sherwood Ave
+- [12059](https://lookup.usegis.org/#15-12059): **Joaquin 6**, Garzoli Ave
+- [12127](https://lookup.usegis.org/#15-12127): **Kermit 2 - IT**, Wallace Rd
+- [12163](https://lookup.usegis.org/#15-12163): **Knob Hill**, Famoso Rd, Tule Rd and Ward Rd
+- [12164](https://lookup.usegis.org/#15-12164): **Knoll**, S Kelso Valley Rd, Kelso Valley Rd and Janice Ave
+- [12165](https://lookup.usegis.org/#15-12165): **Kyte 1**, Poplar Ave, Shafter Ave and Dresser Ave
+- [12166](https://lookup.usegis.org/#15-12166): **Kyte 2**, Jack Ave, Merced Ave and Highway 43
+- [12167](https://lookup.usegis.org/#15-12167): **Kyte 3**, Dresser Ave, Shafter Ave and Jack Ave
+- [12168](https://lookup.usegis.org/#15-12168): **Kyte 4**, Shafter, near Potter St and Escalante Ave
+- [12169](https://lookup.usegis.org/#15-12169): **Kyte 5**, Wasco Ave and Jack Ave
+- [12171](https://lookup.usegis.org/#15-12171): **Lake Isabella 1**, Lake Isabella, near Webb Ave and Ronita Ln
+- [12172](https://lookup.usegis.org/#15-12172): **Lake Isabella 2**, Lake Isabella and Mountain Mesa, near Keyesville Rd and Dutch Flat Rd
+- [12173](https://lookup.usegis.org/#15-12173): **Lake Isabella 3**, Lake Isabella, near Kem Ave and Pecos Ave
+- [12174](https://lookup.usegis.org/#15-12174): **Lake Isabella 4**, Lake Isabella, near Lake Isabella Blvd and Suhre St
+- [12175](https://lookup.usegis.org/#15-12175): **Lake Isabella 5**, Lake Isabella, near Irwin Ave and Edna St
+- [12231](https://lookup.usegis.org/#15-12231): **Lerdo 1**, Imperial Rd and Burbank St
+- [12232](https://lookup.usegis.org/#15-12232): **Lerdo 2**, Frontage Rd
+- [12233](https://lookup.usegis.org/#15-12233): **Lerdo 3**, Shafter, near Lerdo Correctional Facility and Amos Rd
+- [12250](https://lookup.usegis.org/#15-12250): **Linns Valley 1**, Glennville, near Whites Mill Rd and Sandy Creek Fire Rd
+- [12277](https://lookup.usegis.org/#15-12277): **Madera 1**, Neumann Rd, Scaroni Ave and Madera Ave
+- [12382](https://lookup.usegis.org/#15-12382): **Magunden 12**, Goodmanville, near Shadow Hills Dr and Meadows of the Kern Dr
+- [12384](https://lookup.usegis.org/#15-12384): **Magunden 14**, Green Hills St, Lene Pl and Comanche Dr
+- [12385](https://lookup.usegis.org/#15-12385): **Magunden 15**, Bakersfield, near Old Alfred Harrell Hwy and Alfred Harrell Hwy
+- [12392](https://lookup.usegis.org/#15-12392): **Maple 3**, W Tulare Ave, Scaroni Ave and Neumann Rd
+- [12396](https://lookup.usegis.org/#15-12396): **Meadow 1**, Near Breckenridge Rd
+- [12400](https://lookup.usegis.org/#15-12400): **Cali**, McFarland, near W Sherwood Ave and 8th St
+- [12401](https://lookup.usegis.org/#15-12401): **Cali 1**, McFarland, near W Kern Ave and Harlow Ave
+- [12402](https://lookup.usegis.org/#15-12402): **Cali 2**, McFarland, near Robertson Ave and 3rd Pl
+- [12403](https://lookup.usegis.org/#15-12403): **Cali 3**, McFarland, near W Perkins Ave and Coker Ave
+- [12412](https://lookup.usegis.org/#15-12412): **Melcher 2**, Delano, near Wasco Pond Rd and W Cecil Way
+- [12413](https://lookup.usegis.org/#15-12413): **Melcher 3 - IT**, Consuelo St, Delores Ave and Contessa Ave
+- [12414](https://lookup.usegis.org/#15-12414): **Melcher 4 - IT**, Stradley Ave, Melcher Rd and Albany St
+- [12415](https://lookup.usegis.org/#15-12415): **Merced 1**, Merced Ave
+- [12438](https://lookup.usegis.org/#15-12438): **Ming**, Bakersfield, near Rudal Rd and Lake Ming
+- [12505](https://lookup.usegis.org/#15-12505): **Mt Mesa**, Squirrel Mountain Valley, near Shadow Mtn Rd and Ve Trl
+- [12585](https://lookup.usegis.org/#15-12585): **Mc Farland 85**, McFarland, near S Browning Rd and Cliff Ave
+- [12586](https://lookup.usegis.org/#15-12586): **Mc Farland 86**, McFarland, near B St
+- [12587](https://lookup.usegis.org/#15-12587): **Mc Farland 87**, McFarland, near San Lucas St and San Pedro St
+- [12588](https://lookup.usegis.org/#15-12588): **Mc Farland 88**, McFarland, near Wiley St and Marshall St
+- [12589](https://lookup.usegis.org/#15-12589): **Mc Farland**, McFarland, near Mast Ave and Nill Ave
+- [12591](https://lookup.usegis.org/#15-12591): **Mc Farland 1**, McFarland, near San Lucas St and San Pedro St
+- [12592](https://lookup.usegis.org/#15-12592): **Mc Farland 2**, McFarland, near E Sherwood Ave and Wiley St
+- [12593](https://lookup.usegis.org/#15-12593): **Mc Farland 3**, McFarland, near Taylor Ave and Hanawalt Ave
+- [12594](https://lookup.usegis.org/#15-12594): **Mc Farland 4**, McFarland, along Elmo Hwy and Davis Ave
+- [12595](https://lookup.usegis.org/#15-12595): **Mc Farland 5**, McFarland, near Melcher Rd
+- [12596](https://lookup.usegis.org/#15-12596): **Mc Farland 6**, McFarland, near Kimo Ct and Cozumel Ct
+- [12597](https://lookup.usegis.org/#15-12597): **Mc Farland 7**, McFarland, near Brentwood Ct and Fernwood St
+- [12598](https://lookup.usegis.org/#15-12598): **Mc Farland 8**, McFarland, near Elmo Hwy and Kendrea St
+- [12599](https://lookup.usegis.org/#15-12599): **Mc Farland 9**, McFarland, near Ebell St and Flame St
+- [12600](https://lookup.usegis.org/#15-12600): **Mc Farland 10**, McFarland, near Lockwood Ave and Browning Rd
+- [12601](https://lookup.usegis.org/#15-12601): **Mc Farland 11**, McFarland, near Perkins Ave and Sherwood Ave
+- [12602](https://lookup.usegis.org/#15-12602): **Mc Farland 12**, McFarland, near Harlow Ave and San Juan St
+- [12603](https://lookup.usegis.org/#15-12603): **Mc Farland 13**, McFarland, near Fletcher St and Garden Prince Ct
+- [12604](https://lookup.usegis.org/#15-12604): **Mc Farland 14**, McFarland, along Frontage Rd and Perkins Ave
+- [12605](https://lookup.usegis.org/#15-12605): **Mc Farland 15**, McFarland, near W Sherwood Ave and 11th St
+- [12606](https://lookup.usegis.org/#15-12606): **Mc Farland 16**, McFarland, near Richards Dr and Woodruff Ave
+- [12607](https://lookup.usegis.org/#15-12607): **Mc Farland 17**, McFarland, along San Lucas St and B St
+- [12608](https://lookup.usegis.org/#15-12608): **Mc Farland 18**, McFarland, near Valincia Dr and San Josew Way
+- [12609](https://lookup.usegis.org/#15-12609): **Mc Farland 19**, McFarland, near Costa Alyssa Ct and Ensenata Dr
+- [12620](https://lookup.usegis.org/#15-12620): **Mc Kelvey 1**, Oildale, near Pine Meadow Dr and Greenwood Meadow Ln
+- [12622](https://lookup.usegis.org/#15-12622): **Mc Kelvey 2**, Oildale, near Highland Hills St and Rio del Norte St
+- [12623](https://lookup.usegis.org/#15-12623): **Mc Kelvey 3**, Oildale, near Dani Rose Ln and Berry Meadow Way
+- [12624](https://lookup.usegis.org/#15-12624): **Mc Kelvey 4**, Oildale, near McGinnis St and Marlow Ct
+- [12625](https://lookup.usegis.org/#15-12625): **Mc Kelvey 5**, Oildale, near McKelvey Ave and Skye Dr
+- [12626](https://lookup.usegis.org/#15-12626): **Mc Kelvey 6**, Oildale, near W Pilot Ave and Misty Meadow Dr
+- [12627](https://lookup.usegis.org/#15-12627): **Mc Kelvey 7**, Oildale, near Sunset Meadow Ln and Meadow Rise Ct
+- [12631](https://lookup.usegis.org/#15-12631): **Nectarine 1**, Nauman Ave, Palm Tree Dr and Beaujolias St
+- [12650](https://lookup.usegis.org/#15-12650): **Norris 2**, Noah Ave, Cranbrook Ave and Cherrywood Ave
+- [12655](https://lookup.usegis.org/#15-12655): **Norris 5**, Bakersfield, near Coffee Rd
+- [12656](https://lookup.usegis.org/#15-12656): **Norris 6**, Iron Oak Dr, Hickory Hills Ave and Forest Park St
+- [12657](https://lookup.usegis.org/#15-12657): **Norris 7**, Palm Tree Cir, Lovetta Ave and Olcott Ave
+- [12659](https://lookup.usegis.org/#15-12659): **Norris 9**, Forest Oaks Ave, Bluetail Ln and Bay Laurel Ave
+- [12660](https://lookup.usegis.org/#15-12660): **Norris 10**, Norris Rd
+- [12661](https://lookup.usegis.org/#15-12661): **Norris 11**, Near Cripple Creek Ave
+- [12662](https://lookup.usegis.org/#15-12662): **Norris 12**, Birch Creek Ct, Oak Hills Ave and Sonya Ct
+- [12663](https://lookup.usegis.org/#15-12663): **Norris 13**, Near Palm Tree Cir
+- [12664](https://lookup.usegis.org/#15-12664): **Norris 14**, Bakersfield, near Pembroke Ave and Cimarron St
+- [12670](https://lookup.usegis.org/#15-12670): **Oil 1**, Oildale, near Bighorn Meadow Dr and W Day Ave
+- [12680](https://lookup.usegis.org/#15-12680): **Oil 2**, Oildale, near Manor St and Elmer Ln
+- [12690](https://lookup.usegis.org/#15-12690): **Oil 3**, Oildale, near Ashby St and Barnett St
+- [12700](https://lookup.usegis.org/#15-12700): **Oil 4**, Oildale, near W Day Ave and Day Ave
+- [12705](https://lookup.usegis.org/#15-12705): **Oil 5**, Oildale, near N Hills Dr and Countryside Dr
+- [12707](https://lookup.usegis.org/#15-12707): **Oil 7**, Oildale, near Tennis Dr and Tennis Ln
+- [12708](https://lookup.usegis.org/#15-12708): **Oil 8**, Oildale, near N Chester Ave Exd and Majors Ct
+- [12709](https://lookup.usegis.org/#15-12709): **Oil 9**, Oildale, near Meadow Grove Ct and Dalea St
+- [12710](https://lookup.usegis.org/#15-12710): **Oil 10**, N Chester Frontage Ave
+- [12711](https://lookup.usegis.org/#15-12711): **Oil 11**, Oildale
+- [12712](https://lookup.usegis.org/#15-12712): **Oil 12**, Kern Rd, Reed Canyon Rd and Oilfields Rd
+- [12713](https://lookup.usegis.org/#15-12713): **Oil 13**, N Chester Frontage Ave
+- [12714](https://lookup.usegis.org/#15-12714): **Oil 14**, Oildale
+- [12719](https://lookup.usegis.org/#15-12719): **Oil 19**, Oildale, near Jesse D Rd and Wesley Ln
+- [12720](https://lookup.usegis.org/#15-12720): **Oil 20**, Chester Ave
+- [12721](https://lookup.usegis.org/#15-12721): **Oil 21**, Oildale, near Sheridan Ave and Highmoor Ave
+- [12722](https://lookup.usegis.org/#15-12722): **Oil 22**, Oildale, near Bedford Way and E Norris Rd
+- [12723](https://lookup.usegis.org/#15-12723): **Oil 23**, Bakersfield, near Warren Ave and Oilfield Svc Rd
+- [12725](https://lookup.usegis.org/#15-12725): **Olcese**, Choctaw Valley and Bakersfield, near Pyramid Rd and Eastmont Rd
+- [12727](https://lookup.usegis.org/#15-12727): **Oil 27**, Oildale, near Twinleaf Dr and Sun Rose Ave
+- [12741](https://lookup.usegis.org/#15-12741): **Onyx 1**, Onyx, near Canebrake Rd and Chimney Peak Rd
+- [12757](https://lookup.usegis.org/#15-12757): **Orange 7**, Along Pepper Dr
+- [12760](https://lookup.usegis.org/#15-12760): **Orange 10**, Palmora Dr, Nathan St and Edison Rd
+- [12766](https://lookup.usegis.org/#15-12766): **Orchard 2**, Pioneer Dr
+- [12767](https://lookup.usegis.org/#15-12767): **Owens**, Lupine Ln, Jacks Creek Rd and Pine Hollow Ave
+- [12843](https://lookup.usegis.org/#15-12843): **Petroleum 3**, Alvin Way, David Ln and Ashworth Rd
+- [12844](https://lookup.usegis.org/#15-12844): **Petroleum 4**, Snow Peak Way, Maranatha Rd and Amberhill Ln
+- [12846](https://lookup.usegis.org/#15-12846): **Pistachio**, Mast Ave
+- [12847](https://lookup.usegis.org/#15-12847): **Piute**, Bodfish and Lake Isabella, near Bodfish Canyon Rd and S Alpine Way
+- [12848](https://lookup.usegis.org/#15-12848): **Posey 1**, Along Round Mountain Rd
+- [12849](https://lookup.usegis.org/#15-12849): **Posey 2**, Round Mountain Rd
+- [12865](https://lookup.usegis.org/#15-12865): **Quail**, Val Di Chiana Dr, Cortona Ct and Brook Hollow Dr
+- [12866](https://lookup.usegis.org/#15-12866): **Quinn 1 - IT**, Grapefruit St, Richgrove Dr and Richgrove Rd
+- [12867](https://lookup.usegis.org/#15-12867): **Quinn 2**, Delano, near 5th Ave and Quincy St
+- [12868](https://lookup.usegis.org/#15-12868): **Quinn 3**, Delano, near Morse Blvd and S Dover Pkwy
+- [12869](https://lookup.usegis.org/#15-12869): **Quinn 4**, Delano, near S Lexington St and S Randolph St
+- [12870](https://lookup.usegis.org/#15-12870): **Quinn 5**, Delano, near Rounds St and Princeton St
+- [12871](https://lookup.usegis.org/#15-12871): **Quinn 6**, Delano, near Veneto St and County Line Road (Ave 0)
+- [12872](https://lookup.usegis.org/#15-12872): **Quinn 7**, Delano, near Stradley Ave and Dover St
+- [12873](https://lookup.usegis.org/#15-12873): **Quinn 8**, Delano, near Kalibo St and Alila Ave
+- [12874](https://lookup.usegis.org/#15-12874): **Quinn 9**, Delano, near W 13th Ave and W 15th Pl
+- [12875](https://lookup.usegis.org/#15-12875): **Quinn 10**, Delano, near Xenia St and Yahweh Ct
+- [12876](https://lookup.usegis.org/#15-12876): **Quinn 11**, Delano, near Santa Barbara Cir and Maganda Ave
+- [12880](https://lookup.usegis.org/#15-12880): **Rand 1**, Johannesburg and Randsburg, near Redrock Randsburg Rd and BLM Rd R43
+- [12881](https://lookup.usegis.org/#15-12881): **Rand 2**, Johannesburg, near Goler Rd and Garlock Rd
+- [12887](https://lookup.usegis.org/#15-12887): **Rankin**, Bodfish, near Saddle Springs Rd and Piute Mountain Rd
+- [12910](https://lookup.usegis.org/#15-12910): **Richland 1**, Along W Los Angeles St and W Lerdo Hwy
+- [12912](https://lookup.usegis.org/#15-12912): **Richland 2**, Madera Ave, Mannel Ave and Shafter Ave
+- [12913](https://lookup.usegis.org/#15-12913): **Richland 3**, Fresno Ave, W Tulare Ave and Bender Ave
+- [12915](https://lookup.usegis.org/#15-12915): **Richland 5**, Shafter, near Poplar Ave and Mettler Ave
+- [12916](https://lookup.usegis.org/#15-12916): **Richard 6**, Bender Ave, Madera Ave and Highway 43
+- [12919](https://lookup.usegis.org/#15-12919): **Ridge 19**, Ridgecrest, near S Inyo St and W Willow Ave
+- [12920](https://lookup.usegis.org/#15-12920): **Ridgecrest 0**, Ridgecrest, near W Upjohn Ave and W Iowa Ave
+- [12921](https://lookup.usegis.org/#15-12921): **Ridgecrest 1**, Ridgecrest, near W Perdew Ave and Alene Ave
+- [12922](https://lookup.usegis.org/#15-12922): **Ridgecrest 2**, Ridgecrest, near Sylvia Ave and N Scott St
+- [12923](https://lookup.usegis.org/#15-12923): **Ridgecrest 3**, Ridgecrest, near N Florence St and N Helena St
+- [12924](https://lookup.usegis.org/#15-12924): **Ridgecrest 4**, Ridgecrest, near N Mono St and N Yorktown St
+- [12925](https://lookup.usegis.org/#15-12925): **Ridgecrest 5**, Ridgecrest, near S Desert Candles St and E Wilson Ave
+- [12926](https://lookup.usegis.org/#15-12926): **Ridgecrest 6**, Ridgecrest, near S Alvord St and S Sanders St
+- [12927](https://lookup.usegis.org/#15-12927): **Ridgecrest 7**, Ridgecrest, near W Vulcan Ave and Mayo St
+- [12928](https://lookup.usegis.org/#15-12928): **Ridgecrest 8**, Ridgecrest, near N Richmond Rd and Forrestal St
+- [12929](https://lookup.usegis.org/#15-12929): **Ridgecrest 9**, Ridgecrest, near W Felspar Ave and W Kevin Ct
+- [12930](https://lookup.usegis.org/#15-12930): **Ridgecrest 10**, Ridgecrest, near N Sunland St and N Broadway St
+- [12931](https://lookup.usegis.org/#15-12931): **Ridgecrest 11**, Ridgecrest, near San Bernardino Blvd and E Bowman Rd
+- [12932](https://lookup.usegis.org/#15-12932): **Ridgecrest 12**, Ridgecrest, near Allen St and W Rader Ave
+- [12933](https://lookup.usegis.org/#15-12933): **Ridgecrest 13**, Ridgecrest, near W Wasp Ave and W Bataan Ave
+- [12935](https://lookup.usegis.org/#15-12935): **Ridgecrest 15**, Ridgecrest, near N Mahan St and Carolyn St
+- [12936](https://lookup.usegis.org/#15-12936): **Ridgecrest 16**, Ridgecrest, near N Inyo St and N Mahan St
+- [12937](https://lookup.usegis.org/#15-12937): **Ridgecrest 17**, Ridgecrest, near N Knox Rd and Nimitz Ave
+- [12938](https://lookup.usegis.org/#15-12938): **Ridgecrest 18**, Ridgecrest, near Mayo St and Sims St
+- [12939](https://lookup.usegis.org/#15-12939): **Ridgecrest 19**, Ridgecrest, near W Church Ave and W Wilson Ave
+- [12940](https://lookup.usegis.org/#15-12940): **Ridgecrest 20**, Ridgecrest, near N Erwin St and N Mono Ct
+- [12941](https://lookup.usegis.org/#15-12941): **Ridgecrest 21**, Ridgecrest, near La Casa Mobile Home Park St and E Bataan Ave
+- [12942](https://lookup.usegis.org/#15-12942): **Ridgecrest 22**, Ridgecrest, near N Heritage Dr and Montefino Dr
+- [12943](https://lookup.usegis.org/#15-12943): **Ridgecrest 23**, Ridgecrest, near E Church Ave and White Oak Ln
+- [12944](https://lookup.usegis.org/#15-12944): **Ridgecrest 24**, Ridgecrest, near W Treat Ave and College Heights Blvd
+- [12945](https://lookup.usegis.org/#15-12945): **Ridgecrest 25**, Ridgecrest, near W Ward Ave and W Joyner Ave
+- [12946](https://lookup.usegis.org/#15-12946): **Ridgecrest 26**, Ridgecrest, near N Norma St and N Sanders St
+- [12947](https://lookup.usegis.org/#15-12947): **Ridgecrest 47**, Ridgecrest, near Balsam St and N Alvord St
+- [12996](https://lookup.usegis.org/#15-12996): **River Dell**, Kernville, near Sirretta St and Frontier Trl
+- [12998](https://lookup.usegis.org/#15-12998): **Riverside**, Scaroni Ave and W Los Angeles St
+- [13047](https://lookup.usegis.org/#15-13047): **Rosedale 7**, Near Seventh Standard Rd
+- [13068](https://lookup.usegis.org/#15-13068): **Saco 1**, Near Greenwood Glen Ln
+- [13070](https://lookup.usegis.org/#15-13070): **Sage**, Ridgecrest, near E Javis Ave and S Richmond Rd
+- [13071](https://lookup.usegis.org/#15-13071): **Sage 1**, S Brady St, Goss St and Church Ave
+- [13072](https://lookup.usegis.org/#15-13072): **Sage 2**, N Primavera St, N Wildflower St and N Brady St
+- [13073](https://lookup.usegis.org/#15-13073): **Sage 3**, College Heights Blvd, Jacks Ranch Rd and Bennett
+- [13074](https://lookup.usegis.org/#15-13074): **Sage 4**, Motorcross Rd, Mesquite Canyon Rd and S Tor Rd
+- [13075](https://lookup.usegis.org/#15-13075): **Sage 5**, Rademacher Way, S Gordon St and S Helena Ct
+- [13076](https://lookup.usegis.org/#15-13076): **Sage 6**, Ridgecrest Heights and Ridgecrest, near Kendall Ave and W Springer Ave
+- [13077](https://lookup.usegis.org/#15-13077): **Sage 7**, China Lake Acres and Inyokern, near N Indian Wells St and Ridgecrest Blvd
+- [13078](https://lookup.usegis.org/#15-13078): **Sage 8**, China Lake Acres, near W Ward Ave and Johnston Ave
+- [13079](https://lookup.usegis.org/#15-13079): **Sage 9**, E Dolphin Ave, E Franklin Ave and Sunland St
+- [13082](https://lookup.usegis.org/#15-13082): **Sage 12**, China Lake Acres, near N Victor St
+- [13083](https://lookup.usegis.org/#15-13083): **Sage 13**, Ridgecrest, along S Norma St and Downs St
+- [13084](https://lookup.usegis.org/#15-13084): **Sage 14**, Phoenix, Primavera St and Radar Ave
+- [13090](https://lookup.usegis.org/#15-13090): **Shafco 1**, N Beech Ave, Beech Ave and Dresser Ave
+- [13092](https://lookup.usegis.org/#15-13092): **Shafco 2**, Along Beech Ave
+- [13097](https://lookup.usegis.org/#15-13097): **Shafco 7**, Thomas Ln and Thomas
+- [13098](https://lookup.usegis.org/#15-13098): **Shafter 8**, Shafter, near Emerald Grove Dr and Cotton Creek Dr
+- [13100](https://lookup.usegis.org/#15-13100): **Shafter 1**, Shafter, near W Tulare Ave and Sammy Way
+- [13101](https://lookup.usegis.org/#15-13101): **Shafter**, Shafter, along Lerdo Hwy
+- [13102](https://lookup.usegis.org/#15-13102): **Shafter 9**, Shafter, near Mendota St and Carver St
+- [13103](https://lookup.usegis.org/#15-13103): **Shafter 10**, Shafter, near S Central Valley Hwy and Santa Fe Way
+- [13104](https://lookup.usegis.org/#15-13104): **Shafter 11**, Shafter, near 7th Standard Rd and Fanucchi Way E
+- [13105](https://lookup.usegis.org/#15-13105): **Shafter 12**, Shafter, near Fanucchi Way and S Central Valley Hwy
+- [13106](https://lookup.usegis.org/#15-13106): **Shafter 13**, Shafter, near Beltran St
+- [13107](https://lookup.usegis.org/#15-13107): **Shafter 14**, Shafter, near Elizabeth Ave and Oakmont St
+- [13108](https://lookup.usegis.org/#15-13108): **Shafter 15**, Shafter, near Lerdo Hwy
+- [13109](https://lookup.usegis.org/#15-13109): **Shafter 16**, Shafter, near Renfro Rd and Zerker Rd S
+- [13110](https://lookup.usegis.org/#15-13110): **Shafter 2**, Shafter, near N Schnaidt St and Golden West Ave
+- [13112](https://lookup.usegis.org/#15-13112): **Shafter 18**, Shafter, near Woodbrook Dr and Red Pine Dr
+- [13113](https://lookup.usegis.org/#15-13113): **Shafter 19**, Shafter, near Zerker Rd and Verdugo Ln
+- [13114](https://lookup.usegis.org/#15-13114): **Shafter 20**, Shafter, near Raymond St and Silver Falls Ln
+- [13115](https://lookup.usegis.org/#15-13115): **Shafter 21**, Shafter, near Redwood Dr and Handel Ave
+- [13116](https://lookup.usegis.org/#15-13116): **Shafter 22**, Shafter, near Rodeo St and W Los Angeles St
+- [13117](https://lookup.usegis.org/#15-13117): **Shafter 23**, Shafter, near Zerker Rd and Zerker Rd S
+- [13118](https://lookup.usegis.org/#15-13118): **Shafter 24**, Shafter, near E Lerdo Hwy and Aviation St
+- [13119](https://lookup.usegis.org/#15-13119): **Shafter 25**, Shafter, near E Los Angeles St and E Los Angeles Ave
+- [13120](https://lookup.usegis.org/#15-13120): **Shafter 3**, Shafter, near E Euclid Ave and E Marengo Ave
+- [13121](https://lookup.usegis.org/#15-13121): **Shafter 26**, Shafter, near Faber St and Cross St
+- [13122](https://lookup.usegis.org/#15-13122): **Shafter 27**, Shafter, near Soaring Heights Way and Gossamer Grove Blvd
+- [13123](https://lookup.usegis.org/#15-13123): **Shafter 28**, Shafter, along Zerker Rd and Zerker Rd S
+- [13125](https://lookup.usegis.org/#15-13125): **Shafter 30**, Shafter, near W Ash Ave and S Wall St
+- [13126](https://lookup.usegis.org/#15-13126): **Shafter 31**, Shafter, near State Ave and Weyand Way
+- [13127](https://lookup.usegis.org/#15-13127): **Shafter 32**, Shafter, near E Lerdo Hwy
+- [13128](https://lookup.usegis.org/#15-13128): **Shafter 33**, Shafter, near Rodriguez Ave and Olson Ave
+- [13129](https://lookup.usegis.org/#15-13129): **Shafter 34**, Shafter, near S Schnaidt St and W Marengo Ave
+- [13130](https://lookup.usegis.org/#15-13130): **Shafter 4**, Shafter, near E Tulare Ave and Fresno Ave
+- [13131](https://lookup.usegis.org/#15-13131): **Shafter 35**, Shafter, near Mettler Ave
+- [13132](https://lookup.usegis.org/#15-13132): **Shafter 36**, Shafter, near Mayer Ln and Park Ln
+- [13133](https://lookup.usegis.org/#15-13133): **Shafter 37**, Zerker Rd S and Zerker Exit
+- [13134](https://lookup.usegis.org/#15-13134): **Shafter 38**, Shafter, near Canal Way
+- [13135](https://lookup.usegis.org/#15-13135): **Shafter 39**, Shafter, near Rd 5035 and Wallace Rd
+- [13136](https://lookup.usegis.org/#15-13136): **Shafter 40**, Shafter
+- [13137](https://lookup.usegis.org/#15-13137): **Shafter 41**, Shafter, near Burbank St
+- [13138](https://lookup.usegis.org/#15-13138): **Shafter 42**, Shafter, near S Beech Ave and E Ash Ave
+- [13139](https://lookup.usegis.org/#15-13139): **Shafter 43**, Shafter, near Majestic Falls Ln and Laurel Meadows Ln
+- [13140](https://lookup.usegis.org/#15-13140): **Shafter 44**, Shafter
+- [13141](https://lookup.usegis.org/#15-13141): **Shafter 45**, Renfro Rd
+- [13142](https://lookup.usegis.org/#15-13142): **Shafter 46**, Shafter, near Golds Ave
+- [13143](https://lookup.usegis.org/#15-13143): **Shafter 47**, Shafter, near Pacific Ave and Munzer St
+- [13144](https://lookup.usegis.org/#15-13144): **Shafter 48**, Shafter, near Nickel St and E Ash Ave
+- [13145](https://lookup.usegis.org/#15-13145): **Shafter 6**, Shafter, along Burbank St
+- [13146](https://lookup.usegis.org/#15-13146): **Shafter 7**, Shafter, near E Munzer St and N Shafter Ave
+- [13168](https://lookup.usegis.org/#15-13168): **Snow 1**, Bakersfield, near Shane St and Jenica St
+- [13172](https://lookup.usegis.org/#15-13172): **Snowflake 2**, Seventh Standard Rd
+- [13173](https://lookup.usegis.org/#15-13173): **Snowflake 3**, Bakersfield, along Isaak Ln
+- [13181](https://lookup.usegis.org/#15-13181): **Southern**, Along Coffee Rd
+- [13182](https://lookup.usegis.org/#15-13182): **Southern 1**, Mustang Way, Stallion Way and Cavanagh Way
+- [13183](https://lookup.usegis.org/#15-13183): **Southern 2**, Saco Rd, Colombo St and Lencioni Ave
+- [13184](https://lookup.usegis.org/#15-13184): **Southern 3**, Mc Murtrey Ave and Quinn Rd
+- [13187](https://lookup.usegis.org/#15-13187): **Southern 5**, Padron Ct
+- [13188](https://lookup.usegis.org/#15-13188): **Southern 6**, Along Colombo and Quinn Rd
+- [13189](https://lookup.usegis.org/#15-13189): **Southern 7**, Along Golden State Hwy
+- [13194](https://lookup.usegis.org/#15-13194): **Southlake 1**, Weldon, near Goat Ranch Rd and Larson Rd
+- [13195](https://lookup.usegis.org/#15-13195): **Spangler**, Lake Woollomes, Woollomes Ave and Airport Ave
+- [13293](https://lookup.usegis.org/#15-13293): **Stradley**, Delano, near S Albany St and Schuster Rd
+- [13369](https://lookup.usegis.org/#15-13369): **Tangerine 5**, Near Comanche Dr
+- [13370](https://lookup.usegis.org/#15-13370): **Tangerine 6**, Pioneer Dr
+- [13383](https://lookup.usegis.org/#15-13383): **Chalk 2**, Bakersfield-Glennville Rd, Five Dogs Range Rd and Woody Rd
+- [13384](https://lookup.usegis.org/#15-13384): **Chalk 3**, Along Garces Hwy
+- [13385](https://lookup.usegis.org/#15-13385): **Tasha**, Near Round Mountain Rd
+- [13444](https://lookup.usegis.org/#15-13444): **Tiny 1**, Industry Parkway Dr and Quinn Rd
+- [13445](https://lookup.usegis.org/#15-13445): **Tiny 2**, Wishon Dr and Industry Parkway Dr
+- [13446](https://lookup.usegis.org/#15-13446): **Tiny 3**, Mc Murtrey Ave and Wishon Dr
+- [13473](https://lookup.usegis.org/#15-13473): **Uffert**, Lake Isabella and Bodfish, near Co Rd 483 and Black Gulch Rd
+- [13475](https://lookup.usegis.org/#15-13475): **Utt**, Eaglecrest Rd, Highway 65 and Imigrant Pass Rd
+- [13502](https://lookup.usegis.org/#15-13502): **Walker Basin 2**, Co Rte 218
+- [13602](https://lookup.usegis.org/#15-13602): **Whisler 2**, Blankenship Ave and Sherwood Ave
+- [13640](https://lookup.usegis.org/#15-13640): **Wofford Hgts**, Wofford Heights and Kernville, near Bristlecone Dr and Sierra Vista Dr
+- [13659](https://lookup.usegis.org/#15-13659): **Woody 1**, Woody, near Woody Rd and Blue Mountain Rd
+- [13663](https://lookup.usegis.org/#15-13663): **Woollomes 3 - IT**, Spangler Rd, Brockman Rd and Kyte Ave
+- [13664](https://lookup.usegis.org/#15-13664): **Woollomes 4 - IT**, Wallace Rd, Peterson Rd and Zerker Rd S
+- [15105](https://lookup.usegis.org/#15-15105): **Bake 105**, Bakersfield, near Montague Ave and Mezzadro Ave
+- [15106](https://lookup.usegis.org/#15-15106): **Bake 106**, Bakersfield, near Paladino Dr and Bike Path
+- [15107](https://lookup.usegis.org/#15-15107): **Bake 107**, Bakersfield, near Camino Grande Rd and County Dump Rd
+- [15108](https://lookup.usegis.org/#15-15108): **Bake 108**, Bakersfield, near Panorama Dr and County Dump Rd
+- [15109](https://lookup.usegis.org/#15-15109): **Bake 109**, Bakersfield, near Raphael Ave and Tuscany Villas Dr
+- [15110](https://lookup.usegis.org/#15-15110): **Bake 110**, Bakersfield, near Park Palisade Dr and Park Place Dr
+- [15111](https://lookup.usegis.org/#15-15111): **Bake 111**, Bakersfield, near Blossom Ridge Dr and Calico Village Dr
+- [15113](https://lookup.usegis.org/#15-15113): **Bake 113**, Bakersfield, near Pavilion Dr and Commodore Dr
+- [15114](https://lookup.usegis.org/#15-15114): **Bake 114**, Bakersfield, near Silver Falls Ave and Alexander Falls Ave
+- [15120](https://lookup.usegis.org/#15-15120): **Bake 120**, Bakersfield, near Green Hill St and Green Hills St
+- [15122](https://lookup.usegis.org/#15-15122): **Bake 122**, Bakersfield, near High Country Dr and Sable Point Dr
+- [15123](https://lookup.usegis.org/#15-15123): **Bake 123**, Bakersfield, near Great Country Dr and Stablegate Dr
+- [15124](https://lookup.usegis.org/#15-15124): **Bake 124**, Bakersfield, near Quinto Real Ave and Midge Dr
+- [15125](https://lookup.usegis.org/#15-15125): **Bake 125**, Bakersfield, near Isaak Ln and Snow Rd
+- [15126](https://lookup.usegis.org/#15-15126): **Bake 126**, Bakersfield, near Silverthorne Dr and Revere Beach Dr
+- [15128](https://lookup.usegis.org/#15-15128): **Bake 128**, Bakersfield, near Ruthburg Way and Basalt St
+- [15131](https://lookup.usegis.org/#15-15131): **Bake 131**, Bakersfield, near Nord Ave and Nord Rd
+- [15132](https://lookup.usegis.org/#15-15132): **Bake 132**, Bakersfield, near Casa Club Dr and Muirfield Dr
+- [15133](https://lookup.usegis.org/#15-15133): **Bake 133**, Bakersfield, near Mantova Ave and Cedar Bluff Ave
+- [15134](https://lookup.usegis.org/#15-15134): **Bake 134**, Bakersfield, along Nord Ave and Nord Rd
+- [15135](https://lookup.usegis.org/#15-15135): **Bake 135**, Bakersfield, near City Hils Dr and Pilar Way
+- [15136](https://lookup.usegis.org/#15-15136): **Bake 136**, Bakersfield, near Toscana Dr and Oslo Pl
+- [15137](https://lookup.usegis.org/#15-15137): **Bake 137**, Bakersfield, near Segovia Way and Cordonata Way
+- [15138](https://lookup.usegis.org/#15-15138): **Bake 138**, Bakersfield, near Lozano Way and Paradiso Way
+- [15139](https://lookup.usegis.org/#15-15139): **Bake 139**, Bakersfield, near Allegeny Ct
+- [15140](https://lookup.usegis.org/#15-15140): **Bake 140**, Bakersfield, near Cattle King Dr and Wimbledon Way
+- [15141](https://lookup.usegis.org/#15-15141): **Bake 141**, Bakersfield, near Goodmanville Access Rd and County Dump Rd
+- [15142](https://lookup.usegis.org/#15-15142): **Bake 142**, Bakersfield, near Thorner St and Harpy Eagle Ave
+- [15143](https://lookup.usegis.org/#15-15143): **Bake 143**, Bakersfield, near Beardsley Cnl and Snow Rd
+- [15144](https://lookup.usegis.org/#15-15144): **Bake 144**, Bakersfield, near Vista Finestra Dr and Sunny Hills Ct
+- [20012](https://lookup.usegis.org/#15-20012): **Acorn 1**, Gamble Springs Cannyon Rd, Cayote Blvd and Antelope Dr
+- [20014](https://lookup.usegis.org/#15-20014): **Acre 14**, Ave 21, Spring St and Ave 6
+- [20034](https://lookup.usegis.org/#15-20034): **Aerial Acres 1**, North Edwards, near Green Blvd and Tamarack Ave
+- [20036](https://lookup.usegis.org/#15-20036): **Aerial Acres 3**, North Edwards, near Dacre Ave and Rosewood Blvd
+- [20110](https://lookup.usegis.org/#15-20110): **Amalie**, Back Canyon Rd, High Ridge Rd and Sequoia Springs Rd
+- [20121](https://lookup.usegis.org/#15-20121): **Amargo 1**, Boron, near Boron Ave and Cherryhill Dr
+- [20122](https://lookup.usegis.org/#15-20122): **Amargo 2**, Boron, near Kostopolous Ave and Jerome St
+- [20123](https://lookup.usegis.org/#15-20123): **Amargo 3**, Gephart Rd, Suckow Rd and Twenty Mule Team Rd
+- [20124](https://lookup.usegis.org/#15-20124): **Amargo 4**, Rosewood Blvd
+- [20126](https://lookup.usegis.org/#15-20126): **Amargo 6**, Boron, near Boron Frontage Rd S and Twenty Mule Team Rd
+- [20127](https://lookup.usegis.org/#15-20127): **Amargo 7**, Near Jessie St
+- [20175](https://lookup.usegis.org/#15-20175): **Ark 1**, Keene, near Clear Creek Rd and Hart Oaks Dr
+- [20179](https://lookup.usegis.org/#15-20179): **Arroyo 1**, Mojave, near Center and Center Rd
+- [20184](https://lookup.usegis.org/#15-20184): **Arroyo 4**, Mojave, near Koch St and Ganesha St
+- [20185](https://lookup.usegis.org/#15-20185): **Arroyo 5**, Mojave, near Edwin St and Lee St
+- [20232](https://lookup.usegis.org/#15-20232): **Bake 202**, Bakersfield, near Sandra Dr and Ivan Ave
+- [20236](https://lookup.usegis.org/#15-20236): **Bake 206**, Bakersfield, near Raider Dr and Chester Village Ln
+- [20237](https://lookup.usegis.org/#15-20237): **Bake 207**, Bakersfield, near Sunland Ave and Alberta St
+- [20243](https://lookup.usegis.org/#15-20243): **Bake 213**, Bakersfield, near Akers Rd and Sara Jane St
+- [20244](https://lookup.usegis.org/#15-20244): **Bake 214**, Bakersfield, near Ridgemont St and Loudon St
+- [20245](https://lookup.usegis.org/#15-20245): **Bake 215**, Bakersfield, near Gwendolyn St and Arlana St
+- [20246](https://lookup.usegis.org/#15-20246): **Bake 216**, Bakersfield, near El Potrero Ln and Mesa Grande St
+- [20247](https://lookup.usegis.org/#15-20247): **Bake 217**, Bakersfield, near Teal St and McCourry St
+- [20248](https://lookup.usegis.org/#15-20248): **Bake 218**, Bakersfield, near Letzring Ln and Verbena Dr
+- [20249](https://lookup.usegis.org/#15-20249): **Bake 219**, Bakersfield, near Rocky Road Ave and Adanac Ct
+- [20250](https://lookup.usegis.org/#15-20250): **Bake 220**, Bakersfield, near Gasoline Alley Dr and Auto Mall Dr
+- [20251](https://lookup.usegis.org/#15-20251): **Bake 221**, Bakersfield, near Castlepoint St and Rockford Ave
+- [20252](https://lookup.usegis.org/#15-20252): **Bake 222**, Bakersfield, near Pinewood Lake and Pinewood Lake Dr
+- [20253](https://lookup.usegis.org/#15-20253): **Bake 223**, Bakersfield, near Adidas Ave and Tretorn Ave
+- [20254](https://lookup.usegis.org/#15-20254): **Bake 224**, Bakersfield, near Baybrook Way and Arbor Glen Way
+- [20255](https://lookup.usegis.org/#15-20255): **Bake 225**, Bakersfield, near Tyndall Ave and Jaspar Ave
+- [20256](https://lookup.usegis.org/#15-20256): **Bake 226**, Bakersfield, near Crosswind Way and Whirlwind Dr
+- [20257](https://lookup.usegis.org/#15-20257): **Bake 227**, Bakersfield, near Dolfield Ave and Connie Ave
+- [20258](https://lookup.usegis.org/#15-20258): **Bake 228**, Bakersfield, near Marina Dr and Annette St
+- [20259](https://lookup.usegis.org/#15-20259): **Bake 229**, Bakersfield, near White Sands Dr and Pendragon St
+- [20260](https://lookup.usegis.org/#15-20260): **Bake 230**, Bakersfield, near Gardenwood Ln and Cypress Glen Blvd
+- [20261](https://lookup.usegis.org/#15-20261): **Bake 231**, Bakersfield, near Kapral Way and Robinwood St
+- [20262](https://lookup.usegis.org/#15-20262): **Bake 232**, Bakersfield, near Seasons Dr and Winter Ridge Dr
+- [20263](https://lookup.usegis.org/#15-20263): **Bake 233**, Bakersfield, near Basque St and Ambrister Dr
+- [20265](https://lookup.usegis.org/#15-20265): **Bake 235**, Bakersfield, near Bathurst Ave and Brisbane Ave
+- [20266](https://lookup.usegis.org/#15-20266): **Bake 236**, Bakersfield, near Donnalynn St and Cobern St
+- [20267](https://lookup.usegis.org/#15-20267): **Bake 237**, Bakersfield, near Campagnoni St and Highway 99
+- [20268](https://lookup.usegis.org/#15-20268): **Bake 238**, Bakersfield
+- [20269](https://lookup.usegis.org/#15-20269): **Bake 239**, Bakersfield, near Serene Oak Dr and Sierra Redwood Dr
+- [20270](https://lookup.usegis.org/#15-20270): **Bake 240**, Bakersfield, near Marcy St and Centaur St
+- [20271](https://lookup.usegis.org/#15-20271): **Bake 241**, Bakersfield, near Crescent Ridge St and Granite Hills St
+- [20272](https://lookup.usegis.org/#15-20272): **Bake 242**, Bakersfield, near Tapo Ridge Dr and Capitan Dr
+- [20273](https://lookup.usegis.org/#15-20273): **Bake 243**, Bakersfield, near Sosa Dr and Brazil Ave
+- [20274](https://lookup.usegis.org/#15-20274): **Bake 244**, Bakersfield, near Silver Dollar and Granite Pointe Pkwy
+- [20275](https://lookup.usegis.org/#15-20275): **Bake 245**, Bakersfield, near Giovanetti Ave and Stone Meadows Dr
+- [20279](https://lookup.usegis.org/#15-20279): **Bake 249**, Bakersfield, near Antonia Way and S Eye St
+- [20280](https://lookup.usegis.org/#15-20280): **Bake 250**, Bakersfield, near Planz Rd and Parkland Ct
+- [20281](https://lookup.usegis.org/#15-20281): **Bake 251**, Bakersfield, near Highway 119 and Walkers Glen Ln
+- [20282](https://lookup.usegis.org/#15-20282): **Bake 252**, Bakersfield, near March Meadows Way and Spring Blossom St
+- [20283](https://lookup.usegis.org/#15-20283): **Bake 253**, Bakersfield, near Panama Ln and Jerno St
+- [20284](https://lookup.usegis.org/#15-20284): **Bake 254**, Bakersfield, near Bradley Ave and Custer Ave
+- [20285](https://lookup.usegis.org/#15-20285): **Bake 255**, Bakersfield
+- [20286](https://lookup.usegis.org/#15-20286): **Bake 256**, Bakersfield, near Crosshaven Ave and Whitegate Ave
+- [20287](https://lookup.usegis.org/#15-20287): **Bake 257**, Bakersfield, near Trailrock Ave and Greenrock Ave
+- [20288](https://lookup.usegis.org/#15-20288): **Bake 258**, Bakersfield, near Dayton Ave and Westhaven Ave
+- [20289](https://lookup.usegis.org/#15-20289): **Bake 259**, Bakersfield, near Gemline Ave and Larson Ln
+- [20290](https://lookup.usegis.org/#15-20290): **Bake 260**, Bakersfield, near Millington Ave and Carrotwood Ave
+- [20291](https://lookup.usegis.org/#15-20291): **Bake 261**, Bakersfield, near Valley Plz and Lum Ave
+- [20292](https://lookup.usegis.org/#15-20292): **Bake 262**, Bakersfield, near Coventry Dr and Cambria Ave
+- [20293](https://lookup.usegis.org/#15-20293): **Bake 263**, Bakersfield, near Hendricks Ln and Lacey St
+- [20294](https://lookup.usegis.org/#15-20294): **Bake 264**, Bakersfield, near Indian Gulch St and Wilderness Dr
+- [20295](https://lookup.usegis.org/#15-20295): **Bake 265**, Bakersfield, near Drift Creek St and Raven Pass St
+- [20296](https://lookup.usegis.org/#15-20296): **Bake 266**, Bakersfield, near Linden Tree Ave and Bristol Spring Ave
+- [20298](https://lookup.usegis.org/#15-20298): **Bake 268**, Bakersfield, near Miller Ridge Dr and Viewcrest Dr
+- [20299](https://lookup.usegis.org/#15-20299): **Bake 269**, Bakersfield, near Aquamarine Peak Way and Moonstone Peak Dr
+- [20301](https://lookup.usegis.org/#15-20301): **Stormy 1**, Bakersfield, near Quaking Aspen St and Ambergrove St
+- [21136](https://lookup.usegis.org/#15-21136): **Beale 1**, General Beale Rd
+- [21138](https://lookup.usegis.org/#15-21138): **Bealeville 1**, Highway 58
+- [21139](https://lookup.usegis.org/#15-21139): **Bealeville 2**, Caliente Bodfish Rd, Bena Rd and Highway 58
+- [21142](https://lookup.usegis.org/#15-21142): **Bear Mountain**, Keene, near Oaks Rancho and Bena Rd
+- [21143](https://lookup.usegis.org/#15-21143): **Bear Valley 1**, Bear Valley Springs, near Jacaranda Dr and Stirrup Way
+- [21144](https://lookup.usegis.org/#15-21144): **Bear Valley 2**, Bear Valley Springs, near Rollingoak Dr and Greenwater Dr
+- [21145](https://lookup.usegis.org/#15-21145): **Bear Valley 3**, Bear Valley Springs, near Oakflat Dr and San Juan Dr
+- [21146](https://lookup.usegis.org/#15-21146): **Bear Valley 4**, Bear Valley Springs, near Skyline Dr and Cumberland Rd
+- [21147](https://lookup.usegis.org/#15-21147): **Bear Valley 5**, Bear Valley Springs, near Bvs Frontage and Pheasant Ct
+- [21148](https://lookup.usegis.org/#15-21148): **Bear Valley 6**, Bear Valley Springs, near Cub Lake and Four Island Lake
+- [21149](https://lookup.usegis.org/#15-21149): **Bear Valley 7**, Bear Valley Springs, near Fox Ridge Ct and Butterfield Way
+- [21150](https://lookup.usegis.org/#15-21150): **Bear Valley 8**, Mountain Oak
+- [21151](https://lookup.usegis.org/#15-21151): **Bear Valley 9**, Bear Valley Springs, near Buttercup Ct and Sageland Ct
+- [21152](https://lookup.usegis.org/#15-21152): **Bear Valley 10**, Bear Valley Springs, near Cummings Valley Rd and Bailey Rd
+- [21153](https://lookup.usegis.org/#15-21153): **Bear Valley 11**, Along Bailey Rd
+- [21154](https://lookup.usegis.org/#15-21154): **Bear Valley 12**, Bear Valley Springs, near Deertrail Dr and Paramount Dr
+- [21162](https://lookup.usegis.org/#15-21162): **Bena 2**, Bena Rd, Edison Hwy and General Beale Rd
+- [21163](https://lookup.usegis.org/#15-21163): **Bena 3**, Baker Grange Rd, J St and Bena Rd
+- [21180](https://lookup.usegis.org/#15-21180): **Birch**, California City, near La Vista Ave and California City Blvd
+- [21181](https://lookup.usegis.org/#15-21181): **Birch 1**, California City, near Sequoia Blvd and Mercedes Blvd
+- [21182](https://lookup.usegis.org/#15-21182): **Big Oak**, Tejon Creek, Chalet Dr and Zermatt Dr
+- [21222](https://lookup.usegis.org/#15-21222): **Burke 4**, Lambs Ave
+- [21235](https://lookup.usegis.org/#15-21235): **Burke 14**, Along Curnow Rd
+- [21236](https://lookup.usegis.org/#15-21236): **Burke 15**, Highway 99
+- [21237](https://lookup.usegis.org/#15-21237): **Burke 16**, McCormac Ave
+- [21257](https://lookup.usegis.org/#15-21257): **Cache Creek 1**, Paradise Way, Wild Flower Canyon Rd and Sierra Leon Rd
+- [21259](https://lookup.usegis.org/#15-21259): **Cache Creek 3**, Piute Pass, Rockhouse Rd and Pony Express Rd
+- [21261](https://lookup.usegis.org/#15-21261): **Cactus 1**, Rosamond, near Green Vw and 47th St W
+- [21262](https://lookup.usegis.org/#15-21262): **Cactus 2**, Rosamond, near 51st St W and Ashe Ave
+- [21263](https://lookup.usegis.org/#15-21263): **Cactus 3**, Rosamond, near 50th St W
+- [21264](https://lookup.usegis.org/#15-21264): **Cactus 4**, Rosamond, near Constellation Ave and 45th St W
+- [21265](https://lookup.usegis.org/#15-21265): **Cactus 5**, Rosamond, near Ace Ave and Sweetser Rd
+- [21266](https://lookup.usegis.org/#15-21266): **Cactus 6**, Rosamond, near Covert and Sherwood
+- [21269](https://lookup.usegis.org/#15-21269): **Cactus 9**, Rosamond, near Truman Rd and 30th St W
+- [21270](https://lookup.usegis.org/#15-21270): **Cowboy 1**, California City, near Great Circle Dr and Jacaranda Ave
+- [21271](https://lookup.usegis.org/#15-21271): **Cowboy 2**, California City, near Manzanita Ave and 88th St
+- [21272](https://lookup.usegis.org/#15-21272): **Cowboy 3**, California City, near Hanover Dr and Desert Butte Blvd
+- [21273](https://lookup.usegis.org/#15-21273): **Calif City 73**, California City, near Hyundai-Kia Blvd and Arroyo Ave
+- [21274](https://lookup.usegis.org/#15-21274): **Lupine**, California City, near Aspen Ave and Bay Ave
+- [21275](https://lookup.usegis.org/#15-21275): **Calif City 11**, California City, near Twenty Mule Team Pkwy and Randsburg Mojave Rd
+- [21278](https://lookup.usegis.org/#15-21278): **Calif City 14**, California City, near Holly Ave and Fir Ave
+- [21279](https://lookup.usegis.org/#15-21279): **Calif City**, California City, near Gantt Rd and Remuda Ct
+- [21280](https://lookup.usegis.org/#15-21280): **Calif City 1**, California City, near Baron Blvd and Lindbergh Blvd
+- [21281](https://lookup.usegis.org/#15-21281): **Calif City 2**, California City, near 90th St and Beachwood Ave
+- [21282](https://lookup.usegis.org/#15-21282): **Calif City 3**, California City, near Calhoun Dr and Adler Dr
+- [21283](https://lookup.usegis.org/#15-21283): **Calif City 4**, California City, near Poppy Blvd and Jimson Ave
+- [21284](https://lookup.usegis.org/#15-21284): **Calif City 84**, California City, near Landis Dr and Victor Way
+- [21285](https://lookup.usegis.org/#15-21285): **Calif City 6**, California City, near Leiman Rd and Thomas St
+- [21286](https://lookup.usegis.org/#15-21286): **Bubbles**, California City, near Lyn St and Evelyn Ave
+- [21287](https://lookup.usegis.org/#15-21287): **Calif City 8**, California City, near Fernwood Ave and Greenwood Ave
+- [21288](https://lookup.usegis.org/#15-21288): **Calif City 9**, California City, near Stallion Ave and Wonder Ave
+- [21289](https://lookup.usegis.org/#15-21289): **Calif City 10**, California City, near 89th St and Lupine Loop Dr
+- [21290](https://lookup.usegis.org/#15-21290): **Calif City 15**, California City, near Lake Shore Dr and Bancroft Ct
+- [21291](https://lookup.usegis.org/#15-21291): **Cameron**, 90th St W, Aqueduct Rd and Oak Creek Rd
+- [21299](https://lookup.usegis.org/#15-21299): **Calif City 23**, California City, near Mendiburu Rd and Irene Ave
+- [21300](https://lookup.usegis.org/#15-21300): **Cowboy**, California City, along Tamarack Ave
+- [21301](https://lookup.usegis.org/#15-21301): **Canfield 1**, Old River, near Par St and Beam Ave
+- [21302](https://lookup.usegis.org/#15-21302): **Canfield 2**, Lakeside, near Gosford Rd and Eberle Rd
+- [21303](https://lookup.usegis.org/#15-21303): **Canfield 3**, Carlock Rd, Applepear St and Progress Rd
+- [21383](https://lookup.usegis.org/#15-21383): **Challenger**, California City, near 55th St and Europe Ave
+- [21387](https://lookup.usegis.org/#15-21387): **Chevalier 1**, Costajo Rd, Dolly Rd and Billie Way
+- [21389](https://lookup.usegis.org/#15-21389): **Chevalier 3**, Along Houghton Rd
+- [21477](https://lookup.usegis.org/#15-21477): **Coles Levee 3**, Lakeside, near Bear Mountain Blvd and Milluv Rd
+- [21495](https://lookup.usegis.org/#15-21495): **Comet 5**, Colgate Rd, Midland Dr and W Point Blvd
+- [21501](https://lookup.usegis.org/#15-21501): **Copus 1**, Natalie Rd, Adobe Rd and Mettler Frontage Rd E
+- [21502](https://lookup.usegis.org/#15-21502): **Copus 2**, Legray Rd, Natalie Rd and Mettler Frontage Rd E
+- [21503](https://lookup.usegis.org/#15-21503): **Copus 3**, Mettler Frontage Rd E
+- [21509](https://lookup.usegis.org/#15-21509): **Crystal**, 135th St, Koeffler St and 140th St
+- [21511](https://lookup.usegis.org/#15-21511): **Cummings 1**, Cummings Valley Rd, (Highline Extension Road) and Highway 202
+- [21512](https://lookup.usegis.org/#15-21512): **Cummings 2**, Banducci Rd, William Tell Trl and Reindeer Dr
+- [21513](https://lookup.usegis.org/#15-21513): **Cummings 3**, Golden Hills, near Jeffery Rd and Old Town Rd
+- [21514](https://lookup.usegis.org/#15-21514): **Cummings 4**, Golden Hills, near Old Town Rd and Stacey Ln
+- [21515](https://lookup.usegis.org/#15-21515): **Cummings 5**, Jury Ranch Dr, Jury St and Bertram Cir
+- [21516](https://lookup.usegis.org/#15-21516): **Cummings 6**, Along Woodford-Tehachapi Rd and Quail Springs Rd
+- [21517](https://lookup.usegis.org/#15-21517): **Cummings 7**, Woodford-Tehachapi Rd, Marcel Dr and Rail View Ct
+- [21518](https://lookup.usegis.org/#15-21518): **Cummings 8**, Tehachapi, near Stud Horse Canyon and Marcel Dr
+- [21519](https://lookup.usegis.org/#15-21519): **Cummings 9**, Golden Hills, near Dove Tail Ct and Fir Dr
+- [21520](https://lookup.usegis.org/#15-21520): **Cummings 10**, Keene, near Woodford Tehachapi Rd and El Rita Rd
+- [21521](https://lookup.usegis.org/#15-21521): **Cummings 11**, Keene, near Broome Rd and Woodford-Tehachapi Rd
+- [21523](https://lookup.usegis.org/#15-21523): **Cummings 13**, Golden Hills, near McCarthy Dr and Valley Vista Dr
+- [21524](https://lookup.usegis.org/#15-21524): **Cummings 14**, Old Town Rd
+- [21531](https://lookup.usegis.org/#15-21531): **David 1**, Shafter Rd
+- [21533](https://lookup.usegis.org/#15-21533): **David 3**, Highway 223
+- [21535](https://lookup.usegis.org/#15-21535): **David 5**, Lake Paulina, Sir Lancelot St and Adobe Rd
+- [21634](https://lookup.usegis.org/#15-21634): **Delta 1 - P**, Pumpkin Center and Bakersfield, near Emerson Way and Palma Ln
+- [21637](https://lookup.usegis.org/#15-21637): **Dennison 2**, Burnett Rd and Goodrick Dr
+- [21660](https://lookup.usegis.org/#15-21660): **Desert Lake 1**, Boron, near Desert Lake Frontage Rd N and Juniper Ave
+- [21710](https://lookup.usegis.org/#15-21710): **Edgemont 1**, North Edwards, near Vista del Oro Ave and Deserita Ave
+- [21711](https://lookup.usegis.org/#15-21711): **Edgemont 2**, North Edwards, near Claymine Rd and Clement St
+- [21712](https://lookup.usegis.org/#15-21712): **Edgemont 3**, North Edwards, near Castle Butte Rd and La Mesa St
+- [21716](https://lookup.usegis.org/#15-21716): **Edgemont 6**, North Edwards, near Flint St and Clockel Ave
+- [21717](https://lookup.usegis.org/#15-21717): **Edison 3**, Hermosa Rd, Muller Rd and S Edison Rd
+- [21721](https://lookup.usegis.org/#15-21721): **Edwards 1**, North Edwards, near Foothill Ave and Lorraine Ave
+- [21722](https://lookup.usegis.org/#15-21722): **Edwards 2**, North Edwards, near N Edwards Frontage Rd and Barstow Rd
+- [21752](https://lookup.usegis.org/#15-21752): **Fairview 2**, Vern St, Kenny St and Rigby Ave
+- [21781](https://lookup.usegis.org/#15-21781): **Field 1**, Lakeside, near Eberle Rd and Lindsay Rd
+- [21848](https://lookup.usegis.org/#15-21848): **Gate**, Bakersfield, near S J St and Ming Ave
+- [21878](https://lookup.usegis.org/#15-21878): **General 1**, Bear Valley Springs, along E Bear Mountain Blvd
+- [21885](https://lookup.usegis.org/#15-21885): **Gold 1**, Golden Hills, near Sunnybrook Dr and Stage Dr
+- [21886](https://lookup.usegis.org/#15-21886): **Gold 2**, Golden Hills, near Santa Barbara Dr and Madre St
+- [21887](https://lookup.usegis.org/#15-21887): **Gold 3**, Golden Hills, near Tiffany Cir and White Oak Ave
+- [21888](https://lookup.usegis.org/#15-21888): **Gold 4**, Golden Hills, near Oak Knoll Dr and Mariposa Ave
+- [21889](https://lookup.usegis.org/#15-21889): **Gold 5**, Golden Hills, near Moon Dr and Brite Valley Rd
+- [21890](https://lookup.usegis.org/#15-21890): **Gold 6**, Golden Hills, near Westwood Blvd and Luana Dr
+- [21893](https://lookup.usegis.org/#15-21893): **Golden Hills 1**, Golden Hills, near Carriage Dr and Quail Springs Rd
+- [21894](https://lookup.usegis.org/#15-21894): **Golden Hills 2**, Golden Hills, near Mid Way and Golden Star Blvd
+- [21895](https://lookup.usegis.org/#15-21895): **Golden Hills 3**, Golden Hills, near Loop St and Foothill Dr
+- [21896](https://lookup.usegis.org/#15-21896): **Golden Hills 4**, Golden Hills, near San Gabriel Dr and Westwood Blvd
+- [21897](https://lookup.usegis.org/#15-21897): **Golden Hills 5**, Golden Hills, near Tom Sawyer Lake and Bald Mountain Dr
+- [21899](https://lookup.usegis.org/#15-21899): **Goliath**, Legray Rd, Laval Rd and Sebastian Rd
+- [21905](https://lookup.usegis.org/#15-21905): **Grape**, General Beale Rd and Highway 58
+- [21923](https://lookup.usegis.org/#15-21923): **Greenwich 1**, Golden Hills and Tehachapi, near Reeves St and Red Apple Ave
+- [21924](https://lookup.usegis.org/#15-21924): **Greenwich 2**, Mountain Meadows, near Grimsel Dr and Matterhorn Dr
+- [21925](https://lookup.usegis.org/#15-21925): **Greenwich 3**, Mountain Meadows, near Dennison Rd and Cheyenne Ave
+- [21926](https://lookup.usegis.org/#15-21926): **Greenwich 4**, Cameron Canyon Rd, Rocky Ct and Abajo Ave
+- [21927](https://lookup.usegis.org/#15-21927): **Greenwich 5**, Cameron Canyon Rd and Tehachapi Blvd
+- [21931](https://lookup.usegis.org/#15-21931): **Greenwich 9**, Tehachapi Blvd and Highway 58
+- [21948](https://lookup.usegis.org/#15-21948): **Highline 3**, Tehachapi, near Wyman Rd and Pinon St
+- [21951](https://lookup.usegis.org/#15-21951): **Highline 1**, Tehachapi, near Highline Rd
+- [21981](https://lookup.usegis.org/#15-21981): **Houghton**, Di Giorgio Rd, Lamb Ave and Adobe Rd
+- [21999](https://lookup.usegis.org/#15-21999): **Bake 1999**, Bakersfield
+- [22000](https://lookup.usegis.org/#15-22000): **Bake 2000**, Bakersfield, near Lansing Dr and Palmer Dr
+- [22001](https://lookup.usegis.org/#15-22001): **Bake 2001**, Bakersfield, near S Montclair St and Stockdale Hwy
+- [22002](https://lookup.usegis.org/#15-22002): **Bake 2002**, Bakersfield, near Real Rd and Wetherley Dr
+- [22003](https://lookup.usegis.org/#15-22003): **Bake 2003**, Bakersfield, near Park Circle Dr and Parkwood Ct
+- [22004](https://lookup.usegis.org/#15-22004): **Bake 2004**, Bakersfield, near Soranno Ave and Oro Vista Ave
+- [22005](https://lookup.usegis.org/#15-22005): **Bake 2005**, Bakersfield, near Nordic Dr and New Stine Rd
+- [22006](https://lookup.usegis.org/#15-22006): **Bake 2006**, Bakersfield, near Hasti Acres Dr and Ming Ave
+- [22007](https://lookup.usegis.org/#15-22007): **Bake 2007**, Bakersfield, near W High School and Fjord Dr
+- [22008](https://lookup.usegis.org/#15-22008): **Bake 2008**, Bakersfield, near Hahn Ave and Santanna Ave
+- [22009](https://lookup.usegis.org/#15-22009): **Bake 2009**, Bakersfield, near Reeder Ave and Mardelle St
+- [22010](https://lookup.usegis.org/#15-22010): **Bake 2010**, Bakersfield, near Foxboro Ave and Hallisey St
+- [22011](https://lookup.usegis.org/#15-22011): **Bake 2011**, Bakersfield, near Fiorito St
+- [22012](https://lookup.usegis.org/#15-22012): **Bake 2012**, Bakersfield
+- [22013](https://lookup.usegis.org/#15-22013): **Bake 2013**, Bakersfield, near Valhalla Dr and McDonald Way
+- [22014](https://lookup.usegis.org/#15-22014): **Bake 2014**, Bakersfield, near Midnight Creek Way and Cache Creek Ln
+- [22015](https://lookup.usegis.org/#15-22015): **Bake 2015**, Old River and Bakersfield, near Rio Verde Dr and Laredo Dr
+- [22016](https://lookup.usegis.org/#15-22016): **Bake 2016**, Bakersfield and Old Stine, near Wetherley Dr and Western Dr
+- [22017](https://lookup.usegis.org/#15-22017): **Bake 2017**, Bakersfield, near Gosford Rd and McCutchen Rd
+- [22018](https://lookup.usegis.org/#15-22018): **Bake 2018**, Bakersfield, near Cadbury Dr and Whitman Ave
+- [22019](https://lookup.usegis.org/#15-22019): **Bake 2019**, Bakersfield, near Magdelena Ave and Scenic View Dr
+- [22020](https://lookup.usegis.org/#15-22020): **Bake 2020**, Bakersfield, near S H St and Colony
+- [22021](https://lookup.usegis.org/#15-22021): **Bake 2021**, Bakersfield, along Hosking Ave
+- [22023](https://lookup.usegis.org/#15-22023): **Bake 2023**, Bakersfield, near S H St and Mc Kee Rd
+- [22024](https://lookup.usegis.org/#15-22024): **Bake 2024**, Bakersfield, near Sechrest Ave and Stokes Ave
+- [22026](https://lookup.usegis.org/#15-22026): **Bake 2026**, Bakersfield
+- [22027](https://lookup.usegis.org/#15-22027): **Bake 2027**, Bakersfield, near Oak St and Highway 58
+- [22028](https://lookup.usegis.org/#15-22028): **Bake 2028**, Bakersfield, near Chastain Way and Saint Clair Ct
+- [22029](https://lookup.usegis.org/#15-22029): **Bake 2029**, Bakersfield, near Manihiki Ave and Degranvelle Dr
+- [22030](https://lookup.usegis.org/#15-22030): **Bake 2030**, Bakersfield, near Kathy Suzanne Way and Tori Lorene Ave
+- [22031](https://lookup.usegis.org/#15-22031): **Bake 2031**, Bakersfield, near March Ave and Colony Park Dr
+- [22032](https://lookup.usegis.org/#15-22032): **Bake 2032**, Bakersfield, near Coney Island Dr and Liberty Island Dr
+- [22033](https://lookup.usegis.org/#15-22033): **Bake 2033**, Bakersfield, near Crystal Springs Dr and Silver Creek Rd
+- [22034](https://lookup.usegis.org/#15-22034): **Bake 2034**, Bakersfield, near Declaration Way and Trinidad Ave
+- [22035](https://lookup.usegis.org/#15-22035): **Bake 2035**, Bakersfield, near Ocean Jasper Dr and Smoky Quartz Dr
+- [22036](https://lookup.usegis.org/#15-22036): **Bake 2036**, Bakersfield, near Vespucci Ave and Cool Rush Ter
+- [22037](https://lookup.usegis.org/#15-22037): **Bake 2037**, Bakersfield, near Maine Ave and Samuelson St
+- [22038](https://lookup.usegis.org/#15-22038): **Bake 2038**, Bakersfield, near Rio Grande Ln and Rio Lobo Ln
+- [22040](https://lookup.usegis.org/#15-22040): **Bake 2040**, Bakersfield, near Saint Helens Ave and Kelso Peak Ave
+- [22041](https://lookup.usegis.org/#15-22041): **Bake 2041**, Bakersfield, near Baguette Ave and Empress Tree Dr
+- [22042](https://lookup.usegis.org/#15-22042): **Bake 2042**, Bakersfield, near Parker Ave and San Marino Dr
+- [22043](https://lookup.usegis.org/#15-22043): **Bake 2043**, Bakersfield, near Woodmere Dr and District Blvd
+- [22045](https://lookup.usegis.org/#15-22045): **Bake 2045**, Bakersfield, near Kennedy Way and Kennedy Ave
+- [22046](https://lookup.usegis.org/#15-22046): **Bake 2046**, Bakersfield, near Twinkle Ln and Prism Way
+- [22047](https://lookup.usegis.org/#15-22047): **Bake 2047**, Bakersfield, near Hathaway Ave and Cape Cod Ave
+- [22048](https://lookup.usegis.org/#15-22048): **West Pky 48**, Old Stine, near Williamson Way
+- [22050](https://lookup.usegis.org/#15-22050): **West Pky 50**, Old Stine
+- [22101](https://lookup.usegis.org/#15-22101): **Blue Oak 1**, Stallion Springs and Bear Valley Springs, near Giraudo Rd and Pellisier Rd
+- [22102](https://lookup.usegis.org/#15-22102): **Blue Oak 2**, Bear Valley Rd and Brown Ln
+- [22103](https://lookup.usegis.org/#15-22103): **Blue Oak 3**, Stallion Springs, near Edward St
+- [22201](https://lookup.usegis.org/#15-22201): **Jaime - IT**, Chevalier Rd, Kaiser Ln and Shafter Rd
+- [22202](https://lookup.usegis.org/#15-22202): **Jameson 1**, Tehachapi Willow Springs Rd, Jameson St and Chantico Rd
+- [22205](https://lookup.usegis.org/#15-22205): **Keene 1**, Keene, near Avenue E and Therachapi Woodford
+- [22209](https://lookup.usegis.org/#15-22209): **Kelso 1**, Jawbone Canyon Rd, Sc 176 and Gold Canyon Rd
+- [22226](https://lookup.usegis.org/#15-22226): **Legray 3**, Legray Rd
+- [22228](https://lookup.usegis.org/#15-22228): **Legray 5**, N Wheeler Ridge Rd, A St and Rose St
+- [22234](https://lookup.usegis.org/#15-22234): **Liebre 1**, Beartrap Rd, Tejon Ranch Lake and The Pump Plant Rd
+- [22235](https://lookup.usegis.org/#15-22235): **Liebre 2**, 300th St W, California Aqueduct and 295th St W
+- [22257](https://lookup.usegis.org/#15-22257): **Lorraine**, Walker Basin Rd, St Candor and Caliente Creek Rd
+- [22283](https://lookup.usegis.org/#15-22283): **Madrona**, El Adobe, near Alderwood St and Elijah Way
+- [22421](https://lookup.usegis.org/#15-22421): **Meridian 1**, N Wheeler Ridge Rd, Valos Rd and David Rd
+- [22450](https://lookup.usegis.org/#15-22450): **Mojave 1**, Mojave, near Camelot Blvd and Old Horse Thief Trl
+- [22451](https://lookup.usegis.org/#15-22451): **Mojave 1**, Mojave, near Highway 14
+- [22452](https://lookup.usegis.org/#15-22452): **Mojave 2**, Mojave, near Myer Rd and Victor Ave
+- [22453](https://lookup.usegis.org/#15-22453): **Mojave 3**, Mojave and Rosamond, near Sierra Hwy and Division St
+- [22454](https://lookup.usegis.org/#15-22454): **Mojave 4**, Mojave, near I St and Cerro Gordo Rd
+- [22455](https://lookup.usegis.org/#15-22455): **Mojave 5**, Along Meyer Rd and Myer Rd
+- [22456](https://lookup.usegis.org/#15-22456): **Mojave 6**, Mojave Blvd, E Trotter Ave and Trotter Ave
+- [22460](https://lookup.usegis.org/#15-22460): **Mojave 10**, Mojave, along United St
+- [22462](https://lookup.usegis.org/#15-22462): **Mojave 12**, Rob Ave, Ave 22 and Snake Ave
+- [22463](https://lookup.usegis.org/#15-22463): **Mojave 13**, Mojave, near Airport Blvd and Farlin St
+- [22464](https://lookup.usegis.org/#15-22464): **Mojave 14**, Mojave, near Mountain Vw and General Petroleum Rd
+- [22465](https://lookup.usegis.org/#15-22465): **Mojave 15**, Mojave, near Cerro Gordo St and Belshaw St
+- [22467](https://lookup.usegis.org/#15-22467): **Mojave 17**, Meyer St, Highway 14 and Sequoia Blvd
+- [22469](https://lookup.usegis.org/#15-22469): **Mojave 19**, United St, Dominion St and Lone Butte Rd
+- [22471](https://lookup.usegis.org/#15-22471): **Mojave 21**, California City, near Snake Ave and 20th St
+- [22472](https://lookup.usegis.org/#15-22472): **Mojave 22**, Arroyo Ave
+- [22475](https://lookup.usegis.org/#15-22475): **Mojave 25**, Ave 22, Meyer St and Rosewood Blvd
+- [22478](https://lookup.usegis.org/#15-22478): **Mojave 28**, Mojave, near United St and 4th St
+- [22480](https://lookup.usegis.org/#15-22480): **Monolith 1**, Pine Canyon Rd, Hackmore Rd and Umtali Rd
+- [22482](https://lookup.usegis.org/#15-22482): **Monolith 2**, Tehachapi, near Indian Creek Rd and Stevenson Rd
+- [22483](https://lookup.usegis.org/#15-22483): **Monolith 3**, Highway 58
+- [22484](https://lookup.usegis.org/#15-22484): **Mojave 31**, E Bishop Dr, Altus Ave and 20th St
+- [22486](https://lookup.usegis.org/#15-22486): **Mojave 33**, California City
+- [22487](https://lookup.usegis.org/#15-22487): **Mojave 34**, E Proteus Rd
+- [22492](https://lookup.usegis.org/#15-22492): **Mojave 39**, Dominion St, Arroyo Ave and Rosewood Blvd
+- [22495](https://lookup.usegis.org/#15-22495): **Mountain 1**, Keene, near Dugway Rd and Oaks Rancho Rd
+- [22518](https://lookup.usegis.org/#15-22518): **Munzer 9**, Bakersfield, along Hidden Creek Way
+- [22519](https://lookup.usegis.org/#15-22519): **Munzer 13**, Bakersfield
+- [22520](https://lookup.usegis.org/#15-22520): **Muroc 1**, Edwards AFB, near Yeager Blvd and Kincheloe Ave
+- [22522](https://lookup.usegis.org/#15-22522): **Muroc 2**, Edwards AFB, near Buckhorn Lake and Redman Rd
+- [22523](https://lookup.usegis.org/#15-22523): **Muroc 3**, Edwards AFB, near Mercury Blvd and Lancaster Blvd
+- [22600](https://lookup.usegis.org/#15-22600): **Neumarkel**, Neumarkel Rd, Mountain View Rd and Panama Rd
+- [22601](https://lookup.usegis.org/#15-22601): **Neumarkel 1**, Rock Pile Rd, Buena Vista Blvd and General Beale Rd
+- [22602](https://lookup.usegis.org/#15-22602): **Neumarkel 2**, Sunset Blvd, Richondson Rd and Highway 223
+- [22658](https://lookup.usegis.org/#15-22658): **Oak 1**, Near Cameron Canyon Rd
+- [22659](https://lookup.usegis.org/#15-22659): **Oak 2**, Star Lite Rd, 60th St W and Rosewood Blvd
+- [22661](https://lookup.usegis.org/#15-22661): **Oak 4**, Near Highway 58
+- [22664](https://lookup.usegis.org/#15-22664): **Oak 7**, Along Randsburg Cutoff Rd
+- [22668](https://lookup.usegis.org/#15-22668): **Oak 11**, Randsburg Cutoff Rd, Los Angeles Aqueduct and Aqueduct Rd
+- [22670](https://lookup.usegis.org/#15-22670): **Oak 13**, Near Highway 58
+- [22791](https://lookup.usegis.org/#15-22791): **Panama 1**, Van Horne Rd, Van Horn Rd and Akers Rd
+- [22792](https://lookup.usegis.org/#15-22792): **Panama 2**, Pumpkin Center, near Curnow Rd and Holladay Ave
+- [22793](https://lookup.usegis.org/#15-22793): **Panama 3**, Lakeside, near Ashe Rd and Stine Rd
+- [22795](https://lookup.usegis.org/#15-22795): **Panama 5**, Engle Rd
+- [22797](https://lookup.usegis.org/#15-22797): **Panama 7**, Bugni Ave, Wible Rd and S H St
+- [22798](https://lookup.usegis.org/#15-22798): **Panama 8**, Bakersfield
+- [22803](https://lookup.usegis.org/#15-22803): **Parish 3**, Main St
+- [22804](https://lookup.usegis.org/#15-22804): **Parish 4**, Sycamore Rd, Wheelridge Dr and Duncan St
+- [22805](https://lookup.usegis.org/#15-22805): **Parish 5**, Weedpatch and Lamont, near Sunset Blvd and Buena Vista Blvd
+- [22806](https://lookup.usegis.org/#15-22806): **Parish 6**, S Edison Rd, Edison Rd and Creekside Dr
+- [22841](https://lookup.usegis.org/#15-22841): **Phillips 1**, Pine Tree Canyon Rd, Phillips Rd and 30th St
+- [22842](https://lookup.usegis.org/#15-22842): **Phillips 2**, California City, near 30th St and Highway 14
+- [22900](https://lookup.usegis.org/#15-22900): **Red Rock 1**, Munsey Rd, Cheyenne Blvd and Valley Rd
+- [22902](https://lookup.usegis.org/#15-22902): **Red Rock 2**, California City, near Washburn Blvd and Harriet Ave
+- [22903](https://lookup.usegis.org/#15-22903): **Red Rock 3**, Cantil Rd, Highway 14 and Second Los Angeles Aqueduct
+- [23013](https://lookup.usegis.org/#15-23013): **Rockpile 4**, Veron Rd, Vernon St and Sycamore Rd
+- [23016](https://lookup.usegis.org/#15-23016): **Rockpile 6**, Frick Rd, Tejon Hwy and Fnick
+- [23017](https://lookup.usegis.org/#15-23017): **Rockpile 1**, Along Highway 223 and E Bear Mountain Blvd
+- [23020](https://lookup.usegis.org/#15-23020): **Rosamond 1**, Rosamond, near Glendower St and Frontage Rd
+- [23021](https://lookup.usegis.org/#15-23021): **Rosamond 10**, Rosamond, near Laurel St and 25th St W
+- [23022](https://lookup.usegis.org/#15-23022): **Rosamond 11**, Rosamond, near Sierra Hwy and El Rey St
+- [23023](https://lookup.usegis.org/#15-23023): **Rosamond 12**, Rosamond, near Trakell St and Janine St
+- [23024](https://lookup.usegis.org/#15-23024): **Rosamond 13**, Rosamond, near Juniper Ridge Ln and Bradford Ave
+- [23025](https://lookup.usegis.org/#15-23025): **Rosamond 14**, Rosamond, near Westpark Dr and Monje St
+- [23026](https://lookup.usegis.org/#15-23026): **Rosamond 15**, Rosamond, near S Holliday Ave and Summer Breeze Ave
+- [23027](https://lookup.usegis.org/#15-23027): **Rosamond 16**, Rosamond, near Werner St and Mount Saint Helen St
+- [23028](https://lookup.usegis.org/#15-23028): **Rosamond 17**, Rosamond, near 35th St and Industrial St
+- [23029](https://lookup.usegis.org/#15-23029): **Rosamond 18**, Rosamond, near Beaudette and Frontage Rd
+- [23030](https://lookup.usegis.org/#15-23030): **Rosamond 2**, Rosamond, near Palo Verde Blvd and Richfield Ave
+- [23031](https://lookup.usegis.org/#15-23031): **Rosamond 3**, Rosamond, near Gertrude St and Melvin St
+- [23032](https://lookup.usegis.org/#15-23032): **Rosamond 32**, Rosamond, near Astoria Ave and 45th St W
+- [23034](https://lookup.usegis.org/#15-23034): **Rosamond 4**, Rosamond, along Dawn Rd
+- [23035](https://lookup.usegis.org/#15-23035): **Rosamond 5**, Rosamond, near Imperial Ave and Brabaham Ave
+- [23036](https://lookup.usegis.org/#15-23036): **Rosamond 6**, Rosamond, near Stone Ave and Gillman Ave
+- [23037](https://lookup.usegis.org/#15-23037): **Rosamond 7**, Willow Springs Rd, Sopp Rd and Rosamond Blvd
+- [23038](https://lookup.usegis.org/#15-23038): **Rosamond 8**, Vision St, W Rosamond Blvd and Rosamond Blvd
+- [23039](https://lookup.usegis.org/#15-23039): **Rosamond 9**, Rosamond, near Laurel St and Elder Ave
+- [23050](https://lookup.usegis.org/#15-23050): **Rover**, Rosamond Blvd
+- [23081](https://lookup.usegis.org/#15-23081): **Saguaro 1**, Mojave and Rosamond, near Montiverde Rd and Backus Rd
+- [23082](https://lookup.usegis.org/#15-23082): **Saguaro 2**, Rosamond, near Astoria Ave and Gaskell Rd
+- [23083](https://lookup.usegis.org/#15-23083): **Saguaro 3**, Patterson, 220th St W and Patterson Rd
+- [23085](https://lookup.usegis.org/#15-23085): **Saguaro 5**, Rosamond, near Favorito Ave and Hamilton Rd
+- [23086](https://lookup.usegis.org/#15-23086): **Samora**, Chevalier Rd
+- [23148](https://lookup.usegis.org/#15-23148): **Sierra**, Co Rte 589, Big Springs Dr and Franceschi Rd
+- [23198](https://lookup.usegis.org/#15-23198): **Spring Cyn 1**, Power Line
+- [23200](https://lookup.usegis.org/#15-23200): **Spring Cyn 3**, 270th St, 265th St W and 245th St W
+- [23201](https://lookup.usegis.org/#15-23201): **Springs 1**, Bear Valley Springs, near Deer Trl
+- [23205](https://lookup.usegis.org/#15-23205): **Spud 1**, Bena Rd, Comanche Dr and Neumarkel Rd
+- [23210](https://lookup.usegis.org/#15-23210): **Stallion**, Stallion Springs, near Condor Pl and Mustang Dr
+- [23211](https://lookup.usegis.org/#15-23211): **Stallion 1**, Stallion Springs, near High Gun Dr and Buckpasser Dr
+- [23212](https://lookup.usegis.org/#15-23212): **Stallion 2**, Stallion Springs, near Stallion Springs Dr and St Andrews Dr
+- [23215](https://lookup.usegis.org/#15-23215): **Stallion 5**, Stallion Springs, near Preakness Dr and Spyglass Dr
+- [23216](https://lookup.usegis.org/#15-23216): **Stallion 6**, Stallion Springs, near Comanche Point Rd and Jacks Hill Rd
+- [23221](https://lookup.usegis.org/#15-23221): **Star 1**, Along Ferrell Ln
+- [23224](https://lookup.usegis.org/#15-23224): **Star 4**, Trumbull and Rafaela Trl
+- [23225](https://lookup.usegis.org/#15-23225): **Star 5**, Shasta Ln, Smitters Ln and Howland Dr
+- [23239](https://lookup.usegis.org/#15-23239): **Stine 1**, Old Stine, near Frazier Ave and Westwood St
+- [23240](https://lookup.usegis.org/#15-23240): **Stine 2**, Old Stine, near Griffiths St and Curran St
+- [23241](https://lookup.usegis.org/#15-23241): **Stine 3**, Old Stine and Bakersfield, near Madrid Ave and Granada Ave
+- [23242](https://lookup.usegis.org/#15-23242): **Stine 4**, Old Stine, near Wible Rd and Belle Terrace Ave
+- [23245](https://lookup.usegis.org/#15-23245): **Stine 5**, Old Stine, near Cherokee Dr and Brave Ave
+- [23302](https://lookup.usegis.org/#15-23302): **Sunshine**, Randsburg and Johannesburg, near R 83 and Sunshine Mine Rd
+- [23304](https://lookup.usegis.org/#15-23304): **Sycamore 2**, Along E Bear Mountain Blvd
+- [23394](https://lookup.usegis.org/#15-23394): **Teale 1**, El Paso Creek Rd, Napa Rd and Sweet Cherry Ln
+- [23401](https://lookup.usegis.org/#15-23401): **Tehachapi 1**, Tehachapi, near W A St and Mount View Ave
+- [23402](https://lookup.usegis.org/#15-23402): **Tehachapi 2**, Tehachapi, near E Tehachapi Blvd and Anita Dr
+- [23403](https://lookup.usegis.org/#15-23403): **Tehachapi 3**, Tehachapi, near Kelton St and Aspen Dr
+- [23404](https://lookup.usegis.org/#15-23404): **Tehachapi 4**, Tehachapi, near Clasico Dr and Alder Ave
+- [23405](https://lookup.usegis.org/#15-23405): **Tehachapi 5**, Tehachapi, near Clearview St and White Oak Dr
+- [23406](https://lookup.usegis.org/#15-23406): **Tehachapi 6**, Tehachapi, near Burnett Rd and Capitol Hills Pkwy
+- [23407](https://lookup.usegis.org/#15-23407): **Tehachapi 7**, Tehachapi, near Las Colinas St and Valley Blvd
+- [23408](https://lookup.usegis.org/#15-23408): **Tehachapi 8**, Tehachapi, near Miller Ln and Tucker Rd
+- [23409](https://lookup.usegis.org/#15-23409): **Tehachapi 9**, Tehachapi, near Administration Dr and Bailey Rd
+- [23412](https://lookup.usegis.org/#15-23412): **Tehachapi 12**, Tehachapi, near City Dump Rd and Enterprise Way
+- [23413](https://lookup.usegis.org/#15-23413): **Tehachapi 13**, Tehachapi, near Canyon Dr E and Canyon Dr W
+- [23414](https://lookup.usegis.org/#15-23414): **Tehachapi 14**, Tehachapi, near S Curry St and Mesquite Dr
+- [23415](https://lookup.usegis.org/#15-23415): **Tehachapi 15**, Tehachapi, near Tucker Rd
+- [23417](https://lookup.usegis.org/#15-23417): **Tehachapi 17**, Tehachapi, near W E St and W F St
+- [23419](https://lookup.usegis.org/#15-23419): **Tehachapi 19**, Tehachapi, near E E St and E F St
+- [23420](https://lookup.usegis.org/#15-23420): **Tehachapi 20**, Tehachapi, near Sherwood Pl and Hickory Ave
+- [23421](https://lookup.usegis.org/#15-23421): **Tehachapi 21**, Tehachapi, near Highline Rd and S Dennison Rd
+- [23422](https://lookup.usegis.org/#15-23422): **Tehachapi 22**, Tehachapi, near S Curry St and Bamboo Ct
+- [23424](https://lookup.usegis.org/#15-23424): **Tehachapi 24**, Tehachapi, along W Tehachapi Blvd
+- [23425](https://lookup.usegis.org/#15-23425): **Tehachapi 25**, Tehachapi, near Welch Ct and Brentwood Dr
+- [23426](https://lookup.usegis.org/#15-23426): **Tehachapi 26**, Tehachapi, near Bartlett St and S Curry St
+- [23443](https://lookup.usegis.org/#15-23443): **Tejon Canyon 3**, Rancho Rd, Laval Rd and Pastoria Way
+- [23451](https://lookup.usegis.org/#15-23451): **Tropico 2**, Rosamond, near Tropico Rd and W Rosamond Blvd
+- [23452](https://lookup.usegis.org/#15-23452): **Tropico 3**, Rosamond, near Cathy Ave and Roland Ave
+- [23454](https://lookup.usegis.org/#15-23454): **Tucker 1**, Tehachapi, near Griffin St and Weir St
+- [23455](https://lookup.usegis.org/#15-23455): **Tucker 2**, Golden Hills and Tehachapi, near Cherry Ln and Quarker Rd
+- [23457](https://lookup.usegis.org/#15-23457): **Tucker 3**, Robin Ln, Casey Dr and Apache St
+- [23461](https://lookup.usegis.org/#15-23461): **Twin Oaks 1**, Near Cameron Canyon Rd
+- [23465](https://lookup.usegis.org/#15-23465): **Tyler 2**, Rosamond, near Westland Dr and Voyager St
+- [23466](https://lookup.usegis.org/#15-23466): **Tyler 3**, Willow Springs Rd, Robert Ranch Rd and 110th St W
+- [23467](https://lookup.usegis.org/#15-23467): **Tyler 4**, 100th St W
+- [23468](https://lookup.usegis.org/#15-23468): **Tyler 5**, Tehachapi Willow Springs Rd
+- [23469](https://lookup.usegis.org/#15-23469): **Tyler 6**, Trotter Ave
+- [23475](https://lookup.usegis.org/#15-23475): **Valley 1**, Stallion Springs, near San Joaquin Dr and Sacramento Way
+- [23476](https://lookup.usegis.org/#15-23476): **Valley 2**, Stallion Springs, near Comanche Point Rd and Horsethief Dr
+- [23477](https://lookup.usegis.org/#15-23477): **Valley 3**, Bear Valley and Bear Valley Rd
+- [23505](https://lookup.usegis.org/#15-23505): **Walker Basin 5**, Stage Coach Dr
+- [23508](https://lookup.usegis.org/#15-23508): **Walker Basin 8**, Sphinx Ct, Stagecoach Dr and Oak Tree Estate Dr
+- [23590](https://lookup.usegis.org/#15-23590): **Wheeler 1**, Edmonston Pumping Plant Rd, Field Rd and Laval Rd
+- [23635](https://lookup.usegis.org/#15-23635): **Willow 3**, Oak Creek Rd
+- [23639](https://lookup.usegis.org/#15-23639): **Willow 7**, Oak Creek Rd
+- [23644](https://lookup.usegis.org/#15-23644): **Wonder Acres 1**, Co Rd No 629, Randsburg Cutoff Rd and Aqueduct Rd
+- [23645](https://lookup.usegis.org/#15-23645): **Wonder Acres 2**, Randsburg Cutoff Rd, Randsbrug Cutoff Rd and Ave 1
+- [23647](https://lookup.usegis.org/#15-23647): **Wonder Acres 4**, Wonder Ave
+- [23648](https://lookup.usegis.org/#15-23648): **Woodford**, Keene, near Valley Oak Rd and Silverberry Ct
+- [23651](https://lookup.usegis.org/#15-23651): **Wonder Acres 7**, Highway 58 and Highway 14
+- [23668](https://lookup.usegis.org/#15-23668): **Yucca 2**, Rosamond, near Diamond St and W Rosamond Blvd
+- [23669](https://lookup.usegis.org/#15-23669): **Yucca 3**, Rosamond, near Lode Starr Rd and 10th St W
+- [23672](https://lookup.usegis.org/#15-23672): **Yucca 6**, Rosamond, near 59th St and Sammy's Shortcut
+- [23674](https://lookup.usegis.org/#15-23674): **Yucca 7**, Hidden Trail Rd, Masqarita Ln and 58th St W
+- [23766](https://lookup.usegis.org/#15-23766): **Zip 16**, Near Veron Rd
+- [25270](https://lookup.usegis.org/#15-25270): **Bake 270**, Bakersfield, near Silver Crossing St and River Mist Ave
+- [25271](https://lookup.usegis.org/#15-25271): **Bake 271**, Bakersfield, near Spring Creek Loop and Shadow Stone St
+- [25272](https://lookup.usegis.org/#15-25272): **Bake 272**, Bakersfield, near Brewer Creek Dr and Hawk Creek Dr
+- [25273](https://lookup.usegis.org/#15-25273): **Bake 273**, Bakersfield, near Pine Trail Dr and Sugar Pine Dr
+- [25274](https://lookup.usegis.org/#15-25274): **Bake 274**, Bakersfield, near Alum Ave
+- [25275](https://lookup.usegis.org/#15-25275): **Bake 275**, Bakersfield, near Cattle Dr and Prarie Ln
+- [25277](https://lookup.usegis.org/#15-25277): **Bake 277**, Bakersfield, along Adobe Rd and Weed Patch Loop
+- [25278](https://lookup.usegis.org/#15-25278): **Bake 278**, Bakersfield, near S Fairfax Rd
+- [25279](https://lookup.usegis.org/#15-25279): **Bake 279**, Bakersfield, near Adobe Rd
+- [25280](https://lookup.usegis.org/#15-25280): **Bake 280**, Bakersfield, near Romero Rd and Mardal Ave
+- [25281](https://lookup.usegis.org/#15-25281): **Bake 281**, Bakersfield, near Canyon Clover Dr and Shadow Stone St
+- [25282](https://lookup.usegis.org/#15-25282): **Bake 282**, Bakersfield, near Winter Pasture Ave and Kanosh Cobble Dr
+- [25284](https://lookup.usegis.org/#15-25284): **Bake 284**, Bakersfield, near Meredith Dr and Laurel Dr
+- [25285](https://lookup.usegis.org/#15-25285): **Bake 285**, Bakersfield, near Meredith Dr and S P St
+- [25288](https://lookup.usegis.org/#15-25288): **Bake 288**, Bakersfield, near Buena Vista Blvd and Colson St
+- [25289](https://lookup.usegis.org/#15-25289): **Bake 289**, Bakersfield, near Kaytlain Ave and Noella Rd
+- [25290](https://lookup.usegis.org/#15-25290): **Bake 290**, Bakersfield, near Jackson Ridge Ave and Hawkeye Dr
+- [25291](https://lookup.usegis.org/#15-25291): **Bake 291**, Bakersfield, near Kettlerock Mtn Ct and Greenhorn Mountain Ct
+- [25292](https://lookup.usegis.org/#15-25292): **Bake 292**, Bakersfield, near Harvest Moon Ave and Great Harvest Dr
+- [25293](https://lookup.usegis.org/#15-25293): **Bake 293**, Bakersfield, near Southern Breeze Dr and Mattnick Dr
+- [25294](https://lookup.usegis.org/#15-25294): **Bake 294**, Bakersfield
+- [25295](https://lookup.usegis.org/#15-25295): **Bake 295**, Bakersfield and Pumpkin Center, near Giminiani Ln and Hughes Ln
+- [25296](https://lookup.usegis.org/#15-25296): **Bake 296**, Bakersfield, near Wible Rd
+- [25297](https://lookup.usegis.org/#15-25297): **Bake 297**, Bakersfield, near Sycamore Creek Dr and Rhine Dr
+- [25298](https://lookup.usegis.org/#15-25298): **Bake 298**, Bakersfield, near Fencl Ct
+- [25299](https://lookup.usegis.org/#15-25299): **Bake 299**, Bakersfield, near Trojes Ave and Medallion Rose Ave
+- [30037](https://lookup.usegis.org/#15-30037): **Air 1**, Oildale, near State Rd and Highway 99
+- [30039](https://lookup.usegis.org/#15-30039): **Air 3**, Oildale, near Castaic Ave and Lisle St
+- [30040](https://lookup.usegis.org/#15-30040): **Airport 1**, Oildale, near Esther Dr and Ann Arbor Dr
+- [30082](https://lookup.usegis.org/#15-30082): **Airport 6**, Oildale, near Airport Dr
+- [30083](https://lookup.usegis.org/#15-30083): **Airport 7**, Skyway Dr, Boughton Dr and Airport Dr
+- [30085](https://lookup.usegis.org/#15-30085): **Airport 9**, Unicorn Rd, Pegasus Dr and Highway 99
+- [30086](https://lookup.usegis.org/#15-30086): **Airport 10**, Bentrott Way and Seventh Standard Rd
+- [30150](https://lookup.usegis.org/#15-30150): **Arp 1**, Oildale, near Beardsley Ave and McCord Ave
+- [30160](https://lookup.usegis.org/#15-30160): **Arp 2**, Oildale, near Belmont Ave and Covey Ave
+- [30170](https://lookup.usegis.org/#15-30170): **Arp 3**, Oildale, near Moneta Ave and N Chester Ave
+- [30175](https://lookup.usegis.org/#15-30175): **Arp 4**, Oildale, near Johns St and Angus Ln
+- [30177](https://lookup.usegis.org/#15-30177): **Arp 6**, Warren Ave
+- [30178](https://lookup.usegis.org/#15-30178): **Arp 7**, Manor St
+- [30181](https://lookup.usegis.org/#15-30181): **Arp 10**, Oildale
+- [30182](https://lookup.usegis.org/#15-30182): **Arp 11**, Oildale, near Manor St and Ferguson Ave
+- [30186](https://lookup.usegis.org/#15-30186): **Arp 16**, Oildale, near Hart St and Hopkins Ave
+- [30187](https://lookup.usegis.org/#15-30187): **Arp 17**, Oildale, near Belle Ave and Harding Ave
+- [30188](https://lookup.usegis.org/#15-30188): **Arp 18**, Oildale, near Angus Ln and Midsummer Dr
+- [30301](https://lookup.usegis.org/#15-30301): **Bake 301**, Bakersfield, near Isla Verde St and Tierra Verde St
+- [30302](https://lookup.usegis.org/#15-30302): **Bake 302**, Bakersfield, near La Mesa Dr and Miner St
+- [30303](https://lookup.usegis.org/#15-30303): **Bake 303**, Bakersfield, near Pasatiempo Dr and Loma Linda Dr
+- [30304](https://lookup.usegis.org/#15-30304): **Bake 304**, Bakersfield, near Bucknell St and Annapolis Dr
+- [30305](https://lookup.usegis.org/#15-30305): **Bake 305**, Bakersfield, near Telegraph Ave and Princeton Ave
+- [30306](https://lookup.usegis.org/#15-30306): **Bake 306**, Bakersfield, near Cornell St and Hollins St
+- [30308](https://lookup.usegis.org/#15-30308): **Bake 308**, Bakersfield, near Noble Ave and Berger St
+- [30309](https://lookup.usegis.org/#15-30309): **Bake 309**, Bakersfield, near Idaho St and Saint Marys St
+- [30310](https://lookup.usegis.org/#15-30310): **Bake 310**, Bakersfield, near Summit Cir and Noel Pl
+- [30311](https://lookup.usegis.org/#15-30311): **Bake 311**, Bakersfield, along Panorama Dr and Mount Vernon Ave
+- [30313](https://lookup.usegis.org/#15-30313): **Bake 313**, Bakersfield, near Christmas Tree Ln and Eton St
+- [30314](https://lookup.usegis.org/#15-30314): **Bake 314**, Bakersfield, near Wenatchee Ave and Dwight St
+- [30315](https://lookup.usegis.org/#15-30315): **Bake 315**, Bakersfield, near Villa la Jolla and Noble Ave
+- [30316](https://lookup.usegis.org/#15-30316): **Bake 316**, Bakersfield, near Redlands Dr and Colgate Ln
+- [30317](https://lookup.usegis.org/#15-30317): **Bake 317**, Bakersfield, near Mall View Rd and Bernard St
+- [30318](https://lookup.usegis.org/#15-30318): **Bake 318**, Bakersfield, near Harvard Dr and Purdue Dr
+- [30319](https://lookup.usegis.org/#15-30319): **Bake 319**, Bakersfield, near Cross Valley Canal and Refinery Ave
+- [30320](https://lookup.usegis.org/#15-30320): **Bake 320**, Bakersfield, near Candlewood Dr and Cardinal Ave
+- [30321](https://lookup.usegis.org/#15-30321): **Bake 321**, Bakersfield, near Harmony Dr and Crest Dr
+- [30323](https://lookup.usegis.org/#15-30323): **Bake 323**, Bakersfield, near Covina St and Apollo St
+- [30324](https://lookup.usegis.org/#15-30324): **Bake 324**, Bakersfield, near 33rd St and 32nd St
+- [30325](https://lookup.usegis.org/#15-30325): **Bake 325**, Bakersfield, near Merlin Way and Crown Ave
+- [30326](https://lookup.usegis.org/#15-30326): **Bake 326**, Bakersfield, near Stockton St and Magnolia St
+- [30328](https://lookup.usegis.org/#15-30328): **Bake 328**, Bakersfield, near Hill Dale Plz and Cliffwood Way
+- [30334](https://lookup.usegis.org/#15-30334): **Bake 334**, Bakersfield, near Country Club Villas Acc and Wingspan Ln
+- [30335](https://lookup.usegis.org/#15-30335): **Bake 335**, Bakersfield
+- [30336](https://lookup.usegis.org/#15-30336): **Bake 336**, Bakersfield, near Cross Valley Canal and Mohawk St
+- [30337](https://lookup.usegis.org/#15-30337): **Bake 337**, Bakersfield, near Medio Luna Ave and Incline Dr
+- [30338](https://lookup.usegis.org/#15-30338): **Bake 338**, Bakersfield, near Sky Ranch Ave and Diamond Oaks Ave
+- [30339](https://lookup.usegis.org/#15-30339): **Bake 339**, Bakersfield, near La Salle Ct and Auburn Oaks Dr
+- [30340](https://lookup.usegis.org/#15-30340): **Bake 340**, Bakersfield, near Fallgatter St and Peacock Park Ln
+- [30341](https://lookup.usegis.org/#15-30341): **Bake 341**, Bakersfield, near Kern River
+- [30342](https://lookup.usegis.org/#15-30342): **Bake 342**, Bakersfield, near Panorama Dr and Westbluff Ct
+- [30343](https://lookup.usegis.org/#15-30343): **Bake 343**, Bakersfield, near Jewett Ave and 38th St
+- [30344](https://lookup.usegis.org/#15-30344): **Bake 344**, Bakersfield, near Union Ave Lp and 24th St
+- [30346](https://lookup.usegis.org/#15-30346): **Bake 346**, Bakersfield, near Palo Verde and Real Rd
+- [30347](https://lookup.usegis.org/#15-30347): **Bake 347**, Bakersfield, near Highland Knolls Dr and Kirkcaldy Dr
+- [30348](https://lookup.usegis.org/#15-30348): **Bake 348**, Bakersfield, near Mira Loma Dr and Charter Oaks Ave
+- [30349](https://lookup.usegis.org/#15-30349): **Bake 349**, Bakersfield, near Buck Owens Blvd and Highway 204
+- [30350](https://lookup.usegis.org/#15-30350): **Bake 350**, Bakersfield, near La Mirada Dr and Marella Way
+- [30351](https://lookup.usegis.org/#15-30351): **Bake 351**, Bakersfield, near N Stine Rd and N McDonald Way
+- [30352](https://lookup.usegis.org/#15-30352): **Bake 352**, Bakersfield, near Dunsmuir Rd and Bus Park S
+- [30353](https://lookup.usegis.org/#15-30353): **Bake 353**, Bakersfield, near San Dimas St and 34th St
+- [30354](https://lookup.usegis.org/#15-30354): **Bake 354**, Bakersfield, near Stockdale Cir and Partridge Ave
+- [30357](https://lookup.usegis.org/#15-30357): **Bake 357**, Bakersfield, near Drake St and Aspen St
+- [30359](https://lookup.usegis.org/#15-30359): **Bake 359**, Bakersfield, near Beach Park Loop and 21st St
+- [30360](https://lookup.usegis.org/#15-30360): **Bake 360**, Bakersfield, near Easton Dr and Commerce Dr
+- [30363](https://lookup.usegis.org/#15-30363): **Bake 363**, Bakersfield, near Quail Park Dr and Wide Loop Rd
+- [30364](https://lookup.usegis.org/#15-30364): **Bake 364**, Bakersfield, near Deseret Way and Westfield Rd
+- [30365](https://lookup.usegis.org/#15-30365): **Bake 365**, Bakersfield, near Coronado Ave and Mission Hills St
+- [30366](https://lookup.usegis.org/#15-30366): **Bake 366**, Bakersfield, near Truxtun Ave and Empire Dr
+- [30367](https://lookup.usegis.org/#15-30367): **Bake 367**, Bakersfield, near Goldwood Ave and Ironwood Way
+- [30368](https://lookup.usegis.org/#15-30368): **Bake 368**, Bakersfield, near Catalina Dr and Glenbrook Ave
+- [30369](https://lookup.usegis.org/#15-30369): **Bake 369**, Bakersfield, near Kleinpell Ave and Stockdale Frontage Hwy
+- [30370](https://lookup.usegis.org/#15-30370): **Bake 370**, Bakersfield, near De Parsia Ave and Vyn Dr
+- [30371](https://lookup.usegis.org/#15-30371): **Bake 371**, Bakersfield, near Sherrell Way and Latham St
+- [30372](https://lookup.usegis.org/#15-30372): **Bake 372**, Bakersfield, near Kimberly Ave and Hooper Ave
+- [30373](https://lookup.usegis.org/#15-30373): **Bake 373**, Bakersfield, near Park Dr
+- [30374](https://lookup.usegis.org/#15-30374): **Bake 374**, Bakersfield, near Green Haven and Lennox Ave
+- [30375](https://lookup.usegis.org/#15-30375): **Bake 375**, Bakersfield, near Rio Bravo Dr and Hesketh Dr
+- [30376](https://lookup.usegis.org/#15-30376): **Bake 376**, Bakersfield, near Highway 178
+- [30378](https://lookup.usegis.org/#15-30378): **Bake 378**, Bakersfield, near Weir Water Control and Kern River
+- [30379](https://lookup.usegis.org/#15-30379): **Bake 379**, Bakersfield, near Weir Water Control and Golden State Rd
+- [30383](https://lookup.usegis.org/#15-30383): **Bake 383**, Bakersfield, near Charger Ave and Claymore St
+- [30384](https://lookup.usegis.org/#15-30384): **Bake 384**, Bakersfield, near Brock Way and Champagne Way
+- [30385](https://lookup.usegis.org/#15-30385): **Bake 385**, Bakersfield, near Olive Dr and Harbor Club Dr
+- [30386](https://lookup.usegis.org/#15-30386): **Bake 386**, Bakersfield, near Lighthouse Dr and Windriver Dr
+- [30387](https://lookup.usegis.org/#15-30387): **Bake 387**, Bakersfield, near Feather River Dr and Live Oak Way
+- [30388](https://lookup.usegis.org/#15-30388): **Bake 388**, Bakersfield, near Truxtun Ave and Kern River
+- [30389](https://lookup.usegis.org/#15-30389): **Bake 389**, Bakersfield, near Chase Ave and Mountain Ave
+- [30390](https://lookup.usegis.org/#15-30390): **Bake 390**, Bakersfield, near Palisades Cir and Westlake Dr
+- [30391](https://lookup.usegis.org/#15-30391): **Bake 391**, Bakersfield
+- [30392](https://lookup.usegis.org/#15-30392): **Bake 392**, Bakersfield, near Manhattan Dr and Rain Check Dr
+- [30393](https://lookup.usegis.org/#15-30393): **Bake 393**, Bakersfield, near Seneca Falls Ave and Rose River Falls Ave
+- [30394](https://lookup.usegis.org/#15-30394): **Bake 394**, Bakersfield, near Bedford Green Dr and Old Wood Dr
+- [30396](https://lookup.usegis.org/#15-30396): **Bake 396**, Bakersfield, near Brandywine Falls Ave and Victoria Falls Ave
+- [30398](https://lookup.usegis.org/#15-30398): **Bake 398**, Bakersfield, near W Columbus St and Physicians Blvd
+- [31178](https://lookup.usegis.org/#15-31178): **Bernard**, La Cresta, near Bernard St
+- [31210](https://lookup.usegis.org/#15-31210): **Brundage**, East Niles, near Fairfax Rd and Deacon Ave
+- [31211](https://lookup.usegis.org/#15-31211): **Brundage 1**, East Niles
+- [31212](https://lookup.usegis.org/#15-31212): **Brundage 2**, East Niles, near Sugarloaf Ln and E Brundage Ln
+- [31213](https://lookup.usegis.org/#15-31213): **Brundage 3**, East Niles, along Edison Hwy and E Brundage Ln
+- [31216](https://lookup.usegis.org/#15-31216): **Brundage 6**, East Niles, along Weedpatch Hwy
+- [31217](https://lookup.usegis.org/#15-31217): **Brundage 7**, East Niles
+- [31389](https://lookup.usegis.org/#15-31389): **China Grade**, China Grade Lp and Alfred Harrell Hwy
+- [31473](https://lookup.usegis.org/#15-31473): **Coffee**, Near Norris Rd
+- [31478](https://lookup.usegis.org/#15-31478): **College 1**, Hillcrest, near Corrientes St and Elton Ave
+- [31479](https://lookup.usegis.org/#15-31479): **College 2**, Hillcrest, near Sandy Ln and Shelley Ln
+- [31641](https://lookup.usegis.org/#15-31641): **Descanso 1**, Hillcrest, near Webster St and Niles St
+- [31642](https://lookup.usegis.org/#15-31642): **Descanso 2**, Hillcrest, near Pentz St and Barlow St
+- [31665](https://lookup.usegis.org/#15-31665): **Douglas**, Oildale, near Galaxy Ave and W China Grade Lp
+- [31705](https://lookup.usegis.org/#15-31705): **East**, East Niles, near Coremark Ct
+- [31740](https://lookup.usegis.org/#15-31740): **Fairhaven 1**, Bakersfield, near Meany Ave and Downing Ave
+- [31741](https://lookup.usegis.org/#15-31741): **Fairhaven 2**, Standard St, Gibson St and Shell St
+- [31772](https://lookup.usegis.org/#15-31772): **Fernwood 2**, Oildale, near S Oildale Dr and Cinnamon Ln
+- [31935](https://lookup.usegis.org/#15-31935): **Gunden**, East Niles, near College Ave and Poppy St
+- [31939](https://lookup.usegis.org/#15-31939): **Hart 1**, Oildale, near N Chester Ave
+- [31950](https://lookup.usegis.org/#15-31950): **Highland**, Oildale, near Howard Ave and Wells Ave
+- [31953](https://lookup.usegis.org/#15-31953): **Hill 1**, East Niles, near Crestline Rd and Hillburn Rd
+- [31954](https://lookup.usegis.org/#15-31954): **Hill 2**, East Niles and Bakersfield, near Montello St and Sterling Rd
+- [31955](https://lookup.usegis.org/#15-31955): **Hill 3**, East Niles, near Niles St and El Serento Dr
+- [31956](https://lookup.usegis.org/#15-31956): **Hillburn 1**, East Niles, near Caliente St and Ridgedale St
+- [31958](https://lookup.usegis.org/#15-31958): **Hillburn 2**, East Niles, near Vale St and Oregon St
+- [31959](https://lookup.usegis.org/#15-31959): **Hillburn 3**, East Niles, near Pictoria Dr and Avondale Dr
+- [31960](https://lookup.usegis.org/#15-31960): **Hillcrest 1**, Hillcrest, near Cam Sierra and Glenwood Dr
+- [32170](https://lookup.usegis.org/#15-32170): **La Cresta 1**, La Cresta, near La Cresta Dr and Hermosa Dr
+- [32213](https://lookup.usegis.org/#15-32213): **Langley 1**, Greenacres, along Meacham Rd
+- [32214](https://lookup.usegis.org/#15-32214): **Langley 2**, Greenacres, near Greenacres Dr and Calloway Frontage Rd
+- [32236](https://lookup.usegis.org/#15-32236): **Lime 1**, East Niles, along Kern Canyon Rd
+- [32238](https://lookup.usegis.org/#15-32238): **Lime 3**, Highway 184
+- [32240](https://lookup.usegis.org/#15-32240): **Lincoln**, Oildale, near Grant Dr and Woodrow Ave
+- [32253](https://lookup.usegis.org/#15-32253): **Lodge**, East Bakersfield, along Del Amo Way
+- [32300](https://lookup.usegis.org/#15-32300): **Magunden 2**, Hillcrest, near Locust Ravine and Cypress Cir
+- [32310](https://lookup.usegis.org/#15-32310): **Magunden 3**, Hillcrest, near Cam Primavera and Scott Pl
+- [32320](https://lookup.usegis.org/#15-32320): **Magunden 4**, East Niles, near Parklander and Sherman
+- [32330](https://lookup.usegis.org/#15-32330): **Magunden 5**, Bakersfield Country Club, near Fairmount St and Dalehurst Dr
+- [32340](https://lookup.usegis.org/#15-32340): **Magunden 6**, Bakersfield Country Club, near Claremont Dr and Flintridge Dr
+- [32350](https://lookup.usegis.org/#15-32350): **Magunden 7**, East Niles, near Lynwood St and Pageant St
+- [32360](https://lookup.usegis.org/#15-32360): **Magunden 8**, East Niles, near Blossom St and Meadows St
+- [32370](https://lookup.usegis.org/#15-32370): **Magunden 9**, East Niles, near Mills Dr and Denison Ln
+- [32381](https://lookup.usegis.org/#15-32381): **Magunden 11**, East Niles, near Nettie Ct and Latham St
+- [32383](https://lookup.usegis.org/#15-32383): **Magunden 13**, East Niles, near Greenwood Dr and Niles St
+- [32386](https://lookup.usegis.org/#15-32386): **Magunden 16**, East Niles, near Tony St and Fruit Way
+- [32441](https://lookup.usegis.org/#15-32441): **Minner 1**, Oildale, near Woodrow Ave and Wilson Ave
+- [32442](https://lookup.usegis.org/#15-32442): **Minner 2**, Oildale, near Ferguson Ave and Doyle St
+- [32443](https://lookup.usegis.org/#15-32443): **Minner 3**, Oildale, near Minner Ave and California St
+- [32493](https://lookup.usegis.org/#15-32493): **Morning**, East Niles, near Edison Hwy
+- [32527](https://lookup.usegis.org/#15-32527): **Mc Cray 1**, Oildale, near Charlana Dr and Douglas St
+- [32528](https://lookup.usegis.org/#15-32528): **Mc Cray 2**, Oildale, near Hurrle Ave and 2nd Nor St
+- [32531](https://lookup.usegis.org/#15-32531): **Mc Curdy 1**, East Niles, near Culver St and Pesante Rd
+- [32532](https://lookup.usegis.org/#15-32532): **Mc Curdy 2**, East Niles, near Shalimar Dr and Normandy Dr
+- [32533](https://lookup.usegis.org/#15-32533): **Mc Curdy 3**, East Niles, near Gardenia Ave and Camellia Dr
+- [32534](https://lookup.usegis.org/#15-32534): **Mc Curdy 4**, East Niles, near Plaza St and Isabell Rd
+- [32632](https://lookup.usegis.org/#15-32632): **Niles**, East Bakersfield and Hillcrest, near Mount Vernon Ave and Virginia St
+- [32633](https://lookup.usegis.org/#15-32633): **Niles 1**, Bakersfield, near Niles St and Lake St
+- [32640](https://lookup.usegis.org/#15-32640): **Norris 1**, Jordan St, Gatlin St and Kimberly Ave
+- [32641](https://lookup.usegis.org/#15-32641): **Norris 8**, Weldon Ave, Peanut Ave and Westpark St
+- [32652](https://lookup.usegis.org/#15-32652): **Norris 3**, Crestmore St, Lucille Ave and Desmond Ct
+- [32654](https://lookup.usegis.org/#15-32654): **Norris 4**, Okeefe St, Rasmussen St and Penny Marie Ave
+- [32721](https://lookup.usegis.org/#15-32721): **Oildale 1**, Oildale, near Washington Ave and Oildale Dr
+- [32722](https://lookup.usegis.org/#15-32722): **Oildale 2**, Oildale, near E Warren Ave and American Cir
+- [32731](https://lookup.usegis.org/#15-32731): **Olive 1**, Carter Ave, Tallman Ave and Beth St
+- [32732](https://lookup.usegis.org/#15-32732): **Olive 2**, Sandalwood St, Oakleaf St and Cherry Glen Ct
+- [32733](https://lookup.usegis.org/#15-32733): **Olive 3**, Pryor St, Nomi St and Logan St
+- [32735](https://lookup.usegis.org/#15-32735): **Olive 5**, Witte St and Krebs Rd
+- [32736](https://lookup.usegis.org/#15-32736): **Olive 6**, Dole Ct, Vista del Rio Ct and Victor St
+- [32737](https://lookup.usegis.org/#15-32737): **Olive 7**, Golden State Hwy and Knudsen Dr
+- [32738](https://lookup.usegis.org/#15-32738): **Olive 8**, Near Snow Rd
+- [32740](https://lookup.usegis.org/#15-32740): **Olive 10**, Normandy Rose Ave, Abby Rose Ave and Sultry Rose Ct
+- [32741](https://lookup.usegis.org/#15-32741): **Olive 11**, Knudsen Dr
+- [32742](https://lookup.usegis.org/#15-32742): **Olive 12**, Near Hageman Rd
+- [32750](https://lookup.usegis.org/#15-32750): **Orange 1**, East Niles, near Palomino Dr and Penny St
+- [32751](https://lookup.usegis.org/#15-32751): **Orange 2**, East Niles, near Lambada Ave and Cha Ca Ct
+- [32752](https://lookup.usegis.org/#15-32752): **Orange 3**, East Niles, near Eastwind Cir and Rhine Valley Dr
+- [32754](https://lookup.usegis.org/#15-32754): **Orange 4**, Breckenridge Rd, Beaujolias St and Pepper Dr
+- [32755](https://lookup.usegis.org/#15-32755): **Orange 5**, East Niles, near Royal Way and Adena St
+- [32756](https://lookup.usegis.org/#15-32756): **Orange 6**, East Niles, near Haupt Ave and Ponderosa Ave
+- [32762](https://lookup.usegis.org/#15-32762): **Orange 12**, East Niles, near Andromeda Ln and Polaris Ave
+- [32764](https://lookup.usegis.org/#15-32764): **Orange 14**, East Niles, near Mackenzie Ct and Dahlgren Ct
+- [32765](https://lookup.usegis.org/#15-32765): **Orange 15**, East Niles, near Ocotillo Dr and Vista Colina Dr
+- [32831](https://lookup.usegis.org/#15-32831): **Petrol 1**, Oildale, near Carrier Parkway Ave and James Rd
+- [32835](https://lookup.usegis.org/#15-32835): **Petrol 5**, Merle Haggard Dr and Merle Harrard Dr
+- [32837](https://lookup.usegis.org/#15-32837): **Petrol 7**, Near James Rd
+- [32997](https://lookup.usegis.org/#15-32997): **Riverview 1**, Along Hart St
+- [32998](https://lookup.usegis.org/#15-32998): **Riverview 2**, Oildale, near Beardsley Ave
+- [33002](https://lookup.usegis.org/#15-33002): **Riverview 6**, Bakersfield, near S Oildale Dr
+- [33040](https://lookup.usegis.org/#15-33040): **Rosedale 1**, Greenacres, near Jason Ln and Torrey Dr
+- [33041](https://lookup.usegis.org/#15-33041): **Rosedale**, Bakersfield
+- [33042](https://lookup.usegis.org/#15-33042): **Rosedale 2**, Greenacres, near Baron Ave and Dee Dee Ave
+- [33044](https://lookup.usegis.org/#15-33044): **Rosedale 4**, Greenacres, near Paul Ave and Mallory St
+- [33045](https://lookup.usegis.org/#15-33045): **Rosedale 5**, Greenacres, near Michele Ave and Cave Ave
+- [33046](https://lookup.usegis.org/#15-33046): **Rosedale 6**, Greenacres, near Enger St and Dean Ave
+- [33159](https://lookup.usegis.org/#15-33159): **Skyline 1**, La Cresta, near La Colina Dr and Arroyita Dr
+- [33160](https://lookup.usegis.org/#15-33160): **Skyline 2**, La Cresta, near Hawthorne Ave and Hillcrest Dr
+- [33161](https://lookup.usegis.org/#15-33161): **Skyline 3**, La Cresta, near Lomita Verde Dr and Alturas Dr
+- [33209](https://lookup.usegis.org/#15-33209): **Standard 1**, Oildale, near Naylor St and Christ the King School
+- [33211](https://lookup.usegis.org/#15-33211): **Standard 3**, Oildale, near Carrere St and E Arvin St
+- [33221](https://lookup.usegis.org/#15-33221): **Sterling 1**, East Niles, near Zinnia St and Bohna St
+- [33222](https://lookup.usegis.org/#15-33222): **Sterling 2**, Potomac Park, near Dorrance St and Richards Ave
+- [33223](https://lookup.usegis.org/#15-33223): **Sterling 3**, East Niles, near Leeta St and Rush St
+- [33224](https://lookup.usegis.org/#15-33224): **Sterling 4**, Potomac Park and East Niles, near Oswell Front St and Ross St
+- [33225](https://lookup.usegis.org/#15-33225): **Sterling 5**, East Niles, near Sterling Rd
+- [33226](https://lookup.usegis.org/#15-33226): **Sterling 6**, East Niles, near Austin St
+- [33227](https://lookup.usegis.org/#15-33227): **Sterling 7**, East Niles, near Camellia Dr
+- [33228](https://lookup.usegis.org/#15-33228): **Sterling 8**, East Niles, near Sterling Rd
+- [33229](https://lookup.usegis.org/#15-33229): **Sterling 9**, East Niles, near Deacon Ave
+- [33231](https://lookup.usegis.org/#15-33231): **Sterling 11**, Fairfax, along Kidson Hill Ct and Spencer Meadows Pt
+- [33232](https://lookup.usegis.org/#15-33232): **Sterling 12**, East Niles
+- [33233](https://lookup.usegis.org/#15-33233): **Sterling 13**, East Niles, near Sterling Rd
+- [33365](https://lookup.usegis.org/#15-33365): **Tangerine 1**, Vineland Rd, Eucalyptus Dr and Edison Rd
+- [33371](https://lookup.usegis.org/#15-33371): **Tangerine 7**, East Niles, near Adena St
+- [33372](https://lookup.usegis.org/#15-33372): **Tangerine 8**, Near Eucalyptus Dr
+- [33374](https://lookup.usegis.org/#15-33374): **Tangerine 10**, Nathan St
+- [33390](https://lookup.usegis.org/#15-33390): **Teakwood 1**, Oildale, near Teakwood Dr and Roberts Ln Service
+- [33391](https://lookup.usegis.org/#15-33391): **Teakwood 2**, Oildale and Bakersfield, near Pierce Rd and State Rd
+- [33392](https://lookup.usegis.org/#15-33392): **Teakwood 3**, Oildale
+- [33393](https://lookup.usegis.org/#15-33393): **Teakwood 4**, Oildale, near McKinley Ave and State Rd
+- [33394](https://lookup.usegis.org/#15-33394): **Teakwood 5**, Oildale
+- [33491](https://lookup.usegis.org/#15-33491): **Virginia 1**, Potomac Park, near Yampa St and Louella Dr
+- [33492](https://lookup.usegis.org/#15-33492): **Virginia 2**, Potomac Park, near Exchange St and Potomac Ave
+- [33493](https://lookup.usegis.org/#15-33493): **Virginia 3**, Potomac Park, near Wilma St and Hazel St
+- [33499](https://lookup.usegis.org/#15-33499): **Warren 1**, Oildale, near Decatur St and California St
+- [33500](https://lookup.usegis.org/#15-33500): **Warren 2**, Oildale, near Yosemite Dr and Lincoln Ave
+- [35600](https://lookup.usegis.org/#15-35600): **Bake 600**, Bakersfield, near Boulder Creek Pl and Pelican Hill Dr
+- [35601](https://lookup.usegis.org/#15-35601): **Bake 601**, Bakersfield, near Laurel Park Ave and Remington Park Dr
+- [35602](https://lookup.usegis.org/#15-35602): **Bake 602**, Bakersfield, near Jasmine Park Dr and Sand Creek Dr
+- [35603](https://lookup.usegis.org/#15-35603): **Bake 603**, Bakersfield, near Roehampton Ave and Hurlingham Dr
+- [35604](https://lookup.usegis.org/#15-35604): **Bake 604**, Bakersfield, near Academy Ave and Bellfounder Dr
+- [35605](https://lookup.usegis.org/#15-35605): **Bake 605**, Bakersfield, near Harvest Creek Rd and Mendocino Dr
+- [35606](https://lookup.usegis.org/#15-35606): **Bake 606**, Bakersfield, along Coffee Rd
+- [35621](https://lookup.usegis.org/#15-35621): **Bake 621**, Bakersfield, near Acacia Ave
+- [35623](https://lookup.usegis.org/#15-35623): **Bake 623**, Bakersfield, near Jet Way and Coffee Rd
+- [35624](https://lookup.usegis.org/#15-35624): **Bake 624**, Bakersfield, near Battersea Park Dr and Calloway Dr
+- [35626](https://lookup.usegis.org/#15-35626): **Bake 626**, Along Morning Dr
+- [35628](https://lookup.usegis.org/#15-35628): **Bake 628**, Bakersfield, near Scarlett River Dr and Scenic River Ln
+- [35629](https://lookup.usegis.org/#15-35629): **Bake 629**, Bakersfield, near Centennial Plaza Way and Sun Harbor Dr
+- [35630](https://lookup.usegis.org/#15-35630): **Bake 630**, Bakersfield, near Riverlakes Dr and Pebble Creek Dr
+- [35631](https://lookup.usegis.org/#15-35631): **Bake 631**, Bakersfield, near Granite Falls Dr and Main Plaza Dr
+- [35632](https://lookup.usegis.org/#15-35632): **Bake 632**, Bakersfield, near Equestrian Ave and Native Dancer Dr
+- [35633](https://lookup.usegis.org/#15-35633): **Bake 633**, Bakersfield, near Polo Dr and Stageline Dr
+- [35634](https://lookup.usegis.org/#15-35634): **Bake 634**, Bakersfield, near Iroquois Ln and Cheyenne Dr
+- [35635](https://lookup.usegis.org/#15-35635): **Bake 635**, Bakersfield, near Mondavi Way and Crown Pointe Dr
+- [35636](https://lookup.usegis.org/#15-35636): **Bake 636**, Bakersfield
+- [35638](https://lookup.usegis.org/#15-35638): **Bake 638**, Bakersfield, near Mohican Dr and Dapple Way
+- [35639](https://lookup.usegis.org/#15-35639): **Bake 639**, Bakersfield, near Park West Cir and Park West Way
+- [35640](https://lookup.usegis.org/#15-35640): **Bake 640**, Bakersfield, near Efada Dr and Spanke Rd
+- [35641](https://lookup.usegis.org/#15-35641): **Bake 641**, Bakersfield, near Office Park Dr and Truxtun Ave
+- [35642](https://lookup.usegis.org/#15-35642): **Bake 642**, Bakersfield, near Westwind Dr and Highway 58
+- [35643](https://lookup.usegis.org/#15-35643): **Bake 643**, Bakersfield, along California Ave
+- [35644](https://lookup.usegis.org/#15-35644): **Bake 644**, Bakersfield, near Georgia Dr and Dotson St
+- [35645](https://lookup.usegis.org/#15-35645): **Bake 645**, Bakersfield, near Via Fontenelle Dr and Moraga Ct
+- [35646](https://lookup.usegis.org/#15-35646): **Bake 646**, Bakersfield, near Villa Cassia St and Potenza Ln
+- [35651](https://lookup.usegis.org/#15-35651): **Bake 651**, Bakersfield, near Sill Pl and Easthills Dr
+- [35652](https://lookup.usegis.org/#15-35652): **Bake 652**, Bakersfield, near Dracena St and Oak St
+- [35658](https://lookup.usegis.org/#15-35658): **Bake 658**, Bakersfield, near Treasure Island St and Quicksilver Dr
+- [35659](https://lookup.usegis.org/#15-35659): **Bake 659**, Bakersfield, near Southpass Dr and Chinook Ave
+- [35660](https://lookup.usegis.org/#15-35660): **Bake 660**, Bakersfield, near Islands Dr and Aviara Dr
+- [35661](https://lookup.usegis.org/#15-35661): **Bake 661**, Bakersfield, near Starside Dr and Seabeck Ave
+- [35663](https://lookup.usegis.org/#15-35663): **Bake 663**, Bakersfield, near Sonoma Way and Pine Ridge Way
+- [35664](https://lookup.usegis.org/#15-35664): **Bake 664**, Bakersfield, near Watergrass Rd and Broadstone Pl
+- [35665](https://lookup.usegis.org/#15-35665): **Bake 665**, Bakersfield, near Bandolero Way and Copper Creek Way
+- [35668](https://lookup.usegis.org/#15-35668): **Bake 668**, Bakersfield, near El Toro Viejo Rd and Wolf River Ave
+- [35669](https://lookup.usegis.org/#15-35669): **Bake 669**, Bakersfield, near Polo View Dr and Goal Point St
+- [35670](https://lookup.usegis.org/#15-35670): **Bake 670**, Bakersfield
+- [35671](https://lookup.usegis.org/#15-35671): **Bake 671**, Bakersfield, near Coyote Springs Dr and Sioux Creek Dr
+- [35672](https://lookup.usegis.org/#15-35672): **Bake 672**, Bakersfield, near Iron Creek Ave and Rustic Creek Dr
+- [35675](https://lookup.usegis.org/#15-35675): **Bake 675**, Bakersfield, near Queensbury Dr and Buxton Hill Dr
+- [35676](https://lookup.usegis.org/#15-35676): **Bake 676**, Bakersfield and Cottonwood, near E Brundage Ln and Padre St
+- [35677](https://lookup.usegis.org/#15-35677): **Bake 677**, Bakersfield, near Plute Pass St and Grant Grove St
+- [35678](https://lookup.usegis.org/#15-35678): **Bake 678**, Bakersfield, near Seth Alexander Way and Morning Dr
+- [35680](https://lookup.usegis.org/#15-35680): **Bake 680**, Bakersfield and Bakersfield Country Club, near Highway 178
+- [35681](https://lookup.usegis.org/#15-35681): **Bake 681**, Bakersfield, near Mosasco St and Verdugo Ln
+- [35682](https://lookup.usegis.org/#15-35682): **Bake 682**, Bakersfield, near Coxwold Abbey Ct and Old Drovers Ln
+- [35683](https://lookup.usegis.org/#15-35683): **Bake 683**, Bakersfield, near E Brundage Ln
+- [35688](https://lookup.usegis.org/#15-35688): **Bake 688**, Bakersfield, near Access Rd and Manor St
+- [35691](https://lookup.usegis.org/#15-35691): **Bake 691**, Bakersfield, near Corbett Canyon Dr and Trentadue Dr
+- [35693](https://lookup.usegis.org/#15-35693): **Bake 693**, Bakersfield and Oildale, near Airport Dr and Pierce Rd
+- [35694](https://lookup.usegis.org/#15-35694): **Bake 694**, Knudsen Dr and Whip Cream Way
+- [35695](https://lookup.usegis.org/#15-35695): **Bake 695**, Bakersfield, near Lake Victoria Dr and Elizabeth Grove Ct
+- [35696](https://lookup.usegis.org/#15-35696): **Bake 696**, Bakersfield, near Via Lugano and Windjammer Dr
+- [35697](https://lookup.usegis.org/#15-35697): **Bake 697**, Bakersfield, near Bay Colony Dr and Loch Lloyd Ln
+- [35698](https://lookup.usegis.org/#15-35698): **Bake 698**, Bakersfield, near Saint Lawrence Dr and Topaz Ln
+- [35699](https://lookup.usegis.org/#15-35699): **Bake 699**, Bakersfield, near W Columbus St
+- [40086](https://lookup.usegis.org/#15-40086): **Allen 1**, Rosedale, near Lone Oak Dr and Brockridge Ct
+- [40087](https://lookup.usegis.org/#15-40087): **Allen 2**, Rosedale
+- [40138](https://lookup.usegis.org/#15-40138): **Annette 2**, Lost Hills, along Aloma St and Warren St
+- [40139](https://lookup.usegis.org/#15-40139): **Annette 1**, Aloma St and Warren St
+- [40140](https://lookup.usegis.org/#15-40140): **Annette**, Lost Hills, near Twisselman Rd and Kern Co Land Company Reservoir
+- [40142](https://lookup.usegis.org/#15-40142): **Antelope**, Lost Hills Rd, Highway 33 and Truman Ave
+- [40143](https://lookup.usegis.org/#15-40143): **Appaloosa**, Lost Hills, near R 344 and R 345
+- [40144](https://lookup.usegis.org/#15-40144): **Aqueduct**, Cappello, Forest Hwy 95 and Cerro Noroeste Rd
+- [40146](https://lookup.usegis.org/#15-40146): **Annette 46**, Highway 41, Kecks Rd and Cottonwodd Creek
+- [40147](https://lookup.usegis.org/#15-40147): **Annette 47**, Bitterwater Valley Rd and Highway 46
+- [40204](https://lookup.usegis.org/#15-40204): **Appaloosa 4**, Cedar Canyon Rd, Annette Rd and Bitterwater Valley Rd
+- [40212](https://lookup.usegis.org/#15-40212): **Twissel 2**, Near W Side Hwy
+- [40401](https://lookup.usegis.org/#15-40401): **Bake 401**, Bakersfield, near Kirkside Dr and Cypress Point Dr
+- [40402](https://lookup.usegis.org/#15-40402): **Bake 402**, Bakersfield, near Roaring River Ave and Clarion River Way
+- [40405](https://lookup.usegis.org/#15-40405): **Bake 405**, Bakersfield, near Montalvo Dr and Dos Rios Way
+- [40406](https://lookup.usegis.org/#15-40406): **Bake 406**, Bakersfield, near Shetland Dr and Selkirk Dr
+- [40407](https://lookup.usegis.org/#15-40407): **Bake 407**, Bakersfield, near Chewacan Dr and Vancouver Dr
+- [40409](https://lookup.usegis.org/#15-40409): **Bake 409**, Bakersfield, near Cibola Dr and Lordsburg Dr
+- [40410](https://lookup.usegis.org/#15-40410): **Bake 410**, Bakersfield and Rosedale, near Renfro Rd
+- [40411](https://lookup.usegis.org/#15-40411): **Bake 411**, Bakersfield, near Cheshire Dr and Sutton Pl
+- [40412](https://lookup.usegis.org/#15-40412): **Bake 412**, Bakersfield, near Peppertree Ln and Appletree Ln
+- [40413](https://lookup.usegis.org/#15-40413): **Bake 413**, Bakersfield, near Jenkins Frontage Rd and Meritage Ct
+- [40414](https://lookup.usegis.org/#15-40414): **Bake 414**, Bakersfield, near Wonder Ln and Curson Ave
+- [40415](https://lookup.usegis.org/#15-40415): **Bake 415**, Bakersfield, near Landfair Dr and Stonepine Cir N
+- [40418](https://lookup.usegis.org/#15-40418): **Bake 418**, Bakersfield, near Olive Dr and Darlington Ave
+- [40419](https://lookup.usegis.org/#15-40419): **Bake 419**, Bakersfield, near Lavina Ave and Valentano Ave
+- [40420](https://lookup.usegis.org/#15-40420): **Bake 420**, Bakersfield, near Csub Way and Cam Media
+- [40421](https://lookup.usegis.org/#15-40421): **Bake 421**, Bakersfield, near Sunset Canyon Dr and Mountaingate Ln
+- [40422](https://lookup.usegis.org/#15-40422): **Bake 422**, Bakersfield, near Hartford Ave and Grissom St
+- [40423](https://lookup.usegis.org/#15-40423): **Bake 423**, Bakersfield, near Skiles Dr and Barnes Dr
+- [40424](https://lookup.usegis.org/#15-40424): **Bake 424**, Bakersfield, near Westminster Dr and Westholme Blvd
+- [40425](https://lookup.usegis.org/#15-40425): **Bake 425**, Bakersfield, near Hempstead Ln and Pinon Springs Cir E
+- [40427](https://lookup.usegis.org/#15-40427): **Bake 427**, Bakersfield, near Chicory Dr and Ginger Dr
+- [40428](https://lookup.usegis.org/#15-40428): **Bake 428**, Bakersfield, near Cardamon Dr and Parsley Ln
+- [40429](https://lookup.usegis.org/#15-40429): **Bake 429**, Bakersfield, near Via Contento and Las Entradas
+- [40430](https://lookup.usegis.org/#15-40430): **Bake 430**, Bakersfield, near Hannah Denise Ave and Wrangler Dr
+- [40432](https://lookup.usegis.org/#15-40432): **Bake 432**, Bakersfield, near Longmeadow Way and Connery Way
+- [40433](https://lookup.usegis.org/#15-40433): **Bake 433**, Bakersfield, near Campfire Dr and Copernicus Ave
+- [40434](https://lookup.usegis.org/#15-40434): **Bake 434**, Bakersfield, near Shanklin St and Pinehaven Ave
+- [40435](https://lookup.usegis.org/#15-40435): **Bake 435**, Bakersfield and Rosedale, near Providence Pl and Nantucket Pl
+- [40436](https://lookup.usegis.org/#15-40436): **Bake 436**, Bakersfield, near Birkenfeld Ave and Warrenton Ave
+- [40437](https://lookup.usegis.org/#15-40437): **Bake 437**, Bakersfield, near San Esteban Ave and Tierra Blanca Ave
+- [40439](https://lookup.usegis.org/#15-40439): **Bake 439**, Bakersfield, near Aldridge Ave and Cole Brook Ct
+- [40440](https://lookup.usegis.org/#15-40440): **Bake 440**, Bakersfield, near Bridgeport Ln and Ashe Rd
+- [40441](https://lookup.usegis.org/#15-40441): **Bake 441**, Bakersfield, near Grand Lakes Ave and Ming Ave
+- [40442](https://lookup.usegis.org/#15-40442): **Bake 442**, Bakersfield, near Seapines Dr and Barrington St
+- [40443](https://lookup.usegis.org/#15-40443): **Bake 443**, Bakersfield, near Glenflora Ln and Bralorne Ct
+- [40444](https://lookup.usegis.org/#15-40444): **Bake 444**, Bakersfield, near Plaquemines Dr and White Ln
+- [40445](https://lookup.usegis.org/#15-40445): **Bake 445**, Bakersfield, near Whitley Dr and Scenic Way
+- [40446](https://lookup.usegis.org/#15-40446): **Bake 446**, Bakersfield, near Ming Ave and Cll Nobleza
+- [40447](https://lookup.usegis.org/#15-40447): **Bake 447**, Bakersfield, near Sierra Oak Dr and Pin Oak Park Blvd
+- [40448](https://lookup.usegis.org/#15-40448): **Bake 448**, Bakersfield, near Meadowview Dr and Sesame St
+- [40449](https://lookup.usegis.org/#15-40449): **Bake 449**, Bakersfield, near Bellows Ave and Laborough Dr
+- [40450](https://lookup.usegis.org/#15-40450): **Bake 450**, Bakersfield, near Challis Forest Ln and Plumas Wood Ln
+- [40451](https://lookup.usegis.org/#15-40451): **Bake 451**, Bakersfield, near Vista Verde Way and Jamaica Way
+- [40452](https://lookup.usegis.org/#15-40452): **Bake 452**, Bakersfield, near River Oaks Dr and Desert Hills Ave
+- [40453](https://lookup.usegis.org/#15-40453): **Bake 453**, Bakersfield, near Bermuda St and Pebble Beach Dr
+- [40454](https://lookup.usegis.org/#15-40454): **Bake 454**, Bakersfield, near Southampton Blvd and Partsmouth
+- [40455](https://lookup.usegis.org/#15-40455): **Bake 455**, Bakersfield, near Sunlight Star St and Evening Breeze Ave
+- [40456](https://lookup.usegis.org/#15-40456): **Bake 456**, Bakersfield, near Cheyenne Mountain Dr and Vega Meadows Rd
+- [40457](https://lookup.usegis.org/#15-40457): **Bake 457**, Bakersfield, near Jacksonville Ave and Colorado Ave
+- [40458](https://lookup.usegis.org/#15-40458): **Bake 458**, Bakersfield, near Manitou Way and Wilford Ct
+- [40459](https://lookup.usegis.org/#15-40459): **Bake 459**, Bakersfield, near Rambler Ave and Sundance Canyon Dr
+- [40460](https://lookup.usegis.org/#15-40460): **Bake 460**, Bakersfield, near Pacific Breeze Ave and Kenseth St
+- [40461](https://lookup.usegis.org/#15-40461): **Bake 461**, Bakersfield, near Haggin Oaks Dr and Nantes Way
+- [40462](https://lookup.usegis.org/#15-40462): **Bake 462**, Bakersfield, near Ascot Crossing St and Finchley Dr
+- [40463](https://lookup.usegis.org/#15-40463): **Bake 463**, Bakersfield, near Boswellia Dr and Amur Maple Dr
+- [40464](https://lookup.usegis.org/#15-40464): **Bake 464**, Bakersfield, near Brookside Dr and Brookfield Loop
+- [40465](https://lookup.usegis.org/#15-40465): **Bake 465**, Bakersfield, near Rushmore Dr and Mauna Loa Ave
+- [40466](https://lookup.usegis.org/#15-40466): **Bake 466**, Bakersfield, near Stonington St and Tule River Way
+- [40467](https://lookup.usegis.org/#15-40467): **Bake 467**, Bakersfield, near Jenlee Ave and Cotner Ave
+- [40468](https://lookup.usegis.org/#15-40468): **Bake 468**, Bakersfield, near Valley Forge Way and Presidential Rd
+- [40469](https://lookup.usegis.org/#15-40469): **Bake 469**, Bakersfield, near Worrell Ct and Andrieu Ct
+- [40470](https://lookup.usegis.org/#15-40470): **Bake 470**, Bakersfield, near Cam el Canon and Soltierra Pl
+- [40471](https://lookup.usegis.org/#15-40471): **Bake 471**, Bakersfield, near Buena Vista Rd and Avenida Frasca Dr
+- [40472](https://lookup.usegis.org/#15-40472): **Bake 472**, Bakersfield, near Balmorhea St and Fort Sanders Ave
+- [40473](https://lookup.usegis.org/#15-40473): **Bake 473**, Bakersfield, near Mirage Dr and Galway Bay Dr
+- [40474](https://lookup.usegis.org/#15-40474): **Bake 474**, Bakersfield, near Laricina Dr and Moffitt Way
+- [40475](https://lookup.usegis.org/#15-40475): **Bake 475**, Bakersfield, near Prairie Stone Pl and Open Trail Rd
+- [40477](https://lookup.usegis.org/#15-40477): **Bake 477**, Bakersfield, near Outingdale Dr and School House Rd
+- [40478](https://lookup.usegis.org/#15-40478): **Bake 478**, Bakersfield, near S Allen Rd and Mc Cutchen Rd
+- [40479](https://lookup.usegis.org/#15-40479): **Bake 479**, Bakersfield, near Green Rd and Cuyama River St
+- [40480](https://lookup.usegis.org/#15-40480): **Bake 480**, Bakersfield, near Georgia Oak Dr and Ridge Oak
+- [40482](https://lookup.usegis.org/#15-40482): **Bake 482**, Bakersfield, near Panama Ln
+- [40484](https://lookup.usegis.org/#15-40484): **Bake 484**, Bakersfield, near Gosford Rd and Mc Nair Ln
+- [40485](https://lookup.usegis.org/#15-40485): **Bake 485**, Bakersfield, near Mc Divitt Dr and Schirra Ct
+- [40489](https://lookup.usegis.org/#15-40489): **Bake 489**, Bakersfield, near Mountain Oak Rd and Mesa Oak Dr
+- [40490](https://lookup.usegis.org/#15-40490): **Bake 490**, Bakersfield, near Kern River
+- [40491](https://lookup.usegis.org/#15-40491): **Bake 491**, Bakersfield, near Parkgate St and Covent Gardens Dr
+- [40494](https://lookup.usegis.org/#15-40494): **Bake 494**, Bakersfield, near Marazion Hill Ct and White Ln
+- [40495](https://lookup.usegis.org/#15-40495): **Bake 495**, Bakersfield, near Privet Pl and Indian Hawthorne St
+- [40496](https://lookup.usegis.org/#15-40496): **Bake 496**, Bakersfield, near Toluca Dr and San Lazaro
+- [40497](https://lookup.usegis.org/#15-40497): **Bake 497**, Bakersfield, near Carvalho Ct and Lacroix Ct
+- [40498](https://lookup.usegis.org/#15-40498): **Bake 498**, Bakersfield, near White Alder Dr and Checkerbloom Dr
+- [40499](https://lookup.usegis.org/#15-40499): **Bake 499**, Bakersfield, near S Allen Rd and Kern River
+- [41139](https://lookup.usegis.org/#15-41139): **Bear Creek 1**, Seventh Standard Rd, 7th Standard Rd and Highway 58
+- [41140](https://lookup.usegis.org/#15-41140): **Bear Creek 2**, Ccmo Rd, Galainena Grade Rd and Highway 58
+- [41141](https://lookup.usegis.org/#15-41141): **Bear Creek 3**, Along Santa Maria Valley Hwy
+- [41144](https://lookup.usegis.org/#15-41144): **Bear Creek 6**, Along Highway 58 and Santa Maria Valley Hwy
+- [41145](https://lookup.usegis.org/#15-41145): **Bear Creek 7**, Reward Rd
+- [41146](https://lookup.usegis.org/#15-41146): **Bear Creek 8**, Franco Western Rd, W Side Hwy and Cymric Rd
+- [41149](https://lookup.usegis.org/#15-41149): **Bears Den 1**, Along Lokern Rd
+- [41160](https://lookup.usegis.org/#15-41160): **Belridge 2**, Lerdo Hwy, Contractors Rd and Property Line Rd
+- [41163](https://lookup.usegis.org/#15-41163): **Belridge 3**, Lokern Rd, Highway 33 and Lost Hills Rd
+- [41166](https://lookup.usegis.org/#15-41166): **Belridge 6**, Lokern Rd, Seventh Standard Rd and Delfern Rd
+- [41167](https://lookup.usegis.org/#15-41167): **Belridge 7**, Wagon Wheel Rd, Temblor Rd and Zemorra Rd
+- [41180](https://lookup.usegis.org/#15-41180): **Belridge 80**, Carneros Ave, Temblor Dr and Wagonwheel St
+- [41181](https://lookup.usegis.org/#15-41181): **Belridge 81**, Along 7th Standard Rd and Seventh Standard Rd
+- [41185](https://lookup.usegis.org/#15-41185): **Blankenship 2**, Leonard Ave
+- [41186](https://lookup.usegis.org/#15-41186): **Blankenship 3**, Wasco, near Offutt Rd and Gromer Ave
+- [41187](https://lookup.usegis.org/#15-41187): **Blankenship 4**, Along Scofield Ave
+- [41240](https://lookup.usegis.org/#15-41240): **Buttonwillow 1**, Buttonwillow, near W 2nd St and W 3rd St
+- [41242](https://lookup.usegis.org/#15-41242): **Buttonwillow 11**, Buttonwillow Dr, Riverside St and W Lerdo Hwy
+- [41243](https://lookup.usegis.org/#15-41243): **Buttonwillow 12**, 7th Standard Rd, Imperial St and Slow Ln
+- [41244](https://lookup.usegis.org/#15-41244): **Buttonwillow 13**, Jumper Ave and Imperial St
+- [41247](https://lookup.usegis.org/#15-41247): **Buttonwillow 7**, Buttonwillow, near Buerkle Rd and Elk Grove Rd
+- [41248](https://lookup.usegis.org/#15-41248): **Buttonwillow 8**, Mirasol Ave, Miraso and Buerkle Rd
+- [41249](https://lookup.usegis.org/#15-41249): **Buttonwillow 9**, Buttonwillow, near Sullivan Rd and Tracy Ave
+- [41252](https://lookup.usegis.org/#15-41252): **Buttonwillow 4**, Flores Ave and Brandt Rd
+- [41305](https://lookup.usegis.org/#15-41305): **Canfield 5**, Old River
+- [41306](https://lookup.usegis.org/#15-41306): **Canfield 6**, Buena Vista Rd
+- [41307](https://lookup.usegis.org/#15-41307): **Canfield 7**, Near Highway 119
+- [41388](https://lookup.usegis.org/#15-41388): **Chevalier 2**, O'Conner Ave, Gray Ct and Geraldine St
+- [41476](https://lookup.usegis.org/#15-41476): **Coles Levee 2**, S Lake Rd and Mifflin Ln
+- [41480](https://lookup.usegis.org/#15-41480): **Colony**, Wasco, near 7th St and Western Ave
+- [41481](https://lookup.usegis.org/#15-41481): **Colony 1**, Wasco, near 9th Pl and Cypress Ave
+- [41482](https://lookup.usegis.org/#15-41482): **Colony 2**, Western Ave, Poso Dr and Leonard St
+- [41483](https://lookup.usegis.org/#15-41483): **Colony 3**, Wasco, near N Palm Ave and Merced Ave
+- [41484](https://lookup.usegis.org/#15-41484): **Colony 4**, Central Ave
+- [41485](https://lookup.usegis.org/#15-41485): **Colony 5**, Root Ave, Poso Ave and Wasco Ave
+- [41491](https://lookup.usegis.org/#15-41491): **Colony 11**, Prospect Ave, Main St and Dresser Ave
+- [41495](https://lookup.usegis.org/#15-41495): **Condor 1**, Pine Mountain Club, near Cerro Noroeste Rd and Forest Hwy 95
+- [41502](https://lookup.usegis.org/#15-41502): **Conner 2**, Millux Rd
+- [41504](https://lookup.usegis.org/#15-41504): **Corcoran**, Dairy Ave, Corcoran Rd and W Side Canal
+- [41505](https://lookup.usegis.org/#15-41505): **Course**, Ironbark Rd, Golf Course Rd and Odyssy Way
+- [41507](https://lookup.usegis.org/#15-41507): **Crocker**, Crocker Springs Rd
+- [41508](https://lookup.usegis.org/#15-41508): **Crooks**, Lost Hills, near Carmel Rd and Dairy Ave
+- [41526](https://lookup.usegis.org/#15-41526): **Cymric 1**, Cymric Rd and W Side Hwy
+- [41528](https://lookup.usegis.org/#15-41528): **Dairy**, Brite Rd, Bellevue Rd and Dunford Rd
+- [41529](https://lookup.usegis.org/#15-41529): **Dale**, Rosedale and Bakersfield, near Mistletoe Ave and Southernwood Ave
+- [41530](https://lookup.usegis.org/#15-41530): **Dirt**, Rosedale, near Marjoram Dr and Citrus Tree Ct
+- [41623](https://lookup.usegis.org/#15-41623): **Delfern**, Corn Camp Rd, Dargatz Rd and Del Fern Rd
+- [41624](https://lookup.usegis.org/#15-41624): **Delfino**, W Lerdo Hwy, Cord Rd and Main Drain Rd
+- [41665](https://lookup.usegis.org/#15-41665): **Derrick**, Maricopa and Taft, near Klipstein Rd and Western Minerals Rd
+- [41720](https://lookup.usegis.org/#15-41720): **Enos**, Rosedale, near Gribben Ct
+- [41769](https://lookup.usegis.org/#15-41769): **Fellows 1**, Fellows, near Midoil Rd and State Hwy Rt 33
+- [41771](https://lookup.usegis.org/#15-41771): **Fern 1**, Perral Rd, Vlasnik Rd and Milan Rd
+- [41772](https://lookup.usegis.org/#15-41772): **Midoil**, Henry Rd and Co Rd 318
+- [41778](https://lookup.usegis.org/#15-41778): **Fog**, Along Highway 43 and Enos Ln
+- [41779](https://lookup.usegis.org/#15-41779): **Ford**, Taft, near Honolulu Rd and E Cedar St
+- [41780](https://lookup.usegis.org/#15-41780): **Ford 1**, Ford City, near Harrison St and Jackson St
+- [41781](https://lookup.usegis.org/#15-41781): **Ford 12**, Ford City, near Van Buren St and Harrison St
+- [41790](https://lookup.usegis.org/#15-41790): **Ford 2**, Ford City, near Pierce St and Fillmore St
+- [41791](https://lookup.usegis.org/#15-41791): **Ford 7**, Ford City, near N Lincoln St and Division Rd
+- [41792](https://lookup.usegis.org/#15-41792): **Ford 13**, Ford City, near Date St and Pierce St
+- [41800](https://lookup.usegis.org/#15-41800): **Ford 3**, Brockett, N Lincoln St and Division Rd
+- [41801](https://lookup.usegis.org/#15-41801): **Ford 10**, Thomas Rd, Twentyone Canyon Rd and Kristin St
+- [41810](https://lookup.usegis.org/#15-41810): **Ford 4**, Ford City, near N Lincoln St and Division Rd
+- [41811](https://lookup.usegis.org/#15-41811): **Ford 5**, Lake Station Rd, S Lake Rd and Gardner Field Rd
+- [41812](https://lookup.usegis.org/#15-41812): **Ford 6**, Ford City, near Polk St and Greuillea St
+- [41813](https://lookup.usegis.org/#15-41813): **Ford 9**, Ford City, near Birch St and Polk St
+- [41816](https://lookup.usegis.org/#15-41816): **Ford 11**, Ford City, near Tyler St
+- [41820](https://lookup.usegis.org/#15-41820): **Frazier 1**, Frazier Park, near Pico Trl and N Summit Dr
+- [41821](https://lookup.usegis.org/#15-41821): **Frazier 2**, Frazier Park, near S End Dr and E End Dr
+- [41822](https://lookup.usegis.org/#15-41822): **Frazier 3**, Frazier Park, near Mount Pinos Way and Park View Trl
+- [41823](https://lookup.usegis.org/#15-41823): **Frazier 4**, Frazier Park, near Woodrow Way and San Carlos Trl
+- [41845](https://lookup.usegis.org/#15-41845): **Gale 1**, Frazier Park, near Jeep Trl and Frazier Mountain Park Rd
+- [41846](https://lookup.usegis.org/#15-41846): **Gale 2**, Lebec and Frazier Park, near Condor Trl and Manzanita Ct
+- [41853](https://lookup.usegis.org/#15-41853): **Garden 3**, Stebbins, near Seventh Standard Rd and Cannon St
+- [41854](https://lookup.usegis.org/#15-41854): **Gain**, Stebbins, near Coronado St W and Bussell Rd
+- [41858](https://lookup.usegis.org/#15-41858): **Garden 8**, Acari Rd, Swan Ln and Sidding Rd
+- [41875](https://lookup.usegis.org/#15-41875): **Garwood 1**, Garces Hwy, Pond Rd and Peterson Rd
+- [41909](https://lookup.usegis.org/#15-41909): **Grapevine 2**, Lebec, near Rising Canyon Rd and Tejon Ranch Lake
+- [41910](https://lookup.usegis.org/#15-41910): **Greeley 1**, Rosedale, near Stephanie St and Heath Rd
+- [41911](https://lookup.usegis.org/#15-41911): **Greeley 2**, Rosedale, near Kratzmeyer Rd and Superior Rd
+- [41913](https://lookup.usegis.org/#15-41913): **Greeley 3**, Rosedale, near Quintero Pl and San Marco Pl
+- [41914](https://lookup.usegis.org/#15-41914): **Greeley 4**, Rosedale, near Manor View Ct and Brookview Ct
+- [41915](https://lookup.usegis.org/#15-41915): **Greeley 5**, Rosedale, near Barton Ln and Rodriguez Rd
+- [41916](https://lookup.usegis.org/#15-41916): **Greeley 6**, Rosedale, near West Beltway and Shellie Marie Ave
+- [41917](https://lookup.usegis.org/#15-41917): **Greeley 7**, Rosedale, near Falling Creek Ave and Saddle Mountain Dr
+- [41918](https://lookup.usegis.org/#15-41918): **Greeley 8**, Rosedale, along Reina Rd and Leonard Alvarado Rd
+- [41932](https://lookup.usegis.org/#15-41932): **Gun**, Tulare Ave and Tulere Ave
+- [41933](https://lookup.usegis.org/#15-41933): **Gun Club 1**, Tulere Ave, Tulare Ave and Lerdo Hwy
+- [41934](https://lookup.usegis.org/#15-41934): **Gun Club 2**, Near I- 5
+- [41960](https://lookup.usegis.org/#15-41960): **Heath**, Rosedale, near Moon Ranch St and Black Hawk Ave
+- [41967](https://lookup.usegis.org/#15-41967): **Hinesley**, Rosedale, near Three Bars St and Prestonbrook Dr
+- [42000](https://lookup.usegis.org/#15-42000): **Jackson 0**, Mc Coy Ave, Gun Club Rd and Mc Kibben Rd
+- [42001](https://lookup.usegis.org/#15-42001): **Jackson 1**, McCoy Ave, Wedel Ave and Poso Dr
+- [42003](https://lookup.usegis.org/#15-42003): **Jackson 3**, Gun Club Rd, Frey Ave and Dresser Ave
+- [42217](https://lookup.usegis.org/#15-42217): **Lebec 3**, Hayride Rd, Gorman Post Rd and Tejon Pass Rd
+- [42218](https://lookup.usegis.org/#15-42218): **Lebec 4**, Lebec and Frazier Park, near Digier Rd and Temescal Dr
+- [42220](https://lookup.usegis.org/#15-42220): **Lebec 1**, Lebec, near Cuddy Canyon Rd and Ridge Route Dr
+- [42222](https://lookup.usegis.org/#15-42222): **Lebec 6**, Lebec, near Lebec Svc Rd
+- [42223](https://lookup.usegis.org/#15-42223): **Lebec 3**, Frazier Park, near Harriet Rd and Mount Pinos Way
+- [42260](https://lookup.usegis.org/#15-42260): **Lost Hills 0**, Lost Hills, near Universal St and Bruning Ave
+- [42261](https://lookup.usegis.org/#15-42261): **Lost Hills 1**, Lost Hills, near Dudley Ave and Orlando Ave
+- [42263](https://lookup.usegis.org/#15-42263): **Lost Hills 3**, Lost Hills, near Lawton St and Lawton Dr
+- [42268](https://lookup.usegis.org/#15-42268): **Lost Hills 8**, Lost Hills, near Lawton Dr and Warren St
+- [42278](https://lookup.usegis.org/#15-42278): **Madera 2**, N Palm Ave, Palm Ave and Fresno Ave
+- [42279](https://lookup.usegis.org/#15-42279): **Madera 3**, Griffith Ave, Wasco Ave and Jack Ave
+- [42287](https://lookup.usegis.org/#15-42287): **Mag 3**, Bridle Path Trl
+- [42390](https://lookup.usegis.org/#15-42390): **Maricopa**, Maricopa, near Hazelton St and Ruth St
+- [42391](https://lookup.usegis.org/#15-42391): **Maple 2**, Magnolia Ave, Los Angeles St and Leonard St
+- [42427](https://lookup.usegis.org/#15-42427): **Mettler 1**, Terraseria Ave, Wheeler Ridge Access Rd and Sabodan St
+- [42428](https://lookup.usegis.org/#15-42428): **Mettler 2**, Near Highway 166
+- [42429](https://lookup.usegis.org/#15-42429): **Mettler 3**, B Rd, Sabodan St and Sabodan Rd
+- [42430](https://lookup.usegis.org/#15-42430): **Mettler 4**, Sabodan Rd, Grapevine Rd E and Tejon Industrial Dr
+- [42432](https://lookup.usegis.org/#15-42432): **Mettler 6**, Grapevine Rd
+- [42433](https://lookup.usegis.org/#15-42433): **Mettler 7**, Coberly West Rd, Valpredo Rd and Highway 166
+- [42434](https://lookup.usegis.org/#15-42434): **Mettler 8**, Grapevine Rd and Grapevine Rd E
+- [42446](https://lookup.usegis.org/#15-42446): **Mini 9**, Mettler Frontage Rd W, Copus Rd and Coberly West Rd
+- [42447](https://lookup.usegis.org/#15-42447): **Mocal 1**, Derby Acres and Fellows, near Mocal Rd and Bill Kirby Rd
+- [42500](https://lookup.usegis.org/#15-42500): **Morris**, Morris Rd and Station Rd
+- [42510](https://lookup.usegis.org/#15-42510): **Munzer 1**, Kern River Canal Access Rd, Panama Ln and Highway 119
+- [42515](https://lookup.usegis.org/#15-42515): **Munzer 6**, Munzer Rd, Highway 43 and Olen Ave
+- [42517](https://lookup.usegis.org/#15-42517): **Munzer 8 - P**, Near Alondra Dr
+- [42521](https://lookup.usegis.org/#15-42521): **Munzer 11**, Rosedale, near Stockdale Hwy
+- [42522](https://lookup.usegis.org/#15-42522): **Munzer 12**, Rosedale
+- [42624](https://lookup.usegis.org/#15-42624): **Mc Kittrick 1**, McKittrick, near Reserve Rd and Addie Ave
+- [42625](https://lookup.usegis.org/#15-42625): **Mc Kittrick 2**, McKittrick, near Reward Rd and Reward Loop
+- [42626](https://lookup.usegis.org/#15-42626): **Mc Kittrick 3**, Near W Side Hwy
+- [42630](https://lookup.usegis.org/#15-42630): **Mc Nee 1**, Valley Acres and Dustin Acres, near Ricardo St and Airport Rd
+- [42633](https://lookup.usegis.org/#15-42633): **Mc Nee 3**, Tank Farm Rd, Elk Hills Rd and Valley West Rd
+- [42637](https://lookup.usegis.org/#15-42637): **Noriega**, Rosedale, near Wayne Lee Ct and Pams Way
+- [42638](https://lookup.usegis.org/#15-42638): **Norse**, Rosedale, near Carparzo Dr and Saint Clement Way
+- [42723](https://lookup.usegis.org/#15-42723): **Oilfield**, Elk Hills Rd and Skyline Rd
+- [42728](https://lookup.usegis.org/#15-42728): **Olen**, Enos Ln, Ironbark Rd and Union Rd
+- [42769](https://lookup.usegis.org/#15-42769): **Padre**, Pine Mountain Club, near Ironwood Dr and Sandalwood
+- [42780](https://lookup.usegis.org/#15-42780): **Paloma 1**, Connecting Slough, Copus Rd and Pieri Rd
+- [42783](https://lookup.usegis.org/#15-42783): **Paloma 3**, Old River Rd and Copus Rd
+- [42784](https://lookup.usegis.org/#15-42784): **Paloma 4**, Along I- 5
+- [42785](https://lookup.usegis.org/#15-42785): **Paloma 5**, Near I- 5
+- [42786](https://lookup.usegis.org/#15-42786): **Paloma 6**, Near Old River Rd
+- [42787](https://lookup.usegis.org/#15-42787): **Paloma 7**, Near Copus Rd
+- [42842](https://lookup.usegis.org/#15-42842): **Pine Mountain 1**, Pine Mountain Club, near Woodland Dr and Linden Dr
+- [42843](https://lookup.usegis.org/#15-42843): **Pine Mountain 2**, Pine Mountain Club, near Mil Potrero Frontage Rd and Mil Potrero Hwy
+- [42845](https://lookup.usegis.org/#15-42845): **Pinion Pines 1**, Pine Mountain Club, near Yellowstone Dr and Tirol Dr
+- [42846](https://lookup.usegis.org/#15-42846): **Pinion Pines 2**, Frazier Park and Pine Mountain Club, near Tecuya Mountain Rd and W End Dr
+- [42847](https://lookup.usegis.org/#15-42847): **Pinion Pines 3**, Lake of the Woods, near Mount Pinos Rd and Cuddy Valley Rd
+- [42860](https://lookup.usegis.org/#15-42860): **Preserve 3**, Station Rd, Tupman Rd and Adohr Rd
+- [42908](https://lookup.usegis.org/#15-42908): **Reward 3**, Along Highway 58 and McKittrick Hwy
+- [42909](https://lookup.usegis.org/#15-42909): **Reward 4**, Miraso and Buttonwillow Dr
+- [42920](https://lookup.usegis.org/#15-42920): **Reward 15**, Along Bellevue Rd
+- [42989](https://lookup.usegis.org/#15-42989): **Rio 2**, Along Seventh Standard Rd
+- [42991](https://lookup.usegis.org/#15-42991): **Rio 3**, Along Wasco Ave
+- [42995](https://lookup.usegis.org/#15-42995): **Rio 7**, Ada Rd, Fast Ct and Acari Rd
+- [42998](https://lookup.usegis.org/#15-42998): **Rio 8**, Along 7th Standard Rd
+- [43040](https://lookup.usegis.org/#15-43040): **Rosedale 140**, Rosedale, near Sunnybank Ave and Arabian Pinto St
+- [43041](https://lookup.usegis.org/#15-43041): **Rosedale 141**, Rosedale, near Greely Rd and Nord Ave
+- [43042](https://lookup.usegis.org/#15-43042): **Rosedale 142**, Rosedale, near San Simeon Ave and El Paso St
+- [43043](https://lookup.usegis.org/#15-43043): **Rosedale 3**, Rosedale and Bakersfield, near Cedar Creek Ave and Rosedale Ln
+- [43044](https://lookup.usegis.org/#15-43044): **Rosedale 4**, Allen Rd
+- [43048](https://lookup.usegis.org/#15-43048): **Rosedale 8**, Rosedale and Greenacres, near Piedmont Ave and Cactus Dr
+- [43049](https://lookup.usegis.org/#15-43049): **Rosedale 9**, Rosedale Ln and Noriega Rd
+- [43050](https://lookup.usegis.org/#15-43050): **Rosedale 10**, Rosedale, near Deerfield St and Willow Brook St
+- [43051](https://lookup.usegis.org/#15-43051): **Rosedale 11**, Rosedale and Bakersfield, near Rugger St and Rowland Ave
+- [43052](https://lookup.usegis.org/#15-43052): **Rosedale 12**, Rosedale, near Phairfield St and Mausbach Ave
+- [43053](https://lookup.usegis.org/#15-43053): **Rosedale 13**, Rosedale, near Jewetta Ave W and Greenhaven St
+- [43054](https://lookup.usegis.org/#15-43054): **Rosedale 14**, Rosedale, near Branch Creek St and Classen St
+- [43055](https://lookup.usegis.org/#15-43055): **Rosedale 15**, Rosedale, near Opus One Dr and Chateau Montelena Dr
+- [43057](https://lookup.usegis.org/#15-43057): **Rosedale 17**, Rosedale, near Susan Eileen Ave and Marty Ave
+- [43058](https://lookup.usegis.org/#15-43058): **Rosedale 18**, Rosedale, near Redwood Pass Dr and Redwood Springs Dr
+- [43059](https://lookup.usegis.org/#15-43059): **Rosedale 19**, Rosedale, near Stephenie St and Sammie Ave
+- [43060](https://lookup.usegis.org/#15-43060): **Rosedale 20**, Rosedale, near Klemer St and Tribute Way
+- [43061](https://lookup.usegis.org/#15-43061): **Rosedale 21**, Rosedale, near Flower Crest Ave and Harvest Crest Ave
+- [43062](https://lookup.usegis.org/#15-43062): **Ross 1**, Trask St
+- [43063](https://lookup.usegis.org/#15-43063): **Ross 2**, Bakersfield, near Kern River
+- [43080](https://lookup.usegis.org/#15-43080): **Sabodan**, S Sabodan St and Sabodan St
+- [43087](https://lookup.usegis.org/#15-43087): **Sandrini 2**, Sandrini Rd
+- [43088](https://lookup.usegis.org/#15-43088): **Santos**, 
+- [43101](https://lookup.usegis.org/#15-43101): **Shafter 8**, Shafter
+- [43170](https://lookup.usegis.org/#15-43170): **South Taft**, South Taft, near South St and Crystal St
+- [43171](https://lookup.usegis.org/#15-43171): **South Taft 1**, South Taft, near Pico St and Jamison Ln
+- [43172](https://lookup.usegis.org/#15-43172): **South Taft 2**, Taft, near Hovey Hills Rd and Oleson
+- [43173](https://lookup.usegis.org/#15-43173): **South Taft 3**, Taft, near Midoil Rd
+- [43174](https://lookup.usegis.org/#15-43174): **South Taft 4**, South Taft, near Buena Vista Pl and Lierly Ave
+- [43175](https://lookup.usegis.org/#15-43175): **South Taft 5**, South Taft, near A Ave and Pico St
+- [43290](https://lookup.usegis.org/#15-43290): **Stockdale 2**, Olde Stockdale, near Fairway Dr and Hume Ln
+- [43310](https://lookup.usegis.org/#15-43310): **Taft 1**, Taft, near Emmons Park Dr and W Ash St
+- [43311](https://lookup.usegis.org/#15-43311): **San Emdio 1**, Taft, near Irene St and San Emidio St
+- [43312](https://lookup.usegis.org/#15-43312): **San Emdio 2**, Taft, near N 10th St and 8th St
+- [43317](https://lookup.usegis.org/#15-43317): **Main**, Taft, near Kern and Main St
+- [43318](https://lookup.usegis.org/#15-43318): **North**, Taft, near Kristine St and Kristin St
+- [43319](https://lookup.usegis.org/#15-43319): **Midoil 1**, Taft, near Linda Rd and Midoil Rd
+- [43320](https://lookup.usegis.org/#15-43320): **Taft 2**, Taft, near Mallory Ct and Graydon Ave
+- [43321](https://lookup.usegis.org/#15-43321): **Taft 21**, Taft, near 25 Hill Rd and Vista Via Dr
+- [43322](https://lookup.usegis.org/#15-43322): **Taft 17**, Taft, near Grant Ter and Valley View St
+- [43323](https://lookup.usegis.org/#15-43323): **Taft 18**, Taft, along 25 Hill Rd
+- [43324](https://lookup.usegis.org/#15-43324): **Taft 19**, South Taft
+- [43329](https://lookup.usegis.org/#15-43329): **Taft 29**, Taft, near N 10th St
+- [43330](https://lookup.usegis.org/#15-43330): **Taft 3**, Taft, near Supply Row and Front St
+- [43331](https://lookup.usegis.org/#15-43331): **Taft 8**, Taft, near North St and Lucard St
+- [43332](https://lookup.usegis.org/#15-43332): **Taft 11**, Taft, near Woodrow St and Lucard St
+- [43333](https://lookup.usegis.org/#15-43333): **Taft 12**, Taft, near San Emidio St and Warren St
+- [43339](https://lookup.usegis.org/#15-43339): **Gardner**, Taft, near Petroleum Club Rd and Taft Correctional Institution
+- [43340](https://lookup.usegis.org/#15-43340): **Taft 4**, Taft, near Suzanne Ln and Woodrow St
+- [43341](https://lookup.usegis.org/#15-43341): **Taft 13**, Taft, near 3rd St
+- [43342](https://lookup.usegis.org/#15-43342): **Taft 14**, Taft, along Williams Way
+- [43348](https://lookup.usegis.org/#15-43348): **Taft 16**, 2nd St
+- [43349](https://lookup.usegis.org/#15-43349): **Taft 15**, Taft, near E Kern St and E Lucard St
+- [43350](https://lookup.usegis.org/#15-43350): **Taft 5**, Taft, near Gas Company Rd and Gardner Field Rd
+- [43351](https://lookup.usegis.org/#15-43351): **Taft 7**, Taft, near E Warren St and Williams Way
+- [43352](https://lookup.usegis.org/#15-43352): **Taft 6**, Taft, near Sierra St and Ranier Ave
+- [43353](https://lookup.usegis.org/#15-43353): **Taft 9**, Taft, near Wade Ave and Hillard St
+- [43355](https://lookup.usegis.org/#15-43355): **Taft 55**, Taft, near McKinley St and Alpine Ave
+- [43360](https://lookup.usegis.org/#15-43360): **Taft Heights 1**, Taft Heights, near Philippine St and Harding Ave
+- [43361](https://lookup.usegis.org/#15-43361): **Taft Heights 2**, Taft, near Sunset Ln and Pilgrim Ave
+- [43456](https://lookup.usegis.org/#15-43456): **Tule 1**, Kern River
+- [43460](https://lookup.usegis.org/#15-43460): **Tupman 2**, Tupman, near Skyline Rd and N Access Rd
+- [43461](https://lookup.usegis.org/#15-43461): **Tupman 3**, Tupman Rd
+- [43477](https://lookup.usegis.org/#15-43477): **Valpredo 1**, Mettler, near Stevens Dr and Benjie Way
+- [43479](https://lookup.usegis.org/#15-43479): **View**, Along Enos Ln and Union Rd
+- [43510](https://lookup.usegis.org/#15-43510): **Wasco 1**, Wasco, near N Palm Ave and Bettis Ave
+- [43512](https://lookup.usegis.org/#15-43512): **Wasco 24**, Wasco, near E St and 10th Pl
+- [43513](https://lookup.usegis.org/#15-43513): **Wasco 25**, Wasco, near Margalo St and Persimmon St
+- [43514](https://lookup.usegis.org/#15-43514): **Wasco 26**, Wasco, near 10th St
+- [43520](https://lookup.usegis.org/#15-43520): **Wasco 2**, Wasco, near N Griffith Ave and Barker Pl
+- [43530](https://lookup.usegis.org/#15-43530): **Wasco 3**, Wasco, near Birch Ave and Poplar Ave
+- [43540](https://lookup.usegis.org/#15-43540): **Wasco 4**, Wasco, near Sunset St and Via Barcelona Ct
+- [43550](https://lookup.usegis.org/#15-43550): **Wasco 5**, Wasco, near J St and Circle Dr E
+- [43557](https://lookup.usegis.org/#15-43557): **War**, Wasco, near 11th St and Douglas Ct
+- [43558](https://lookup.usegis.org/#15-43558): **Warlock**, Wasco, near Gaston St and Stephen Ct
+- [43559](https://lookup.usegis.org/#15-43559): **Warsaw**, Wasco, near G St and 13th St
+- [43560](https://lookup.usegis.org/#15-43560): **Wasco 6**, Wasco, near Highway 43 and Primrose Ct
+- [43561](https://lookup.usegis.org/#15-43561): **Wasco 7**, Wasco, near Mondavi Ct and Grape Vine Ln
+- [43562](https://lookup.usegis.org/#15-43562): **Wasco 8**, Wasco, near Valley Rose Pkwy and Augusta Manor Dr
+- [43563](https://lookup.usegis.org/#15-43563): **Wasco 9**, Wasco, near San Ardo St and Bautista
+- [43564](https://lookup.usegis.org/#15-43564): **Wasco 10**, Wasco, near Poso Ave and Poso Dr
+- [43566](https://lookup.usegis.org/#15-43566): **Wasco 11**, Wasco, near J St
+- [43567](https://lookup.usegis.org/#15-43567): **Wasco 12**, Wasco, near Broadway and 13th St
+- [43568](https://lookup.usegis.org/#15-43568): **Wasco 13**, Wasco, near Unimproved Private Road Prrd and Unamed Unimproved Agr Rd Prrd
+- [43569](https://lookup.usegis.org/#15-43569): **Wasco 69**, Wasco, near 6th Pl and Cedar Ave
+- [43570](https://lookup.usegis.org/#15-43570): **Wasco 15**, Wasco, near N Griffith Ave and Adams St
+- [43571](https://lookup.usegis.org/#15-43571): **Wasco 16**, Wasco, near Oak Ave and 11th St
+- [43572](https://lookup.usegis.org/#15-43572): **Wasco 17**, Wasco, near Annin Ave and N F St
+- [43573](https://lookup.usegis.org/#15-43573): **Wasco 18**, Wasco, near San Clemente Ave and Laguna Niguel Ave
+- [43574](https://lookup.usegis.org/#15-43574): **Wasco 19**, Wasco, near 7th St and Sycamore St
+- [43575](https://lookup.usegis.org/#15-43575): **Wasco 20**, Wasco
+- [43576](https://lookup.usegis.org/#15-43576): **Wasco 21**, Wasco, near Shamrock Ct and Greenbrier Ct
+- [43577](https://lookup.usegis.org/#15-43577): **Wasco 22**, Wasco, near Bay Meadows Dr and Cherrytree Way
+- [43578](https://lookup.usegis.org/#15-43578): **Wally**, Rosedale, near Apachia Ave and Brimhall Rd
+- [43579](https://lookup.usegis.org/#15-43579): **Wegis**, Rosedale, near Greeley Rd and Flute Ave
+- [43580](https://lookup.usegis.org/#15-43580): **Wentz**, Rosedale, near Wegis Ave and Amy Ave
+- [43581](https://lookup.usegis.org/#15-43581): **Westdale 1**, Rosedale, near Longreach Dr and Westdale Dr
+- [43583](https://lookup.usegis.org/#15-43583): **Starla**, Spring Crossing Dr, Oak Run Ct and Stone River Ct
+- [43643](https://lookup.usegis.org/#15-43643): **Wolf**, Stockdale Hwy, Bellevue Rd and Adohr Rd
+- [44099](https://lookup.usegis.org/#15-44099): **Bake 4099**, Bakersfield, along Stockdale Hwy
+- [44100](https://lookup.usegis.org/#15-44100): **Bake 4100**, Bakersfield, near Cormier Dr and Rose Petal St
+- [44101](https://lookup.usegis.org/#15-44101): **Bake 4101**, Bakersfield, near Summer Creek Rd and Bridlewood Ln
+- [44102](https://lookup.usegis.org/#15-44102): **Bake 4102**, Bakersfield, near Windsor Park Dr and Loughton Ave
+- [44103](https://lookup.usegis.org/#15-44103): **Bake 4103**, Bakersfield, near Hollyhill Dr and Bloomfield Dr
+- [44104](https://lookup.usegis.org/#15-44104): **Bake 4104**, Bakersfield, near Merriweather Dr and Sherborne Ave
+- [44105](https://lookup.usegis.org/#15-44105): **Bake 4105**, Bakersfield, near Vista del Luna Dr and Vista Bonita Dr
+- [44106](https://lookup.usegis.org/#15-44106): **Bake 4106**, Bakersfield, near Calatrava Dr and Blanket Flower Dr
+- [44107](https://lookup.usegis.org/#15-44107): **Bake 4107**, Bakersfield, near Crown Crest Dr and Thornwood Dr
+- [44108](https://lookup.usegis.org/#15-44108): **Bake 4108**, Bakersfield, near Woodson Bridge Dr and Riverfront Park Dr
+- [44109](https://lookup.usegis.org/#15-44109): **Bake 4109**, Bakersfield, near Stockdale Hwy
+- [44110](https://lookup.usegis.org/#15-44110): **Bake 4110**, Bakersfield, near Mira Sol Dr and Sablewood Dr
+- [44111](https://lookup.usegis.org/#15-44111): **Bake 4111**, Bakersfield, near Highgate Park Blvd and Barbon Beck Ave
+- [44112](https://lookup.usegis.org/#15-44112): **Bake 4112**, Bakersfield, near Andretti Ave and Reina Rd
+- [44113](https://lookup.usegis.org/#15-44113): **Bake 4113**, Bakersfield, near Pyramid Peak Dr and Starlight Peak Dr
+- [44114](https://lookup.usegis.org/#15-44114): **Bake 4114**, Bakersfield, near Patrick Henry Dr and Leigh River St
+- [44115](https://lookup.usegis.org/#15-44115): **Bake 4115**, Bakersfield, near Laramie Peak Dr and Rancho Cordova St
+- [44116](https://lookup.usegis.org/#15-44116): **Bake 4116**, Bakersfield, near S Central Valley Hwy
+- [44117](https://lookup.usegis.org/#15-44117): **Bake 4117**, Bakersfield, near Grizzly St and Sterling Silver St
+- [44118](https://lookup.usegis.org/#15-44118): **Bake 4118**, Bakersfield and Rosedale, near Reina Rd and Leonard Alvarado Rd
+- [44120](https://lookup.usegis.org/#15-44120): **Bake 4120**, Bakersfield, near Sunninghill Ave and Hannah Lyn Ave
+- [44121](https://lookup.usegis.org/#15-44121): **Bake 4121**, Bakersfield, near Hanover Cir and Ouray Way
+- [44122](https://lookup.usegis.org/#15-44122): **Bake 4122**, Bakersfield, along Westdale Dr
+- [44123](https://lookup.usegis.org/#15-44123): **Bake 4123**, Bakersfield, near Muirlands Pkwy and Loden Dr
+- [44124](https://lookup.usegis.org/#15-44124): **Bake 4124**, Bakersfield, near Kern River
+- [44125](https://lookup.usegis.org/#15-44125): **Bake 4125**, Bakersfield, near Central Coast St and Merlot Cellars Dr
+- [44126](https://lookup.usegis.org/#15-44126): **Bake 4126**, Bakersfield
+- [44127](https://lookup.usegis.org/#15-44127): **Bake 4127**, Bakersfield and Rosedale, near Monarch Palm Ave and Hinault Dr
+- [44128](https://lookup.usegis.org/#15-44128): **Bake 4128**, Bakersfield, near Holt Rinehart Ave and McGraw Hill Dr
+- [44129](https://lookup.usegis.org/#15-44129): **Bake 4129**, Bakersfield, near Panama Ln and Tungsten St
+- [44130](https://lookup.usegis.org/#15-44130): **Bake 4130**, Bakersfield, near Oakley St and Tiverton Dr
+- [44132](https://lookup.usegis.org/#15-44132): **Bake 4132**, Bakersfield, near Winger St and Lamberton St
+- [44134](https://lookup.usegis.org/#15-44134): **Bake 4134**, Bakersfield, near Young St and Carnegie Hall Ln
+- [44135](https://lookup.usegis.org/#15-44135): **Bake 4135**, Bakersfield, near Brookline Ln and Waterford St
+- [44136](https://lookup.usegis.org/#15-44136): **Bake 4136**, Bakersfield, near Jenkins Rd and Sablewood Dr
+- [44137](https://lookup.usegis.org/#15-44137): **Bake 4137**, Bakersfield, near Claudia Autumn Dr and Solecita Way
+- [44138](https://lookup.usegis.org/#15-44138): **Bake 4138**, Bakersfield, near French Park Ln and San Juan Ave
+- [44139](https://lookup.usegis.org/#15-44139): **Bake 4139**, Bakersfield, near Mc Innes Bl and McInnes Blvd
+- [44140](https://lookup.usegis.org/#15-44140): **Bake 4140**, Bakersfield, near Kern River
+- [44141](https://lookup.usegis.org/#15-44141): **Bake 4141**, Bakersfield, near Wegis Ave
+- [44142](https://lookup.usegis.org/#15-44142): **Bake 4142**, Bakersfield, near Arden Villa Dr and Villa Bella Ln
+- [44143](https://lookup.usegis.org/#15-44143): **Bake 4143**, Bakersfield, near Catarata St and Sangrado Dr
+- [44144](https://lookup.usegis.org/#15-44144): **Bake 4144**, Bakersfield, near Sunset Ranch Dr and Pleasant Valley Dr
+- [44145](https://lookup.usegis.org/#15-44145): **Bake 4145**, Bakersfield, near Peninsula Park Dr and River Park Way
+- [44146](https://lookup.usegis.org/#15-44146): **Bake 4146**, Bakersfield, near Ming Ave and Elbury Ave
+- [44147](https://lookup.usegis.org/#15-44147): **Bake 4147**, Bakersfield, near Bolthouse Dr and Park Square Dr
+- [44148](https://lookup.usegis.org/#15-44148): **Bake 4148**, Bakersfield, near Steinbeck Ln and Hoxie Ct
+- [44149](https://lookup.usegis.org/#15-44149): **Bake 4149**, Bakersfield, near S Allen Rd
+- [50020](https://lookup.usegis.org/#15-50020): **Adobe 1**, Rexland Acres and Bakersfield, near Sperry St and Kirk St
+- [50025](https://lookup.usegis.org/#15-50025): **Adobe 6**, Cottonwood Rd
+- [50030](https://lookup.usegis.org/#15-50030): **Adobe 2**, Rexland Acres and Bakersfield, near Malibar Ave and Buckley Ave
+- [50032](https://lookup.usegis.org/#15-50032): **Adobe 4**, E Pacheco Rd
+- [50180](https://lookup.usegis.org/#15-50180): **Arvin 1**, Arvin, near N Walnut St and Packard Dr
+- [50184](https://lookup.usegis.org/#15-50184): **Arvin 11**, Arvin, near Malovich Rd
+- [50186](https://lookup.usegis.org/#15-50186): **Arvin 13**, Arvin, near N Hill St and Plumtree Dr
+- [50187](https://lookup.usegis.org/#15-50187): **Arvin 14**, Arvin, near Schipper Ave and Schipper St
+- [50188](https://lookup.usegis.org/#15-50188): **Arvin 15**, Arvin, near Blue Loop Rd and Las Cantas Ave
+- [50190](https://lookup.usegis.org/#15-50190): **Arvin 2**, Arvin, near Shane Ct and Santa Rosa St
+- [50191](https://lookup.usegis.org/#15-50191): **Pixie 1**, Arvin, near Tejon Hwy and Tucker St
+- [50192](https://lookup.usegis.org/#15-50192): **Pixie 2**, Arvin, near Cll Orlando and Chula Vista Ave
+- [50200](https://lookup.usegis.org/#15-50200): **Arvin 3**, Arvin, near Olson Way and Langford Ave
+- [50209](https://lookup.usegis.org/#15-50209): **Towerline 2**, Arvin, near Tower Line Rd
+- [50210](https://lookup.usegis.org/#15-50210): **Arvin 4**, Arvin, near Hood St and Haven Dr
+- [50211](https://lookup.usegis.org/#15-50211): **Arvin 5**, Arvin, near La Lila Ave and La Rosa Ave
+- [50212](https://lookup.usegis.org/#15-50212): **Arvin 6**, Arvin, near Potato Rd and Malovich Rd
+- [50216](https://lookup.usegis.org/#15-50216): **Arvin 8**, Arvin, near Trino Ave and Madeline Way
+- [50217](https://lookup.usegis.org/#15-50217): **Arvin 9**, Arvin, along Millux Rd and El Camino Real
+- [50218](https://lookup.usegis.org/#15-50218): **Arvin 10**, Arvin, near Millux Rd
+- [50220](https://lookup.usegis.org/#15-50220): **Baker 1**, Cottonwood and Casa Loma, near Cheatham Ave and Cottonwood Rd
+- [50501](https://lookup.usegis.org/#15-50501): **Bake 501**, Bakersfield, near Lake St and Niles St Acc Rd
+- [50502](https://lookup.usegis.org/#15-50502): **Bake 502**, Bakersfield, near Oregon St and Miller St
+- [50503](https://lookup.usegis.org/#15-50503): **Bake 503**, Bakersfield, near Pacific St and Niles St
+- [50504](https://lookup.usegis.org/#15-50504): **Bake 504**, Bakersfield, near Beale Ave and Grace St
+- [50505](https://lookup.usegis.org/#15-50505): **Bake 505**, Bakersfield and La Cresta, near Bernard St and Alta Vista Dr
+- [50506](https://lookup.usegis.org/#15-50506): **Bake 506**, Bakersfield, near Lake St and Jackson St
+- [50507](https://lookup.usegis.org/#15-50507): **Bake 507**, Bakersfield, near E Truxtun Ave and Sumner St
+- [50508](https://lookup.usegis.org/#15-50508): **Bake 508**, Bakersfield, near Dolores St and Eureka St
+- [50509](https://lookup.usegis.org/#15-50509): **Bake 509**, Bakersfield, near S Williams St and Clarendon St
+- [50510](https://lookup.usegis.org/#15-50510): **Bake 510**, Bakersfield, near Dr Martin Luther King Jr Blvd and Murdock St
+- [50511](https://lookup.usegis.org/#15-50511): **Bake 511**, Bakersfield, near E 3rd St and Kincaid St
+- [50512](https://lookup.usegis.org/#15-50512): **Bake 512**, Bakersfield, near Liggett St and E 4th St
+- [50513](https://lookup.usegis.org/#15-50513): **Bake 513**, Bakersfield, near 14th St and California Ave
+- [50514](https://lookup.usegis.org/#15-50514): **Bake 514**, Bakersfield, near Cll de Los Ninos and Cll de Oro
+- [50515](https://lookup.usegis.org/#15-50515): **Bake 515**, Bakersfield, near Wilkins St and Clyde St
+- [50516](https://lookup.usegis.org/#15-50516): **Bake 516**, Bakersfield, near 27th St and 26th St
+- [50517](https://lookup.usegis.org/#15-50517): **Bake 517**, Bakersfield, near Encina St and F St
+- [50518](https://lookup.usegis.org/#15-50518): **Bake 518**, Bakersfield, near Candace Ave and Hammond Way
+- [50519](https://lookup.usegis.org/#15-50519): **Bake 519**, Bakersfield, near Sillect Ave and Mulberry Dr
+- [50520](https://lookup.usegis.org/#15-50520): **Bake 520**, Bakersfield, near Myrtle St and Spruce St
+- [50521](https://lookup.usegis.org/#15-50521): **Bake 521**, Bakersfield, near Pine St and 21st St
+- [50522](https://lookup.usegis.org/#15-50522): **Bake 522**, Bakersfield, near 26th St and Highway 204
+- [50523](https://lookup.usegis.org/#15-50523): **Bake 523**, Bakersfield, near Truxtun Ave and L St
+- [50524](https://lookup.usegis.org/#15-50524): **Bake 524**, Bakersfield, near Pershing St and T St
+- [50525](https://lookup.usegis.org/#15-50525): **Bake 525**, Bakersfield, near 6th St and P St
+- [50527](https://lookup.usegis.org/#15-50527): **Bake 527**, Bakersfield, near Eye St and 21st St
+- [50528](https://lookup.usegis.org/#15-50528): **Bake 528**, Bakersfield, near 11th St and N St
+- [50529](https://lookup.usegis.org/#15-50529): **Bake 529**, Bakersfield
+- [50530](https://lookup.usegis.org/#15-50530): **Bake 530**, Bakersfield, near Kingscross Ave and Aussie Ave
+- [50531](https://lookup.usegis.org/#15-50531): **Bake 531**, Bakersfield, near F St and E St
+- [50532](https://lookup.usegis.org/#15-50532): **Bake 532**, Bakersfield, near Donna Ave and V St
+- [50533](https://lookup.usegis.org/#15-50533): **Bake 533**, Bakersfield, near Chester Pl and L St
+- [50535](https://lookup.usegis.org/#15-50535): **Bake 535**, Bakersfield, near Workman St and Zephyr Rd
+- [50536](https://lookup.usegis.org/#15-50536): **Bake 536**, Bakersfield, near Zermatt St and Engelberg Dr
+- [50538](https://lookup.usegis.org/#15-50538): **Bake 538**, Bakersfield, near Arkwood St and Lazy River Ln
+- [50540](https://lookup.usegis.org/#15-50540): **Bake 540**, Bakersfield, near Fig St and Berneta Ave
+- [50541](https://lookup.usegis.org/#15-50541): **Bake 541**, Bakersfield, near Ferry St and Maitland Dr
+- [50542](https://lookup.usegis.org/#15-50542): **Bake 542**, Bakersfield and Rexland Acres, near Hartlepool Ave and Warwickshire Ave
+- [50543](https://lookup.usegis.org/#15-50543): **Bake 543**, Bakersfield, along S P St and Amador Ave
+- [50544](https://lookup.usegis.org/#15-50544): **Bake 544**, Bakersfield, near Hayden Hill St and Quartz Hill Rd
+- [50545](https://lookup.usegis.org/#15-50545): **Bake 545**, Bakersfield, near Canyon Creek Dr and Matson Hill St
+- [50546](https://lookup.usegis.org/#15-50546): **Bake 546**, Bakersfield, near E Panama Rd
+- [50547](https://lookup.usegis.org/#15-50547): **Bake 547**, Bakersfield, near S O St
+- [50548](https://lookup.usegis.org/#15-50548): **Bake 548**, Bakersfield, near Dore Dr and Geneva Ave
+- [50550](https://lookup.usegis.org/#15-50550): **Bake 550**, Bakersfield, near Eye St and H St
+- [50551](https://lookup.usegis.org/#15-50551): **Bake 551**, Bakersfield, near Reynosa Ave and Betty St
+- [50553](https://lookup.usegis.org/#15-50553): **Bake 553**, Bakersfield, near Olenarnold Ave and Englefield Dr
+- [50555](https://lookup.usegis.org/#15-50555): **Bake 555**, Bakersfield, near Hosking Ave
+- [50557](https://lookup.usegis.org/#15-50557): **Bake 557**, Bakersfield, near Columbus St and Height St
+- [50560](https://lookup.usegis.org/#15-50560): **Bake 560**, Bakersfield, near Old Yard Dr and Watts Dr
+- [50561](https://lookup.usegis.org/#15-50561): **Bake 561**, Bakersfield, near Madan St and Symphony St
+- [50562](https://lookup.usegis.org/#15-50562): **Bake 562**, Bakersfield, near R St and S St
+- [50563](https://lookup.usegis.org/#15-50563): **Bake 563**, Bakersfield, near S Fairfax Rd and Criterion Dr
+- [50565](https://lookup.usegis.org/#15-50565): **Bake 565**, Bakersfield, near S Oswell St and Hermosa Rd
+- [50566](https://lookup.usegis.org/#15-50566): **Bake 566**, Bakersfield, near Floral Dr
+- [50567](https://lookup.usegis.org/#15-50567): **Bake 567**, Bakersfield, near Washington St
+- [50568](https://lookup.usegis.org/#15-50568): **Bake 568**, Bakersfield, near S Tulare St and Wallace St
+- [50572](https://lookup.usegis.org/#15-50572): **Bake 572**, Bakersfield, near Michelaine Ave and Leslie Ln
+- [50573](https://lookup.usegis.org/#15-50573): **Bake 573**, Bakersfield, near S Mount Vernon Ave and Gateway Ave
+- [50576](https://lookup.usegis.org/#15-50576): **Bake 576**, Bakersfield and Fairfax, near Tyner Ln and San Mateo Dr
+- [50578](https://lookup.usegis.org/#15-50578): **Bake 578**, Bakersfield, near Casa Grande St and Casino St
+- [50579](https://lookup.usegis.org/#15-50579): **Bake 579**, Bakersfield, near Madison Ave and E Planz Rd
+- [50580](https://lookup.usegis.org/#15-50580): **Bake 580**, Bakersfield, near S Sterling Rd
+- [50582](https://lookup.usegis.org/#15-50582): **Bake 582**, Bakersfield, near Hale St and E Planz Rd
+- [50583](https://lookup.usegis.org/#15-50583): **Bake 583**, Bakersfield, near Lake St and Niles Pl
+- [50585](https://lookup.usegis.org/#15-50585): **Bake 585**, Bakersfield, near 24th St and 22nd St
+- [50586](https://lookup.usegis.org/#15-50586): **Bake 586**, Bakersfield and Cottonwood, near S Milham Dr and E Terrace Way
+- [50589](https://lookup.usegis.org/#15-50589): **Bake 589**, Bakersfield, along Monticello Ave and Powell Ln
+- [50593](https://lookup.usegis.org/#15-50593): **Bake 593**, Bakersfield, near 16th St and Campus Way
+- [50597](https://lookup.usegis.org/#15-50597): **Bake 597**, Bakersfield, near State Hwy 178 Rmp and Alta Vista Dr
+- [50700](https://lookup.usegis.org/#15-50700): **Bake 700**, Bakersfield
+- [50701](https://lookup.usegis.org/#15-50701): **Bake 701**, Bakersfield, near 23rd St Frontage Rd and 23rd St
+- [50702](https://lookup.usegis.org/#15-50702): **Bake 702**, Bakersfield, near Count Fleet Way and Pleasantly Perfect Ave
+- [50703](https://lookup.usegis.org/#15-50703): **Bake 703**, Bakersfield, near Shannon Dr
+- [50704](https://lookup.usegis.org/#15-50704): **Bake 704**, Along Astoria Ave
+- [50705](https://lookup.usegis.org/#15-50705): **Bake 705**, Bakersfield, near E Pacheco Rd
+- [50707](https://lookup.usegis.org/#15-50707): **Bake 707**, Bakersfield, near New Zealand Dr and Bora Bora Ln
+- [50708](https://lookup.usegis.org/#15-50708): **Bake 708**, Bakersfield and Cottonwood, near Citadel
+- [50709](https://lookup.usegis.org/#15-50709): **Bake 709**, Bakersfield, near Corregidora Ave and Salazar Ave
+- [50711](https://lookup.usegis.org/#15-50711): **Bake 711**, Bakersfield, along E Panama Ln
+- [50712](https://lookup.usegis.org/#15-50712): **Bake 712**, Bakersfield, along Panama Ln and E Panama Ln
+- [50713](https://lookup.usegis.org/#15-50713): **Bake 713**, Bakersfield, near Fort Denison Ave and Welch Ave
+- [50714](https://lookup.usegis.org/#15-50714): **Bake 714**, Highway 99
+- [50715](https://lookup.usegis.org/#15-50715): **Bake 715**, Bakersfield, near Acoma St and Bannock St
+- [50716](https://lookup.usegis.org/#15-50716): **Bake 716**, Bakersfield, near S Union Ave
+- [50717](https://lookup.usegis.org/#15-50717): **Bake 717**, Bakersfield, near Scarletfire Dr and Calderwood Ln
+- [50718](https://lookup.usegis.org/#15-50718): **Bake 718**, Bakersfield, along Marvin St
+- [50719](https://lookup.usegis.org/#15-50719): **Bake 719**, Along Marvin St
+- [50720](https://lookup.usegis.org/#15-50720): **Bake 720**, E Hosking Ave and Smarty Jones Way
+- [50721](https://lookup.usegis.org/#15-50721): **Bake 721**, Bakersfield, near S Union Ave
+- [50723](https://lookup.usegis.org/#15-50723): **Bake 723**, Bakersfield, along S H St and McKee Rd
+- [50724](https://lookup.usegis.org/#15-50724): **Bake 724**, Bakersfield, near Melwood St and Nina St
+- [50726](https://lookup.usegis.org/#15-50726): **Bake 726**, Bakersfield and Greenfield, near Carlsbad Cir and La Jolla St
+- [50727](https://lookup.usegis.org/#15-50727): **Bake 727**, Bakersfield, near Ridge Rd and Cam Real
+- [50728](https://lookup.usegis.org/#15-50728): **Bake 728**, Bakersfield, along Taft Hwy
+- [50729](https://lookup.usegis.org/#15-50729): **Bake 729**, Bakersfield, near Roosevelt St and Brundage Ln
+- [50730](https://lookup.usegis.org/#15-50730): **Bake 730**, Bakersfield, along Shamrock Way
+- [50731](https://lookup.usegis.org/#15-50731): **Bake 731**, Bakersfield, near White Ln and Palmacia Dr
+- [50732](https://lookup.usegis.org/#15-50732): **Bake 732**, Bakersfield, near Kingsley Ln and Talisman Dr
+- [50733](https://lookup.usegis.org/#15-50733): **Bake 733**, Bakersfield, near Lantados St and Deanna Way
+- [50734](https://lookup.usegis.org/#15-50734): **Bake 734**, Bakersfield, near Doresta Dr and S Olive St
+- [50735](https://lookup.usegis.org/#15-50735): **Bake 735**, Bakersfield, near Santa Cruz St and Brunswick St
+- [50736](https://lookup.usegis.org/#15-50736): **Bake 736**, Bakersfield and Benton Park, near Loustalot Ln and Haybert Ct
+- [50739](https://lookup.usegis.org/#15-50739): **Bake 739**, Bakersfield, near El Sereno Dr and El Toro Dr
+- [50741](https://lookup.usegis.org/#15-50741): **Bake 741**, Bakersfield, near Camp St and Midas St
+- [50742](https://lookup.usegis.org/#15-50742): **Bake 742**, Bakersfield, near Greenfield Junior High School and Jonah St
+- [50743](https://lookup.usegis.org/#15-50743): **Bake 743**, Bakersfield, near San Vicente Dr and Monitor St
+- [50744](https://lookup.usegis.org/#15-50744): **Bake 744**, Bakersfield, near O Neill Ave and Kyner Ave
+- [50747](https://lookup.usegis.org/#15-50747): **Bake 747**, Bakersfield
+- [50748](https://lookup.usegis.org/#15-50748): **Bake 748**, Bakersfield, near California Ave and Eye St
+- [50749](https://lookup.usegis.org/#15-50749): **Bake 749**, Bakersfield, near Eye St and Brundage Ln
+- [50750](https://lookup.usegis.org/#15-50750): **Bake 750**, Bakersfield, near Holtby Rd and Palm St
+- [50751](https://lookup.usegis.org/#15-50751): **Bake 751**, Bakersfield, near Forrest St and Blanche St
+- [50752](https://lookup.usegis.org/#15-50752): **Bake 752**, Bakersfield, near Brundage Ln and Oakbank Rd
+- [50753](https://lookup.usegis.org/#15-50753): **Bake 753**, Bakersfield, near Palm St and Bank St
+- [50759](https://lookup.usegis.org/#15-50759): **Bake 759**, Bakersfield, near El Prado Dr and Belle Ter
+- [50762](https://lookup.usegis.org/#15-50762): **Bake 762**, Bakersfield
+- [50763](https://lookup.usegis.org/#15-50763): **Bake 763**, Bakersfield
+- [50764](https://lookup.usegis.org/#15-50764): **Bake 764**, Bakersfield, near Taft Hwy
+- [50765](https://lookup.usegis.org/#15-50765): **Bake 765**, Bakersfield, near Chester Ln and Park Way
+- [50771](https://lookup.usegis.org/#15-50771): **Bake 771**, Bakersfield, near Holtby Rd and Dracena St
+- [50774](https://lookup.usegis.org/#15-50774): **Bake 774**, Bakersfield, near S Union Ave
+- [50778](https://lookup.usegis.org/#15-50778): **Bake 778**, Bakersfield, near Clipper Hills Dr and Big Bear St
+- [50779](https://lookup.usegis.org/#15-50779): **Bake 779**, Bakersfield, near Trabuco Canyon Dr and El Palacio Dr
+- [50780](https://lookup.usegis.org/#15-50780): **Bake 780**, Bakersfield, near Via Lucca and Eubanks Ave
+- [50781](https://lookup.usegis.org/#15-50781): **Bake 781**, Bakersfield, near Tierra Abierta Dr and Baja Dr
+- [50783](https://lookup.usegis.org/#15-50783): **Bake 783**, Bakersfield, near Canaveral Dr and Blanco Dr
+- [50784](https://lookup.usegis.org/#15-50784): **Bake 784**, Bakersfield
+- [50786](https://lookup.usegis.org/#15-50786): **Bake 786**, Bakersfield, near Crescent School Dr
+- [50788](https://lookup.usegis.org/#15-50788): **Bake 788**, Bakersfield
+- [50789](https://lookup.usegis.org/#15-50789): **Bake 789**, Bakersfield, near W Sumner St
+- [50790](https://lookup.usegis.org/#15-50790): **Bake 790**, Bakersfield, near Dobrusky Dr and Brundage Ln
+- [50791](https://lookup.usegis.org/#15-50791): **Bake 791**, Bakersfield, near Golden State Jr High School and S P St
+- [50796](https://lookup.usegis.org/#15-50796): **Bake 796**, Bakersfield, near Chimayo St and La Posta St
+- [51180](https://lookup.usegis.org/#15-51180): **Berneta**, Casa Loma, near Dawn St and Amador Ave
+- [51188](https://lookup.usegis.org/#15-51188): **Blossom 2**, Along E Pacheco Rd
+- [51226](https://lookup.usegis.org/#15-51226): **Burke 6**, Greenfield, near Stable Ave and Barton St
+- [51227](https://lookup.usegis.org/#15-51227): **Burke 7**, Greenfield, near Stub Oak Ave and Mornington Ave
+- [51228](https://lookup.usegis.org/#15-51228): **Burke 8**, Greenfield, near Hudson Dr and Helen Way
+- [51229](https://lookup.usegis.org/#15-51229): **Burke 9**, Greenfield, near Chevalier Rd
+- [51238](https://lookup.usegis.org/#15-51238): **Burke 17**, Greenfield, along Chevalier Rd
+- [51293](https://lookup.usegis.org/#15-51293): **Canal 1**, E Panama Ln, Mountain View Rd and Byland Abbey Ln
+- [51294](https://lookup.usegis.org/#15-51294): **Canal 2**, Lamont, near Standish Dr and Mayflower Dr
+- [51295](https://lookup.usegis.org/#15-51295): **Canal 3**, Lamont, near Sherman Rd and Cameo Rd
+- [51296](https://lookup.usegis.org/#15-51296): **Canal 4**, Habecker Rd and East Side Cnl
+- [51298](https://lookup.usegis.org/#15-51298): **Canal 6**, Fuller Acres, near Fuller Dr and Farmers Ln
+- [51299](https://lookup.usegis.org/#15-51299): **Canal 7**, East Side Cnl
+- [51313](https://lookup.usegis.org/#15-51313): **Casaloma 3**, Casa Loma, near Lomita Dr and Del Mar Dr
+- [51330](https://lookup.usegis.org/#15-51330): **Castro**, Bakersfield, near S H St
+- [51331](https://lookup.usegis.org/#15-51331): **Castro 1**, Benton Park and Bakersfield, near S Oleander Ave and S F St
+- [51332](https://lookup.usegis.org/#15-51332): **Castro 2**, Benton Park and Bakersfield, near Stephens Dr and Cleveland Way
+- [51333](https://lookup.usegis.org/#15-51333): **Castro 3**, Benton Park and Bakersfield, near Terry St and Robbin Rd
+- [51334](https://lookup.usegis.org/#15-51334): **Castro 4**, Benton Park, near Baldwin Rd and Rose Marie Dr
+- [51490](https://lookup.usegis.org/#15-51490): **Comanche 1**, Herring Rd, Vineland Rd and Creekside Dr
+- [51492](https://lookup.usegis.org/#15-51492): **Comanche 2**, Arvin, near Sycamore Rd and N Rancho Dr
+- [51493](https://lookup.usegis.org/#15-51493): **Comanche 3**, Burkett Blvd, Kenmar Ln and Malaga Rd
+- [51503](https://lookup.usegis.org/#15-51503): **Cottonwood 1**, Bruno St, Caminos St and E Mc Kee Rd
+- [51505](https://lookup.usegis.org/#15-51505): **Cottonwood 3**, Near Cottonwood Rd
+- [51679](https://lookup.usegis.org/#15-51679): **Dig**, Panama Rd, N Comanche Dr and Bear Mountain Winery Rd
+- [51680](https://lookup.usegis.org/#15-51680): **Under**, Di Giorgio, near Buena Vista Blvd and Tejon Hwy
+- [51681](https://lookup.usegis.org/#15-51681): **Ground**, Russell St and Campus Dr
+- [51690](https://lookup.usegis.org/#15-51690): **Drury**, East Bakersfield and La Cresta, near Miller St and Gage St
+- [51704](https://lookup.usegis.org/#15-51704): **Earp**, Doney St
+- [51715](https://lookup.usegis.org/#15-51715): **Edison 1**, Edison, near Pepper Dr and Jacober Ave
+- [51726](https://lookup.usegis.org/#15-51726): **Fairfax**, Di Miller Dr, Rooster Dr and Manwell Blvd
+- [51727](https://lookup.usegis.org/#15-51727): **Fairfax 1**, Fairfax, near Halleluiah St and Sammons Ave
+- [51728](https://lookup.usegis.org/#15-51728): **Fairfax 2**, Fairfax, near Whittendale St and Shirley Ln
+- [51729](https://lookup.usegis.org/#15-51729): **Fairfax 3**, Fairfax, near Deuel Ct and S Sterling Rd
+- [51730](https://lookup.usegis.org/#15-51730): **Fairfax 4**, Fairfax, near Porterfield Ave and S Sterling Rd
+- [51732](https://lookup.usegis.org/#15-51732): **Fairfax 6**, Near Bonanza Dr
+- [51734](https://lookup.usegis.org/#15-51734): **Fairfax 8**, Fairfax
+- [51735](https://lookup.usegis.org/#15-51735): **Fairfax 9**, E Brundage Ln
+- [51736](https://lookup.usegis.org/#15-51736): **Fairfax 10**, Fairfax, near Tomah St
+- [51737](https://lookup.usegis.org/#15-51737): **Fairfax 11**, Nanak Rd, Guru Ram Das Ct and Blair Dr
+- [51738](https://lookup.usegis.org/#15-51738): **Fairfax 12**, Near Highway 184
+- [51739](https://lookup.usegis.org/#15-51739): **Fairfax 13**, Berry Rd, E White Ln and Wainio St
+- [51741](https://lookup.usegis.org/#15-51741): **Fairfax 15**, La Dorita St and S Oswell St
+- [51753](https://lookup.usegis.org/#15-51753): **Fairview 3**, Near S Union Ave
+- [51779](https://lookup.usegis.org/#15-51779): **Foothill**, Along Malovich Rd
+- [51970](https://lookup.usegis.org/#15-51970): **Hosking 1**, Bakersfield, along E Hosking Ave
+- [51972](https://lookup.usegis.org/#15-51972): **Hosking 2**, Bakersfield, near E Hosking Ave
+- [52033](https://lookup.usegis.org/#15-52033): **Jastro**, Cottonwood, near Cannon Ave and Smith St
+- [52034](https://lookup.usegis.org/#15-52034): **Java 1**, Weedpatch, near Parish Ave and Middleton Ln
+- [52035](https://lookup.usegis.org/#15-52035): **Java 2**, Weedpatch, near Weed Patch Loop and Campbell Dr
+- [52038](https://lookup.usegis.org/#15-52038): **Java 5**, Lamont
+- [52040](https://lookup.usegis.org/#15-52040): **Java 7**, Weedpatch, near Buena Vista Blvd
+- [52056](https://lookup.usegis.org/#15-52056): **Kam 1**, Near Highway 184
+- [52057](https://lookup.usegis.org/#15-52057): **Kam 2**, Kam Ave, Cameo Rd and East Side Cnl
+- [52070](https://lookup.usegis.org/#15-52070): **Keith 1**, La Cresta, near River Blvd and Arlington St
+- [52080](https://lookup.usegis.org/#15-52080): **Keith 2**, La Cresta, near Crawford St and Water St
+- [52081](https://lookup.usegis.org/#15-52081): **Keith 3**, La Cresta, near Goodman St and Knotts St
+- [52082](https://lookup.usegis.org/#15-52082): **Keith 4**, La Cresta, near Nelson St and Berger St
+- [52110](https://lookup.usegis.org/#15-52110): **Kellogg**, East Bakersfield, near Orange Dr and West Dr
+- [52140](https://lookup.usegis.org/#15-52140): **Kerr**, Kerrnita Rd, Kernita Rd and Vineyard Rd
+- [52141](https://lookup.usegis.org/#15-52141): **Kerr 1**, E Brundage Ln
+- [52142](https://lookup.usegis.org/#15-52142): **Kerrnita 2**, Kimber Ave and Kernita Rd
+- [52143](https://lookup.usegis.org/#15-52143): **Kerrnita 3**, Emmy Dr, Bengston Ave and Big Al Ave
+- [52144](https://lookup.usegis.org/#15-52144): **Kerrnita 4**, Along Kimber Ave
+- [52145](https://lookup.usegis.org/#15-52145): **Kerrnita 5**, Redbank Rd
+- [52146](https://lookup.usegis.org/#15-52146): **Kerrnita 6**, Choate St, Prata St and Hinsley St
+- [52148](https://lookup.usegis.org/#15-52148): **Kerrnita 8**, Near Muller Rd
+- [52149](https://lookup.usegis.org/#15-52149): **Kerrnita 9**, Along Vineyard Rd
+- [52180](https://lookup.usegis.org/#15-52180): **Lamont 1**, Lamont, near San Gorgonio St and Letty Ave
+- [52182](https://lookup.usegis.org/#15-52182): **Lamont 2**, Lamont, near Stobaugh St and San Fernando St
+- [52183](https://lookup.usegis.org/#15-52183): **Lamont 3**, Lamont, near Gregory Ave and Far Hills Ave
+- [52184](https://lookup.usegis.org/#15-52184): **Lamont 4**, Lamont, near Myrtle Ave and Waco Ave
+- [52185](https://lookup.usegis.org/#15-52185): **Lamont 5**, Lamont, near Highway 184 and Carnation Ave
+- [52186](https://lookup.usegis.org/#15-52186): **Lamont 6**, Lamont
+- [52187](https://lookup.usegis.org/#15-52187): **Lamont 7**, Lamont, near East Side Cnl and S Edison Rd
+- [52188](https://lookup.usegis.org/#15-52188): **Lamont 8**, Lamont
+- [52189](https://lookup.usegis.org/#15-52189): **Lamont 9**, Lamont, near Santa Barbara St and Santa Ana St
+- [52190](https://lookup.usegis.org/#15-52190): **Lamont 10**, Lamont, near Elmco Ave and Velma Ave
+- [52191](https://lookup.usegis.org/#15-52191): **Lamont 11**, Lamont, near Buzz St and Decoy Ct
+- [52193](https://lookup.usegis.org/#15-52193): **Lamont 13**, Lamont, near Collison St
+- [52395](https://lookup.usegis.org/#15-52395): **Mayfair 1**, S Fairfax Rd, Guerney Rd and Westfield Ave
+- [52396](https://lookup.usegis.org/#15-52396): **Mayfair 2**, Fuller Acres, near Silva St and Enterprise St
+- [52400](https://lookup.usegis.org/#15-52400): **Mears**, Potomac Park and Bakersfield, near Ogden St and Monticello Ave
+- [52405](https://lookup.usegis.org/#15-52405): **Meek 1**, Potomac Park, near Bates Ave and Beverly Dr
+- [52490](https://lookup.usegis.org/#15-52490): **Monte Vista 1**, East Bakersfield, near Crestview Dr and Alameda Ave
+- [52491](https://lookup.usegis.org/#15-52491): **Monte Vista 2**, East Bakersfield, near Virginia St and Brown St
+- [52500](https://lookup.usegis.org/#15-52500): **Mountview 1**, Lamont, near Whirlaway St and Man O War St
+- [52502](https://lookup.usegis.org/#15-52502): **Mountview 3**, E Panama Rd
+- [52504](https://lookup.usegis.org/#15-52504): **Mountview 5**, Di Giorgio Rd
+- [52506](https://lookup.usegis.org/#15-52506): **Mountview 6**, Near E Panama Rd
+- [52507](https://lookup.usegis.org/#15-52507): **Mountview 7**, Lamont, near Mountain View Rd
+- [52508](https://lookup.usegis.org/#15-52508): **Mountview 8**, Near Mountain View Rd
+- [52633](https://lookup.usegis.org/#15-52633): **Nita 1**, Vineyard Rd
+- [52758](https://lookup.usegis.org/#15-52758): **Orange 8**, Along Edison Rd
+- [52759](https://lookup.usegis.org/#15-52759): **Orange 9**, Edison, near Redbank Rd and Edison Hwy
+- [52766](https://lookup.usegis.org/#15-52766): **Orange 16**, Nauman Ave and Nathan St
+- [52769](https://lookup.usegis.org/#15-52769): **Orange 19**, East Niles, near Dulce Dr
+- [52804](https://lookup.usegis.org/#15-52804): **Parish 4**, Along Weedpatch Hwy and N Wheeler Ridge Rd
+- [52828](https://lookup.usegis.org/#15-52828): **Petal 1**, Rexland Acres
+- [52829](https://lookup.usegis.org/#15-52829): **Petal 2**, Rexland Acres, near Rexland Dr and Garden Dr
+- [52889](https://lookup.usegis.org/#15-52889): **Redbank 1**, Along E Brundage Ln
+- [52891](https://lookup.usegis.org/#15-52891): **Redbank 3**, Kimber Ave, E Wilson Rd and Harmon Rd
+- [53012](https://lookup.usegis.org/#15-53012): **Rockpile 3**, N Derby St and Widmere Rd
+- [53015](https://lookup.usegis.org/#15-53015): **Rockpile 5**, Edmundson Acres, near Richardson Rd and Widmere Rd
+- [53017](https://lookup.usegis.org/#15-53017): **Rockpile 7**, 5th Ave
+- [53018](https://lookup.usegis.org/#15-53018): **Rockpile 18**, Edmundson Acres, near Ruth Ave and Barbara St
+- [53019](https://lookup.usegis.org/#15-53019): **Rockpile 9**, Edmundson Acres, near Barbara St
+- [53190](https://lookup.usegis.org/#15-53190): **Southgate**, Highway 99
+- [53449](https://lookup.usegis.org/#15-53449): **Towerline 1**, Malovich Rd
+- [53472](https://lookup.usegis.org/#15-53472): **Union 2**, Bakersfield, near Lawson Rd and Vine Dr
+- [53486](https://lookup.usegis.org/#15-53486): **Vineyard 2**, Along Main St
+- [53489](https://lookup.usegis.org/#15-53489): **Vineyard 5**, Lamont, along N Wheeler Ridge Rd
+- [53491](https://lookup.usegis.org/#15-53491): **Vineyard 7**, Enterprise St
+- [53495](https://lookup.usegis.org/#15-53495): **Walk 1**, Adobe Rd
+- [53570](https://lookup.usegis.org/#15-53570): **Weedpatch 1**, Weedpatch and Lamont, near Tri Duncan Ave and Field St
+- [53629](https://lookup.usegis.org/#15-53629): **Willis 1**, Lamont, along S Fairfax Rd and N Wheeler Ridge Rd
+- [53751](https://lookup.usegis.org/#15-53751): **Zip 1**, S Comanche Dr
+- [53752](https://lookup.usegis.org/#15-53752): **Zip 2**, Near N Comanche Dr
+- [53753](https://lookup.usegis.org/#15-53753): **Zip 3**, Along Russell St
+- [53754](https://lookup.usegis.org/#15-53754): **Zip 4**, Near N Comanche Dr
+- [53755](https://lookup.usegis.org/#15-53755): **Zip 5**, Near N Comanche Dr
+- [53756](https://lookup.usegis.org/#15-53756): **Zip 6**, Near Russell St
+- [53757](https://lookup.usegis.org/#15-53757): **Zip 7**, Near Russell St
+- [53758](https://lookup.usegis.org/#15-53758): **Zip 8**, Near Russell St
+- [53759](https://lookup.usegis.org/#15-53759): **Zip 9**, Near Russell St
+- [53760](https://lookup.usegis.org/#15-53760): **Zip 10**, Near Sunset Blvd
+- [53761](https://lookup.usegis.org/#15-53761): **Zip 11**, Near Sunset Blvd
+- [53762](https://lookup.usegis.org/#15-53762): **Zip 12**, Near Buena Vista Blvd
+- [53763](https://lookup.usegis.org/#15-53763): **Zip 13**, Near Buena Vista Blvd
+- [53764](https://lookup.usegis.org/#15-53764): **Zip 14**, Near Tejon Hwy
+- [53765](https://lookup.usegis.org/#15-53765): **Zip 15**, Near E Bear Mountain Blvd
+- [53767](https://lookup.usegis.org/#15-53767): **Zip 17**, Near Tower Line Rd
+- [53768](https://lookup.usegis.org/#15-53768): **Zip 18**, Near Tower Line Rd
+- [53770](https://lookup.usegis.org/#15-53770): **Zip 20**, Along Tejon Hwy and Mountain View Rd
+
+---
+
+[All counties](../gis-data.md) · [Privacy](../../privacy.md)

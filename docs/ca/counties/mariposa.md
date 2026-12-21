@@ -1,30 +1,28 @@
 # Mariposa County
 
-These files show which voting precinct each Mariposa County address is in. They come from the county's own public
-maps, which are read again every time the files are rebuilt, so a change the county makes shows up without anyone
-sending a file. Try them in the [precinct lookup](https://lookup.usegis.org/).
+These files show which voting precinct each Mariposa County address is in. Try them in the [precinct
+lookup](https://lookup.usegis.org/).
 
 ## Where the data comes from
 
-- **Precinct map:** Mariposa County's [public precinct map](https://services2.arcgis.com/wEula7SYiezXcdRv/arcgis/rest/services/Voting_Precincts_2021_public_view/FeatureServer/15),
-  last edited June 2026.
-- **Addresses:** the county's [public site addresses](https://services2.arcgis.com/wEula7SYiezXcdRv/arcgis/rest/services/Mariposa_County_Current_Site_Addresses_and_Entrance_Points_view/FeatureServer/0),
-  last edited November 2026.
-- **Streets with no address on record:** the Census Bureau's street map,
-  [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
+time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
 
-99.9% of the county's public addresses find their precinct in these files.
+- **County GIS:** https://services2.arcgis.com (MariposaCounty)
+- **Precinct map:** [map layer](https://services2.arcgis.com/wEula7SYiezXcdRv/arcgis/rest/services/Voting_Precincts_2021_public_view/FeatureServer/15) (9/25)
+- **Addresses:** [map layer](https://services2.arcgis.com/wEula7SYiezXcdRv/arcgis/rest/services/Mariposa_County_Current_Site_Addresses_and_Entrance_Points_view/FeatureServer/0)
+
+How well it matches: 99.9% of the county's address points (13,008 of 13,020).
 
 ## Download
 
-Mariposa's files are [`ca-22.zip`](https://github.com/usegis/data/releases/latest/download/ca-22.zip), from the
-newest [release](https://github.com/usegis/data/releases). They're free to use under
+Mariposa's files are [`ca-22.zip`](https://github.com/usegis/data/releases/latest/download/ca-22.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Mariposa County, and the zip includes the county's disclaimer.
 
 ## Precincts
 
 Mariposa County has 26 precincts. Each links to the precinct on the map, with its name from the county in bold, and is
-described by the town and streets it covers, from the Census street map.
+described by the town and streets it covers, from the Census street map (TIGER 2026).
 
 - [1001](https://lookup.usegis.org/#22-1001): **El Portal**, El Portal, near Foresta Rd and Hites Cove Trl
 - [1002](https://lookup.usegis.org/#22-1002): **Sweetwater**, Midpines, near Feliciana Mountain Rd and Carstens Rd

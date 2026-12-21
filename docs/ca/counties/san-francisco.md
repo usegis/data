@@ -1,0 +1,542 @@
+# San Francisco County
+
+These files show which voting precinct each San Francisco County address is in. Try them in the [precinct
+lookup](https://lookup.usegis.org/).
+
+## Where the data comes from
+
+Both come from the Department of Elections' downloads: the precinct shapefile and the street guide, each address with
+its precinct. So the lookup gives the county's own answer for each address. The files are saved by hand each election,
+since the site turns away scripts.
+
+- **Precinct map:** [web page](https://sfelections.org/tools/election_data/datasets.php) (`SF_DOE_PREC_2025_12_10_pg.zip`, 12/25)
+- **Street guide:** [web page](https://sfelections.org/tools/election_data/datasets.php) (`SGMJ001_StreetExtract`, 10/26)
+
+How well it matches: 100%, against the county's own precinct for each address (223,562 of 223,565).
+
+## Download
+
+San Francisco's files are [`ca-38.zip`](https://github.com/usegis/data/releases/latest/download/ca-38.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting San Francisco County, and the zip includes the county's disclaimer.
+
+## Precincts
+
+San Francisco County has 512 precincts. Each links to the precinct on the map and is described by the town and streets
+it covers, from the Census street map (TIGER 2026).
+
+- [1101](https://lookup.usegis.org/#38-1101): San Francisco, near Beverly St and Monticello St
+- [1102](https://lookup.usegis.org/#38-1102): San Francisco, near Randolph St and Ralston St
+- [1103](https://lookup.usegis.org/#38-1103): San Francisco, near Ramsell St and Arch St
+- [1104](https://lookup.usegis.org/#38-1104): San Francisco, near Garfield St and Head St
+- [1105](https://lookup.usegis.org/#38-1105): San Francisco, near Sargent St and Orizaba Ave
+- [1106](https://lookup.usegis.org/#38-1106): San Francisco, near Stanley St and Farallones St
+- [1107](https://lookup.usegis.org/#38-1107): San Francisco, near De Long St and Sagamore St
+- [1108](https://lookup.usegis.org/#38-1108): San Francisco, near De Montfort Ave and Holloway Ave
+- [1109](https://lookup.usegis.org/#38-1109): San Francisco, near Jules Ave and Ashton Ave
+- [1111](https://lookup.usegis.org/#38-1111): San Francisco, near Lobos St and Minerva St
+- [1112](https://lookup.usegis.org/#38-1112): San Francisco, near Lee Ave and Harold Ave
+- [1113](https://lookup.usegis.org/#38-1113): San Francisco, near Montana St and Thrift St
+- [1114](https://lookup.usegis.org/#38-1114): San Francisco, near Broad St and Sadowa St
+- [1115](https://lookup.usegis.org/#38-1115): San Francisco, near Sickles Ave and Sears St
+- [1116](https://lookup.usegis.org/#38-1116): San Francisco, along Howth St
+- [1117](https://lookup.usegis.org/#38-1117): San Francisco, near Howth St and Louisburg St
+- [1118](https://lookup.usegis.org/#38-1118): San Francisco, near Caine Ave and Majestic Ave
+- [1119](https://lookup.usegis.org/#38-1119): San Francisco, near Rome St and Nahua Ave
+- [1121](https://lookup.usegis.org/#38-1121): San Francisco, near Rae Ave and Moneta Way
+- [1122](https://lookup.usegis.org/#38-1122): San Francisco, near Naglee Ave and Ottawa Ave
+- [1123](https://lookup.usegis.org/#38-1123): San Francisco, near Geneva Ave and Restani Way
+- [1124](https://lookup.usegis.org/#38-1124): San Francisco, near Delano Ave and Navajo Ave
+- [1125](https://lookup.usegis.org/#38-1125): San Francisco, near Ocean Ave and Alemany Blvd
+- [1126](https://lookup.usegis.org/#38-1126): San Francisco, near Santa Ynez Ave and Arco Way
+- [1127](https://lookup.usegis.org/#38-1127): San Francisco, near Santa Rosa Ave and Francis St
+- [1128](https://lookup.usegis.org/#38-1128): San Francisco, near San Gabriel Ave and Santa Ysabel Ave
+- [1129](https://lookup.usegis.org/#38-1129): San Francisco, near Tingley St and Still St
+- [1131](https://lookup.usegis.org/#38-1131): San Francisco, near Trumbull St and Ney St
+- [1132](https://lookup.usegis.org/#38-1132): San Francisco, near Gladstone Dr and Pioche St
+- [1133](https://lookup.usegis.org/#38-1133): San Francisco, near Edinburgh St and Avalon Ave
+- [1134](https://lookup.usegis.org/#38-1134): San Francisco, near Valmar Ter and Vienna St
+- [1135](https://lookup.usegis.org/#38-1135): San Francisco, near Oxford St and Madison St
+- [1136](https://lookup.usegis.org/#38-1136): San Francisco, near Paris St and London St
+- [1137](https://lookup.usegis.org/#38-1137): San Francisco, near Naples St and Madrid St
+- [1138](https://lookup.usegis.org/#38-1138): San Francisco, near Vienna St and Persia Ave
+- [1139](https://lookup.usegis.org/#38-1139): San Francisco, near John F Shelley Dr and Munich St
+- [1141](https://lookup.usegis.org/#38-1141): San Francisco, near Lisbon St and Paris St
+- [1142](https://lookup.usegis.org/#38-1142): San Francisco, near Madrid St and Edinburgh St
+- [1143](https://lookup.usegis.org/#38-1143): San Francisco, near Vienna St and Russia Ave
+- [1144](https://lookup.usegis.org/#38-1144): San Francisco, near Cross St and Pope St
+- [1145](https://lookup.usegis.org/#38-1145): San Francisco, near Brunswick St and Lowell St
+- [1146](https://lookup.usegis.org/#38-1146): San Francisco, near Allison St and Concord St
+- [1147](https://lookup.usegis.org/#38-1147): San Francisco, near Curtis St and Morse St
+- [1148](https://lookup.usegis.org/#38-1148): San Francisco, near Canyon Dr and Winding Way
+- [1149](https://lookup.usegis.org/#38-1149): San Francisco, near Saddleback Dr and Stoneridge Ln
+- [7001](https://lookup.usegis.org/#38-7001): San Francisco, near Kansas St and Vermont St
+- [7002](https://lookup.usegis.org/#38-7002): San Francisco, near Mariposa St and Arkansas St
+- [7003](https://lookup.usegis.org/#38-7003): San Francisco, near Vermont St and Rhode Island St
+- [7004](https://lookup.usegis.org/#38-7004): San Francisco, near Connecticut St and 19th St
+- [7005](https://lookup.usegis.org/#38-7005): San Francisco, near Mississippi St and Pennsylvania Ave
+- [7006](https://lookup.usegis.org/#38-7006): San Francisco, near Minnesota St and 3rd St
+- [7007](https://lookup.usegis.org/#38-7007): San Francisco, near Southern Heights Ave and De Haro St
+- [7008](https://lookup.usegis.org/#38-7008): San Francisco, near Pennsylvania Ave and Mississippi St
+- [7009](https://lookup.usegis.org/#38-7009): San Francisco, near Michigan St and 20th St
+- [7011](https://lookup.usegis.org/#38-7011): San Francisco, near Potrero Ave and Vermont St
+- [7012](https://lookup.usegis.org/#38-7012): San Francisco, near Carolina St and Madera St
+- [7013](https://lookup.usegis.org/#38-7013): San Francisco, near Dakota St and Coral Rd
+- [7014](https://lookup.usegis.org/#38-7014): San Francisco, near Turner Ter and Texas St
+- [7015](https://lookup.usegis.org/#38-7015): San Francisco, near Humboldt St and Indiana St
+- [7016](https://lookup.usegis.org/#38-7016): San Francisco, near Cesar Chavez and Marin St
+- [7017](https://lookup.usegis.org/#38-7017): San Francisco, near Industrial St and Barneveld Ave
+- [7018](https://lookup.usegis.org/#38-7018): San Francisco, near Phelps St and Hudson Ave
+- [7019](https://lookup.usegis.org/#38-7019): San Francisco, near Cargo Way and Evans Ave
+- [7021](https://lookup.usegis.org/#38-7021): San Francisco, near Augusta St and Santa Fe Ave
+- [7022](https://lookup.usegis.org/#38-7022): San Francisco, near Bayview Cir and Bridgeview Dr
+- [7023](https://lookup.usegis.org/#38-7023): San Francisco, near Newhall St and Quesada Ave
+- [7024](https://lookup.usegis.org/#38-7024): San Francisco, near La Salle Ave and Newcomb Ave
+- [7025](https://lookup.usegis.org/#38-7025): San Francisco, near Whitney Young Cir and Beatrice Ln
+- [7026](https://lookup.usegis.org/#38-7026): San Francisco, near Reuel Ct and W Point Rd
+- [7027](https://lookup.usegis.org/#38-7027): San Francisco, near Northridge Rd and Hunters Point Blvd
+- [7028](https://lookup.usegis.org/#38-7028): San Francisco, near Thornton Ave and Ledyard St
+- [7029](https://lookup.usegis.org/#38-7029): San Francisco, near Topeka Ave and Flora St
+- [7031](https://lookup.usegis.org/#38-7031): San Francisco, near Lane St and Underwood Ave
+- [7032](https://lookup.usegis.org/#38-7032): San Francisco, near Shafter Ave and Thomas Ave
+- [7033](https://lookup.usegis.org/#38-7033): San Francisco, near Garlington Ct and Osceola Ln
+- [7034](https://lookup.usegis.org/#38-7034): San Francisco, near Ingalls St and Griffith St
+- [7035](https://lookup.usegis.org/#38-7035): San Francisco, near Spear Ave and H St
+- [7036](https://lookup.usegis.org/#38-7036): San Francisco, near Orsi Cir and Kalmanovitz
+- [7037](https://lookup.usegis.org/#38-7037): San Francisco, near Lucy St and Reddy St
+- [7038](https://lookup.usegis.org/#38-7038): San Francisco, near Wallace Ave and Jennings St
+- [7039](https://lookup.usegis.org/#38-7039): San Francisco, near Visitacion Ave and Mansell St
+- [7041](https://lookup.usegis.org/#38-7041): San Francisco, near Brookdale Ave and Blythedale Ave
+- [7042](https://lookup.usegis.org/#38-7042): San Francisco, near Velasco Ave and Cielito Dr
+- [7043](https://lookup.usegis.org/#38-7043): San Francisco, near Argonaut Ave and Garrison Ave
+- [7044](https://lookup.usegis.org/#38-7044): San Francisco, near Delta St and Campbell Ave
+- [7045](https://lookup.usegis.org/#38-7045): San Francisco, near Raymond Ave and Arleta Ave
+- [7046](https://lookup.usegis.org/#38-7046): San Francisco, near Peabody St and Talbert St
+- [7047](https://lookup.usegis.org/#38-7047): San Francisco, near Ordway St and Ward St
+- [7048](https://lookup.usegis.org/#38-7048): San Francisco, near Wilde Ave and Harkness Ave
+- [7049](https://lookup.usegis.org/#38-7049): San Francisco, near Arleta Ave and Teddy Ave
+- [7051](https://lookup.usegis.org/#38-7051): San Francisco, near Salinas Ave and Crane St
+- [7052](https://lookup.usegis.org/#38-7052): San Francisco, near Bay Shore Blvd and Tunnel Ave
+- [7053](https://lookup.usegis.org/#38-7053): San Francisco, near Executive Park Blvd and Thomas Mellon Cir
+- [7054](https://lookup.usegis.org/#38-7054): San Francisco, near Jamestown Ave and Key Ave
+- [7055](https://lookup.usegis.org/#38-7055): San Francisco, near Hollister Ave and Harney Way
+- [7056](https://lookup.usegis.org/#38-7056): San Francisco, near Donner Ave and Cameron Way
+- [7201](https://lookup.usegis.org/#38-7201): San Francisco, near Steiner St and Fillmore St
+- [7202](https://lookup.usegis.org/#38-7202): San Francisco, near Orben Pl and Webster St
+- [7203](https://lookup.usegis.org/#38-7203): San Francisco, near Octavia St
+- [7204](https://lookup.usegis.org/#38-7204): San Francisco, near Octavia St
+- [7205](https://lookup.usegis.org/#38-7205): San Francisco, near Golden Gate Ave and Broderick St
+- [7206](https://lookup.usegis.org/#38-7206): San Francisco
+- [7207](https://lookup.usegis.org/#38-7207): San Francisco, near Cleary Ct and Ellis St
+- [7208](https://lookup.usegis.org/#38-7208): San Francisco, near Starr King Way and Turk Blvd
+- [7301](https://lookup.usegis.org/#38-7301): San Francisco, near The Embarcadero and N Point St
+- [7302](https://lookup.usegis.org/#38-7302): San Francisco, near Water St and Chestnut St
+- [7303](https://lookup.usegis.org/#38-7303): San Francisco, near Pfeiffer St and Winthrop St
+- [7304](https://lookup.usegis.org/#38-7304): San Francisco, near Valparaiso St and Greenwich St
+- [7305](https://lookup.usegis.org/#38-7305): San Francisco, near Union St and Macondary Ln
+- [7306](https://lookup.usegis.org/#38-7306): San Francisco, near Jasper Pl and Green St
+- [7307](https://lookup.usegis.org/#38-7307): San Francisco, near Telegraph Hill Blvd and Varennes St
+- [7308](https://lookup.usegis.org/#38-7308): San Francisco, near The Embarcadero and Sansome St
+- [7309](https://lookup.usegis.org/#38-7309): San Francisco, near Florence St and Russian Hill Pl
+- [7311](https://lookup.usegis.org/#38-7311): San Francisco, near Turk Murphy Ln and Columbus Ave
+- [7312](https://lookup.usegis.org/#38-7312): San Francisco, near Pacific Ave and Gold St
+- [7313](https://lookup.usegis.org/#38-7313): San Francisco, near Hinckle Walk and Hinckley Walk
+- [7314](https://lookup.usegis.org/#38-7314): San Francisco, near Polk St and Broadway
+- [7315](https://lookup.usegis.org/#38-7315): San Francisco, near Robert C Levy Tunl and Pacific Ave
+- [7316](https://lookup.usegis.org/#38-7316): San Francisco, near Robert C Levy Tunl and John St
+- [7317](https://lookup.usegis.org/#38-7317): San Francisco, near Stockton St and Cordelia St
+- [7318](https://lookup.usegis.org/#38-7318): San Francisco, near Jackson St and Merchant St
+- [7319](https://lookup.usegis.org/#38-7319): San Francisco, near Larkin St
+- [7321](https://lookup.usegis.org/#38-7321): San Francisco, near Jackson St and Hyde St
+- [7322](https://lookup.usegis.org/#38-7322): San Francisco, near Troy Aly and Leroy Pl
+- [7323](https://lookup.usegis.org/#38-7323): San Francisco, near Jones St and Codman Pl
+- [7324](https://lookup.usegis.org/#38-7324): San Francisco, near Sacramento St and Pine St
+- [7325](https://lookup.usegis.org/#38-7325): San Francisco, near Spofford St and Ross Aly
+- [7326](https://lookup.usegis.org/#38-7326): San Francisco, near Joice St and Powell St
+- [7327](https://lookup.usegis.org/#38-7327): San Francisco, near Fern St and Pine St
+- [7328](https://lookup.usegis.org/#38-7328): San Francisco, near Cedar St and Hemlock St
+- [7329](https://lookup.usegis.org/#38-7329): San Francisco, near California St and Helen St
+- [7331](https://lookup.usegis.org/#38-7331): San Francisco, near Post St and Hyde St
+- [7332](https://lookup.usegis.org/#38-7332): San Francisco, near Leavenworth St and Touchard St
+- [7333](https://lookup.usegis.org/#38-7333): San Francisco, near Sutter St
+- [7334](https://lookup.usegis.org/#38-7334): San Francisco, near Bush St and Cosmo Pl
+- [7335](https://lookup.usegis.org/#38-7335): San Francisco, near Taylor St and Mason St
+- [7336](https://lookup.usegis.org/#38-7336): San Francisco, near Geary St and Post St
+- [7337](https://lookup.usegis.org/#38-7337): San Francisco, near Commercial St and Grant Ave
+- [7338](https://lookup.usegis.org/#38-7338): San Francisco, near Cyril Magnin St and Hallidie Plz
+- [7501](https://lookup.usegis.org/#38-7501): San Francisco, near Wilmot St and Post St
+- [7502](https://lookup.usegis.org/#38-7502): San Francisco, near Pine St and Buchanan St
+- [7503](https://lookup.usegis.org/#38-7503): San Francisco, near Laguna St and Austin St
+- [7504](https://lookup.usegis.org/#38-7504): San Francisco, near Divisadero St and Ellis St
+- [7505](https://lookup.usegis.org/#38-7505): San Francisco, near Scott St and Eddy St
+- [7506](https://lookup.usegis.org/#38-7506): San Francisco, near Byington St and Eddy St
+- [7507](https://lookup.usegis.org/#38-7507): San Francisco, near Galilee Ln and Larch Way
+- [7508](https://lookup.usegis.org/#38-7508): San Francisco, near McAllister St and Seymour St
+- [7509](https://lookup.usegis.org/#38-7509): San Francisco, near Turk Blvd and Turk St
+- [7511](https://lookup.usegis.org/#38-7511): San Francisco, near Laguna St and Eddy St
+- [7512](https://lookup.usegis.org/#38-7512): San Francisco, near Birch St and McAllister St
+- [7513](https://lookup.usegis.org/#38-7513): San Francisco, near Hayes St and Fell St
+- [7514](https://lookup.usegis.org/#38-7514): San Francisco, near Steiner St and Fillmore St
+- [7515](https://lookup.usegis.org/#38-7515): San Francisco, near Fulton St and Grove St
+- [7516](https://lookup.usegis.org/#38-7516): San Francisco, near Linden St and Ivy St
+- [7517](https://lookup.usegis.org/#38-7517): San Francisco, near Scott St and Oak St
+- [7518](https://lookup.usegis.org/#38-7518): San Francisco, near Oak St and Webster St
+- [7519](https://lookup.usegis.org/#38-7519): San Francisco, near Steiner St and Page St
+- [7521](https://lookup.usegis.org/#38-7521): San Francisco, near Hermann St and Germania St
+- [7522](https://lookup.usegis.org/#38-7522): San Francisco, near Laguna St and Hickory St
+- [7523](https://lookup.usegis.org/#38-7523): San Francisco, near Lily St and Hickory St
+- [7524](https://lookup.usegis.org/#38-7524): San Francisco, near Myrtle St and Alice B Toklas Pl
+- [7525](https://lookup.usegis.org/#38-7525): San Francisco, near Shannon St and Geary St
+- [7526](https://lookup.usegis.org/#38-7526): San Francisco, near Willow St and Olive St
+- [7527](https://lookup.usegis.org/#38-7527): San Francisco, near Ofarrell St and Antonio St
+- [7528](https://lookup.usegis.org/#38-7528): San Francisco, near Ellis St and Cohen Pl
+- [7529](https://lookup.usegis.org/#38-7529): San Francisco, near Turk Blvd and Turk St
+- [7531](https://lookup.usegis.org/#38-7531): San Francisco, near Hyde St and Dodge St
+- [7532](https://lookup.usegis.org/#38-7532): San Francisco, near Dr Carlton P Goodlett Pl and United Nations Plz
+- [7533](https://lookup.usegis.org/#38-7533): San Francisco, near Taylor St and Eddy St
+- [7534](https://lookup.usegis.org/#38-7534): San Francisco, near Jones St and Opal Pl
+- [7601](https://lookup.usegis.org/#38-7601): San Francisco, near Market St and Page St
+- [7602](https://lookup.usegis.org/#38-7602): San Francisco, near Otis St and Brady St
+- [7603](https://lookup.usegis.org/#38-7603): San Francisco, near Grove St and Polk St
+- [7604](https://lookup.usegis.org/#38-7604): San Francisco, near Market St and 11th St
+- [7605](https://lookup.usegis.org/#38-7605): San Francisco, near 12th St and Folsom St
+- [7606](https://lookup.usegis.org/#38-7606): San Francisco, near Washburn St and Grace St
+- [7607](https://lookup.usegis.org/#38-7607): San Francisco, near Sheridan St and Juniper St
+- [7608](https://lookup.usegis.org/#38-7608): San Francisco, near Angelo's Aly and Stevenson St
+- [7609](https://lookup.usegis.org/#38-7609): San Francisco, near Rausch St and Howard St
+- [7611](https://lookup.usegis.org/#38-7611): San Francisco, near Ringold St and 7th St
+- [7612](https://lookup.usegis.org/#38-7612): San Francisco, near Dore St and Harrison St
+- [7613](https://lookup.usegis.org/#38-7613): San Francisco, near Hooper St and Irwin St
+- [7614](https://lookup.usegis.org/#38-7614): San Francisco, near Stevenson St and Minna St
+- [7615](https://lookup.usegis.org/#38-7615): San Francisco, near Russ St and Moss St
+- [7616](https://lookup.usegis.org/#38-7616): San Francisco, near Harrison St and Shipley St
+- [7617](https://lookup.usegis.org/#38-7617): San Francisco, near Harriet St and Morris St
+- [7618](https://lookup.usegis.org/#38-7618): San Francisco, near 7th St and Townsend St
+- [7619](https://lookup.usegis.org/#38-7619): San Francisco, near Berry St and 6th St
+- [7621](https://lookup.usegis.org/#38-7621): San Francisco, near Long Bridge St and Channel St
+- [7622](https://lookup.usegis.org/#38-7622): San Francisco, near Terry Francois St and Terry A Francois Blvd
+- [7623](https://lookup.usegis.org/#38-7623): San Francisco, near Mint Plz and Mint St
+- [7624](https://lookup.usegis.org/#38-7624): San Francisco, near Folsom St and 6th St
+- [7625](https://lookup.usegis.org/#38-7625): San Francisco, near Howard St and Holland Ct
+- [7626](https://lookup.usegis.org/#38-7626): San Francisco, near Shipley St and Clara St
+- [7627](https://lookup.usegis.org/#38-7627): San Francisco, near Welsh St and Freelon St
+- [7628](https://lookup.usegis.org/#38-7628): San Francisco, near King St and Townsend St
+- [7629](https://lookup.usegis.org/#38-7629): San Francisco, near Terry Francois St and Terry A Francois Blvd
+- [7631](https://lookup.usegis.org/#38-7631): San Francisco, near Market St and New Montgomery St
+- [7632](https://lookup.usegis.org/#38-7632): San Francisco, near Perry St and Lapu Lapu St
+- [7633](https://lookup.usegis.org/#38-7633): San Francisco, near S Park Ave and Taber Aly
+- [7634](https://lookup.usegis.org/#38-7634): San Francisco, near Willie Mays Plz and King St
+- [7635](https://lookup.usegis.org/#38-7635): San Francisco, near Colin P Kelly Jr St and Brannan St
+- [7636](https://lookup.usegis.org/#38-7636): San Francisco, near Beale St and Main St
+- [7637](https://lookup.usegis.org/#38-7637): San Francisco, near Steuart St and Main St
+- [7638](https://lookup.usegis.org/#38-7638): San Francisco, near Malden Aly and Tehama St
+- [7639](https://lookup.usegis.org/#38-7639): San Francisco, near Folsom St and Harrison St
+- [7641](https://lookup.usegis.org/#38-7641): San Francisco, near Main St
+- [7642](https://lookup.usegis.org/#38-7642): San Francisco, near Zeno Pl and Beale St
+- [7643](https://lookup.usegis.org/#38-7643): San Francisco, near Embarcadero South St and Spear St
+- [7644](https://lookup.usegis.org/#38-7644): San Francisco, near Embarcadero South St and The Embarcadero
+- [7645](https://lookup.usegis.org/#38-7645): San Francisco, near Treasure Island Rd and Avenue N
+- [7701](https://lookup.usegis.org/#38-7701): San Francisco, near Twin Peaks Blvd and Panorama Dr
+- [7702](https://lookup.usegis.org/#38-7702): San Francisco, near Dellbrook Ave and Knollview Way
+- [7703](https://lookup.usegis.org/#38-7703): San Francisco, near Magellan Ave and Laguna Honda Blvd
+- [7704](https://lookup.usegis.org/#38-7704): San Francisco, near San Marcos Ave and Castenada Ave
+- [7705](https://lookup.usegis.org/#38-7705): San Francisco, near Forest Side Ave and Madrone Ave
+- [7706](https://lookup.usegis.org/#38-7706): San Francisco, near W Portal Ave and Claremont Blvd
+- [7707](https://lookup.usegis.org/#38-7707): San Francisco, near Woodside Ave and Idora Ave
+- [7708](https://lookup.usegis.org/#38-7708): San Francisco, near San Leandro Way and San Anselmo Ave
+- [7709](https://lookup.usegis.org/#38-7709): San Francisco, near Miraloma Dr and Santa Paula Ave
+- [7711](https://lookup.usegis.org/#38-7711): San Francisco, near Juanita Way and Rockdale Dr
+- [7712](https://lookup.usegis.org/#38-7712): San Francisco, near Westgate Dr and Aptos Ave
+- [7713](https://lookup.usegis.org/#38-7713): San Francisco, near Maywood Dr and San Felipe Ave
+- [7714](https://lookup.usegis.org/#38-7714): San Francisco, near Lansdale Ave and Cresta Vista Dr
+- [7715](https://lookup.usegis.org/#38-7715): San Francisco, near Los Palmos Dr and Stanford Heights Ave
+- [7716](https://lookup.usegis.org/#38-7716): San Francisco, near Marietta Dr and Malta Dr
+- [7717](https://lookup.usegis.org/#38-7717): San Francisco, near Dorado Ter and Manor Dr
+- [7718](https://lookup.usegis.org/#38-7718): San Francisco, near Miramar Ave and Westwood Dr
+- [7719](https://lookup.usegis.org/#38-7719): San Francisco, near Colon Ave and Valdez Ave
+- [7801](https://lookup.usegis.org/#38-7801): San Francisco, near Roosevelt Way and Saturn St
+- [7802](https://lookup.usegis.org/#38-7802): San Francisco, near States St and Museum Way
+- [7803](https://lookup.usegis.org/#38-7803): San Francisco, near Buena Vista Ter and Alpine Ter
+- [7804](https://lookup.usegis.org/#38-7804): San Francisco, near Noe St and Henry St
+- [7805](https://lookup.usegis.org/#38-7805): San Francisco, near Walter St and Potomac St
+- [7806](https://lookup.usegis.org/#38-7806): San Francisco, near Belcher St and Reservoir St
+- [7807](https://lookup.usegis.org/#38-7807): San Francisco, near Palm Ln and Haight St
+- [7808](https://lookup.usegis.org/#38-7808): San Francisco, near Villa Ter and Corbett Ave
+- [7809](https://lookup.usegis.org/#38-7809): San Francisco, near Caselli Ave and Eagle St
+- [7811](https://lookup.usegis.org/#38-7811): San Francisco, near Market St and Douglass St
+- [7812](https://lookup.usegis.org/#38-7812): San Francisco, near Ford St and Pond St
+- [7813](https://lookup.usegis.org/#38-7813): San Francisco, near Landers St and Sharon St
+- [7814](https://lookup.usegis.org/#38-7814): San Francisco, near Dolores St and Guerrero St
+- [7815](https://lookup.usegis.org/#38-7815): San Francisco, near Ramona Ave and Ramona St
+- [7816](https://lookup.usegis.org/#38-7816): San Francisco, near Church St and Dorland St
+- [7817](https://lookup.usegis.org/#38-7817): San Francisco, near Chula Ln and 16th St
+- [7818](https://lookup.usegis.org/#38-7818): San Francisco, near Copper Aly and Burnett North Ave
+- [7819](https://lookup.usegis.org/#38-7819): San Francisco, near Grand View Ave and Corwin St
+- [7821](https://lookup.usegis.org/#38-7821): San Francisco, near Collingwood St and 19th St
+- [7822](https://lookup.usegis.org/#38-7822): San Francisco, near Hartford St and Noe St
+- [7823](https://lookup.usegis.org/#38-7823): San Francisco, near Liberty St and Hill St
+- [7824](https://lookup.usegis.org/#38-7824): San Francisco, near Ames St and Church St
+- [7825](https://lookup.usegis.org/#38-7825): San Francisco, near Dolores St and Guerrero St
+- [7826](https://lookup.usegis.org/#38-7826): San Francisco, near Twin Peaks Blvd and Crestline Dr
+- [7827](https://lookup.usegis.org/#38-7827): San Francisco, near Burnett Ave and Gardenside Dr
+- [7828](https://lookup.usegis.org/#38-7828): San Francisco, near Hoffman Ave and Grand View Ave
+- [7829](https://lookup.usegis.org/#38-7829): San Francisco, near Homestead St and 24th St
+- [7831](https://lookup.usegis.org/#38-7831): San Francisco, near Eureka St and 21st St
+- [7832](https://lookup.usegis.org/#38-7832): San Francisco, near Clipper St and Jersey St
+- [7833](https://lookup.usegis.org/#38-7833): San Francisco, near 24th St and Alvarado St
+- [7834](https://lookup.usegis.org/#38-7834): San Francisco, near Nellie St and Chattanooga St
+- [7835](https://lookup.usegis.org/#38-7835): San Francisco, near Jersey St and Church St
+- [7836](https://lookup.usegis.org/#38-7836): San Francisco, near Fair Oaks St and Guerrero St
+- [7837](https://lookup.usegis.org/#38-7837): San Francisco, near Poplar St and Guerrero St
+- [7838](https://lookup.usegis.org/#38-7838): San Francisco, near Amber Dr and Turquoise Way
+- [7839](https://lookup.usegis.org/#38-7839): San Francisco, near Diamond St and Army St
+- [7841](https://lookup.usegis.org/#38-7841): San Francisco, near 27th St and Army St
+- [7842](https://lookup.usegis.org/#38-7842): San Francisco, near Valley St and 28th St
+- [7843](https://lookup.usegis.org/#38-7843): San Francisco, near Comerford St and 27th St
+- [7844](https://lookup.usegis.org/#38-7844): San Francisco, near 30th St and 29th St
+- [7845](https://lookup.usegis.org/#38-7845): San Francisco, near Dolores St and 27th St
+- [7846](https://lookup.usegis.org/#38-7846): San Francisco, near Gold Mine Dr and Diamond Heights Blvd
+- [7847](https://lookup.usegis.org/#38-7847): San Francisco, near Arbor St and Sussex St
+- [7848](https://lookup.usegis.org/#38-7848): San Francisco, near Addison St and Everson St
+- [7849](https://lookup.usegis.org/#38-7849): San Francisco, near Laidley St and Beacon St
+- [7851](https://lookup.usegis.org/#38-7851): San Francisco, near Arlington St and Chenery St
+- [7852](https://lookup.usegis.org/#38-7852): San Francisco, near Chenery St and Roanoke St
+- [7853](https://lookup.usegis.org/#38-7853): San Francisco, near St Marys Ave and San Jose Ave
+- [7854](https://lookup.usegis.org/#38-7854): San Francisco, near Cuvier St and Bosworth St
+- [7901](https://lookup.usegis.org/#38-7901): San Francisco, near Maxwell Ct and Rosa Parks Ln
+- [7902](https://lookup.usegis.org/#38-7902): San Francisco, near Woodward St and 14th St
+- [7903](https://lookup.usegis.org/#38-7903): San Francisco, near Albion St and Dearborn St
+- [7904](https://lookup.usegis.org/#38-7904): San Francisco, near Wiese St and Hoff St
+- [7905](https://lookup.usegis.org/#38-7905): San Francisco, near S Van Ness Ave and Erie St
+- [7906](https://lookup.usegis.org/#38-7906): San Francisco, near Florida St and Alabama St
+- [7907](https://lookup.usegis.org/#38-7907): San Francisco, near Linda St and Guerrero St
+- [7908](https://lookup.usegis.org/#38-7908): San Francisco, near Clarion Aly and Sycamore St
+- [7909](https://lookup.usegis.org/#38-7909): San Francisco, near Lexington St and San Carlos St
+- [7911](https://lookup.usegis.org/#38-7911): San Francisco, near Folsom St and Harrison St
+- [7912](https://lookup.usegis.org/#38-7912): San Francisco, near Florida St and 21st St
+- [7913](https://lookup.usegis.org/#38-7913): San Francisco, near Bartlett St and 21st St
+- [7914](https://lookup.usegis.org/#38-7914): San Francisco, near S Van Ness Ave and 21st St
+- [7915](https://lookup.usegis.org/#38-7915): San Francisco, near Treat Ave and 20th St
+- [7916](https://lookup.usegis.org/#38-7916): San Francisco, near Alabama St and Treat Ave
+- [7917](https://lookup.usegis.org/#38-7917): San Francisco, near 23rd St and 22nd St
+- [7918](https://lookup.usegis.org/#38-7918): San Francisco, near Valencia St and Cypress St
+- [7919](https://lookup.usegis.org/#38-7919): San Francisco, near Orange Aly and Osage St
+- [7921](https://lookup.usegis.org/#38-7921): San Francisco, near Shotwell St and Horace St
+- [7922](https://lookup.usegis.org/#38-7922): San Francisco, near Lucky St and Harrison St
+- [7923](https://lookup.usegis.org/#38-7923): San Francisco, near Bryant St and Hampshire St
+- [7924](https://lookup.usegis.org/#38-7924): San Francisco, near Florida St and 26th St
+- [7925](https://lookup.usegis.org/#38-7925): San Francisco, near Tiffany Ave and Coleridge St
+- [7926](https://lookup.usegis.org/#38-7926): San Francisco, near Precita Ave and Folsom St
+- [7927](https://lookup.usegis.org/#38-7927): San Francisco, near Mullen Ave and Montcalm St
+- [7928](https://lookup.usegis.org/#38-7928): San Francisco, near Lundys Ln and Prospect Ave
+- [7929](https://lookup.usegis.org/#38-7929): San Francisco, near Manchester St and Bernal Hts Blvd
+- [7931](https://lookup.usegis.org/#38-7931): San Francisco, near Franconia St and Holladay Ave
+- [7932](https://lookup.usegis.org/#38-7932): San Francisco, near Kingston St and Bonview St
+- [7933](https://lookup.usegis.org/#38-7933): San Francisco, near Eugenia Ave and Wool St
+- [7934](https://lookup.usegis.org/#38-7934): San Francisco, near Prentiss St and Nevada St
+- [7935](https://lookup.usegis.org/#38-7935): San Francisco, near Santa Marina St and Appleton Ave
+- [7936](https://lookup.usegis.org/#38-7936): San Francisco, near Holly Park Cir and Ellert St
+- [7937](https://lookup.usegis.org/#38-7937): San Francisco, near Tompkins Ave and Ellsworth St
+- [7938](https://lookup.usegis.org/#38-7938): San Francisco, near Nevada St and Banks St
+- [7939](https://lookup.usegis.org/#38-7939): San Francisco, near Justin Dr and Benton Ave
+- [7941](https://lookup.usegis.org/#38-7941): San Francisco, near Crescent Ave and Ellsworth St
+- [7942](https://lookup.usegis.org/#38-7942): San Francisco, near Sweeny St and W View Ave
+- [7943](https://lookup.usegis.org/#38-7943): San Francisco, near Hale St and Gaven St
+- [7944](https://lookup.usegis.org/#38-7944): San Francisco, near Hamilton St and Silliman St
+- [7945](https://lookup.usegis.org/#38-7945): San Francisco, near Goettingen St and Silver Ave
+- [7946](https://lookup.usegis.org/#38-7946): San Francisco, near University St and John F Shelley Dr
+- [7947](https://lookup.usegis.org/#38-7947): San Francisco, near Wayland St and Bacon St
+- [7948](https://lookup.usegis.org/#38-7948): San Francisco, near Woolsey St and Dwight St
+- [7949](https://lookup.usegis.org/#38-7949): San Francisco, near Brussels St and Olmstead St
+- [9101](https://lookup.usegis.org/#38-9101): San Francisco, near Veterans Dr and Seal Rock Dr
+- [9102](https://lookup.usegis.org/#38-9102): San Francisco, near Uncle Wish Mem Rd and Fort Miley 3
+- [9103](https://lookup.usegis.org/#38-9103): San Francisco, near Seacliff Ave and El Camino
+- [9104](https://lookup.usegis.org/#38-9104): San Francisco, near Clement St and 29th Ave
+- [9105](https://lookup.usegis.org/#38-9105): San Francisco, near 27th Ave and W Clay St
+- [9106](https://lookup.usegis.org/#38-9106): San Francisco, near 27th Ave and 26th Ave
+- [9107](https://lookup.usegis.org/#38-9107): San Francisco, near Lake St and W Clay St
+- [9108](https://lookup.usegis.org/#38-9108): San Francisco, near Clement St and 22nd Ave
+- [9109](https://lookup.usegis.org/#38-9109): San Francisco, near 19th Ave and 18th Ave
+- [9111](https://lookup.usegis.org/#38-9111): San Francisco, near Lake St and 17th Ave
+- [9112](https://lookup.usegis.org/#38-9112): San Francisco, near Clement St and Tacoma St
+- [9113](https://lookup.usegis.org/#38-9113): San Francisco, near 11th Ave and 10th Ave
+- [9114](https://lookup.usegis.org/#38-9114): San Francisco, near 8th Ave and 11th Ave
+- [9115](https://lookup.usegis.org/#38-9115): San Francisco, near Lake St and 7th Ave
+- [9116](https://lookup.usegis.org/#38-9116): San Francisco, near 5th Ave and Clement St
+- [9117](https://lookup.usegis.org/#38-9117): San Francisco, near Presidio Ter and Arguello Blvd
+- [9118](https://lookup.usegis.org/#38-9118): San Francisco, near Cornwall St and 2nd Ave
+- [9119](https://lookup.usegis.org/#38-9119): San Francisco, near Point Lobos Ave and Pacific Ocean
+- [9121](https://lookup.usegis.org/#38-9121): San Francisco, near 40th Ave and 41st Ave
+- [9122](https://lookup.usegis.org/#38-9122): San Francisco, near Balboa St and Geary Blvd
+- [9123](https://lookup.usegis.org/#38-9123): San Francisco, near 32nd Ave and 33rd Ave
+- [9124](https://lookup.usegis.org/#38-9124): San Francisco, near Geary Blvd and Balboa St
+- [9125](https://lookup.usegis.org/#38-9125): San Francisco, near 24th Ave and 23rd Ave
+- [9126](https://lookup.usegis.org/#38-9126): San Francisco, near 19th Ave and Anza St
+- [9127](https://lookup.usegis.org/#38-9127): San Francisco, near Geary Blvd and Balboa St
+- [9128](https://lookup.usegis.org/#38-9128): San Francisco, near 11th Ave and 12th Ave
+- [9129](https://lookup.usegis.org/#38-9129): San Francisco, near 8th Ave and 10th Ave
+- [9131](https://lookup.usegis.org/#38-9131): San Francisco, near Balboa St and 7th Ave
+- [9132](https://lookup.usegis.org/#38-9132): San Francisco, near 2nd Ave and 3rd Ave
+- [9133](https://lookup.usegis.org/#38-9133): San Francisco, near La Playa St and 47th Ave
+- [9134](https://lookup.usegis.org/#38-9134): San Francisco, near Cabrillo St and Balboa St
+- [9135](https://lookup.usegis.org/#38-9135): San Francisco, near 38th Ave and 40th Ave
+- [9136](https://lookup.usegis.org/#38-9136): San Francisco, near Chain of Lakes and Spreckels Lake Dr
+- [9137](https://lookup.usegis.org/#38-9137): San Francisco, near 30th Ave and 27th Ave
+- [9138](https://lookup.usegis.org/#38-9138): San Francisco, near Cabrillo St and 25th Ave
+- [9139](https://lookup.usegis.org/#38-9139): San Francisco, near 19th Ave and 18th Ave
+- [9141](https://lookup.usegis.org/#38-9141): San Francisco, near Cabrillo St and 17th Ave
+- [9142](https://lookup.usegis.org/#38-9142): San Francisco, near Fulton St and Conservatory Dr E
+- [9143](https://lookup.usegis.org/#38-9143): San Francisco, near Cabrillo St and 6th Ave
+- [9144](https://lookup.usegis.org/#38-9144): San Francisco, near Willard N and N Willard St
+- [9145](https://lookup.usegis.org/#38-9145): San Francisco, near Rossi Ave and Lone Mountain Ter
+- [9146](https://lookup.usegis.org/#38-9146): San Francisco, near Ewing Ter and Fulton St
+- [9147](https://lookup.usegis.org/#38-9147): San Francisco, near Stanyan St and Shrader St
+- [9201](https://lookup.usegis.org/#38-9201): San Francisco, near Kobbe Ave and Ralston Ave
+- [9202](https://lookup.usegis.org/#38-9202): San Francisco, near Lincoln Blvd and Mason St
+- [9203](https://lookup.usegis.org/#38-9203): San Francisco, near Marina Blvd and Yacht Road 1
+- [9204](https://lookup.usegis.org/#38-9204): San Francisco, near Marina Green Dr and Retiro Way
+- [9205](https://lookup.usegis.org/#38-9205): San Francisco, near Marina Blvd and N Point St
+- [9206](https://lookup.usegis.org/#38-9206): San Francisco, near Pope Rd and Funston Rd
+- [9207](https://lookup.usegis.org/#38-9207): San Francisco, near Van Ness Ave and Hyde St
+- [9208](https://lookup.usegis.org/#38-9208): San Francisco, near Francisco St and Chestnut St
+- [9209](https://lookup.usegis.org/#38-9209): San Francisco, near Avila St and Scott St
+- [9211](https://lookup.usegis.org/#38-9211): San Francisco, near Magnolia St and Toledo Way
+- [9212](https://lookup.usegis.org/#38-9212): San Francisco, near Chestnut St and Francisco St
+- [9213](https://lookup.usegis.org/#38-9213): San Francisco, near Greenwich St and Filbert St
+- [9214](https://lookup.usegis.org/#38-9214): San Francisco, near Moulton St and Pixley St
+- [9215](https://lookup.usegis.org/#38-9215): San Francisco, near Gough St and Filbert St
+- [9216](https://lookup.usegis.org/#38-9216): San Francisco, near Union St and Green St
+- [9217](https://lookup.usegis.org/#38-9217): San Francisco, near Steiner St and Scott St
+- [9218](https://lookup.usegis.org/#38-9218): San Francisco, near Union St and Green St
+- [9219](https://lookup.usegis.org/#38-9219): San Francisco, near Vallejo St and Charlton Ct
+- [9221](https://lookup.usegis.org/#38-9221): San Francisco, near Gough St and Laguna St
+- [9222](https://lookup.usegis.org/#38-9222): San Francisco, near Franklin St and Green St
+- [9223](https://lookup.usegis.org/#38-9223): San Francisco, near Sacramento St and Jackson St
+- [9224](https://lookup.usegis.org/#38-9224): San Francisco, near Pacific Ave and Washington St
+- [9225](https://lookup.usegis.org/#38-9225): San Francisco, near Maple St and Cherry St
+- [9226](https://lookup.usegis.org/#38-9226): San Francisco, near Locust St and Laurel St
+- [9227](https://lookup.usegis.org/#38-9227): San Francisco, near Walnut St and Presidio Ave
+- [9228](https://lookup.usegis.org/#38-9228): San Francisco, near Jackson St and Pacific Ave
+- [9229](https://lookup.usegis.org/#38-9229): San Francisco, near Mayfair Dr and Iris Ave
+- [9231](https://lookup.usegis.org/#38-9231): San Francisco, near California St and Pine St
+- [9232](https://lookup.usegis.org/#38-9232): San Francisco, near Clay St and Divisadero St
+- [9233](https://lookup.usegis.org/#38-9233): San Francisco, near Commonwealth Ave and Palm Ave
+- [9234](https://lookup.usegis.org/#38-9234): San Francisco, near Cook St and Blake St
+- [9235](https://lookup.usegis.org/#38-9235): San Francisco, near Wood St and Lupine Ave
+- [9236](https://lookup.usegis.org/#38-9236): San Francisco, near Anzavista Ave and Terra Vista Ave
+- [9237](https://lookup.usegis.org/#38-9237): San Francisco, near McAllister St and Central Ave
+- [9238](https://lookup.usegis.org/#38-9238): San Francisco, near Scott St and Divisadero St
+- [9239](https://lookup.usegis.org/#38-9239): San Francisco, near Sacramento St and Perine Pl
+- [9241](https://lookup.usegis.org/#38-9241): San Francisco, near Buchanan St and Octavia St
+- [9242](https://lookup.usegis.org/#38-9242): San Francisco, near Franklin St and Frank Norris St
+- [9243](https://lookup.usegis.org/#38-9243): San Francisco, near Post St and Peter Yorke Way
+- [9301](https://lookup.usegis.org/#38-9301): San Francisco, near Leavenworth St and Bret Harte Ter
+- [9302](https://lookup.usegis.org/#38-9302): San Francisco, near Greenwich St and Chestnut St
+- [9303](https://lookup.usegis.org/#38-9303): San Francisco, near Union St and Polk St
+- [9304](https://lookup.usegis.org/#38-9304): San Francisco, near Hyde St and Filbert St
+- [9305](https://lookup.usegis.org/#38-9305): San Francisco, near Larkin St and Bonita St
+- [9306](https://lookup.usegis.org/#38-9306): San Francisco, near Glover St and Green St
+- [9401](https://lookup.usegis.org/#38-9401): San Francisco, near Pacific Ocean and Great Hwy
+- [9402](https://lookup.usegis.org/#38-9402): San Francisco, near Irving St and 42nd Ave
+- [9403](https://lookup.usegis.org/#38-9403): San Francisco, near Lincoln Way and 37th Ave
+- [9404](https://lookup.usegis.org/#38-9404): San Francisco, near Middle Dr W and South Dr
+- [9405](https://lookup.usegis.org/#38-9405): San Francisco, near 31st Ave and 29th Ave
+- [9406](https://lookup.usegis.org/#38-9406): San Francisco, near Irving St and 24th Ave
+- [9407](https://lookup.usegis.org/#38-9407): San Francisco, near Lincoln Way and Highway 1
+- [9408](https://lookup.usegis.org/#38-9408): San Francisco, near 48th Ave and La Playa St
+- [9409](https://lookup.usegis.org/#38-9409): San Francisco, near Kirkham St and Lawton St
+- [9411](https://lookup.usegis.org/#38-9411): San Francisco, near 38th Ave and 40th Ave
+- [9412](https://lookup.usegis.org/#38-9412): San Francisco, near Kirkham St
+- [9413](https://lookup.usegis.org/#38-9413): San Francisco, near Moraga St and Lawton St
+- [9414](https://lookup.usegis.org/#38-9414): San Francisco, near Kirkham St and 27th Ave
+- [9415](https://lookup.usegis.org/#38-9415): San Francisco, near 22nd Ave and Moraga St
+- [9416](https://lookup.usegis.org/#38-9416): San Francisco, near 42nd Ave and 46th Ave
+- [9417](https://lookup.usegis.org/#38-9417): San Francisco, near 37th Ave and Moraga St
+- [9418](https://lookup.usegis.org/#38-9418): San Francisco, near 36th Ave and 35th Ave
+- [9419](https://lookup.usegis.org/#38-9419): San Francisco, near 29th Ave and 32nd Ave
+- [9421](https://lookup.usegis.org/#38-9421): San Francisco, near 25th Ave and 27th Ave
+- [9422](https://lookup.usegis.org/#38-9422): San Francisco, near Noriega St and 23rd Ave
+- [9423](https://lookup.usegis.org/#38-9423): San Francisco, near Moraga St and 48th Ave
+- [9424](https://lookup.usegis.org/#38-9424): San Francisco, near Ortega St and 42nd Ave
+- [9425](https://lookup.usegis.org/#38-9425): San Francisco, near Sunset Blvd and 36th Ave
+- [9426](https://lookup.usegis.org/#38-9426): San Francisco, near Sunset Reservoir and Quintara St
+- [9427](https://lookup.usegis.org/#38-9427): San Francisco, near 22nd Ave and 21st Ave
+- [9428](https://lookup.usegis.org/#38-9428): San Francisco, near Ortega St and 46th Ave
+- [9429](https://lookup.usegis.org/#38-9429): San Francisco, near 37th Ave and Quintara St
+- [9431](https://lookup.usegis.org/#38-9431): San Francisco, near Rivera St and 33rd Ave
+- [9432](https://lookup.usegis.org/#38-9432): San Francisco, near Santiago St and 31st Ave
+- [9433](https://lookup.usegis.org/#38-9433): San Francisco, near 28th Ave and 24th Ave
+- [9434](https://lookup.usegis.org/#38-9434): San Francisco, near 21st Ave and 20th Ave
+- [9435](https://lookup.usegis.org/#38-9435): San Francisco, near 46th Ave and 45th Ave
+- [9436](https://lookup.usegis.org/#38-9436): San Francisco, near Taraval St and Santiago St
+- [9437](https://lookup.usegis.org/#38-9437): San Francisco, near Ulloa St and 40th Ave
+- [9438](https://lookup.usegis.org/#38-9438): San Francisco, near Santiago St and 37th Ave
+- [9439](https://lookup.usegis.org/#38-9439): San Francisco, near Taraval St and Vicente St
+- [9441](https://lookup.usegis.org/#38-9441): San Francisco, near Ulloa St and Taraval St
+- [9442](https://lookup.usegis.org/#38-9442): San Francisco, near Ulloa St and Taraval St
+- [9443](https://lookup.usegis.org/#38-9443): San Francisco, near Great Hwy and Upper Great Hwy
+- [9444](https://lookup.usegis.org/#38-9444): San Francisco, near Sloat Blvd and 42nd Ave
+- [9445](https://lookup.usegis.org/#38-9445): San Francisco, near Sunset Blvd and 37th Ave
+- [9446](https://lookup.usegis.org/#38-9446): San Francisco, near Crestlake Dr and Wawona St
+- [9447](https://lookup.usegis.org/#38-9447): San Francisco, near Escolta Way and Vicente St
+- [9448](https://lookup.usegis.org/#38-9448): San Francisco, near Vicente St and 22nd Ave
+- [9449](https://lookup.usegis.org/#38-9449): San Francisco, near Lakeshore Dr and Country Club Dr
+- [9451](https://lookup.usegis.org/#38-9451): San Francisco, near Gellert Dr and Sloat Blvd
+- [9452](https://lookup.usegis.org/#38-9452): San Francisco, near Forest View Dr and Inverness Dr
+- [9501](https://lookup.usegis.org/#38-9501): San Francisco, near Frederick St and Haight St
+- [9502](https://lookup.usegis.org/#38-9502): San Francisco, near Hayes St and Fell St
+- [9503](https://lookup.usegis.org/#38-9503): San Francisco, near Oak St and Page St
+- [9504](https://lookup.usegis.org/#38-9504): San Francisco, near Haight St and Downey St
+- [9505](https://lookup.usegis.org/#38-9505): San Francisco, near Ashbury St and Masonic Ave
+- [9506](https://lookup.usegis.org/#38-9506): San Francisco, near Oak St and Page St
+- [9507](https://lookup.usegis.org/#38-9507): San Francisco, near Hayes St and Fell St
+- [9508](https://lookup.usegis.org/#38-9508): San Francisco, near Broderick St and Divisadero St
+- [9509](https://lookup.usegis.org/#38-9509): San Francisco, near Divisadero St and Haight St
+- [9511](https://lookup.usegis.org/#38-9511): San Francisco, near Erkson Ct
+- [9512](https://lookup.usegis.org/#38-9512): San Francisco, near Divisadero St and Geary Blvd
+- [9513](https://lookup.usegis.org/#38-9513): San Francisco, near Pierce St
+- [9701](https://lookup.usegis.org/#38-9701): San Francisco, near Irving St and 14th Ave
+- [9702](https://lookup.usegis.org/#38-9702): San Francisco, near Stow Lake and Mlk Jr Dr
+- [9703](https://lookup.usegis.org/#38-9703): San Francisco, near Irving St and Hugo St
+- [9704](https://lookup.usegis.org/#38-9704): San Francisco, near Parnassus Ave and Hugo St
+- [9705](https://lookup.usegis.org/#38-9705): San Francisco, near Judah St and 18th Ave
+- [9706](https://lookup.usegis.org/#38-9706): San Francisco, near 7th Ave and 12th Ave
+- [9707](https://lookup.usegis.org/#38-9707): San Francisco, near Kirkham St and Judah St
+- [9708](https://lookup.usegis.org/#38-9708): San Francisco, near Upper Svc Rd and Medical Center Way
+- [9709](https://lookup.usegis.org/#38-9709): San Francisco, near Kirkham St and 18th Ave
+- [9711](https://lookup.usegis.org/#38-9711): San Francisco, near Aloha Ave and Lomita Ave
+- [9712](https://lookup.usegis.org/#38-9712): San Francisco, near Auto Dr and 9th Ave
+- [9713](https://lookup.usegis.org/#38-9713): San Francisco, near 8th Ave and 7th Ave
+- [9714](https://lookup.usegis.org/#38-9714): San Francisco, near Oak Park Dr and Christopher Dr
+- [9715](https://lookup.usegis.org/#38-9715): San Francisco, near Anglo Aly and Ortega St
+- [9716](https://lookup.usegis.org/#38-9716): San Francisco, near Rockridge Dr and 14th Ave
+- [9717](https://lookup.usegis.org/#38-9717): San Francisco, near Cecilia Ave and 18th Ave
+- [9718](https://lookup.usegis.org/#38-9718): San Francisco, near Santiago St and Highway 1
+- [9719](https://lookup.usegis.org/#38-9719): San Francisco, near W Portal Ave and Briarcliff Ter
+- [9721](https://lookup.usegis.org/#38-9721): San Francisco, near Junipero Serra Blvd and Moncada Way
+- [9722](https://lookup.usegis.org/#38-9722): San Francisco, near Highway 35 and Lake Merced
+- [9723](https://lookup.usegis.org/#38-9723): San Francisco, near Winston Dr and Buckingham Way
+- [9724](https://lookup.usegis.org/#38-9724): San Francisco, near Junipero Serra Blvd and Stratford Dr
+- [9725](https://lookup.usegis.org/#38-9725): San Francisco, near Urbano Dr and Corona St
+- [9726](https://lookup.usegis.org/#38-9726): San Francisco, near Vidal Dr and Serrano Dr
+- [9727](https://lookup.usegis.org/#38-9727): San Francisco, near Crespi Dr and Juan Bautista Cir
+- [9728](https://lookup.usegis.org/#38-9728): San Francisco, near Garces Dr and Summit Way
+- [9729](https://lookup.usegis.org/#38-9729): San Francisco, near Brotherhood Way and Church Parking Lot
+- [9731](https://lookup.usegis.org/#38-9731): San Francisco, near Palmetto Ave and Ocean View Ter
+- [9732](https://lookup.usegis.org/#38-9732): San Francisco, near Judson Ave and Phelan Ave
+- [9733](https://lookup.usegis.org/#38-9733): San Francisco, near Gennessee St and Joost Ave
+- [9734](https://lookup.usegis.org/#38-9734): San Francisco, near Mangels Ave and Edna St
+- [9735](https://lookup.usegis.org/#38-9735): San Francisco, near Circular Ave and Monterey Blvd
+- [9801](https://lookup.usegis.org/#38-9801): San Francisco, near Carl St and Willard St
+- [9802](https://lookup.usegis.org/#38-9802): San Francisco, near Carmel St and Edgewood Ave
+- [9803](https://lookup.usegis.org/#38-9803): San Francisco, near Beulah St and Waller St
+- [9804](https://lookup.usegis.org/#38-9804): San Francisco, near Carl St and Cole St
+- [9805](https://lookup.usegis.org/#38-9805): San Francisco, near Grattan St and Alma St
+- [9806](https://lookup.usegis.org/#38-9806): San Francisco, near Ashbury St and Downey St
+- [9807](https://lookup.usegis.org/#38-9807): San Francisco, near Buena Vista Ave E and Buena Vista Ave W
+- [9808](https://lookup.usegis.org/#38-9808): San Francisco, near Martha Ave and Nordhoff St
+- [9901](https://lookup.usegis.org/#38-9901): San Francisco, near San Jose Ave
+- [9902](https://lookup.usegis.org/#38-9902): San Francisco, near Bayshore Blvd
+
+---
+
+[All counties](../gis-data.md) · [Privacy](../../privacy.md)

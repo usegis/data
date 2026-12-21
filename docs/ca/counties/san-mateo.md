@@ -1,31 +1,31 @@
 # San Mateo County
 
-These files show which voting precinct each San Mateo County address is in. They come from the county's own public
-maps and address lists, and from a street guide the county's Elections office shared. Try them in the [precinct lookup](https://lookup.usegis.org/).
+These files show which voting precinct each San Mateo County address is in. Try them in the [precinct
+lookup](https://lookup.usegis.org/).
 
 ## Where the data comes from
 
-- **Precinct map:** San Mateo County's [public precinct map](https://gis.smcgov.org/maps25/rest/services/ACRE/ACRE_GIS/MapServer/0).
-- **Each address's precinct:** a street guide from the county's Elections office, November 2026. It's used to build
-  the files, and isn't posted.
-- **Addresses the street guide doesn't list,** such as businesses: the county's
-  [public address points](https://gis.smcgov.org/maps25/rest/services/PLANNING/PLN_LAYERS_DMZ/MapServer/33).
-- **Streets with no address on record:** the Census Bureau's street map,
-  [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+The precinct map is the county's public layer. Each address's precinct comes from the street guide the county sent,
+November 2026, which the lookup uses but doesn't post; the county's public address points fill in addresses the guide
+doesn't list, such as businesses. Every address with a voter comes back in its own precinct.
 
-Every address in the county's street guide finds its own precinct in these files, and so do 99.9% of the county's
-public address points.
+- **County GIS:** https://gis.smcgov.org
+- **Precinct map:** [map layer](https://gis.smcgov.org/maps25/rest/services/ACRE/ACRE_GIS/MapServer/0) (no date)
+- **Street guide:** a file from the county (Elections, `SGMJ001`), November 2026; used to build the lookup, not posted
+- **Addresses:** [map layer](https://gis.smcgov.org/maps25/rest/services/PLANNING/PLN_LAYERS_DMZ/MapServer/33) (filling in)
+
+How well it matches: 100%, against the county's own precinct for each residence (201,900); 99.9% of the county's address
+points (188,563 of 188,565).
 
 ## Download
 
-San Mateo's files are [`ca-41.zip`](https://github.com/usegis/data/releases/latest/download/ca-41.zip), from the
-newest [release](https://github.com/usegis/data/releases). They're free to use under
+San Mateo's files are [`ca-41.zip`](https://github.com/usegis/data/releases/latest/download/ca-41.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting San Mateo County, and the zip includes the county's disclaimer.
 
 ## Precincts
 
-San Mateo County has 1,009 precincts. Each links to the precinct on the map, and is
-described by the town and streets it covers, from the Census street map.
+San Mateo County has 1,009 precincts. Each links to the precinct on the map and is described by the town and streets it
+covers, from the Census street map (TIGER 2026).
 
 - [10001](https://lookup.usegis.org/#41-10001): Burlingame, near Bayshore Hwy and Gilbreth Rd
 - [10002](https://lookup.usegis.org/#41-10002): Burlingame, near Frontage Rd and Dufferin Ave
@@ -54,12 +54,12 @@ described by the town and streets it covers, from the Census street map.
 - [10026](https://lookup.usegis.org/#41-10026): Burlingame, near Drake Ave and Adeline Dr
 - [10027](https://lookup.usegis.org/#41-10027): Burlingame, near Capuchino Ave and Paloma Ave
 - [10028](https://lookup.usegis.org/#41-10028): Burlingame, near Grove Ave and Capuchino Ave
-- [10029](https://lookup.usegis.org/#41-10029): Burlingame, near near Occidental Ave
+- [10029](https://lookup.usegis.org/#41-10029): Burlingame, near Occidental Ave
 - [10030](https://lookup.usegis.org/#41-10030): Burlingame, near Palm Dr and Farringdon Ln
 - [10031](https://lookup.usegis.org/#41-10031): Burlingame, near Bernal Ave and Vancouver Ave
 - [10032](https://lookup.usegis.org/#41-10032): Along Newhall Rd
-- [10033](https://lookup.usegis.org/#41-10033): Hillsborough, near near Roosevelt Ave
-- [10034](https://lookup.usegis.org/#41-10034): Burlingame, near near Jackling Dr
+- [10033](https://lookup.usegis.org/#41-10033): Hillsborough, near Roosevelt Ave
+- [10034](https://lookup.usegis.org/#41-10034): Burlingame, near Jackling Dr
 - [10035](https://lookup.usegis.org/#41-10035): Burlingame, near Hoover Ave and Columbus Ave
 - [10036](https://lookup.usegis.org/#41-10036): Burlingame, near Morrell Ave and Carolan Ave
 - [10037](https://lookup.usegis.org/#41-10037): Burlingame, near Davis Dr and Valdivia Way
@@ -137,7 +137,7 @@ described by the town and streets it covers, from the Census street map.
 - [17004](https://lookup.usegis.org/#41-17004): Highlands, near Lexington Ave and Ticonderoga Dr
 - [17005](https://lookup.usegis.org/#41-17005): Highlands and Baywood Park, near Paul Scannel Dr and Polhemus Rd
 - [17006](https://lookup.usegis.org/#41-17006): Baywood Park, near Queens Ln and Kings Ln
-- [17007](https://lookup.usegis.org/#41-17007): Highlands, near near Bunker Hill Dr
+- [17007](https://lookup.usegis.org/#41-17007): Highlands, near Bunker Hill Dr
 - [17008](https://lookup.usegis.org/#41-17008): Highlands, near Ticonderoga Dr and Ticonderoga Ct
 - [17010](https://lookup.usegis.org/#41-17010): Fairfield Ct
 - [17101](https://lookup.usegis.org/#41-17101): Newton Dr, Adeline Dr and Blackhawk Ln
@@ -497,7 +497,7 @@ described by the town and streets it covers, from the Census street map.
 - [35056](https://lookup.usegis.org/#41-35056): Pacifica, near Oviedo Ct and Friedrichsen Ln
 - [35058](https://lookup.usegis.org/#41-35058): Pacifica, near Rio Vista Dr and Galvez Dr
 - [35059](https://lookup.usegis.org/#41-35059): Pacifica, near Outlook Cir and Sharp Park Rd
-- [35060](https://lookup.usegis.org/#41-35060): Pacifica, near near Higgins Way
+- [35060](https://lookup.usegis.org/#41-35060): Pacifica, near Higgins Way
 - [35062](https://lookup.usegis.org/#41-35062): Estella Dr
 - [35063](https://lookup.usegis.org/#41-35063): Pacifica, near Sweeney Ridge Trl and Picardo Ranch
 - [35064](https://lookup.usegis.org/#41-35064): Pacifica, near Cape Breton Dr and Oddstad Blvd
@@ -608,7 +608,7 @@ described by the town and streets it covers, from the Census street map.
 - [37215](https://lookup.usegis.org/#41-37215): Moss Beach, near St Etheldore St and Etheldore St
 - [37216](https://lookup.usegis.org/#41-37216): Moss Beach, near Vallemar St and Wienke Way
 - [37217](https://lookup.usegis.org/#41-37217): June Hollow, Nizoni Rd and June Hollow Rd
-- [37218](https://lookup.usegis.org/#41-37218): Moss Beach, near near Sunshine Valley Rd
+- [37218](https://lookup.usegis.org/#41-37218): Moss Beach, near Sunshine Valley Rd
 - [37219](https://lookup.usegis.org/#41-37219): Le Conte Ave
 - [37301](https://lookup.usegis.org/#41-37301): Pilarcitos Creek Rd and Highway 92
 - [37302](https://lookup.usegis.org/#41-37302): Half Moon Bay, near Higgins Purisima Rd and Higgins Canyon Rd
@@ -617,7 +617,7 @@ described by the town and streets it covers, from the Census street map.
 - [37305](https://lookup.usegis.org/#41-37305): Muddy Rd and Highway 92
 - [37306](https://lookup.usegis.org/#41-37306): Along Highway 92 and San Mateo Rd
 - [37307](https://lookup.usegis.org/#41-37307): Digges Canyon Rd
-- [37308](https://lookup.usegis.org/#41-37308): Half Moon Bay, near near Frenchmans Creek Rd
+- [37308](https://lookup.usegis.org/#41-37308): Half Moon Bay, near Frenchmans Creek Rd
 - [37309](https://lookup.usegis.org/#41-37309): Near Digges Canyon Rd
 - [37340](https://lookup.usegis.org/#41-37340): La Honda, near Mindego Lake and Old Page Mill Trl
 - [37341](https://lookup.usegis.org/#41-37341): La Honda, near Reflection Lake and Water District Trl
@@ -908,7 +908,7 @@ described by the town and streets it covers, from the Census street map.
 - [52043](https://lookup.usegis.org/#41-52043): San Bruno, near Albright Way
 - [52044](https://lookup.usegis.org/#41-52044): San Bruno, near Fleetwood Dr and Oakmont Dr
 - [52045](https://lookup.usegis.org/#41-52045): San Bruno, along Evergreen Dr
-- [52046](https://lookup.usegis.org/#41-52046): San Bruno, near near Evergreen Dr
+- [52046](https://lookup.usegis.org/#41-52046): San Bruno, near Evergreen Dr
 - [52048](https://lookup.usegis.org/#41-52048): San Bruno, along Merimont Cir and Alden Ct
 - [52056](https://lookup.usegis.org/#41-52056): San Bruno, near Princeton Dr and Skycrest Dr
 - [52057](https://lookup.usegis.org/#41-52057): San Bruno, near Sneath Ln and Moreland Dr
@@ -999,7 +999,7 @@ described by the town and streets it covers, from the Census street map.
 - [56083](https://lookup.usegis.org/#41-56083): Daly City, near Serramonte Blvd and Philip Dr
 - [56084](https://lookup.usegis.org/#41-56084): Daly City, near Canterbury Ave and Wakefield Ave
 - [56085](https://lookup.usegis.org/#41-56085): Daly City, near Oriente St and Partridge St
-- [56086](https://lookup.usegis.org/#41-56086): Daly City, near near Sullivan Ave
+- [56086](https://lookup.usegis.org/#41-56086): Daly City, near Sullivan Ave
 - [56087](https://lookup.usegis.org/#41-56087): Daly City, near Saddleback Dr and Farrier Pl
 - [56088](https://lookup.usegis.org/#41-56088): Daly City, along Geneva Ave and Schwerin St
 - [56089](https://lookup.usegis.org/#41-56089): Daly City, near Northgate Ave and Oaklawn Dr

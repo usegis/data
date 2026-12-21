@@ -1,0 +1,441 @@
+# San Luis Obispo County
+
+These files show which voting precinct each San Luis Obispo County address is in. Try them in the [precinct
+lookup](https://lookup.usegis.org/).
+
+## Where the data comes from
+
+Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
+time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
+
+- **County GIS:** https://gis.slocounty.ca.gov
+- **Precinct map:** [map layer](https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/94) (no date)
+- **Addresses:** [map layer](https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/0)
+
+How well it matches: 99.9% of the county's address points (110,756 of 110,762).
+
+## Download
+
+San Luis Obispo's files are [`ca-40.zip`](https://github.com/usegis/data/releases/latest/download/ca-40.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting San Luis Obispo County, and the zip includes the county's disclaimer.
+
+## Precincts
+
+San Luis Obispo County has 411 precincts. Each links to the precinct on the map and is described by the town and streets
+it covers, from the Census street map (TIGER 2026).
+
+- [1051001](https://lookup.usegis.org/#40-1051001): El Paso de Robles (Paso Robles), near Dry Creek Rd and Dallons Dr
+- [1051002](https://lookup.usegis.org/#40-1051002): El Paso de Robles (Paso Robles), near Spring St and 28th St
+- [1051003](https://lookup.usegis.org/#40-1051003): El Paso de Robles (Paso Robles), near Fairview Ln and 24 Th St
+- [1051004](https://lookup.usegis.org/#40-1051004): El Paso de Robles (Paso Robles), near 24th St and W 21st St
+- [1051005](https://lookup.usegis.org/#40-1051005): El Paso de Robles (Paso Robles), near Riverglen Dr and Via Rosa
+- [1051006](https://lookup.usegis.org/#40-1051006): El Paso de Robles (Paso Robles), near Spring St and Terrace Hill Dr
+- [1052001](https://lookup.usegis.org/#40-1052001): El Paso de Robles (Paso Robles), near Bella Vista Ct and Arciero Ct
+- [1052002](https://lookup.usegis.org/#40-1052002): El Paso de Robles (Paso Robles), near Kleck Rd and Vista Oaks Way
+- [1052003](https://lookup.usegis.org/#40-1052003): El Paso de Robles (Paso Robles), near Golden Hill Rd and Grand Canyon Dr
+- [1052004](https://lookup.usegis.org/#40-1052004): El Paso de Robles (Paso Robles), near Dorothy St and Trigo Ln
+- [1052005](https://lookup.usegis.org/#40-1052005): El Paso de Robles (Paso Robles), near Melody Dr and Veronica Dr
+- [1052006](https://lookup.usegis.org/#40-1052006): El Paso de Robles (Paso Robles), near Rambouillet Rd and Nicklaus St
+- [1052007](https://lookup.usegis.org/#40-1052007): El Paso de Robles (Paso Robles), near Par Ave and Saint Ann Dr
+- [1053001](https://lookup.usegis.org/#40-1053001): El Paso de Robles (Paso Robles), near Rolling Hills Rd and Vista Cerro Dr
+- [1053002](https://lookup.usegis.org/#40-1053002): El Paso de Robles (Paso Robles), near Orchard Dr and Shannon Hill Dr
+- [1053003](https://lookup.usegis.org/#40-1053003): El Paso de Robles (Paso Robles), near Vine St and 14th St
+- [1053004](https://lookup.usegis.org/#40-1053004): El Paso de Robles (Paso Robles), near 12th St and Spring St
+- [1053005](https://lookup.usegis.org/#40-1053005): El Paso de Robles (Paso Robles), near Red Cloud Rd and Cheyenne Dr
+- [1053006](https://lookup.usegis.org/#40-1053006): El Paso de Robles (Paso Robles), near Hilltop Dr and Paso Robles St
+- [1053007](https://lookup.usegis.org/#40-1053007): El Paso de Robles (Paso Robles), near Rose Ln and Navajo Ave
+- [1053008](https://lookup.usegis.org/#40-1053008): El Paso de Robles (Paso Robles) and Templeton, near S Vine St and Riverbank Ln
+- [1053009](https://lookup.usegis.org/#40-1053009): El Paso de Robles (Paso Robles), near Wilmar Pl
+- [1053010](https://lookup.usegis.org/#40-1053010): El Paso de Robles (Paso Robles), near Access Rd and Theatre Dr
+- [1054001](https://lookup.usegis.org/#40-1054001): El Paso de Robles (Paso Robles), near Bobwhite Dr and Partridge
+- [1054002](https://lookup.usegis.org/#40-1054002): El Paso de Robles (Paso Robles), near Lark and Aaroe Rd
+- [1054003](https://lookup.usegis.org/#40-1054003): El Paso de Robles (Paso Robles), near Commerce Way and Turtle Creek Rd
+- [1054004](https://lookup.usegis.org/#40-1054004): El Paso de Robles (Paso Robles), near Cedarwood Dr and Redwood Dr
+- [1054005](https://lookup.usegis.org/#40-1054005): El Paso de Robles (Paso Robles), near Stoney Creek Dr and Creston Rd
+- [1054006](https://lookup.usegis.org/#40-1054006): El Paso de Robles (Paso Robles), near Queenanne Rd and Fieldstone Cir
+- [1054007](https://lookup.usegis.org/#40-1054007): El Paso de Robles (Paso Robles), near Running Stag Way and Winding Brook Rd
+- [1054008](https://lookup.usegis.org/#40-1054008): El Paso de Robles (Paso Robles), near Sleepy Hollow Rd and Alamo Creek Ter
+- [1054009](https://lookup.usegis.org/#40-1054009): El Paso de Robles (Paso Robles), near Beechwood Dr and Meadowlark Rd
+- [1090001](https://lookup.usegis.org/#40-1090001): Oak Shores and Lake Nacimiento, near Lynch Canyon Rd and San Antonio River
+- [1090002](https://lookup.usegis.org/#40-1090002): San Miguel, near Mission St and Bonita Pl
+- [1090003](https://lookup.usegis.org/#40-1090003): San Miguel, near L St and Rio Mesa Cir
+- [1090004](https://lookup.usegis.org/#40-1090004): San Miguel, near E Perimeter Rd and Nacimiento River
+- [1090005](https://lookup.usegis.org/#40-1090005): Lake Nacimiento, near Equestrian Rd and Bridle Trail Ln
+- [1090006](https://lookup.usegis.org/#40-1090006): Lake Nacimiento, near Parkway Cir and Flyrod Dr
+- [1090007](https://lookup.usegis.org/#40-1090007): Lake Nacimiento, near Water View Dr and Longview Ln
+- [1090008](https://lookup.usegis.org/#40-1090008): Ranchita Canyon Rd, Hog Canyon Rd and Estrella Rd
+- [1090009](https://lookup.usegis.org/#40-1090009): Via Vendimia and Estrella Rd
+- [1090010](https://lookup.usegis.org/#40-1090010): Monterey Rd, Wellsona Rd and Buena Vista Dr
+- [1090011](https://lookup.usegis.org/#40-1090011): Deer Creek Way, Whispering Oak Way and Farousse Way
+- [1090012](https://lookup.usegis.org/#40-1090012): Prairie Rd, Fa-Rousse Way and Weeping Willow Way
+- [1090013](https://lookup.usegis.org/#40-1090013): Lake Nacimiento, near Chimney Rock Rd and Cypress Mountain Dr
+- [1090014](https://lookup.usegis.org/#40-1090014): Stockdale Rd, Exline Rd and Nacimiento Lake Dr
+- [1090015](https://lookup.usegis.org/#40-1090015): Whitley Gardens, near Pine Canyon Rd and Mason Canyon Rd
+- [1090016](https://lookup.usegis.org/#40-1090016): Grant Lake, Bitterwater Rd and Bitterwater Cyn Rd
+- [1090017](https://lookup.usegis.org/#40-1090017): Branch Rd, Iverson Pl and Branch Dr
+- [1090018](https://lookup.usegis.org/#40-1090018): Forked Horn Pl, Mulberry Ln and Blossom Ln
+- [1090019](https://lookup.usegis.org/#40-1090019): El Paso de Robles (Paso Robles), near Kiler Canyon Rd and Peachy Canyon Rd
+- [1090020](https://lookup.usegis.org/#40-1090020): Shandon and Whitley Gardens, near Shell Creek Rd and Cammati-Shandon Rd
+- [1090021](https://lookup.usegis.org/#40-1090021): Vineyard Dr, Willow Creek Rd and Summit Canyon Rd
+- [1090022](https://lookup.usegis.org/#40-1090022): Templeton and El Paso de Robles (Paso Robles), near Charolais Rd and Union Rd
+- [1090023](https://lookup.usegis.org/#40-1090023): Templeton, near Nutwood Cir and Claassen Ranch Ln
+- [1090024](https://lookup.usegis.org/#40-1090024): Templeton, near Via San Carlos and Via Santa Barbara
+- [1090025](https://lookup.usegis.org/#40-1090025): Templeton, near Via Robles and Arroyo Dr
+- [1090026](https://lookup.usegis.org/#40-1090026): Gahan Pl, Alice Pl and Del Sol Pl
+- [1090027](https://lookup.usegis.org/#40-1090027): Templeton, near Theater Dr and Concho Way
+- [1090028](https://lookup.usegis.org/#40-1090028): Shadow Canyon Rd, Santa Rita Ranch Rd and Noble Ln
+- [1090029](https://lookup.usegis.org/#40-1090029): Templeton, near Herdsman Way and Frontier Way
+- [1090030](https://lookup.usegis.org/#40-1090030): Templeton, near N Main St and Volpi Ysabel Rd
+- [1090031](https://lookup.usegis.org/#40-1090031): Templeton, near Abramson Rd and Horstman St
+- [1090032](https://lookup.usegis.org/#40-1090032): Templeton, near Petersen Ranch Rd and Rosebay Way
+- [1090033](https://lookup.usegis.org/#40-1090033): Templeton, near Paradise Meadows Ln and Las Tablas Rd
+- [1090034](https://lookup.usegis.org/#40-1090034): Templeton, near Las Tablas Rd and Templeton Hills Rd
+- [1090035](https://lookup.usegis.org/#40-1090035): Templeton, near Florence St and Forest Ave
+- [1090036](https://lookup.usegis.org/#40-1090036): Templeton, near S Bethel Rd and Hopkins St
+- [1090037](https://lookup.usegis.org/#40-1090037): Templeton, near S Main St and Old County Rd
+- [1090038](https://lookup.usegis.org/#40-1090038): Templeton, near Via Rojas and Rossi Rd
+- [1090039](https://lookup.usegis.org/#40-1090039): Atascadero, near Cayucos Templeton Rd and Hidden Valley Rd
+- [1090040](https://lookup.usegis.org/#40-1090040): Sand Creek, Mc Cormack Ranch Rd and San Juan Creek
+- [1090042](https://lookup.usegis.org/#40-1090042): Camatta Creek Rd, Shell Creek and Navajo Creek Rd
+- [1090043](https://lookup.usegis.org/#40-1090043): Whale Rock Reservoir, Bitterwater Rd and Soda Lake Rd
+- [2040001](https://lookup.usegis.org/#40-2040001): Morro Bay and Cayucos, near Toro Ln
+- [2040002](https://lookup.usegis.org/#40-2040002): Morro Bay, near Yerba Buena St and Zanzibar St
+- [2040003](https://lookup.usegis.org/#40-2040003): Morro Bay, near Beachcomber St and Beachcomber Dr
+- [2040004](https://lookup.usegis.org/#40-2040004): Morro Bay, near Alder Ave and San Joaquin St
+- [2040005](https://lookup.usegis.org/#40-2040005): Morro Bay, near Laurel Ave and Nutmeg Ave
+- [2040006](https://lookup.usegis.org/#40-2040006): Morro Bay, near Main St and Emerald Cir
+- [2040007](https://lookup.usegis.org/#40-2040007): Morro Bay, near Bolton Dr and Clarabelle Dr
+- [2040008](https://lookup.usegis.org/#40-2040008): Morro Bay, near Quintana Rd and Las Tunas St
+- [2040009](https://lookup.usegis.org/#40-2040009): Morro Bay, near Embarcadero and Morro Ave
+- [2040010](https://lookup.usegis.org/#40-2040010): Morro Bay, near Bernardo Ave and South St
+- [2040011](https://lookup.usegis.org/#40-2040011): Morro Bay, near Pecho St and Kings Ave
+- [2040012](https://lookup.usegis.org/#40-2040012): Morro Bay, near State Park Rd and S Bay Blvd
+- [2070001](https://lookup.usegis.org/#40-2070001): San Luis Obispo, near Pasatiempo Dr and Twin Ridge Dr
+- [2070002](https://lookup.usegis.org/#40-2070002): San Luis Obispo, near Highland Dr and Fel Mar Dr
+- [2070003](https://lookup.usegis.org/#40-2070003): San Luis Obispo, near Los Cerros Dr and La Loma Ct
+- [2070004](https://lookup.usegis.org/#40-2070004): San Luis Obispo, near Cerro Romauldo and N Tassajara Dr
+- [2070005](https://lookup.usegis.org/#40-2070005): San Luis Obispo, near La Entrada Ave and Ramona Dr
+- [2070006](https://lookup.usegis.org/#40-2070006): San Luis Obispo
+- [2070007](https://lookup.usegis.org/#40-2070007): San Luis Obispo, near Fernandez Ln and Highway 1
+- [2070008](https://lookup.usegis.org/#40-2070008): San Luis Obispo, near Luguna Lake and Dalidio
+- [2070009](https://lookup.usegis.org/#40-2070009): San Luis Obispo, near Del Rio Ave and Los Osos Valley Rd
+- [2070010](https://lookup.usegis.org/#40-2070010): San Luis Obispo, near Oceanaire Dr and Galleon Way
+- [2070011](https://lookup.usegis.org/#40-2070011): San Luis Obispo, near Vicente Dr and Huasna Dr
+- [2090001](https://lookup.usegis.org/#40-2090001): San Simeon and Cambria, near Burnett Creek Rd and San Simeon Creek Rd
+- [2090002](https://lookup.usegis.org/#40-2090002): Cam del Capitan, Rocky Cliff Trl and Highway 46
+- [2090003](https://lookup.usegis.org/#40-2090003): Cambria, near Cambria Pines Rd and Kathryn Dr
+- [2090004](https://lookup.usegis.org/#40-2090004): Cambria, near Sunbury Ave and Croyden Ln
+- [2090005](https://lookup.usegis.org/#40-2090005): Cambria, near Moonstone Beach Dr and Weymouth St
+- [2090006](https://lookup.usegis.org/#40-2090006): Cambria, near Hartford St and Suffolk St
+- [2090007](https://lookup.usegis.org/#40-2090007): Cambria, near Windsor Blvd and Plymouth St
+- [2090008](https://lookup.usegis.org/#40-2090008): Cambria, near Wilton Dr and Ramsey Rd
+- [2090009](https://lookup.usegis.org/#40-2090009): Cambria, near Langton St and Emerson Rd
+- [2090010](https://lookup.usegis.org/#40-2090010): Cambria, near Malvern Ave and Malvern St
+- [2090011](https://lookup.usegis.org/#40-2090011): Cambria, near Marlborough Ln and S Windsor Blvd
+- [2090012](https://lookup.usegis.org/#40-2090012): Cambria, near Bradford Rd and Spencer St
+- [2090013](https://lookup.usegis.org/#40-2090013): Cambria, near Santa Rosa Creek Rd and Harmony Ranch Rd
+- [2090014](https://lookup.usegis.org/#40-2090014): Cambria, near Randall Dr and Benson Ave
+- [2090015](https://lookup.usegis.org/#40-2090015): Near Highway 46
+- [2090016](https://lookup.usegis.org/#40-2090016): Villa Creek Rd, Alapay Way and Sea West Rd
+- [2090017](https://lookup.usegis.org/#40-2090017): Cayucos, near Cayucos Creek Rd and Picachio Rd
+- [2090018](https://lookup.usegis.org/#40-2090018): Fuentes Rd and San Marcos Rd
+- [2090019](https://lookup.usegis.org/#40-2090019): Toro Creek Rd, Wallace Rd and Marsh
+- [2090020](https://lookup.usegis.org/#40-2090020): Cayucos, near Saint Mary Ave and St Mary Ave
+- [2090021](https://lookup.usegis.org/#40-2090021): Cayucos, near Cass Ave and Pacific Ave
+- [2090022](https://lookup.usegis.org/#40-2090022): Cayucos, near Toro Creek Rd and Negranti Rd
+- [2090023](https://lookup.usegis.org/#40-2090023): Cayucos, near Studio Dr and Shearer Ave
+- [2090024](https://lookup.usegis.org/#40-2090024): Cayucos, near Whale Rock Reservoir and Old Creek Rd
+- [2090025](https://lookup.usegis.org/#40-2090025): Morro Rd, Calla la Palta and Nagano Rd
+- [2090026](https://lookup.usegis.org/#40-2090026): San Bernardo Creek Rd, Little Morro Creek Rd and Tv Tower Rd
+- [2090027](https://lookup.usegis.org/#40-2090027): Morro Bay, near Morro Creek Rd and Tomasini Rd
+- [2090028](https://lookup.usegis.org/#40-2090028): Chorro Reservoir, Stenner Creek Rd and Tv Tower Rd
+- [2090029](https://lookup.usegis.org/#40-2090029): Gilardi Rd, Dairy Creek Rd and Alameda Rd
+- [2090030](https://lookup.usegis.org/#40-2090030): Prefumo Canyon Rd, Sycamore Canyon Rd and Morro Bay
+- [2090031](https://lookup.usegis.org/#40-2090031): Los Osos, near S Bay Blvd and Santa Ysabel Ave
+- [2090032](https://lookup.usegis.org/#40-2090032): Los Osos, near 7th St and 3rd St
+- [2090033](https://lookup.usegis.org/#40-2090033): Los Osos, near 11th St and El Morro Ave
+- [2090034](https://lookup.usegis.org/#40-2090034): Los Osos, near Pine Ave and Fearn Ave
+- [2090035](https://lookup.usegis.org/#40-2090035): Los Osos, near Ramona Ave and San Luis Ave
+- [2090036](https://lookup.usegis.org/#40-2090036): Los Osos, near Paso Robles Ave and 14th St
+- [2090037](https://lookup.usegis.org/#40-2090037): Los Osos, near El Dorado St and W Woodland Ave
+- [2090038](https://lookup.usegis.org/#40-2090038): Los Osos and Morro Bay, near Montana de Oro State Park and Morro Bay
+- [2090039](https://lookup.usegis.org/#40-2090039): Shevlin Ranch Rd, Stenner Creek Rd and Colony Dr
+- [2090040](https://lookup.usegis.org/#40-2090040): Los Osos, near Nipomo Ave and S Bay Blvd
+- [2090041](https://lookup.usegis.org/#40-2090041): Los Osos, near Turri Rd and Turri Ranch Rd
+- [2090042](https://lookup.usegis.org/#40-2090042): San Luis Obispo, near Sutter Ave and Cuesta College Rd
+- [2090043](https://lookup.usegis.org/#40-2090043): Stage Coach Rd, Old Stage Coach Rd and Hawk Hill Rd
+- [2090044](https://lookup.usegis.org/#40-2090044): Los Osos, near Mar Vista Dr and Manzanita Dr
+- [2090045](https://lookup.usegis.org/#40-2090045): Los Osos, near Los Osos Valley Rd and Ferrell Ave
+- [2090046](https://lookup.usegis.org/#40-2090046): Los Osos, near Willow Dr and Sea Oaks Dr
+- [2090047](https://lookup.usegis.org/#40-2090047): Los Osos, near Bayview Heights Dr and Bay Oaks Dr
+- [2090048](https://lookup.usegis.org/#40-2090048): California Polytechnic State University, near Mount Bishop Rd and Pinnacles Rd
+- [2090049](https://lookup.usegis.org/#40-2090049): Los Osos, near Rodman Dr and Travis Dr
+- [2090051](https://lookup.usegis.org/#40-2090051): Los Osos Valley Rd
+- [2090052](https://lookup.usegis.org/#40-2090052): San Luis Obispo, near Oconnor Way and W Foothill Blvd
+- [2090053](https://lookup.usegis.org/#40-2090053): Valle Vista Pl, Via Laguna Vis and Nasella Ln
+- [2090054](https://lookup.usegis.org/#40-2090054): Los Osos, near Clark Valley Rd and Prefumo Canyon Rd
+- [3031001](https://lookup.usegis.org/#40-3031001): Grover Beach, near N 6th St and N 5th St
+- [3031002](https://lookup.usegis.org/#40-3031002): Grover Beach, near N 3rd St and N 2nd St
+- [3031003](https://lookup.usegis.org/#40-3031003): Grover Beach, near S 6th St and S 4th St
+- [3031004](https://lookup.usegis.org/#40-3031004): Grover Beach, near S 6th St and S 5th St
+- [3032001](https://lookup.usegis.org/#40-3032001): Grover Beach, near San Diego Loop and Atlantic City Ave
+- [3032002](https://lookup.usegis.org/#40-3032002): Grover Beach, near Newport Ave and Saratoga Ave
+- [3032003](https://lookup.usegis.org/#40-3032003): Grover Beach, near N 7th St and Ramona Ave
+- [3032004](https://lookup.usegis.org/#40-3032004): Grover Beach, near Brighton Ave and N 9th St
+- [3033001](https://lookup.usegis.org/#40-3033001): Grover Beach, near Longbranch Ave and Manhattan Ave
+- [3033002](https://lookup.usegis.org/#40-3033002): Grover Beach, near S Oak Park Blvd and Seabright Ave
+- [3033003](https://lookup.usegis.org/#40-3033003): Grover Beach, near S 10th St and Mentone Ave
+- [3034001](https://lookup.usegis.org/#40-3034001): Grover Beach, near S 14th St and S 12th St
+- [3034002](https://lookup.usegis.org/#40-3034002): Grover Beach, near Baden Ave and S 16th St
+- [3034003](https://lookup.usegis.org/#40-3034003): Grover Beach, near Farroll Rd and Highland Way
+- [3034004](https://lookup.usegis.org/#40-3034004): Grover Beach, near Saint John Cir and Janet Ave
+- [3060001](https://lookup.usegis.org/#40-3060001): Pismo Beach, near Indio Dr and Cave Landing Rd
+- [3060002](https://lookup.usegis.org/#40-3060002): Pismo Beach, near Costa Brava and Frontage Rd
+- [3060003](https://lookup.usegis.org/#40-3060003): Pismo Beach, near Shell Beach Rd and Frontage Rd
+- [3060004](https://lookup.usegis.org/#40-3060004): Pismo Beach, near Bello St and Longview Ave
+- [3060005](https://lookup.usegis.org/#40-3060005): Pismo Beach, near Ventana Dr and James Way
+- [3060006](https://lookup.usegis.org/#40-3060006): Pismo Beach, near Price St and Pismo State Bch
+- [3060007](https://lookup.usegis.org/#40-3060007): Pismo Beach, near Five Cities Dr and Seaview Cir
+- [3060008](https://lookup.usegis.org/#40-3060008): Pismo Beach, near Irish Way and Vista Pacifica Cir
+- [3070001](https://lookup.usegis.org/#40-3070001): San Luis Obispo, near Pismo St and Buchon St
+- [3070002](https://lookup.usegis.org/#40-3070002): San Luis Obispo, near Fixlini St and Ella St
+- [3070003](https://lookup.usegis.org/#40-3070003): San Luis Obispo, near Archer St and Marsh St
+- [3070004](https://lookup.usegis.org/#40-3070004): San Luis Obispo, near High St and Church St
+- [3070005](https://lookup.usegis.org/#40-3070005): San Luis Obispo, near Sandercock St and Branch St
+- [3070006](https://lookup.usegis.org/#40-3070006): San Luis Obispo, near Garibaldi Ave and Victoria Ave
+- [3070007](https://lookup.usegis.org/#40-3070007): San Luis Obispo, near Flora St and Sydney St
+- [3070008](https://lookup.usegis.org/#40-3070008): San Luis Obispo, near Woodbridge St and Lawton Ave
+- [3070009](https://lookup.usegis.org/#40-3070009): San Luis Obispo, near Southwood Dr and Tanglewood Dr
+- [3070010](https://lookup.usegis.org/#40-3070010): San Luis Obispo, near Brizzolara St and Exposition Dr
+- [3070011](https://lookup.usegis.org/#40-3070011): San Luis Obispo, near Blvd del Campo and Augusta St
+- [3070012](https://lookup.usegis.org/#40-3070012): San Luis Obispo, near El Mercado and Elks Ln
+- [3070013](https://lookup.usegis.org/#40-3070013): San Luis Obispo, near Fernwood Dr and Noveno Rd
+- [3070014](https://lookup.usegis.org/#40-3070014): San Luis Obispo, near Loma Bonita Dr and Chumash Dr
+- [3070015](https://lookup.usegis.org/#40-3070015): San Luis Obispo, near Royal Way and Isabella Way
+- [3070016](https://lookup.usegis.org/#40-3070016): San Luis Obispo, near Rockview Pl and Hopkins Ln
+- [3070017](https://lookup.usegis.org/#40-3070017): San Luis Obispo, near Junipero Way and Cll Lupita
+- [3070018](https://lookup.usegis.org/#40-3070018): San Luis Obispo, near Sacramento Dr and Capitolio Way
+- [3070019](https://lookup.usegis.org/#40-3070019): San Luis Obispo, near Froom Ranch Way and Forest St
+- [3070020](https://lookup.usegis.org/#40-3070020): San Luis Obispo
+- [3070021](https://lookup.usegis.org/#40-3070021): San Luis Obispo, near Righetti Ranch Rd and Twin Creek Rd
+- [3070022](https://lookup.usegis.org/#40-3070022): San Luis Obispo, near Cll Joaquin and Devaul Ranch Rd
+- [3070023](https://lookup.usegis.org/#40-3070023): San Luis Obispo, near Hollyhock Way and Bougainvillea St
+- [3070024](https://lookup.usegis.org/#40-3070024): San Luis Obispo, near Meissner Ln and San Simeon Dr
+- [3070025](https://lookup.usegis.org/#40-3070025): San Luis Obispo, near Tank Farm Rd
+- [3070026](https://lookup.usegis.org/#40-3070026): San Luis Obispo, near Spanish Oaks Dr and Wavertree St
+- [3070027](https://lookup.usegis.org/#40-3070027): San Luis Obispo, near Bluebell Way and Morning Glory Way
+- [3070028](https://lookup.usegis.org/#40-3070028): San Luis Obispo, near Goldenrod Ln and Clarion Ct
+- [3070029](https://lookup.usegis.org/#40-3070029): San Luis Obispo, near Earthwood Ln and Los Verdes Dr
+- [3070030](https://lookup.usegis.org/#40-3070030): San Luis Obispo, near Kendall Rd and Prospect St
+- [3090001](https://lookup.usegis.org/#40-3090001): San Luis Obispo, near Reservoir Canyon Rd and Smee Ln
+- [3090002](https://lookup.usegis.org/#40-3090002): San Luis Obispo, near Chamise Ln
+- [3090003](https://lookup.usegis.org/#40-3090003): Montana de Oro State Park and Pecho Valley Rd
+- [3090004](https://lookup.usegis.org/#40-3090004): San Luis Obispo, near Cll Joaquin and Highway 101
+- [3090005](https://lookup.usegis.org/#40-3090005): Avila Beach, near Diablo Canyon Rd and San Luis Obisbo Bay
+- [3090006](https://lookup.usegis.org/#40-3090006): San Luis Obispo, near Buckley Rd and Hoover
+- [3090007](https://lookup.usegis.org/#40-3090007): Los Ranchos, near Los Rancheros Rd and Glenview Ln
+- [3090008](https://lookup.usegis.org/#40-3090008): Biddle Ranch Rd, Bridge Creek Rd and Sequoia Dr
+- [3090009](https://lookup.usegis.org/#40-3090009): Serpa Ranch Rd, Hidden Spring Rd and Evans Rd
+- [3090010](https://lookup.usegis.org/#40-3090010): Avila Beach, near See Canyon Rd and Ontario Rd
+- [3090011](https://lookup.usegis.org/#40-3090011): Los Ranchos, near Hacienda Ave and Caballeros Ave
+- [3090012](https://lookup.usegis.org/#40-3090012): San Luis Obispo, near Jesperson Rd and Jespersen Rd
+- [3090013](https://lookup.usegis.org/#40-3090013): Los Ranchos, near Greystone Pl and Country Club Dr
+- [3090014](https://lookup.usegis.org/#40-3090014): Edna, near Twin Creeks Way and Orcutt Rd
+- [3090015](https://lookup.usegis.org/#40-3090015): Green Gate Rd, Cam Edna and Corbett Canyon Rd
+- [3090016](https://lookup.usegis.org/#40-3090016): Monte Rd, Pso de Vaca and Baron Canyon Ranch Rd
+- [3090017](https://lookup.usegis.org/#40-3090017): Los Ranchos and Edna, near Corral de Piedra Rd and Rimrock Ln
+- [3090018](https://lookup.usegis.org/#40-3090018): Squire Canyon Rd, Indian Knob Rd and Fern Canyon Rd
+- [3090019](https://lookup.usegis.org/#40-3090019): Tolosa Pl and Highway 227
+- [3090020](https://lookup.usegis.org/#40-3090020): Pismo Beach, near Thousand Hill Rd and Price Canyon Rd
+- [3090021](https://lookup.usegis.org/#40-3090021): Davenport Creek Rd, Price Canyon Rd and Co Rd No 254
+- [3090022](https://lookup.usegis.org/#40-3090022): Orcutt Rd, Piedra Springs Rd and Tiffany Ranch Rd
+- [3090023](https://lookup.usegis.org/#40-3090023): Avila Beach, near Avila Beach Dr and San Luis St
+- [3090024](https://lookup.usegis.org/#40-3090024): W Ormonde Rd, Ormonde Rd and Ormond Rd
+- [3090025](https://lookup.usegis.org/#40-3090025): Alt Egress and Gragg Canyon Rd
+- [3090026](https://lookup.usegis.org/#40-3090026): Noyes Rd, Old Oak Park Rd and E Ormonde Rd
+- [3090027](https://lookup.usegis.org/#40-3090027): Deer Canyon Rd, Montecito Ridge Dr and Corberosa Dr
+- [3090028](https://lookup.usegis.org/#40-3090028): Corralitos Rd, Hischier Ln and Oak Way
+- [3090029](https://lookup.usegis.org/#40-3090029): N Oak Park Blvd, Ormond Rd and Oak Park Rd
+- [3090030](https://lookup.usegis.org/#40-3090030): Oak Park Rd, Old Oak Park Rd and Noyes Rd
+- [3090031](https://lookup.usegis.org/#40-3090031): Oceano, along Highway 1 and Cabrillo Hwy
+- [4011001](https://lookup.usegis.org/#40-4011001): Arroyo Grande, near Canyon Way and Oro Dr
+- [4011002](https://lookup.usegis.org/#40-4011002): Arroyo Grande, near Rodeo Dr and Miller Way
+- [4011003](https://lookup.usegis.org/#40-4011003): Arroyo Grande, near La Cresta Dr and Pearwood Ave
+- [4011004](https://lookup.usegis.org/#40-4011004): Arroyo Grande, near Rancho Pkwy and Ave de Diamante
+- [4011005](https://lookup.usegis.org/#40-4011005): Arroyo Grande, near Equestrian Way and Vista Dr
+- [4012001](https://lookup.usegis.org/#40-4012001): Arroyo Grande, near Vard Loomis Way and Vard Loomis Ln
+- [4012002](https://lookup.usegis.org/#40-4012002): Arroyo Grande, near May St and Crown Ter
+- [4012003](https://lookup.usegis.org/#40-4012003): Arroyo Grande, near Allen St and Nelson St
+- [4012004](https://lookup.usegis.org/#40-4012004): Arroyo Grande, near Larchmont Dr and Wesley Ave
+- [4012005](https://lookup.usegis.org/#40-4012005): Arroyo Grande, near S Alpine St and Fair Oak Ave
+- [4012006](https://lookup.usegis.org/#40-4012006): Arroyo Grande, near E Cherry Ave and S Traffic Way Exd
+- [4012007](https://lookup.usegis.org/#40-4012007): Arroyo Grande, near Sunrise Dr and Longden Dr
+- [4013001](https://lookup.usegis.org/#40-4013001): Arroyo Grande, near Sierra Dr and Chilton St
+- [4013002](https://lookup.usegis.org/#40-4013002): Arroyo Grande, near Linda Dr and E Grand Ave
+- [4013003](https://lookup.usegis.org/#40-4013003): Arroyo Grande, near Courtland St and Spruce St
+- [4013004](https://lookup.usegis.org/#40-4013004): Arroyo Grande, near Sunset Dr and Aspen St
+- [4013005](https://lookup.usegis.org/#40-4013005): Arroyo Grande, near Maple St and Wood Pl
+- [4014001](https://lookup.usegis.org/#40-4014001): Arroyo Grande, near Fair Oaks Ave and Ash St
+- [4014002](https://lookup.usegis.org/#40-4014002): Arroyo Grande, near Garfield Pl and Gaynfair Ter
+- [4014003](https://lookup.usegis.org/#40-4014003): Arroyo Grande, near Virginia Dr and Woodland Dr
+- [4014004](https://lookup.usegis.org/#40-4014004): Arroyo Grande, near Bakeman Ln and S Elm St
+- [4090001](https://lookup.usegis.org/#40-4090001): Morretti Canyon Rd, Edna Ranch Cir and Coyote Canyon Rd
+- [4090002](https://lookup.usegis.org/#40-4090002): Upper Lopez Canyon Rd, Lopez Lake and Hi Mountain Rd
+- [4090003](https://lookup.usegis.org/#40-4090003): Righetti Rd
+- [4090004](https://lookup.usegis.org/#40-4090004): Varian Cir, Filaree Way and Watercress Way
+- [4090005](https://lookup.usegis.org/#40-4090005): Huasna Rd, Haystack Ridge Rd and Record Ranch Rd
+- [4090007](https://lookup.usegis.org/#40-4090007): Newsom Springs Rd, Alisos Rd and Rd No 174
+- [4090008](https://lookup.usegis.org/#40-4090008): Cam Purisima, Cam Purisimo and Cam Santa Lines
+- [4090009](https://lookup.usegis.org/#40-4090009): La Teena Pl, Red Rock Rd and Cll Vista del Asta
+- [4090010](https://lookup.usegis.org/#40-4090010): Branch Mill Rd, Cecchetti Rd and Excel Way
+- [4090011](https://lookup.usegis.org/#40-4090011): Printz Rd, Sylvan Rd and High View Dr
+- [4090012](https://lookup.usegis.org/#40-4090012): Along Soda Lake Rd
+- [4090013](https://lookup.usegis.org/#40-4090013): Upper Los Berros Rd, Litahni Rd and Blue Fox Rd
+- [4090014](https://lookup.usegis.org/#40-4090014): E El Campo Rd, Falcon Crest Dr and Century Ln
+- [4090015](https://lookup.usegis.org/#40-4090015): Oceano, near Tierra Nueva Ln and S Halcyon Rd
+- [4090016](https://lookup.usegis.org/#40-4090016): Oceano, near Arroyo Grande and Arroyo Seco
+- [4090017](https://lookup.usegis.org/#40-4090017): Oceano, near Scott Lee Dr and Tamera Dr
+- [4090018](https://lookup.usegis.org/#40-4090018): Oceano, near 25th St and S Elm St
+- [4090019](https://lookup.usegis.org/#40-4090019): Oceano, near Wilmar Ave and Warner St
+- [4090020](https://lookup.usegis.org/#40-4090020): Oceano, along S Halcyon Rd
+- [4090021](https://lookup.usegis.org/#40-4090021): Cable Corral Rd, Twin Rocks Rd and Alamo Creek Rd
+- [4090022](https://lookup.usegis.org/#40-4090022): Oceano, near 22nd St and 21st St
+- [4090023](https://lookup.usegis.org/#40-4090023): Oceano, near Fern St and Martinique Dr
+- [4090024](https://lookup.usegis.org/#40-4090024): Gracia Way, Los Berros Rd and Produce Pl
+- [4090025](https://lookup.usegis.org/#40-4090025): Sevada Ln, Indian Hills Way and Chamisal Ln
+- [4090026](https://lookup.usegis.org/#40-4090026): Wineman Rd, N Dana Foothill Rd and Highland Hills Rd
+- [4090027](https://lookup.usegis.org/#40-4090027): Highway 166, Soda Lake Rd and Gillam Spring Trl
+- [4090028](https://lookup.usegis.org/#40-4090028): Poague Rd, Co Rd No 142 and S Thompson Ave
+- [4090029](https://lookup.usegis.org/#40-4090029): Santa Maria Vis, Riverside Rd and Moss Ln
+- [4090030](https://lookup.usegis.org/#40-4090030): Vis del Rio, Vis del Sol and Vis del Pueblo
+- [4090031](https://lookup.usegis.org/#40-4090031): Bob Woods Pl, Santa Maria River and Twitchell Dam Rd
+- [4090032](https://lookup.usegis.org/#40-4090032): Highway 33, Foothill Rd and Mountain View Ln
+- [4790001](https://lookup.usegis.org/#40-4790001): Clam St
+- [4790002](https://lookup.usegis.org/#40-4790002): Los Berros, near Los Berros Rd
+- [4790003](https://lookup.usegis.org/#40-4790003): Green Pl, Rio Rd and Cameo Way
+- [4790004](https://lookup.usegis.org/#40-4790004): Los Berros and Nipomo, near Los Berros Rd and Cimarron Way
+- [4790005](https://lookup.usegis.org/#40-4790005): Silver Spur Pl, Casa Pl and Creek Rd
+- [4790006](https://lookup.usegis.org/#40-4790006): Los Berros, near Viejo Rd and Heidi Pl
+- [4790007](https://lookup.usegis.org/#40-4790007): Appaloosa Way, Durango Dr and Vista del Mar Dr
+- [4790008](https://lookup.usegis.org/#40-4790008): Pipeline Lake, Hospital Lake and Celery Lake
+- [4790009](https://lookup.usegis.org/#40-4790009): Los Berros, near Ewing Ave and Dale Ave
+- [4790010](https://lookup.usegis.org/#40-4790010): Callender, near Fowler Ln and Woodland Hills Rd
+- [4790011](https://lookup.usegis.org/#40-4790011): Nipomo, near Cherokee Pl and Paradise Oaks Garden
+- [4790012](https://lookup.usegis.org/#40-4790012): Blacklake and Nipomo, near Black Lake Canyon Dr and Willow Rd
+- [4790013](https://lookup.usegis.org/#40-4790013): Callender, near Idyllwild Pl and Callender Rd
+- [4790014](https://lookup.usegis.org/#40-4790014): Callender, near Cypress Ridge Pkwy and Albert Way
+- [4790015](https://lookup.usegis.org/#40-4790015): Nipomo, near N Burton St and E Chestnut St
+- [4790016](https://lookup.usegis.org/#40-4790016): Nipomo, near E Dana St and E Vintage St
+- [4790017](https://lookup.usegis.org/#40-4790017): Nipomo, near Pomeroy Rd and Via Seco
+- [4790018](https://lookup.usegis.org/#40-4790018): Nipomo and Woodlands, near Dawn Rd and Westwind Way
+- [4790019](https://lookup.usegis.org/#40-4790019): Nipomo, near Sandydale Dr and Juniper St
+- [4790020](https://lookup.usegis.org/#40-4790020): Nipomo, near Cam Caballo and Olympic Way
+- [4790021](https://lookup.usegis.org/#40-4790021): Nipomo, near W Price St and W Dana St
+- [4790022](https://lookup.usegis.org/#40-4790022): Woodlands, near Trail View Pl and Vista Tesoro Pl
+- [4790023](https://lookup.usegis.org/#40-4790023): Nipomo, near Grande Ave and Tanis Pl
+- [4790024](https://lookup.usegis.org/#40-4790024): Nipomo, near N Thompson Rd and S Oak Glen Ave
+- [4790025](https://lookup.usegis.org/#40-4790025): Nipomo, near S Tejas Rd and Vista Verde Ln
+- [4790026](https://lookup.usegis.org/#40-4790026): Nipomo, near January St and Blume St
+- [4790027](https://lookup.usegis.org/#40-4790027): Woodlands, near Via Vis and Trilogy Pkwy
+- [4790028](https://lookup.usegis.org/#40-4790028): Nipomo, near Beverly Dr and Rosana Pl
+- [4790029](https://lookup.usegis.org/#40-4790029): Nipomo, near La Serena Way and N Las Flores Dr
+- [4790030](https://lookup.usegis.org/#40-4790030): Nipomo, near Southland St and Story St
+- [4790031](https://lookup.usegis.org/#40-4790031): Woodlands, near Oso Flaco Lake Rd and Little Oso Flaco Lake
+- [4790032](https://lookup.usegis.org/#40-4790032): Nipomo and Woodlands, near Scenic View Way and Eucalyptus Rd
+- [4790033](https://lookup.usegis.org/#40-4790033): Nipomo, near Starlite Dr and Saturn Ct
+- [4790034](https://lookup.usegis.org/#40-4790034): Nipomo, near S Las Flores Dr and La Loma Dr
+- [4790035](https://lookup.usegis.org/#40-4790035): Nipomo, near Primavera Ln and Cielo Ln
+- [4790036](https://lookup.usegis.org/#40-4790036): Nipomo, near Cherry Blossom Pl and Borega Ln
+- [4790037](https://lookup.usegis.org/#40-4790037): Nipomo Oso Flaco Rd, Bonita School Rd and Division St
+- [4790038](https://lookup.usegis.org/#40-4790038): Riverside Rd and Bonita School Rd
+- [5020001](https://lookup.usegis.org/#40-5020001): Atascadero, near N Ferrocaril Rd and Freeway Access Rd
+- [5020002](https://lookup.usegis.org/#40-5020002): Atascadero, near Carrizo Rd and Obispo Rd
+- [5020003](https://lookup.usegis.org/#40-5020003): Atascadero, near Traffic Way and Ferrocarril Rd
+- [5020004](https://lookup.usegis.org/#40-5020004): Atascadero, near San Gregorio Rd and Santa Cruz Rd
+- [5020005](https://lookup.usegis.org/#40-5020005): Atascadero, near Arizona Ave and Separado Ave
+- [5020006](https://lookup.usegis.org/#40-5020006): Atascadero, near Falda Rd and Colima Rd
+- [5020007](https://lookup.usegis.org/#40-5020007): Atascadero, near Sycamore Rd and Miramon Ave
+- [5020008](https://lookup.usegis.org/#40-5020008): Atascadero, near Dulzura Ave and Dolores Ave
+- [5020009](https://lookup.usegis.org/#40-5020009): Atascadero, near Vida Ave and Nogales Ave
+- [5020010](https://lookup.usegis.org/#40-5020010): Atascadero, near Ramona Rd and Ardilla Rd
+- [5020011](https://lookup.usegis.org/#40-5020011): Atascadero, near Traffic Way and Barrenda Ave
+- [5020012](https://lookup.usegis.org/#40-5020012): Atascadero, near Rosario Ave and Palma Ave
+- [5020013](https://lookup.usegis.org/#40-5020013): Atascadero, near Capistrano Ave and W Mall
+- [5020014](https://lookup.usegis.org/#40-5020014): Atascadero, near San Fernando Rd and Llano Rd
+- [5020015](https://lookup.usegis.org/#40-5020015): Atascadero, near Valle Ave and Pinal Ave
+- [5020016](https://lookup.usegis.org/#40-5020016): Atascadero, near Aguila Ave and Venado Ave
+- [5020017](https://lookup.usegis.org/#40-5020017): Atascadero, near Cortez Ave and Gabarda Rd
+- [5020018](https://lookup.usegis.org/#40-5020018): Atascadero, near San Andres Ave and Alta Vista Ave
+- [5020019](https://lookup.usegis.org/#40-5020019): Atascadero, near Sombrilla Ave and Pueblo Ave
+- [5020020](https://lookup.usegis.org/#40-5020020): Atascadero, near Tecorida Ave and Tecorida St
+- [5020021](https://lookup.usegis.org/#40-5020021): Atascadero, near San Clemente Ave and Larga Ave
+- [5020022](https://lookup.usegis.org/#40-5020022): Atascadero, near Arcade Rd and El Corte Rd
+- [5020023](https://lookup.usegis.org/#40-5020023): Atascadero, near Coromar Ave and Azucena Ave
+- [5020024](https://lookup.usegis.org/#40-5020024): Atascadero, near Escondido Rd and Cenegal Rd
+- [5020025](https://lookup.usegis.org/#40-5020025): Atascadero, near Halcon Rd and San Rafael Rd
+- [5020026](https://lookup.usegis.org/#40-5020026): Atascadero, near Atascadero Lake and Bella Vista Rd
+- [5020027](https://lookup.usegis.org/#40-5020027): Atascadero, near E Front St and Catalpa St
+- [5020028](https://lookup.usegis.org/#40-5020028): Atascadero, near Falcon Rd and San Marcos Rd
+- [5020029](https://lookup.usegis.org/#40-5020029): Atascadero, near W Front Rd and San Rafael Rd
+- [5020030](https://lookup.usegis.org/#40-5020030): Atascadero, near Bocina Ln and Eliano St
+- [5020031](https://lookup.usegis.org/#40-5020031): Atascadero, near Cuervo Way and Patria Cir
+- [5070001](https://lookup.usegis.org/#40-5070001): San Luis Obispo, near Boysen Ave and N Chorro St
+- [5070002](https://lookup.usegis.org/#40-5070002): San Luis Obispo, near Buena Vista Ave and Loomis St
+- [5070003](https://lookup.usegis.org/#40-5070003): San Luis Obispo, near Ferrini Rd and Tassajara Dr
+- [5070004](https://lookup.usegis.org/#40-5070004): San Luis Obispo, near Murray St and Casa St
+- [5070005](https://lookup.usegis.org/#40-5070005): San Luis Obispo, near San Luis Dr and Corralitos Ave
+- [5070006](https://lookup.usegis.org/#40-5070006): San Luis Obispo, near Lincoln St and Mountain View St
+- [5070007](https://lookup.usegis.org/#40-5070007): San Luis Obispo, near Pepper St and Toro St
+- [5070008](https://lookup.usegis.org/#40-5070008): San Luis Obispo, near Higuera St and Peach St
+- [5090001](https://lookup.usegis.org/#40-5090001): Lone Pine Pl, Morningstar Pl and Silverado Pl
+- [5090002](https://lookup.usegis.org/#40-5090002): Geneseo Rd, Dresser Ranch Pl and Stoney Pl
+- [5090003](https://lookup.usegis.org/#40-5090003): Feenstra Rd, Camp 8 Rd and Cripple Creek Rd
+- [5090004](https://lookup.usegis.org/#40-5090004): Spiral Dr, Rolling Hills Way and Shedd Canyon Rd
+- [5090005](https://lookup.usegis.org/#40-5090005): Venice Rd, Summit Rd and Spring Creek Way
+- [5090006](https://lookup.usegis.org/#40-5090006): Moss Ln, Templeton Rd and Lupine Ln
+- [5090007](https://lookup.usegis.org/#40-5090007): Homestead Rd, Blackhawk Rd and Blackhawk Dr
+- [5090008](https://lookup.usegis.org/#40-5090008): Ryan Rd, Upton Canyon Rd and Carrizo Plains Rd
+- [5090009](https://lookup.usegis.org/#40-5090009): Overhill Ln, Baggins Hill Rd and Dump Rd
+- [5090010](https://lookup.usegis.org/#40-5090010): Creston, near Straw Ridge Rd and Cll Las Colinas
+- [5090011](https://lookup.usegis.org/#40-5090011): Templeton Rd and Creston-Eureka Rd
+- [5090012](https://lookup.usegis.org/#40-5090012): Kingsbury Rd, Old Adobe Way and Highway 41
+- [5090013](https://lookup.usegis.org/#40-5090013): Old Abode Cyn Rd, Old Adobe Canyon Rd and River View Ln
+- [5090014](https://lookup.usegis.org/#40-5090014): El Monte Rd, Presilla Rd and Fuentes Rd
+- [5090015](https://lookup.usegis.org/#40-5090015): Atascadero, near San Cayetano Rd and San Paredes Rd
+- [5090016](https://lookup.usegis.org/#40-5090016): Creston, near O'Donovan Rd and Highway 229
+- [5090017](https://lookup.usegis.org/#40-5090017): Fuentes Rd
+- [5090018](https://lookup.usegis.org/#40-5090018): Cuesta Rd, Escabroso Rd and Ventura Rd
+- [5090019](https://lookup.usegis.org/#40-5090019): Rocky Canyon Rd, Salinas Rd and Chia Pl
+- [5090020](https://lookup.usegis.org/#40-5090020): Rainbows End Way, Old Morro Rd and Palo Verde Rd
+- [5090021](https://lookup.usegis.org/#40-5090021): Indian Creek Rd, Coyote Creek Ln and Blue Rd
+- [5090022](https://lookup.usegis.org/#40-5090022): Shell Creek Rd and Indian Creek Rd
+- [5090023](https://lookup.usegis.org/#40-5090023): Atascadero, near Los Palos Rd and Viejo Camino
+- [5090024](https://lookup.usegis.org/#40-5090024): Atascadero, near San Antonio Rd and Middle Tree Ln
+- [5090025](https://lookup.usegis.org/#40-5090025): Random Oaks Dr, Santa Clara Rd and El Camino Real
+- [5090026](https://lookup.usegis.org/#40-5090026): San Miguel Rd, Smiley Pl and Mary Austin Ln
+- [5090027](https://lookup.usegis.org/#40-5090027): Chispa Rd, Sandoval Rd and Asuncion Rd
+- [5090028](https://lookup.usegis.org/#40-5090028): San Diego Rd, Santa Barbara Rd and Eagle Ranch Rd
+- [5090029](https://lookup.usegis.org/#40-5090029): Santa Margarita Rd, Morningside Rd and N Santa Margarita Rd
+- [5090030](https://lookup.usegis.org/#40-5090030): Fernandez Rd, Camatta Creek Rd and Shell Creek Rd
+- [5090031](https://lookup.usegis.org/#40-5090031): Garden Farms, near Walnut Ave and Aguacita Rd
+- [5090032](https://lookup.usegis.org/#40-5090032): Lewis Ranch Rd, Carnaza Rd and Cattle Dr
+- [5090033](https://lookup.usegis.org/#40-5090033): Santa Margarita, near Calf Canyon Truck Trl and Digger Pine Rd
+- [5090034](https://lookup.usegis.org/#40-5090034): Black Mountain Rd, Friis Camp Rd and Wilson Creek Rd
+- [5090035](https://lookup.usegis.org/#40-5090035): Tracy Ln, Simmler Rd and Highway 58
+- [5090036](https://lookup.usegis.org/#40-5090036): Las Pilitas Rd, La Entrada and Katacreek Rd
+- [5090037](https://lookup.usegis.org/#40-5090037): Garden Farms, near Hale Creek Rd and Tassajara Creek Rd
+- [5090038](https://lookup.usegis.org/#40-5090038): Santa Margarita, near I St and H St
+- [5090039](https://lookup.usegis.org/#40-5090039): Mount Lowe Rd, Las Pilitas Rd and Burrito Creek Rd
+- [5090040](https://lookup.usegis.org/#40-5090040): Santa Margarita Lake, Santa Margarita Truck Trl and La Entrada Rd
+- [5090041](https://lookup.usegis.org/#40-5090041): Vis del Ciudad, Vis de la Ciudad and Mount Lowe Rd
+- [5090042](https://lookup.usegis.org/#40-5090042): W Pozo Rd, Hi Mountain Lookout Rd and Santa Margarita Lake
+- [5090043](https://lookup.usegis.org/#40-5090043): Burrito Creek Rd, Hi Mountain and Rinconada Creek
+- [5090044](https://lookup.usegis.org/#40-5090044): California Polytechnic State University and San Luis Obispo, near S Perimeter Rd and N Perimeter Rd
+- [5090045](https://lookup.usegis.org/#40-5090045): Soda Lake, Elkhorn Rd and Soda Lake Rd
+- [5090046](https://lookup.usegis.org/#40-5090046): Vis del Ciudad, Reservoir Canyon Rd and Mount Lowe Rd
+- [5090047](https://lookup.usegis.org/#40-5090047): Miossi Rd and Loomis St
+- [5090049](https://lookup.usegis.org/#40-5090049): E Pozo Rd, Avenales Ranch Rd and San Juan Creek Rd
+
+---
+
+[All counties](../gis-data.md) · [Privacy](../../privacy.md)

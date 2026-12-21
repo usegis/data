@@ -1,0 +1,306 @@
+# Shasta County
+
+These files show which voting precinct each Shasta County address is in. Try them in the [precinct
+lookup](https://lookup.usegis.org/).
+
+## Where the data comes from
+
+Both the precinct map and the addresses come from the county's own public map layers, which the lookup reads again each
+time it's rebuilt. When the county updates either layer, the lookup follows without anyone sending a file.
+
+- **County GIS:** https://gis.shastacounty.gov
+- **Precinct map:** [map layer](https://gis.shastacounty.gov/arcgis/rest/services/Internet/November_2026_General_Election/FeatureServer/8) (no date)
+- **Addresses:** [map layer](https://gis.shastacounty.gov/arcgis/rest/services/OpenData/Address_Points/FeatureServer/1)
+
+How well it matches: 99.9% of the county's address points (all 78,294).
+
+## Download
+
+Shasta's files are [`ca-45.zip`](https://github.com/usegis/data/releases/latest/download/ca-45.zip), from the newest [release](https://github.com/usegis/data/releases). They're free to use under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Shasta County, and the zip includes the county's disclaimer.
+
+## Precincts
+
+Shasta County has 276 precincts. Each links to the precinct on the map and is described by the town and streets it
+covers, from the Census street map (TIGER 2026).
+
+- [120390](https://lookup.usegis.org/#45-120390): Redding, near Lowden Ln and Hartnell Ave
+- [120400](https://lookup.usegis.org/#45-120400): Redding, near Irwin Rd and Reservoir Ln
+- [120405](https://lookup.usegis.org/#45-120405): Redding, near Bunker St and Regal Ave
+- [120410](https://lookup.usegis.org/#45-120410): Redding, near Yana Ave and Kenco Ave
+- [120445](https://lookup.usegis.org/#45-120445): Redding, near Jonquil Way and Churn Ct
+- [120463](https://lookup.usegis.org/#45-120463): Birch Way, Irene Way and Irene St
+- [120523](https://lookup.usegis.org/#45-120523): Redding, near Hilltop Dr and Mercedes Ln
+- [120524](https://lookup.usegis.org/#45-120524): Redding, near Palisades Ave and River Bend Rd
+- [120570](https://lookup.usegis.org/#45-120570): Redding, near Harlan Dr and Lake Redding Dr
+- [120595](https://lookup.usegis.org/#45-120595): Redding, near Dusty Ln and Woodside Meadows Dr
+- [120596](https://lookup.usegis.org/#45-120596): Redding, near Mistletoe Ln and Industrial St
+- [120598](https://lookup.usegis.org/#45-120598): Redding, near Manchester Dr and Lazelle Ct
+- [120660](https://lookup.usegis.org/#45-120660): Redding, near California St and Pine St
+- [120670](https://lookup.usegis.org/#45-120670): Redding, near Sequoia St and Orchard Estates Dr
+- [120680](https://lookup.usegis.org/#45-120680): Redding, near Kutras Lake and Park Marina Dr
+- [120740](https://lookup.usegis.org/#45-120740): Redding, near Parkview Ave and Railroad Ave
+- [120790](https://lookup.usegis.org/#45-120790): Redding, near Oregon St and Court St
+- [120820](https://lookup.usegis.org/#45-120820): Redding, near Almond Ave and Orange Ave
+- [120821](https://lookup.usegis.org/#45-120821): Redding, near N Court St and West St
+- [120850](https://lookup.usegis.org/#45-120850): Redding, near Lake Blvd E and Peppertree Ln
+- [120860](https://lookup.usegis.org/#45-120860): Redding, near River Park Dr and Barbara Rd
+- [120861](https://lookup.usegis.org/#45-120861): Redding, near Delta St and Arboretum Dr
+- [120894](https://lookup.usegis.org/#45-120894): Redding, near Santa Cruz Dr and River Ridge Dr
+- [120895](https://lookup.usegis.org/#45-120895): Redding, near Magnums Way and E Keswick Dam Rd
+- [120896](https://lookup.usegis.org/#45-120896): Redding, near Ryan Ln and Deodar Way
+- [120897](https://lookup.usegis.org/#45-120897): Redding, near Mountain Lakes Blvd and Caterpillar Rd
+- [120898](https://lookup.usegis.org/#45-120898): Redding, near Hardwood Blvd and Maple Trl
+- [120899](https://lookup.usegis.org/#45-120899): Redding, near Northpoint Dr and Mountain Shadows Blvd
+- [120900](https://lookup.usegis.org/#45-120900): Redding, near Hemsted Dr and Knollcrest Dr
+- [120910](https://lookup.usegis.org/#45-120910): Redding, near Valleyridge Dr and N Boulder Dr
+- [120921](https://lookup.usegis.org/#45-120921): Redding, near Baier Rd and Cascade Blvd
+- [121120](https://lookup.usegis.org/#45-121120): Redding, near Wyndham Ln and Rivella Vista Dr
+- [121750](https://lookup.usegis.org/#45-121750): Redding, near Haleakala Ave and Badlands Blvd
+- [121890](https://lookup.usegis.org/#45-121890): Redding, near Sunriver Ln and Sunflower Dr
+- [121891](https://lookup.usegis.org/#45-121891): Redding, near Pioneer Dr and 8th St
+- [121895](https://lookup.usegis.org/#45-121895): Redding, near Panorama Dr and July Way
+- [121896](https://lookup.usegis.org/#45-121896): Redding, near Fantenell Dr and Stone Canyon Dr
+- [190201](https://lookup.usegis.org/#45-190201): Keswick, near Hardpan Ln and Quartz Hill Rd
+- [191202](https://lookup.usegis.org/#45-191202): Co Hwy A18, Walker Mine Rd and Lake Blvd
+- [191203](https://lookup.usegis.org/#45-191203): Shasta Lake and Redding, near Vista Pines Ln and Old Oasis Rd
+- [220125](https://lookup.usegis.org/#45-220125): Redding, near Railroad Ave and Canyon Creek Rd
+- [220160](https://lookup.usegis.org/#45-220160): Redding, near Breslauer Way and N Bonnyview Rd
+- [220165](https://lookup.usegis.org/#45-220165): Redding, near Pioneer Ln and Eagle Pkwy
+- [220170](https://lookup.usegis.org/#45-220170): Redding, near Mullen Pkwy and Oxbow St
+- [220175](https://lookup.usegis.org/#45-220175): Redding, near S Wixon Ln and S Bonnyview Rd
+- [220184](https://lookup.usegis.org/#45-220184): Redding, near Pit Rd and Girvan Ln
+- [220186](https://lookup.usegis.org/#45-220186): Redding, near Lakewood Dr and Island Dr
+- [220187](https://lookup.usegis.org/#45-220187): Redding, near Sacramento Dr and Star Dr
+- [220343](https://lookup.usegis.org/#45-220343): Redding, near Crystal Tree Dr and Howard Dr
+- [220344](https://lookup.usegis.org/#45-220344): Redding, near Dawnridge Dr and Oak Glen Dr
+- [220425](https://lookup.usegis.org/#45-220425): Redding, near Adams Ln and Alexander Dr
+- [220431](https://lookup.usegis.org/#45-220431): Redding, near Gordon Ln and Arizona St
+- [220432](https://lookup.usegis.org/#45-220432): Redding, near Denton Way and Ledell Dr
+- [220460](https://lookup.usegis.org/#45-220460): Redding, near Bechelli Ln and Cheryl Dr
+- [220468](https://lookup.usegis.org/#45-220468): Redding, near Lockheed Dr and Amigo Way
+- [220575](https://lookup.usegis.org/#45-220575): Redding, near Falks Lake and Tralee Ln
+- [220576](https://lookup.usegis.org/#45-220576): Redding, near Oro St and Lakeside Dr
+- [220760](https://lookup.usegis.org/#45-220760): Redding, near Auburn Dr and Grandview Ave
+- [220761](https://lookup.usegis.org/#45-220761): Redding, near Starlight Blvd and Tradition Way
+- [220775](https://lookup.usegis.org/#45-220775): Redding and Centerville, near Campo Calle and Thompson Ln
+- [220780](https://lookup.usegis.org/#45-220780): Redding, near Airpark Dr and Greenwood St
+- [220800](https://lookup.usegis.org/#45-220800): Redding, near Nantucket Dr
+- [220805](https://lookup.usegis.org/#45-220805): Redding, near Nantucket Dr and Boston Ave
+- [220810](https://lookup.usegis.org/#45-220810): Redding, along Clear Creek Rd
+- [220830](https://lookup.usegis.org/#45-220830): Redding, near Foothill Blvd and San Francisco St
+- [220831](https://lookup.usegis.org/#45-220831): Redding, near Wasatch Dr and Wasatch Ave
+- [220919](https://lookup.usegis.org/#45-220919): Redding, near Dartmouth Dr and Boston Ave
+- [220923](https://lookup.usegis.org/#45-220923): Redding, near Ridge Dr and Woodlawn St
+- [220924](https://lookup.usegis.org/#45-220924): Redding, near Kilkee Dr
+- [221451](https://lookup.usegis.org/#45-221451): Redding, near Bechelli Ln and Saginaw St
+- [221452](https://lookup.usegis.org/#45-221452): Redding, near Ricardo Ave and Joaquin Ave
+- [221770](https://lookup.usegis.org/#45-221770): Redding, near Riviera Dr and El Reno Ln
+- [221771](https://lookup.usegis.org/#45-221771): Redding, near Blue Bell Dr and Canyon Creek Rd
+- [221772](https://lookup.usegis.org/#45-221772): Redding and Centerville, near Cottonwood Irr Cnl and Branstetter Ln
+- [221774](https://lookup.usegis.org/#45-221774): Redding, near Red Bank Rd and Valley View Rd
+- [221917](https://lookup.usegis.org/#45-221917): Redding, near Cumberland Dr and Adirondack Dr
+- [221979](https://lookup.usegis.org/#45-221979): Redding, near Rancho Rd and Devere Rd
+- [221982](https://lookup.usegis.org/#45-221982): Redding and Happy Valley, near American Rd and Westwood Ave
+- [222982](https://lookup.usegis.org/#45-222982): Redding, near Westside Rd and Westwood Ave
+- [290263](https://lookup.usegis.org/#45-290263): Centerville and Redding, near Power Line Rd and Simmons Rd
+- [290462](https://lookup.usegis.org/#45-290462): Henderson Rd, Wilshire Dr and Sacramento River
+- [290466](https://lookup.usegis.org/#45-290466): Redding, near Commercial Way and Arizona St
+- [290510](https://lookup.usegis.org/#45-290510): Platina, near Highway 36 and Cow Gulch Rd
+- [290532](https://lookup.usegis.org/#45-290532): Foster Rd, McAuliffe Rd and Stoekel Rd
+- [290550](https://lookup.usegis.org/#45-290550): Keswick and Shasta, near Iron Mountain Rd and Spring Creek Reservoir
+- [290630](https://lookup.usegis.org/#45-290630): Ono, near Buell Rd and Mountain Side Dr
+- [290631](https://lookup.usegis.org/#45-290631): Ono, near Co Rd A16 and Bully Choop Rd
+- [290642](https://lookup.usegis.org/#45-290642): Lyal Ln, Sylvia Ln and Kisling Rd
+- [290958](https://lookup.usegis.org/#45-290958): Texas Springs Rd
+- [291112](https://lookup.usegis.org/#45-291112): Riata Dr, Tucker Ln and Grass Valley Ln
+- [291130](https://lookup.usegis.org/#45-291130): Redding and Happy Valley, near Taku Ln and Raven Rd
+- [291260](https://lookup.usegis.org/#45-291260): Centerville and Shasta, near Muletown Rd and Middletown Park Dr
+- [291261](https://lookup.usegis.org/#45-291261): Centerville, near Reese Reservoir and Diggins Way
+- [291264](https://lookup.usegis.org/#45-291264): Shasta and Centerville, near Record Range Rd and Cider Hill Rd
+- [291490](https://lookup.usegis.org/#45-291490): French Gulch, near Trinity Mountain Rd and Lewiston Turnpike Rd
+- [291530](https://lookup.usegis.org/#45-291530): Igo, near S Fork Rd and Co Rd A16
+- [291531](https://lookup.usegis.org/#45-291531): Zogg Mine Rd, Horse Canyon Rd and Lower Gas Point Rd
+- [291640](https://lookup.usegis.org/#45-291640): Redding, near Riverland Dr and Sacramento River
+- [291641](https://lookup.usegis.org/#45-291641): Hermosa Way, Granada Dr and Woodcrest Dr
+- [291645](https://lookup.usegis.org/#45-291645): Redding, near Green Acres Ln and Green Acres Dr W
+- [291930](https://lookup.usegis.org/#45-291930): Shasta and Centerville, near Lower Springs Rd and Swasey Dr
+- [291932](https://lookup.usegis.org/#45-291932): Shasta, near Benson Dr and Spring Creek Reservoir
+- [291933](https://lookup.usegis.org/#45-291933): Shasta and Keswick, near Blackbart Rd and Pinecrest Dr
+- [291970](https://lookup.usegis.org/#45-291970): Redding, near Redding Rancheria Rd
+- [291990](https://lookup.usegis.org/#45-291990): Whiskeytown Lake, Whiskeytown-Shasta-Trinity Nra and S Shore Dr
+- [292112](https://lookup.usegis.org/#45-292112): Redding, near River Valley Dr and Quail Creek Rd
+- [320010](https://lookup.usegis.org/#45-320010): Redding, near Venture Pkwy and Desperado Trl
+- [320012](https://lookup.usegis.org/#45-320012): Redding, near Aero St and Muni Blvd
+- [320068](https://lookup.usegis.org/#45-320068): Redding, near Argyle Rd and Thomason Trl
+- [320322](https://lookup.usegis.org/#45-320322): Redding, near Viking Way and Innsbruck Dr
+- [320376](https://lookup.usegis.org/#45-320376): Redding, near Trumpet Dr and Salmonberry Dr
+- [320420](https://lookup.usegis.org/#45-320420): Redding, near Middleton Ln and Lawrence Rd
+- [320421](https://lookup.usegis.org/#45-320421): Redding, near Bramble Pl and Victor Ave
+- [320430](https://lookup.usegis.org/#45-320430): Redding, near Harpole Rd and Echo Rd
+- [320439](https://lookup.usegis.org/#45-320439): Redding, near Saturn Skwy and Solar Way
+- [320440](https://lookup.usegis.org/#45-320440): Redding, near Venus Way and Galaxy Way
+- [320441](https://lookup.usegis.org/#45-320441): Redding, near Cirrus St and Victor Ave
+- [320442](https://lookup.usegis.org/#45-320442): Redding, near Leonard St and Alden Ave
+- [320443](https://lookup.usegis.org/#45-320443): Redding, near Woodbury Dr and Heritagetown Dr
+- [320444](https://lookup.usegis.org/#45-320444): Redding, near Sunwood Dr and Canterbury Dr
+- [320446](https://lookup.usegis.org/#45-320446): Redding, near Tarmac Rd and Shastina St
+- [320646](https://lookup.usegis.org/#45-320646): Redding, near Lynbrook Loop and Old 44 Dr
+- [320648](https://lookup.usegis.org/#45-320648): Redding, near Sheena Ln and Goodwater Ave
+- [320649](https://lookup.usegis.org/#45-320649): Redding
+- [320655](https://lookup.usegis.org/#45-320655): Redding
+- [320980](https://lookup.usegis.org/#45-320980): Redding, near Yellowstone Dr and Clark River Dr
+- [321443](https://lookup.usegis.org/#45-321443): Redding, near Victor Ave and Bowyer Blvd
+- [321978](https://lookup.usegis.org/#45-321978): Redding, near Brittany Dr and Alta Campo Dr
+- [321981](https://lookup.usegis.org/#45-321981): Redding, near Templeton Dr and El Verano St
+- [390070](https://lookup.usegis.org/#45-390070): Whitmore, near Fern Rd and Buckhorn Reservoir
+- [390102](https://lookup.usegis.org/#45-390102): Bella Vista, near Old Ranch Rd and Meyer Rd
+- [390140](https://lookup.usegis.org/#45-390140): Big Bend, near Tunnel Reservoir and Summit Lake Rd
+- [390250](https://lookup.usegis.org/#45-390250): Round Mountain, near Buzzard Roost Rd and Backbone Rd
+- [390350](https://lookup.usegis.org/#45-390350): McArthur Rd, Co Hwy A19 and Fall River
+- [390464](https://lookup.usegis.org/#45-390464): Dell Ln, Airstrip Rd and Holton Way
+- [390467](https://lookup.usegis.org/#45-390467): Misty Ln, E Ave and Madrone Way
+- [390560](https://lookup.usegis.org/#45-390560): Palo Cedro, near Little Cow Creek and Beryl Dr
+- [390561](https://lookup.usegis.org/#45-390561): Palo Cedro, near Maynard Rd and Unforgettable Ave
+- [390562](https://lookup.usegis.org/#45-390562): Palo Cedro, near Silver Bridge Rd and Spanish Oaks Dr
+- [390563](https://lookup.usegis.org/#45-390563): Palo Cedro, near Logan Rd and Winegar Rd
+- [390591](https://lookup.usegis.org/#45-390591): Whitmore Rd, Old Whitmore Rd and Buggy Rd
+- [390600](https://lookup.usegis.org/#45-390600): Montgomery Creek and Round Mountain, near Terry Lake and Terry Mill Rd
+- [390610](https://lookup.usegis.org/#45-390610): Oak Run, near Silver Lake and Smith Logging Rd
+- [390611](https://lookup.usegis.org/#45-390611): Bella Vista and Palo Cedro, near Boyle Rd and Coloma Dr
+- [390643](https://lookup.usegis.org/#45-390643): Prairie Ln, Sunset Ln and Loftus Rd
+- [390644](https://lookup.usegis.org/#45-390644): Palo Cedro and Redding, near Whispering Oaks Rd and Gilbert Dr
+- [390647](https://lookup.usegis.org/#45-390647): Redding, near Hunting Club Rd and Cow Creek
+- [390933](https://lookup.usegis.org/#45-390933): Jackal Dr and Leopard Dr
+- [391210](https://lookup.usegis.org/#45-391210): Burney, near Haynes Reservoir and Bunch Grass Lookout Rd
+- [391220](https://lookup.usegis.org/#45-391220): Burney, near Dry Lake and Mountain View Rd
+- [391230](https://lookup.usegis.org/#45-391230): Burney, near Marquette St and Arrowood St
+- [391321](https://lookup.usegis.org/#45-391321): Bella Vista and Palo Cedro, near Harley Leighton Rd and Salmon Creek Rd
+- [391470](https://lookup.usegis.org/#45-391470): Fall River Mills and McArthur, near Cassel Fall River Rd and Tule River
+- [391520](https://lookup.usegis.org/#45-391520): Hat Creek and Cassel, near Logan Lake and Mc Elroy Rd
+- [391555](https://lookup.usegis.org/#45-391555): Johnson Park, near Harlow Flat Rd and Black Ranch Rd
+- [391580](https://lookup.usegis.org/#45-391580): McArthur, near Bald Mountain Reservoir and Dee Knoch Rd
+- [391590](https://lookup.usegis.org/#45-391590): Millville and Palo Cedro, near Bass Pond Rd and Millville Plains Rd
+- [391592](https://lookup.usegis.org/#45-391592): Millville, near S Cow Creek Rd and Brookdale Rd
+- [391612](https://lookup.usegis.org/#45-391612): Bella Vista and Palo Cedro, near Stagecoach Rd and French Creek Rd
+- [392113](https://lookup.usegis.org/#45-392113): Haas Rd, Pork Chop Ln and Golden Ln
+- [393112](https://lookup.usegis.org/#45-393112): Lassen View Ln, Fig Tree Ln and Skyway St
+- [420370](https://lookup.usegis.org/#45-420370): Redding, near Grouse Dr and Belcrest Dr
+- [420371](https://lookup.usegis.org/#45-420371): Redding, near Oak Mesa Ln and Candlewood Dr
+- [420372](https://lookup.usegis.org/#45-420372): Redding, near Lancers Ln and Burton Dr
+- [420375](https://lookup.usegis.org/#45-420375): Redding, near Simpson Blvd and Dakota Way
+- [420377](https://lookup.usegis.org/#45-420377): Redding, near Gibralter Rd and Roseland St
+- [420597](https://lookup.usegis.org/#45-420597): Redding, near Dana Dr and Arroyo Manor Dr
+- [420599](https://lookup.usegis.org/#45-420599): Redding, near Dellwood Dr and Hedgerow
+- [420861](https://lookup.usegis.org/#45-420861): Redding, near Reddington Dr and Mill Valley Pkwy
+- [420862](https://lookup.usegis.org/#45-420862): Redding, near Springer Dr and Whistling Dr
+- [420863](https://lookup.usegis.org/#45-420863): Redding, near Canby Rd and View Ave
+- [420864](https://lookup.usegis.org/#45-420864): Redding, near Mission de Oro Dr and Montcrest Dr
+- [420892](https://lookup.usegis.org/#45-420892): Redding, near Country Oak Dr and Terra Linda Way
+- [420893](https://lookup.usegis.org/#45-420893): Redding, near Minder Dr and Tiburon Dr
+- [420912](https://lookup.usegis.org/#45-420912): Redding, near Hope Ln and St Andrews Dr
+- [420915](https://lookup.usegis.org/#45-420915): Redding, near Collyer Dr and Rugby Hill Dr
+- [420916](https://lookup.usegis.org/#45-420916): Redding, near Hollow Ln and Twin Tower Dr
+- [420918](https://lookup.usegis.org/#45-420918): Redding, near Rialto Pkwy and Bandito Dr
+- [420920](https://lookup.usegis.org/#45-420920): Redding, near Twin View Blvd and Constitution Way
+- [420922](https://lookup.usegis.org/#45-420922): Redding, near Mammoth Path and Yolla Bolly Trl
+- [420960](https://lookup.usegis.org/#45-420960): Redding, near Tierra Heights Rd and Alicia Pkwy
+- [420972](https://lookup.usegis.org/#45-420972): Redding, near Vineyard Trl and Vintage Path
+- [431001](https://lookup.usegis.org/#45-431001): Shasta Lake, along Wonderland Blvd
+- [431002](https://lookup.usegis.org/#45-431002): Shasta Lake, near Ashby Rd and Yellow Pine Ave
+- [431003](https://lookup.usegis.org/#45-431003): Shasta Lake, near Shasta Park Dr and Forest St
+- [431004](https://lookup.usegis.org/#45-431004): Shasta Lake, near Mussel Shoals Ave and Grand Coulee Blvd
+- [431005](https://lookup.usegis.org/#45-431005): Shasta Lake, near Risstay Way and Sioux Dr
+- [431006](https://lookup.usegis.org/#45-431006): Shasta Lake, near Co Hwy 418 and Ranchera Rd
+- [431007](https://lookup.usegis.org/#45-431007): Shasta Lake, near Black Canyon Rd and Red Bluff Ave
+- [431008](https://lookup.usegis.org/#45-431008): Shasta Lake, near El Cajon Ave and Coeur D Alene Ave
+- [431009](https://lookup.usegis.org/#45-431009): Shasta Lake, near Vallecito St and Meade St
+- [431010](https://lookup.usegis.org/#45-431010): Shasta Lake and Redding, near Avington Way and Leona Ave
+- [431011](https://lookup.usegis.org/#45-431011): Shasta Lake, near Ashby Rd and Bloomsbury Ave
+- [490089](https://lookup.usegis.org/#45-490089): Union School Rd and Rambling Oak Dr
+- [490090](https://lookup.usegis.org/#45-490090): Shasta Lake, near Turntable Bay Rd and Tunnel Rd
+- [490091](https://lookup.usegis.org/#45-490091): Mountain Gate and Shasta Lake, near Wonderland Blvd and Fawndale Rd
+- [490092](https://lookup.usegis.org/#45-490092): Shasta Lake, near Sunrise Dr and Casa Dr
+- [490093](https://lookup.usegis.org/#45-490093): Lee View Ln, Lynda Lynn Way and Cody Ln
+- [490101](https://lookup.usegis.org/#45-490101): Bella Vista and Jones Valley, near Mirror Lake and Dry Creek Rd
+- [490103](https://lookup.usegis.org/#45-490103): Jones Valley, near Backbone Rd and Sugar Pine Camp Rd
+- [490104](https://lookup.usegis.org/#45-490104): Bella Vista, near Hidden Acres Rd and Helena Dr
+- [490240](https://lookup.usegis.org/#45-490240): Castella, near Girard Ridge Rd and Castle Creek Rd
+- [490270](https://lookup.usegis.org/#45-490270): Wintu Bay, Digger Bay Rd and Kennett Rd
+- [490500](https://lookup.usegis.org/#45-490500): Jones Valley and Bella Vista, near Bear Mountain Rd and Christian Way
+- [490557](https://lookup.usegis.org/#45-490557): Jones Valley and Bella Vista, near Silverthorn Rd and Elk Trl E
+- [490650](https://lookup.usegis.org/#45-490650): Bella Vista, near Encanto Way and Portero Dr
+- [490652](https://lookup.usegis.org/#45-490652): Tierra Oaks Dr, Natalie Way and Moody Creek Dr
+- [490950](https://lookup.usegis.org/#45-490950): Westside Rd, Highway 151 and Wintu Bay
+- [491320](https://lookup.usegis.org/#45-491320): Bella Vista and Redding, near Waterline Rd and Arapaho Dr
+- [491330](https://lookup.usegis.org/#45-491330): Bella Vista and Redding, near E Stillwater Way and Stillwater Way
+- [491360](https://lookup.usegis.org/#45-491360): Lakehead, near Fenders Ferry Rd and Shasta Lake
+- [510015](https://lookup.usegis.org/#45-510015): Anderson, near Rupert Rd and Cindy Cir
+- [510020](https://lookup.usegis.org/#45-510020): Anderson, near S Balls Ferry Rd and McMurray Dr
+- [510030](https://lookup.usegis.org/#45-510030): Anderson, near East St and Nathan Dr
+- [510031](https://lookup.usegis.org/#45-510031): Anderson, near Lassen Way and Fairgrounds Dr
+- [510035](https://lookup.usegis.org/#45-510035): Anderson, near La Colina Ter and Beacon Dr
+- [510040](https://lookup.usegis.org/#45-510040): Anderson, near Ox Yoke Rd and Ox Yoke St
+- [510045](https://lookup.usegis.org/#45-510045): Anderson, near Marmac Rd and Timber Ln
+- [510046](https://lookup.usegis.org/#45-510046): Anderson, near Driftstone Dr and Riverside Pl
+- [511050](https://lookup.usegis.org/#45-511050): Anderson, near Mill St and Franklin St
+- [511055](https://lookup.usegis.org/#45-511055): Anderson, near Barney Rd and Albert Rd
+- [511060](https://lookup.usegis.org/#45-511060): Anderson, near Pinon Ave and S Barney Rd
+- [511161](https://lookup.usegis.org/#45-511161): Anderson, near Pleasant Hills Dr and Ballentine Dr
+- [520114](https://lookup.usegis.org/#45-520114): Redding, near Metz Rd and Walter Ln
+- [520948](https://lookup.usegis.org/#45-520948): Redding, near Sacramento River
+- [523982](https://lookup.usegis.org/#45-523982): Redding
+- [590081](https://lookup.usegis.org/#45-590081): W Anderson Dr, Peter Pan Gulch Rd and Shooting Star Way
+- [590082](https://lookup.usegis.org/#45-590082): Lou Anne Ln
+- [590111](https://lookup.usegis.org/#45-590111): Loop St, Riverside Ave and Kingdom Ln
+- [590150](https://lookup.usegis.org/#45-590150): Shingletown, near Indian Lake and Lower Twin Lake
+- [590533](https://lookup.usegis.org/#45-590533): Small Farms Dr, Coal Pit Rd and Small Farms Rd
+- [590934](https://lookup.usegis.org/#45-590934): Coleman Forebay, Coleman Fish Hatchery Rd and Gover Rd
+- [590940](https://lookup.usegis.org/#45-590940): Shingletown, near Inwood Rd and One Hundred Rd
+- [590941](https://lookup.usegis.org/#45-590941): Shingletown, near Grace Lake and Woodridge Lake
+- [590943](https://lookup.usegis.org/#45-590943): Shingletown, near Shingletown Ridge Rd and Shasta Forest Dr
+- [591080](https://lookup.usegis.org/#45-591080): Anderson, near Kimberly Rd and Panorama Point Rd
+- [591110](https://lookup.usegis.org/#45-591110): Redding, near Jolly Guant Dr and River Crest Dr
+- [591113](https://lookup.usegis.org/#45-591113): Park Ridge Dr, Oak Bottom Rd and Clear View Dr
+- [591123](https://lookup.usegis.org/#45-591123): Sacramento River
+- [591181](https://lookup.usegis.org/#45-591181): Gaines Ln, Halls Ln and Dodson Ln
+- [591310](https://lookup.usegis.org/#45-591310): Happy Valley, near Panther Rd and Clover Ln
+- [591311](https://lookup.usegis.org/#45-591311): Happy Valley and Redding, near Hawthorne Ave and Amber Ridge Dr
+- [591312](https://lookup.usegis.org/#45-591312): Happy Valley, near Flowers Ln and Treat Ave
+- [591313](https://lookup.usegis.org/#45-591313): Happy Valley, near Oak St and Setting Sun Dr
+- [591314](https://lookup.usegis.org/#45-591314): Happy Valley, near China Gulch Dr and Bohn Blvd
+- [591315](https://lookup.usegis.org/#45-591315): Lower Coalpit Rd, Dale Ln and Clear Creek Rd
+- [591330](https://lookup.usegis.org/#45-591330): Cottonwood, near Trefoil Ln and Locust Rd
+- [591331](https://lookup.usegis.org/#45-591331): Cottonwood, near Adobe Rd and Venzke Rd
+- [591332](https://lookup.usegis.org/#45-591332): Cottonwood, near Main St and Park Way
+- [591340](https://lookup.usegis.org/#45-591340): Cottonwood, near Robinson Glen Dr and Park Dr
+- [591341](https://lookup.usegis.org/#45-591341): Cottonwood, near Hidden Hills Rd and Smith Bottom Rd
+- [591342](https://lookup.usegis.org/#45-591342): Cottonwood, near Castlewood Dr and Rolland Dr
+- [591620](https://lookup.usegis.org/#45-591620): Happy Valley, near Black Pine Rd and Tamplin Rd
+- [591621](https://lookup.usegis.org/#45-591621): Happy Valley, near Olinda Rd and Erma Ln
+- [591622](https://lookup.usegis.org/#45-591622): Shank Rd, Monte Vista Rd and Myriad Way
+- [591932](https://lookup.usegis.org/#45-591932): Cottonwood, near Ash Creek Rd and Buffalo Dr
+- [591942](https://lookup.usegis.org/#45-591942): Shingletown, near Nobles Emigrant Trl and Reflection Lake
+- [591944](https://lookup.usegis.org/#45-591944): Shingletown, near Ritts Mill Rd and Lake Mc Cumber
+- [591976](https://lookup.usegis.org/#45-591976): Cottonwood, near Majestic Oak Cir and Denice Way
+- [591977](https://lookup.usegis.org/#45-591977): Cottonwood, near Gas Point Rd and Lucerne Way
+- [591978](https://lookup.usegis.org/#45-591978): Cottonwood, near Cambridge Rd and Davidson Ln
+- [591979](https://lookup.usegis.org/#45-591979): Six B Rd
+- [592531](https://lookup.usegis.org/#45-592531): Near Clear Creek Rd
+- [592970](https://lookup.usegis.org/#45-592970): Lloyd Ln, Sam Hill Dr and White House Dr
+- [593113](https://lookup.usegis.org/#45-593113): Dersch Rd, Bent Branch Rd and Bent Ranch Rd
+- [593531](https://lookup.usegis.org/#45-593531): Small Farms Dr
+- [593970](https://lookup.usegis.org/#45-593970): View Point Dr, Majestic View Dr and Calvary Way
+- [594531](https://lookup.usegis.org/#45-594531): Cloverdale Rd, Sunshine Rdg and Nedra Ln
+- [594932](https://lookup.usegis.org/#45-594932): Anderson, near Antique Ln and Lyle Ln
+- [594970](https://lookup.usegis.org/#45-594970): Spanish Gulch Rd, Fairwind Dr and Missouri Ln
+- [595970](https://lookup.usegis.org/#45-595970): Happy Valley, near Overland Dr and Wrangler Ct
+- [596531](https://lookup.usegis.org/#45-596531): Near Gas Point Rd
+- [596970](https://lookup.usegis.org/#45-596970): Happy Valley, near Canyon Rd
+- [597970](https://lookup.usegis.org/#45-597970): Sands Ln
+- [598970](https://lookup.usegis.org/#45-598970): Livolsi Rd, Livolsi Dr and Hill St
+- [599970](https://lookup.usegis.org/#45-599970): Spanish Gulch Rd
+
+---
+
+[All counties](../gis-data.md) · [Privacy](../../privacy.md)
