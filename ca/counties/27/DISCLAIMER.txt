@@ -10,4 +10,3 @@ SOURCES
 
 Precinct map is an August 2026 snapshot published by Monterey County. Street
 file is an August 2026 snapshot published by Monterey County.
-https://github.com/usegis/precinct-lookup#sources

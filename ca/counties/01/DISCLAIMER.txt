@@ -19,5 +19,4 @@ SOURCES
 
 Precinct map is a live layer published by Alameda County, last edited October
 2026. Address file is a live layer published by Alameda County, last edited
-October 2026. Census TIGER address ranges and Statewide Database voters by
-block. https://github.com/usegis/precinct-lookup#sources
+October 2026. Streets with no address on record use Census TIGER address ranges.

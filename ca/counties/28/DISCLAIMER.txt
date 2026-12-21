@@ -9,9 +9,8 @@ before making decisions based on this information.
 SOURCES
 
 Precinct map is a live layer published by Napa County. Address file is a live
-layer published by Napa County, last edited November 2026. Census TIGER address
-ranges and Statewide Database voters by block.
-https://github.com/usegis/precinct-lookup#sources
+layer published by Napa County, last edited November 2026. Streets with no
+address on record use Census TIGER address ranges.
 
 LICENSE
 

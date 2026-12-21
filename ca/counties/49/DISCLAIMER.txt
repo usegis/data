@@ -9,5 +9,5 @@ before making decisions based on this information.
 SOURCES
 
 Precinct map is a live layer published by Sonoma County. Address file is a live
-layer published by Sonoma County. Census TIGER address ranges and Statewide
-Database voters by block. https://github.com/usegis/precinct-lookup#sources
+layer published by Sonoma County. Streets with no address on record use Census
+TIGER address ranges.

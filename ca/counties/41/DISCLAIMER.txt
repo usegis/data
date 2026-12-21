@@ -10,5 +10,5 @@ SOURCES
 
 Precinct map is a live layer published by San Mateo County. Address file is a
 live layer published by San Mateo County. Street file is a November 2026
-snapshot provided by San Mateo County. Census TIGER address ranges and Statewide
-Database voters by block. https://github.com/usegis/precinct-lookup#sources
+snapshot provided by San Mateo County. Streets with no address on record use
+Census TIGER address ranges.

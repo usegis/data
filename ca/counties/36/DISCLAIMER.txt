@@ -14,5 +14,4 @@ SOURCES
 
 Precinct map is a live layer published by San Bernardino County, last edited
 September 2026. Address file is a live layer published by San Bernardino County.
-Census TIGER address ranges and Statewide Database voters by block.
-https://github.com/usegis/precinct-lookup#sources
+Streets with no address on record use Census TIGER address ranges.

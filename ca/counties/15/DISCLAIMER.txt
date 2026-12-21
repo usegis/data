@@ -61,5 +61,4 @@ SOURCES
 Precinct map is a live layer published by Kern County, last edited September
 2026. Address file is pieced together from public layers in Kern County. Road
 centerlines are a live layer published by Kern County, last edited September
-2026. Census TIGER address ranges and Statewide Database voters by block.
-https://github.com/usegis/precinct-lookup#sources
+2026. Streets with no address on record use Census TIGER address ranges.
