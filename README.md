@@ -33,10 +33,10 @@ const answer = await lookup('701 Laurel St, Menlo Park, CA 94025', source)
 answer.text  // '44013: San Mateo County'
 ```
 
-To read the files without hosting them, point `remoteSource()` at a release through
-[jsDelivr](https://www.jsdelivr.com/), which serves files from GitHub:
-`https://cdn.jsdelivr.net/gh/usegis/data@v1/ca/counties/`. Always name a release there: `@main` can be hours out of
-date.
+To read the files without hosting them, point `remoteSource()` at a release on GitHub's file host, which lets any
+site fetch them: `https://raw.githubusercontent.com/usegis/data/v3/ca/counties/`, or `.../v3/nv/counties/` for
+Nevada. Name a release there, as `v3`, so the files don't change under you. A copy on your own site is faster, and
+any county's zip unpacks into that layout.
 
 Keep each county's `DISCLAIMER.txt` with its files. The disclaimer gives the county's own words, its sources and how
 current they are.
