@@ -20,7 +20,7 @@ public address points.
 
 San Mateo's files are [`ca-41.zip`](https://github.com/usegis/data/releases/latest/download/ca-41.zip), from the
 newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting San Mateo County, with the county's [disclaimer](https://lookup.usegis.org/disclaimer.html#41).
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting San Mateo County, and the zip includes the county's disclaimer.
 
 ## Precincts
 
@@ -1039,4 +1039,4 @@ described by the town and streets it covers, from the Census street map.
 
 ---
 
-[All counties](../gis-data.md) · [Disclaimer](https://lookup.usegis.org/disclaimer.html#41) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Privacy](../../privacy.md)

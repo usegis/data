@@ -19,7 +19,7 @@ sending a file. Try them in the [precinct lookup](https://lookup.usegis.org/).
 
 Mariposa's files are [`ca-22.zip`](https://github.com/usegis/data/releases/latest/download/ca-22.zip), from the
 newest [release](https://github.com/usegis/data/releases). They're free to use under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Mariposa County, with the county's [disclaimer](https://lookup.usegis.org/disclaimer.html#22).
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Mariposa County, and the zip includes the county's disclaimer.
 
 ## Precincts
 
@@ -55,4 +55,4 @@ described by the town and streets it covers, from the Census street map.
 
 ---
 
-[All counties](../gis-data.md) · [Disclaimer](https://lookup.usegis.org/disclaimer.html#22) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Privacy](../../privacy.md)
