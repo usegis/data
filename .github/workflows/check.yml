@@ -1,0 +1,15 @@
+# Every push and pull request: each folder under docs/ has an index.md, and the release zips still build.
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: bin/index-pages.sh --check
+      - run: bin/zips.sh && ls dist

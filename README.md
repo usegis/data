@@ -5,10 +5,14 @@ them, a website can turn a street address into a voter precinct right in the bro
 [precinct-lookup](https://www.npmjs.com/package/precinct-lookup) package, without sending the address anywhere. The
 [sample app](https://lookup.usegis.org/) shows each precinct on a map.
 
+Two demo counties from other states sit beside California's: Washoe County, Nevada (`nv/counties/`), and Yuma County,
+Arizona (`az/counties/`). They're built by the [street-ranges](https://github.com/usegis/street-ranges) sample build
+and not checked for accuracy; their disclaimers say so.
+
 ## Download a county
 
-Each [release](https://github.com/usegis/data/releases) has a zip for every county, named by California's county
-number, plus `ca-all.zip` with every county:
+Each [release](https://github.com/usegis/data/releases) has a zip for every county, named by its state and county
+number (`ca-41.zip`, `nv-31.zip`), plus one with every county in each state (`ca-all.zip`):
 
 | | Address |
 | --- | --- |
