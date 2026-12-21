@@ -1,0 +1,11 @@
+DATA
+
+A demo county, built from Yuma County's public precinct map and election address list. To be sure of your precinct, ask the Yuma County Recorder.
+
+Built with the street-ranges sample build, which takes the simple approach: it has not been checked for accuracy.
+
+SOURCES
+
+Precinct map: https://arcgis.yumacountyaz.gov/webgis/rest/services/Elections/MapServer/9
+
+Addresses: https://arcgis.yumacountyaz.gov/webgis/rest/services/Voter_Addresses/MapServer/0

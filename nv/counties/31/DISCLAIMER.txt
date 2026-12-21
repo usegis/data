@@ -1,0 +1,11 @@
+DATA
+
+A demo county, built from Washoe County's public precinct map and address points. To be sure of your precinct, ask the Washoe County Registrar of Voters.
+
+Built with the street-ranges sample build, which takes the simple approach: it has not been checked for accuracy.
+
+SOURCES
+
+Precinct map: https://wcgisweb.washoecounty.us/arcgis/rest/services/OpenData/OpenData/FeatureServer/7
+
+Addresses: https://services.arcgis.com/iCGWaR7ZHc5saRIl/arcgis/rest/services/Nightly_OpenData_Update/FeatureServer/3
