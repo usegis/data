@@ -225,4 +225,4 @@ Sutter County, California, has 213 precincts:
 
 ---
 
-[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-51.zip) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Privacy](../../privacy.md)

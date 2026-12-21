@@ -1022,4 +1022,4 @@ San Mateo County, California, has 1,009 precincts:
 
 ---
 
-[All counties](../gis-data.md) · [Download](https://github.com/usegis/data/releases/latest/download/ca-41.zip) · [Privacy](../../privacy.md)
+[All counties](../gis-data.md) · [Privacy](../../privacy.md)
