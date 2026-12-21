@@ -1,0 +1,735 @@
+# Kings County, California
+
+Street ranges are generated for Kings County, California, to match 99.9% of public addresses to a precinct using these
+sources:
+
+- **Precinct map:** a precinct map from the county, December 2026, used but not posted.
+- **Addresses:** the county's public [address points](https://services3.arcgis.com/24gLq1DBBzDfd0cZ/arcgis/rest/services/Elections_Address/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+
+Kings County, California, has 720 precincts:
+
+- [12001](https://lookup.usegis.org/#16-12001): Lemoore, near Fox St and Fox Dr
+- [12002](https://lookup.usegis.org/#16-12002): Lemoore, near Devon Dr and Cantebury Dr
+- [12003](https://lookup.usegis.org/#16-12003): Lemoore, along Devon Dr and Fenmore Ave
+- [12004](https://lookup.usegis.org/#16-12004): Lemoore
+- [12005](https://lookup.usegis.org/#16-12005): Lemoore, along 18th Ave
+- [12006](https://lookup.usegis.org/#16-12006): Greystone Ct
+- [12007](https://lookup.usegis.org/#16-12007): Lemoore, near Club Dr and Murphy Dr
+- [12008](https://lookup.usegis.org/#16-12008): Lemoore, near Pembrook Ln and W Hanford Armona Rd
+- [12009](https://lookup.usegis.org/#16-12009): Lemoore, near E Hanford Armona Rd and Geneva Dr
+- [12010](https://lookup.usegis.org/#16-12010): Lemoore, near Heinlen St and C St
+- [12011](https://lookup.usegis.org/#16-12011): Lemoore, near G St and F St
+- [12012](https://lookup.usegis.org/#16-12012): Lemoore, near E Bush St and Oleander Ave
+- [12013](https://lookup.usegis.org/#16-12013): Lemoore, near Magnolia Ave and Daphne Ln
+- [12014](https://lookup.usegis.org/#16-12014): Lemoore, near Cinnamon Dr and W Cinnamon Dr
+- [12015](https://lookup.usegis.org/#16-12015): Lemoore, near Washington Dr and N Lemoore Ave
+- [12016](https://lookup.usegis.org/#16-12016): Lemoore, near Cinnamon Dr and W Cinnamon Dr
+- [12017](https://lookup.usegis.org/#16-12017): Lemoore, near G Aly and Hill St
+- [12018](https://lookup.usegis.org/#16-12018): Lemoore, near N Olive St and Martin St
+- [12019](https://lookup.usegis.org/#16-12019): Lemoore, near Lombardy Ln and Hamlet St
+- [12020](https://lookup.usegis.org/#16-12020): Lemoore, near Barcelona Dr and Riviera Dr
+- [12021](https://lookup.usegis.org/#16-12021): Lemoore, near W Bush St and 18 1/2 Ave
+- [12022](https://lookup.usegis.org/#16-12022): Lemoore, near N Byron Dr and N Cambridge Dr
+- [12023](https://lookup.usegis.org/#16-12023): Lemoore, near Laurel Ln and W D St
+- [12024](https://lookup.usegis.org/#16-12024): Lemoore, near E St and W D St
+- [12025](https://lookup.usegis.org/#16-12025): Lemoore, near Cypress Ln and W D St
+- [12026](https://lookup.usegis.org/#16-12026): Lemoore, near 19th Ave
+- [12027](https://lookup.usegis.org/#16-12027): Lemoore, near Oakdale Ln and Lum Dr
+- [12028](https://lookup.usegis.org/#16-12028): Lemoore, near Montclair Apartments and Aspen Ln
+- [12029](https://lookup.usegis.org/#16-12029): Lemoore, near Tammy Ln and Orangewood Dr
+- [12030](https://lookup.usegis.org/#16-12030): Lemoore, near Silverado Dr and Humboldt St
+- [12031](https://lookup.usegis.org/#16-12031): Lemoore, near Atlantic Ave and National Dr
+- [12032](https://lookup.usegis.org/#16-12032): Lemoore, near Christine Ln and Cambria Ln
+- [12033](https://lookup.usegis.org/#16-12033): Lemoore, along 18 1/2 Ave and Vine St
+- [12034](https://lookup.usegis.org/#16-12034): Lemoore, near Stinson Dr and San Simeon Dr
+- [12035](https://lookup.usegis.org/#16-12035): Lemoore, near 18 1/4 Ave and Enterprise Dr
+- [12036](https://lookup.usegis.org/#16-12036): Lemoore, near Golf Ave and Paradise Loop
+- [12037](https://lookup.usegis.org/#16-12037): Lemoore, along 18 1/2 Ave and Vine St
+- [12038](https://lookup.usegis.org/#16-12038): Lemoore, near Helene St and Philan St
+- [12039](https://lookup.usegis.org/#16-12039): Lemoore, near Larish St and Champion St
+- [12040](https://lookup.usegis.org/#16-12040): Lemoore, along Champion Ave
+- [12041](https://lookup.usegis.org/#16-12041): Lemoore, along 19 1/2 Ave
+- [12042](https://lookup.usegis.org/#16-12042): Lemoore, near Bush St and Pederson St
+- [19001](https://lookup.usegis.org/#16-19001): Iona Ave, S 18th Ave and S Lemoore Ave
+- [19004](https://lookup.usegis.org/#16-19004): E D St
+- [19005](https://lookup.usegis.org/#16-19005): 17th Ave
+- [19006](https://lookup.usegis.org/#16-19006): E Bush Ct
+- [19008](https://lookup.usegis.org/#16-19008): Lemoore Station, near Hancock Ave and Reeves Blvd
+- [19009](https://lookup.usegis.org/#16-19009): Lemoore Station, near Franklin Ave and Ticonderoga Ave
+- [19010](https://lookup.usegis.org/#16-19010): Lemoore Station, near Privateer St and Franklin Ave
+- [19011](https://lookup.usegis.org/#16-19011): Lemoore Station, near Phantom and Bataan
+- [19012](https://lookup.usegis.org/#16-19012): Lemoore Station, near Avenger Ave and Orion Ave
+- [19013](https://lookup.usegis.org/#16-19013): Lemoore Station, near 25th St and Avenal Cutoff Rd
+- [19014](https://lookup.usegis.org/#16-19014): Avenal Cutoff Rd and Jackson Ave
+- [19015](https://lookup.usegis.org/#16-19015): 21 1/2 Ave and 21st Ave
+- [19016](https://lookup.usegis.org/#16-19016): Jackson Ave, Idaho Ave and Indiana Ave
+- [19017](https://lookup.usegis.org/#16-19017): Along 19 1/2 Ave
+- [19018](https://lookup.usegis.org/#16-19018): 17th Ave
+- [19019](https://lookup.usegis.org/#16-19019): 16th Ave
+- [19020](https://lookup.usegis.org/#16-19020): S Westlawn Ave, Enterprise Ave and 27th Ave
+- [19021](https://lookup.usegis.org/#16-19021): Near Avenal Cutoff Rd
+- [19022](https://lookup.usegis.org/#16-19022): Avenal Cutoff Rd, Enterprise Ave and Kent Ave
+- [19023](https://lookup.usegis.org/#16-19023): Murphy Ranch Rd
+- [19024](https://lookup.usegis.org/#16-19024): Murphy Ranch Rd
+- [19025](https://lookup.usegis.org/#16-19025): Laurel Ave, Kansas Ave and Kent Ave
+- [19026](https://lookup.usegis.org/#16-19026): Jackson Ave, 21st Ave and 21 1/2 Ave
+- [19027](https://lookup.usegis.org/#16-19027): Medford Ave, 17th Ave and Lakeview Ave
+- [19028](https://lookup.usegis.org/#16-19028): Jeff Rd, Alkali Dr and Saltgrass Rd
+- [19029](https://lookup.usegis.org/#16-19029): Along 21st Ave
+- [19030](https://lookup.usegis.org/#16-19030): 20th Ave
+- [19031](https://lookup.usegis.org/#16-19031): 17th Ave
+- [19032](https://lookup.usegis.org/#16-19032): Highway 41
+- [19033](https://lookup.usegis.org/#16-19033): Java Ave, S 19th Ave and Jersey Ave
+- [19034](https://lookup.usegis.org/#16-19034): Davis Cir, Saltgrass Dr and Coyote Ct
+- [19035](https://lookup.usegis.org/#16-19035): 18th Ave and Lansing Ave
+- [19037](https://lookup.usegis.org/#16-19037): 22nd Ave and Lansing Ave
+- [19038](https://lookup.usegis.org/#16-19038): Lakeview Ave, 22nd Ave and 23rd Ave
+- [19039](https://lookup.usegis.org/#16-19039): 23rd Ave
+- [19040](https://lookup.usegis.org/#16-19040): Madison Ave
+- [19042](https://lookup.usegis.org/#16-19042): 22nd Ave, 23rd Ave and Nevada Ave
+- [19043](https://lookup.usegis.org/#16-19043): Main St, Lansing Ave and 21st Ave
+- [19044](https://lookup.usegis.org/#16-19044): Stratford, near 6th St and Laurel Ave
+- [19046](https://lookup.usegis.org/#16-19046): 20 1/2 Ave, Highway 41 and Madison Ave
+- [19047](https://lookup.usegis.org/#16-19047): 20th Ave, S 19th Ave and 19th Ave
+- [19048](https://lookup.usegis.org/#16-19048): King Ave, 20th Ave and Laurel Ave
+- [19049](https://lookup.usegis.org/#16-19049): Orton Ln and King Ave
+- [19050](https://lookup.usegis.org/#16-19050): Stratford, near Cross St and Mulberry St
+- [19051](https://lookup.usegis.org/#16-19051): Stratford, near Main St and Short St
+- [19052](https://lookup.usegis.org/#16-19052): Stratford, near Prospect Ave and Railroad St
+- [19053](https://lookup.usegis.org/#16-19053): Stratford, near Empire St
+- [19054](https://lookup.usegis.org/#16-19054): Stratford, near Main St
+- [19055](https://lookup.usegis.org/#16-19055): Stratford, near Empire St and Main St
+- [19056](https://lookup.usegis.org/#16-19056): Stratford, near 5th St and Empire St
+- [19057](https://lookup.usegis.org/#16-19057): Near Laurel Ave
+- [19058](https://lookup.usegis.org/#16-19058): Along Empire St
+- [19059](https://lookup.usegis.org/#16-19059): Avenal Cutoff Rd, 28th Ave and 29th Ave
+- [19061](https://lookup.usegis.org/#16-19061): Houston Rd, 17th Ave and 16th Ave
+- [19062](https://lookup.usegis.org/#16-19062): Lemoore, along Highway 41
+- [19063](https://lookup.usegis.org/#16-19063): Index Ave
+- [19064](https://lookup.usegis.org/#16-19064): King Ave
+- [19065](https://lookup.usegis.org/#16-19065): Lincoln Ave, 18th Ave and Laurel Ave
+- [19066](https://lookup.usegis.org/#16-19066): S 19th Ave and 19th Ave
+- [19067](https://lookup.usegis.org/#16-19067): Lincoln Ave
+- [19068](https://lookup.usegis.org/#16-19068): 22nd Ave
+- [19069](https://lookup.usegis.org/#16-19069): Stratford, along Laurel Ave and 6th St
+- [19070](https://lookup.usegis.org/#16-19070): 21st Ave
+- [19071](https://lookup.usegis.org/#16-19071): Near 16th Ave
+- [21001](https://lookup.usegis.org/#16-21001): Hanford, near 3rd St
+- [21002](https://lookup.usegis.org/#16-21002): Hanford, near E 3rd St and Glendale Ave
+- [21003](https://lookup.usegis.org/#16-21003): Hanford, near E 3rd St and 3rd St
+- [21004](https://lookup.usegis.org/#16-21004): Hanford, near Hanford Armona Rd
+- [21005](https://lookup.usegis.org/#16-21005): Hanford, near 9 1/2 Ave
+- [21007](https://lookup.usegis.org/#16-21007): Hanford, near Hanford Armona Rd
+- [21008](https://lookup.usegis.org/#16-21008): Hanford, near Hanford Armona Rd
+- [21009](https://lookup.usegis.org/#16-21009): Hanford, near S 11th Ave
+- [21010](https://lookup.usegis.org/#16-21010): Hanford
+- [21011](https://lookup.usegis.org/#16-21011): Hanford, near Crown Ave
+- [21012](https://lookup.usegis.org/#16-21012): Hanford, along Crown Ave
+- [21013](https://lookup.usegis.org/#16-21013): Hanford, near Industrial Ave and Crown Ave
+- [21014](https://lookup.usegis.org/#16-21014): Hanford
+- [21016](https://lookup.usegis.org/#16-21016): Hanford, near Energy St and Power Way
+- [21017](https://lookup.usegis.org/#16-21017): Hanford, near 3rd St and E 3rd St
+- [21018](https://lookup.usegis.org/#16-21018): Hanford
+- [21020](https://lookup.usegis.org/#16-21020): Hanford, near S 11th Ave
+- [21021](https://lookup.usegis.org/#16-21021): Hanford, along 10th Ave and S 10th Ave
+- [23001](https://lookup.usegis.org/#16-23001): Corcoran, near Otis Ave and Gardner Ave
+- [23002](https://lookup.usegis.org/#16-23002): Corcoran, near Pickerell Ave
+- [23003](https://lookup.usegis.org/#16-23003): Corcoran
+- [23004](https://lookup.usegis.org/#16-23004): Corcoran, near Halsey Ave and Macarthur Ave
+- [23005](https://lookup.usegis.org/#16-23005): Corcoran, near Bell Ave and Josephine Ave
+- [23006](https://lookup.usegis.org/#16-23006): Corcoran, along Claire Ave
+- [23007](https://lookup.usegis.org/#16-23007): Corcoran, near Preston Way and Hanna Ave
+- [23008](https://lookup.usegis.org/#16-23008): Corcoran, near Patterson Ave and Letts Ave
+- [23009](https://lookup.usegis.org/#16-23009): Corcoran, near Wigdal Ave and Letts Ave
+- [23010](https://lookup.usegis.org/#16-23010): Corcoran, near Stanley Ave and Claire Ave
+- [23011](https://lookup.usegis.org/#16-23011): Corcoran, near Philip St and Charles St
+- [23012](https://lookup.usegis.org/#16-23012): Corcoran, along Santa Fe Ave
+- [23013](https://lookup.usegis.org/#16-23013): Corcoran, near Garvey Ave and Patterson Ave
+- [23014](https://lookup.usegis.org/#16-23014): Corcoran, near Sherman Ave and Dairy Ave
+- [23015](https://lookup.usegis.org/#16-23015): Corcoran, near Industrial Ave and Orange Ave
+- [23017](https://lookup.usegis.org/#16-23017): Corcoran, near Hall Ave and Sherman Ave
+- [23018](https://lookup.usegis.org/#16-23018): Corcoran, near Heffner Ave and Stanley Ave
+- [23019](https://lookup.usegis.org/#16-23019): Corcoran, near Lorina Ave and Bell Ave
+- [23020](https://lookup.usegis.org/#16-23020): Corcoran, near Lorina Ave and Perry Ave
+- [23021](https://lookup.usegis.org/#16-23021): Corcoran, near Bell Ave
+- [23022](https://lookup.usegis.org/#16-23022): Corcoran, near Hume Lake Ave and Sequoia Ave
+- [23023](https://lookup.usegis.org/#16-23023): Corcoran, near Olympic Ave
+- [23024](https://lookup.usegis.org/#16-23024): Corcoran, near Sherman Ave
+- [23025](https://lookup.usegis.org/#16-23025): Sherman Ave
+- [23026](https://lookup.usegis.org/#16-23026): Sherman Ave and Omaha Ave
+- [23027](https://lookup.usegis.org/#16-23027): Corcoran, near Branum Ave and Olympic Ave
+- [23028](https://lookup.usegis.org/#16-23028): Corcoran, along Waukena Ave and Corcoran Hwy
+- [23029](https://lookup.usegis.org/#16-23029): Corcoran, near Nevada Ave and 5 1/2 Ave
+- [23030](https://lookup.usegis.org/#16-23030): Corcoran, near Doran Ave and Olympic Ave
+- [23032](https://lookup.usegis.org/#16-23032): 5th Ave
+- [23033](https://lookup.usegis.org/#16-23033): Corcoran, along 5 1/4 Ave
+- [23034](https://lookup.usegis.org/#16-23034): Corcoran, near Pueblo Ave
+- [23035](https://lookup.usegis.org/#16-23035): Corcoran
+- [23036](https://lookup.usegis.org/#16-23036): Corcoran, near Plymouth Ave
+- [23038](https://lookup.usegis.org/#16-23038): Corcoran, near Sierra Ave and Wawona Ave
+- [23039](https://lookup.usegis.org/#16-23039): Corcoran, near Niles Ave
+- [23040](https://lookup.usegis.org/#16-23040): Corcoran, near Niles Ave
+- [23041](https://lookup.usegis.org/#16-23041): Corcoran, near Otis Ave and Tennent Ave
+- [23042](https://lookup.usegis.org/#16-23042): Corcoran, near Newark Ave and 5 1/2 Ave
+- [23043](https://lookup.usegis.org/#16-23043): Corcoran, near Canal Rd
+- [23044](https://lookup.usegis.org/#16-23044): Corcoran, near Nimitz Ave and Orange Ave
+- [23045](https://lookup.usegis.org/#16-23045): Corcoran, near Claire Ave and Gable Ave
+- [23046](https://lookup.usegis.org/#16-23046): Corcoran, along Van Dorsten Ave
+- [23047](https://lookup.usegis.org/#16-23047): Corcoran, near James Ave and Benrus Ave
+- [23048](https://lookup.usegis.org/#16-23048): Corcoran, near Pickerell Ave and Highway 137
+- [23049](https://lookup.usegis.org/#16-23049): Corcoran, near Ottawa Ave
+- [23050](https://lookup.usegis.org/#16-23050): Near 6th Ave
+- [23051](https://lookup.usegis.org/#16-23051): Corcoran, near Letts St and Aurand Ct
+- [23052](https://lookup.usegis.org/#16-23052): Corcoran, near King Ave and Van Dorsten Ave
+- [23053](https://lookup.usegis.org/#16-23053): Corcoran, near King Ave and Paris Ave
+- [23054](https://lookup.usegis.org/#16-23054): Corcoran, near Quebec Ave and 5th Ave
+- [23056](https://lookup.usegis.org/#16-23056): Corcoran, near Bainum Ave and Sequoia Ave
+- [23057](https://lookup.usegis.org/#16-23057): Corcoran, near 5 1/4 Ave and Osage Ave
+- [23058](https://lookup.usegis.org/#16-23058): Corcoran, near Muir and Bainum Ave
+- [23059](https://lookup.usegis.org/#16-23059): Corcoran, near Hale Ave and Letts Ave
+- [23060](https://lookup.usegis.org/#16-23060): Corcoran, near Wigdal Ave and Brokaw Ave
+- [23061](https://lookup.usegis.org/#16-23061): Corcoran, near Wigdal Ave and Letts Ave
+- [23062](https://lookup.usegis.org/#16-23062): Corcoran, near Jepsen Ave and Chase Ave
+- [23063](https://lookup.usegis.org/#16-23063): Corcoran, near Flory Ave and Chittenden Ave
+- [23064](https://lookup.usegis.org/#16-23064): Corcoran, near Flory Ave and Sherman Ave
+- [23065](https://lookup.usegis.org/#16-23065): Corcoran, near Lake Ave and Stanley Ave
+- [23066](https://lookup.usegis.org/#16-23066): Corcoran, along Orange Ave
+- [23067](https://lookup.usegis.org/#16-23067): Corcoran, near 6 1/2 Ave
+- [23068](https://lookup.usegis.org/#16-23068): Corcoran, near Ottawa Ave
+- [24001](https://lookup.usegis.org/#16-24001): Avenal, near 34 1/2 Ave and 34th Ave
+- [24002](https://lookup.usegis.org/#16-24002): Avenal, near N 2nd Ave and E Alpine St
+- [24004](https://lookup.usegis.org/#16-24004): Avenal, near Old Skyline and Highway 269
+- [24005](https://lookup.usegis.org/#16-24005): Avenal, near 36th Ave and Ave 36
+- [24006](https://lookup.usegis.org/#16-24006): Avenal, near E Ventura St and E Kern St
+- [24007](https://lookup.usegis.org/#16-24007): Avenal, along 36th Ave and Ave 36
+- [24008](https://lookup.usegis.org/#16-24008): Avenal, near W San Joaquin St and W Stanislaus St
+- [24009](https://lookup.usegis.org/#16-24009): Avenal, near S 3rd Ave and E Madera St
+- [24010](https://lookup.usegis.org/#16-24010): Avenal, near W Merced St and E Kings St
+- [24011](https://lookup.usegis.org/#16-24011): Avenal, near N Park Ave and E San Joaquin St
+- [24012](https://lookup.usegis.org/#16-24012): Avenal, near E Lassen St and Armona Ave
+- [24013](https://lookup.usegis.org/#16-24013): Avenal, near E Yosemite St and E Lassen St
+- [24014](https://lookup.usegis.org/#16-24014): Avenal, near S Hanford Ave and Fremont St
+- [24015](https://lookup.usegis.org/#16-24015): Avenal, near C Ave and S B Ave
+- [29001](https://lookup.usegis.org/#16-29001): Orchard Dr and Hanford Armona Rd
+- [29002](https://lookup.usegis.org/#16-29002): Hanford, near 9 1/8 Ave and 9th Ave
+- [29003](https://lookup.usegis.org/#16-29003): Near 9 1/2 Ave
+- [29004](https://lookup.usegis.org/#16-29004): E 16th Ave, Hanford Armona Rd and 8 1/2 Ave
+- [29005](https://lookup.usegis.org/#16-29005): Near Central Valley Hwy
+- [29006](https://lookup.usegis.org/#16-29006): Jackson Ave and 10th Ave
+- [29007](https://lookup.usegis.org/#16-29007): 13th Ave, Laurel Ave and Lansing Ave
+- [29008](https://lookup.usegis.org/#16-29008): 14 1/2 Ave, 16th Ave and 14th Ave
+- [29009](https://lookup.usegis.org/#16-29009): Home Garden, near 10th Ave
+- [29010](https://lookup.usegis.org/#16-29010): Home Garden, along 10 1/2 Ave
+- [29011](https://lookup.usegis.org/#16-29011): Home Garden, near S 10th Ave and Libbie Ln
+- [29012](https://lookup.usegis.org/#16-29012): Home Garden, near Orchard Dr and Home Ave
+- [29013](https://lookup.usegis.org/#16-29013): Home Garden, near 1st Pl and 3rd Pl
+- [29014](https://lookup.usegis.org/#16-29014): Home Garden, near Temple Dr and Temple St
+- [29015](https://lookup.usegis.org/#16-29015): Shaw Pl
+- [29016](https://lookup.usegis.org/#16-29016): 9th Ave
+- [29017](https://lookup.usegis.org/#16-29017): Iona Ave and 9th Ave
+- [29018](https://lookup.usegis.org/#16-29018): Along 9th Ave
+- [29019](https://lookup.usegis.org/#16-29019): Hanford, near Houston Ave
+- [29021](https://lookup.usegis.org/#16-29021): Jersey Ave and 9th Ave
+- [29022](https://lookup.usegis.org/#16-29022): Kansas Ave, Kent Ave and Highway 43
+- [29023](https://lookup.usegis.org/#16-29023): S 10th Ave, 10th Ave and 9th Ave
+- [29024](https://lookup.usegis.org/#16-29024): Idaho Ave, Longfellow and 8 1/2 Ave
+- [29025](https://lookup.usegis.org/#16-29025): S 10th Ave and 10th Ave
+- [29026](https://lookup.usegis.org/#16-29026): Along 10 1/2 Ave
+- [29027](https://lookup.usegis.org/#16-29027): 10 1/2 Ave
+- [29028](https://lookup.usegis.org/#16-29028): S 10th Ave, Lansing Ave and 10th Ave
+- [29029](https://lookup.usegis.org/#16-29029): 9th Ave
+- [29030](https://lookup.usegis.org/#16-29030): Lansing Ave
+- [29031](https://lookup.usegis.org/#16-29031): Highway 43
+- [29033](https://lookup.usegis.org/#16-29033): Near Central Valley Hwy
+- [29034](https://lookup.usegis.org/#16-29034): Near 6th Ave
+- [29035](https://lookup.usegis.org/#16-29035): 9 3/4 Ave and Hanford Armona Rd
+- [29036](https://lookup.usegis.org/#16-29036): 9 1/2 Ave
+- [29041](https://lookup.usegis.org/#16-29041): Orange Ave
+- [29043](https://lookup.usegis.org/#16-29043): Nevada Ave, Newton Ave and 12th Ave
+- [29052](https://lookup.usegis.org/#16-29052): Pickerell Ave and 5th Ave
+- [29053](https://lookup.usegis.org/#16-29053): Near Pickerell Ave
+- [29054](https://lookup.usegis.org/#16-29054): 232 Ave and 6th Ave
+- [29059](https://lookup.usegis.org/#16-29059): 6th Ave and 224 Ave
+- [29060](https://lookup.usegis.org/#16-29060): Corcoran Irrigation Dist Reservoir and 6th Ave
+- [29061](https://lookup.usegis.org/#16-29061): Along 4th Ave and Rd 20
+- [29062](https://lookup.usegis.org/#16-29062): Highway 43 and Nevada Ave
+- [29063](https://lookup.usegis.org/#16-29063): Along Central Valley Hwy and 8th Ave
+- [29064](https://lookup.usegis.org/#16-29064): 10 1/2 Ave
+- [29065](https://lookup.usegis.org/#16-29065): Along 10 1/2 Ave
+- [29066](https://lookup.usegis.org/#16-29066): 13th Ave
+- [29067](https://lookup.usegis.org/#16-29067): Guiberson Ave, Nevada Ave and 9th Ave
+- [29068](https://lookup.usegis.org/#16-29068): Along Nimitz Ave and Orange Ave
+- [29069](https://lookup.usegis.org/#16-29069): Percolation Basin, 5th Ave and Nevada Ave
+- [29070](https://lookup.usegis.org/#16-29070): 4 1/2 Ave, 5th Ave and Highway 43
+- [29072](https://lookup.usegis.org/#16-29072): Santa Fe Ave, Highway 137 and Pickerill Ave
+- [29073](https://lookup.usegis.org/#16-29073): Along Newark Ave and Van Dorsten Ave
+- [29074](https://lookup.usegis.org/#16-29074): Newark Ave
+- [29075](https://lookup.usegis.org/#16-29075): Along Canal Rd
+- [29076](https://lookup.usegis.org/#16-29076): Nice Ave, 6 1/4 Ave and Newark Ave
+- [29077](https://lookup.usegis.org/#16-29077): 6 1/2 Ave and Orange Ave
+- [29078](https://lookup.usegis.org/#16-29078): Nevada Ave and 5 1/2 Ave
+- [29079](https://lookup.usegis.org/#16-29079): 9 1/2 Ave, 9th Ave and Lansing Ave
+- [29080](https://lookup.usegis.org/#16-29080): Ottawa Ave
+- [29081](https://lookup.usegis.org/#16-29081): Along Ottawa Ave
+- [29082](https://lookup.usegis.org/#16-29082): 9 1/2 Ave
+- [29083](https://lookup.usegis.org/#16-29083): Bainum Ave
+- [29084](https://lookup.usegis.org/#16-29084): Highway 137, 7th Ave and Ottawa Ave
+- [29085](https://lookup.usegis.org/#16-29085): Along 7th Ave and Ottawa Ave
+- [29086](https://lookup.usegis.org/#16-29086): Nimitz Ave, 7 1/2 Ave and Orange Ave
+- [29087](https://lookup.usegis.org/#16-29087): Near 10th Ave
+- [29088](https://lookup.usegis.org/#16-29088): Helm Lewis Ditch, Nimitz Ave and Niles Ave
+- [29089](https://lookup.usegis.org/#16-29089): Oregon Ave and Santa Fe Ave
+- [29090](https://lookup.usegis.org/#16-29090): Dairy Ave, Racine Ave and 7th Ave
+- [29091](https://lookup.usegis.org/#16-29091): Dairy Ave, 6th Ave and Paris Ave
+- [29092](https://lookup.usegis.org/#16-29092): Quebec Ave and 5th Ave
+- [29093](https://lookup.usegis.org/#16-29093): Salem Ave, Redding Ave and Seattle Ave
+- [29095](https://lookup.usegis.org/#16-29095): Tule River, Utica Ave and Tuscon Ave
+- [29098](https://lookup.usegis.org/#16-29098): Country Line Ave, County Line Rd and Dairy Ave
+- [29100](https://lookup.usegis.org/#16-29100): Near 6th Ave
+- [29101](https://lookup.usegis.org/#16-29101): Niles Ave and Nimitz Ave
+- [29103](https://lookup.usegis.org/#16-29103): Highway 137, 10th Ave and 9th Ave
+- [29104](https://lookup.usegis.org/#16-29104): 10th Ave, Niles Ave and 12th Ave
+- [29106](https://lookup.usegis.org/#16-29106): Along Omaha Ave
+- [29108](https://lookup.usegis.org/#16-29108): Paramount Ave, Vendor St and Plymouth Ave
+- [29110](https://lookup.usegis.org/#16-29110): Niles Ave
+- [29111](https://lookup.usegis.org/#16-29111): 5 1/2 Ave
+- [29115](https://lookup.usegis.org/#16-29115): Utica Ave, Frontage Rd and 25th Ave
+- [29116](https://lookup.usegis.org/#16-29116): Avenal, near Big Tar Canyon Rd and Highway 33
+- [29118](https://lookup.usegis.org/#16-29118): Avenal, near Shell Rd and Quebec Ave
+- [29119](https://lookup.usegis.org/#16-29119): Pyramid Hills Rd, York Ave and Devils Den Rd
+- [29120](https://lookup.usegis.org/#16-29120): 25th Ave and King Rd
+- [29121](https://lookup.usegis.org/#16-29121): Omaha Ave, 28th Ave and 26th Ave
+- [29122](https://lookup.usegis.org/#16-29122): Racine Ave, 23rd Ave and Quebec Ave
+- [29123](https://lookup.usegis.org/#16-29123): Quincy Ave, Parts Ave and 31st Ave
+- [29124](https://lookup.usegis.org/#16-29124): Kettleman City, near General Petroleum Ave and 9th St
+- [29129](https://lookup.usegis.org/#16-29129): 29th Ave, Oxford Ave and 30th Ave
+- [29133](https://lookup.usegis.org/#16-29133): Devils Den Rd
+- [29134](https://lookup.usegis.org/#16-29134): Nevada Ave, 21st Ave and 23rd Ave
+- [29136](https://lookup.usegis.org/#16-29136): Nevada Ave, 26th Ave and 29th Ave
+- [29137](https://lookup.usegis.org/#16-29137): 31st Ave, Avenal Cutoff Rd and Orange Ave
+- [29138](https://lookup.usegis.org/#16-29138): 22 Nd Ave, 23rd Ave and 21st Ave
+- [29140](https://lookup.usegis.org/#16-29140): 30th Ave, Newton Ave and Fresno County Rd
+- [29141](https://lookup.usegis.org/#16-29141): 25th Ave
+- [31001](https://lookup.usegis.org/#16-31001): Hanford, near Windsor Dr and W Saffron St
+- [31002](https://lookup.usegis.org/#16-31002): Hanford, near W Willow Dr and W Orange St
+- [31003](https://lookup.usegis.org/#16-31003): Hanford
+- [31004](https://lookup.usegis.org/#16-31004): Hanford, near W Quail Rock Way and W Millbrook St
+- [31005](https://lookup.usegis.org/#16-31005): Hanford, near W Northstar Dr and Fountain Plaza Dr
+- [31006](https://lookup.usegis.org/#16-31006): Hanford, near N Madison Way and W Branch Ct
+- [31007](https://lookup.usegis.org/#16-31007): Hanford, near Ambassador Dr and Don Medico Dr
+- [31008](https://lookup.usegis.org/#16-31008): Hanford, near Ranier Way and N 11th Ave
+- [31009](https://lookup.usegis.org/#16-31009): Hanford, near N Heron Dr and N Glacier Way
+- [31010](https://lookup.usegis.org/#16-31010): Hanford, near W Cortner St and Rodgers Rd
+- [31011](https://lookup.usegis.org/#16-31011): Hanford
+- [31012](https://lookup.usegis.org/#16-31012): Hanford, near Emma Lee Ln and W Mulberry Dr
+- [31013](https://lookup.usegis.org/#16-31013): Hanford, near Rodgers Rd and Roland Dr
+- [31014](https://lookup.usegis.org/#16-31014): Hanford, near Charlie Chambers Dr and Independence Pl
+- [31015](https://lookup.usegis.org/#16-31015): Hanford, near W Liberty St and Franklin Way
+- [31016](https://lookup.usegis.org/#16-31016): Hanford, near N Fitzgerald Ln and Claret Ave
+- [31017](https://lookup.usegis.org/#16-31017): Hanford, near W Tudor Ln and N Zinfandel Dr
+- [31018](https://lookup.usegis.org/#16-31018): Hanford, near W Hampton Dr and N Mitchell St
+- [31019](https://lookup.usegis.org/#16-31019): Hanford, near 12th Ave and Grangeville Blvd
+- [31020](https://lookup.usegis.org/#16-31020): Hanford, near W Hayward St and W Hopkins Dr
+- [31021](https://lookup.usegis.org/#16-31021): Hanford, near W Humboldt Dr and W Merritt St
+- [31022](https://lookup.usegis.org/#16-31022): Hanford, near W Cornell St and N Jennie Lake Trl
+- [31023](https://lookup.usegis.org/#16-31023): Hanford, near Fargo Ave and 12th Ave
+- [31024](https://lookup.usegis.org/#16-31024): Hanford, near Kings Rd and Claridge Ln
+- [31025](https://lookup.usegis.org/#16-31025): Hanford, near Chardonnay Pl and Vintage Pl
+- [31026](https://lookup.usegis.org/#16-31026): Hanford, near Madeline Dr and Hannah Ct
+- [31027](https://lookup.usegis.org/#16-31027): Hanford, near Vineyard St and Lodgepole Ln
+- [31028](https://lookup.usegis.org/#16-31028): Hanford, near 12th Ave and Fargo Ave
+- [31029](https://lookup.usegis.org/#16-31029): Hanford, near Flint Ave
+- [32001](https://lookup.usegis.org/#16-32001): Lemoore, near W Deodar Ln and W Spruce Ave
+- [32002](https://lookup.usegis.org/#16-32002): Lemoore, near W Spring Ln and W Burlwood Ln
+- [32003](https://lookup.usegis.org/#16-32003): Lemoore, near Antelope Dr and W Spring Ln
+- [32004](https://lookup.usegis.org/#16-32004): Lemoore, near E Hazelwood Dr and N Lemoore Ave
+- [32005](https://lookup.usegis.org/#16-32005): Lemoore, near E Spruce Ave and E Deodar Ln
+- [32006](https://lookup.usegis.org/#16-32006): Lemoore, near E Glendale Ave and Glendale Ave
+- [32007](https://lookup.usegis.org/#16-32007): Lemoore, near Sara Dr and Ashland Dr
+- [32008](https://lookup.usegis.org/#16-32008): Lemoore, near Mary Dr and Meadow Ln
+- [32009](https://lookup.usegis.org/#16-32009): Lemoore, near Elderwood Ln and Meadow Ln
+- [32010](https://lookup.usegis.org/#16-32010): Lemoore, near Pine Dr and Shady St
+- [32011](https://lookup.usegis.org/#16-32011): Lemoore, near Liberty Dr and American Ave
+- [32012](https://lookup.usegis.org/#16-32012): Lemoore, near Hawthorn St and Orange St
+- [32013](https://lookup.usegis.org/#16-32013): Lemoore, near Castle Way and Resort Way
+- [32014](https://lookup.usegis.org/#16-32014): Lemoore, near Summerwind Dr and Monarch Dr
+- [32015](https://lookup.usegis.org/#16-32015): Lemoore, near Homestead Way and Fireside Way
+- [32016](https://lookup.usegis.org/#16-32016): Lemoore, near Strada St and Castellina St
+- [32017](https://lookup.usegis.org/#16-32017): Lemoore, near W Industry Way and Bell Haven Dr
+- [32018](https://lookup.usegis.org/#16-32018): Lemoore, near Makenna St and Scotland St
+- [32019](https://lookup.usegis.org/#16-32019): Lemoore, along Liberty St and 18 3/4 Ave
+- [39001](https://lookup.usegis.org/#16-39001): Douglas Ave, 12 3/4 Ave and 13 1/4 Ave
+- [39002](https://lookup.usegis.org/#16-39002): Hardwick, near 14 1/4 Ave and 15 1/2 Ave
+- [39003](https://lookup.usegis.org/#16-39003): Along 12th Ave
+- [39004](https://lookup.usegis.org/#16-39004): Excelsior Ave, Everett Ave and 13th Ave
+- [39005](https://lookup.usegis.org/#16-39005): 14th Ave, Elgin Ave and 13th Ave
+- [39006](https://lookup.usegis.org/#16-39006): Along 12th Ave
+- [39007](https://lookup.usegis.org/#16-39007): Along 12th Ave
+- [39008](https://lookup.usegis.org/#16-39008): Flint Ave, Fargo Ave and 15th Ave
+- [39009](https://lookup.usegis.org/#16-39009): Hanford, near 13th Ave and 12th Ave
+- [39011](https://lookup.usegis.org/#16-39011): Along Fargo Ave
+- [39012](https://lookup.usegis.org/#16-39012): Grangeville, near Francisco Dr and School Rd
+- [39013](https://lookup.usegis.org/#16-39013): 13 1/2 Ave
+- [39014](https://lookup.usegis.org/#16-39014): Lilly Way
+- [39015](https://lookup.usegis.org/#16-39015): Near Vineyard St
+- [39017](https://lookup.usegis.org/#16-39017): Along N Magna Carta Ave
+- [39018](https://lookup.usegis.org/#16-39018): Grangeville, near 14th Ave and Liberty Ln
+- [39019](https://lookup.usegis.org/#16-39019): Grangeville Blvd
+- [39020](https://lookup.usegis.org/#16-39020): Geneva Ave and 14 1/2 Ave
+- [39021](https://lookup.usegis.org/#16-39021): Grangeville Blvd and 15th Ave
+- [39022](https://lookup.usegis.org/#16-39022): Elgin Ave
+- [39023](https://lookup.usegis.org/#16-39023): 16th Ave
+- [39024](https://lookup.usegis.org/#16-39024): Near W Lacey Blvd
+- [39025](https://lookup.usegis.org/#16-39025): Elder Ave, 15th Ave and 16th Ave
+- [39026](https://lookup.usegis.org/#16-39026): Near 16th Ave
+- [39029](https://lookup.usegis.org/#16-39029): 24 1/2 Ave, W Excelsior Ave and S Bryan Ave
+- [39030](https://lookup.usegis.org/#16-39030): Near 16th Ave
+- [39031](https://lookup.usegis.org/#16-39031): E Excelsior Ave, Everett Ave and Excelsior Ave
+- [39032](https://lookup.usegis.org/#16-39032): W Glendale Ave, Lacey Blvd and Highway 41
+- [39033](https://lookup.usegis.org/#16-39033): 23 1/2 Ave, Everett Ave and W Excelsior Ave
+- [39034](https://lookup.usegis.org/#16-39034): 26 1/4 Ave, River Level Rd and 26th Ave
+- [39035](https://lookup.usegis.org/#16-39035): W Lawn Rd, W Excelsior Ave and Excelsior Ave
+- [39039](https://lookup.usegis.org/#16-39039): 24th Ave, Fairfax Ave and Fremont Ave
+- [39040](https://lookup.usegis.org/#16-39040): Elder Ave
+- [39041](https://lookup.usegis.org/#16-39041): River Level Rd, Elgin Ave and 23rd Ave
+- [39042](https://lookup.usegis.org/#16-39042): 24th Ave
+- [39043](https://lookup.usegis.org/#16-39043): 22 1/2 Ave, Elgin Ave and Rd B
+- [39044](https://lookup.usegis.org/#16-39044): Eldgin Rd, 18 3/4 Ave and Highway 41
+- [39045](https://lookup.usegis.org/#16-39045): Elgin Ave, Fargo Ave and 21st Ave
+- [39048](https://lookup.usegis.org/#16-39048): Fremont Ave, 20th Ave and 20 1/2 Ave
+- [39049](https://lookup.usegis.org/#16-39049): 21 1/2 Ave, 22nd Ave and Fremont Ave
+- [39050](https://lookup.usegis.org/#16-39050): Elgin Ave and 21 1/2 Ave
+- [39051](https://lookup.usegis.org/#16-39051): Hanford-Armona Rd, Geneva Ave and Hanford Armona Rd
+- [39052](https://lookup.usegis.org/#16-39052): 20 1/2 Ave
+- [39053](https://lookup.usegis.org/#16-39053): Grangeville Blvd Byp
+- [39055](https://lookup.usegis.org/#16-39055): Lemoore
+- [39056](https://lookup.usegis.org/#16-39056): Lemoore Naval Air Station, Grangeville Blvd and Reeves Blvd
+- [39057](https://lookup.usegis.org/#16-39057): Lemoore Naval Air Station, 25th St and Skytrain Ave
+- [39058](https://lookup.usegis.org/#16-39058): Near 21st Ave
+- [39059](https://lookup.usegis.org/#16-39059): Lemoore, near Elder Ave and Excelsior Ave
+- [39060](https://lookup.usegis.org/#16-39060): 16th Ave
+- [39061](https://lookup.usegis.org/#16-39061): 17 1/4 Ave, Hickery Park Dr and River Rd
+- [39062](https://lookup.usegis.org/#16-39062): Fargo Ave and 20th Ave
+- [39063](https://lookup.usegis.org/#16-39063): Grangeville Blvd and 18th Ave
+- [39064](https://lookup.usegis.org/#16-39064): Fair Oaks Ave
+- [39065](https://lookup.usegis.org/#16-39065): 18 3/4 Ave, Liberty St and N 19 Ave
+- [39066](https://lookup.usegis.org/#16-39066): Lemoore, near 19 1/2 Rd and N 19 1/2 Ave
+- [39067](https://lookup.usegis.org/#16-39067): 17th Ave
+- [39068](https://lookup.usegis.org/#16-39068): W Lacey Blvd and 17th Ave
+- [39070](https://lookup.usegis.org/#16-39070): Hanford Armona Rd
+- [39072](https://lookup.usegis.org/#16-39072): Lemoore, near Hanford Armona Rd and Lacey Blvd
+- [39073](https://lookup.usegis.org/#16-39073): W Lacey Blvd and W Glendale Ave
+- [39074](https://lookup.usegis.org/#16-39074): 17th Ave
+- [39075](https://lookup.usegis.org/#16-39075): Lemoore, near Peacan St
+- [39076](https://lookup.usegis.org/#16-39076): W Excelsior Ave, Everett Ave and Excelsior Ave
+- [39077](https://lookup.usegis.org/#16-39077): 19 1/2 Ave, Everett Rd and W Excelsior Ave
+- [39078](https://lookup.usegis.org/#16-39078): Colony Rd and 16 1/2 Ave
+- [39079](https://lookup.usegis.org/#16-39079): Colony Rd and 16 1/2 Ave
+- [39080](https://lookup.usegis.org/#16-39080): Colony Rd and 16 1/2 Ave
+- [39081](https://lookup.usegis.org/#16-39081): 21st Ave
+- [39082](https://lookup.usegis.org/#16-39082): Page Rd, Grangeville Blvd Byp and 27th Ave
+- [41001](https://lookup.usegis.org/#16-41001): Hanford, near Robinson Ct and Hansen Ct
+- [41002](https://lookup.usegis.org/#16-41002): Hanford, near 12th Ave
+- [41003](https://lookup.usegis.org/#16-41003): Hanford, near Campus Dr and Greenfield Ave
+- [41004](https://lookup.usegis.org/#16-41004): Hanford, near Greenfield Ave and W Elm St
+- [41005](https://lookup.usegis.org/#16-41005): Hanford, near Greenfield Ave
+- [41006](https://lookup.usegis.org/#16-41006): Hanford, near Rodgers Rd and Amelia Ave
+- [41007](https://lookup.usegis.org/#16-41007): Hanford, near N 11th Ave
+- [41008](https://lookup.usegis.org/#16-41008): Hanford, near Middleton St and Whitmore St
+- [41009](https://lookup.usegis.org/#16-41009): Hanford, near N Redington St and Neville St
+- [41010](https://lookup.usegis.org/#16-41010): Hanford, near W Florinda St and W Cameron St
+- [41011](https://lookup.usegis.org/#16-41011): Hanford, near Low St and W Grangeville Blvd
+- [41012](https://lookup.usegis.org/#16-41012): Hanford, near N 10 1/2 Ave and Katherine St
+- [41013](https://lookup.usegis.org/#16-41013): Hanford, near W Florinda St and W Cameron St
+- [41014](https://lookup.usegis.org/#16-41014): Hanford, near Keith St and N Irwin St
+- [41015](https://lookup.usegis.org/#16-41015): Hanford, near W Elm St and W Myrtle St
+- [41016](https://lookup.usegis.org/#16-41016): Hanford, near Porter St and W Ivy St
+- [41017](https://lookup.usegis.org/#16-41017): Hanford, near S 10 1/2 Ave and S Douty St
+- [41018](https://lookup.usegis.org/#16-41018): Hanford, near S 10 1/2 Ave and S Douty St
+- [41019](https://lookup.usegis.org/#16-41019): Hanford, near S Phillips St and S Irwin St
+- [41020](https://lookup.usegis.org/#16-41020): Hanford, near Doris St and S Irwin St
+- [41021](https://lookup.usegis.org/#16-41021): Hanford, near S Jordan Way and Fran Dr
+- [41022](https://lookup.usegis.org/#16-41022): Hanford, near 10 1/2 Ave
+- [41023](https://lookup.usegis.org/#16-41023): Hanford, near S Williams St and W 3rd St
+- [41024](https://lookup.usegis.org/#16-41024): Hanford, near W Hanford Armona Rd
+- [41025](https://lookup.usegis.org/#16-41025): Hanford, near S Harris St and E 2nd St
+- [41026](https://lookup.usegis.org/#16-41026): Hanford, near W 5th St and S 11th Ave
+- [41027](https://lookup.usegis.org/#16-41027): Campus Dr
+- [41028](https://lookup.usegis.org/#16-41028): Hanford, near W 7th St and W 6th St
+- [41029](https://lookup.usegis.org/#16-41029): Hanford, near W 6th St and Henderson St
+- [41030](https://lookup.usegis.org/#16-41030): Hanford, near Goleta Way and Garner Ave
+- [41031](https://lookup.usegis.org/#16-41031): Hanford, near Kimball St and Washington St
+- [41032](https://lookup.usegis.org/#16-41032): Hanford, near S 11 1/2 Ave and Manor Ave
+- [41033](https://lookup.usegis.org/#16-41033): Hanford, near Mall Dr and Bailey Dr
+- [41034](https://lookup.usegis.org/#16-41034): Hanford, near Ogden St and Parsons St
+- [41035](https://lookup.usegis.org/#16-41035): Hanford, near Mall Dr and Centennial Dr
+- [41036](https://lookup.usegis.org/#16-41036): 11 1/2 St
+- [41037](https://lookup.usegis.org/#16-41037): Hanford, near Bernstein Ln and W 7th St
+- [41038](https://lookup.usegis.org/#16-41038): Along Lacey Blvd
+- [41039](https://lookup.usegis.org/#16-41039): Hanford, near 13th Rd
+- [41040](https://lookup.usegis.org/#16-41040): Hanford, near Sparrow Dr and Wren Dr
+- [41041](https://lookup.usegis.org/#16-41041): Hanford, near Manor Ave and W Pasteur Ct
+- [41042](https://lookup.usegis.org/#16-41042): Hanford, near W Sidonia St and W Banneker St
+- [41043](https://lookup.usegis.org/#16-41043): Hanford, near Lark Cir and Tempe Ct
+- [41044](https://lookup.usegis.org/#16-41044): Hanford, near Bengston Ave and Hayden Ave
+- [41045](https://lookup.usegis.org/#16-41045): Hanford, near 12th Ave
+- [41046](https://lookup.usegis.org/#16-41046): Hanford, near Hanford Armona Rd
+- [41047](https://lookup.usegis.org/#16-41047): Hanford, near Glendale Ave
+- [41048](https://lookup.usegis.org/#16-41048): Hanford, near Greenbrier Dr and Parkside Dr
+- [41049](https://lookup.usegis.org/#16-41049): Hanford, near W Springcrest St and S Foliage Pl
+- [41050](https://lookup.usegis.org/#16-41050): Hanford, near S Alpine Ave and Hume Ave
+- [41051](https://lookup.usegis.org/#16-41051): Hanford, near Butternut Dr and Galileo Ave
+- [41052](https://lookup.usegis.org/#16-41052): Hanford, near S 11th Ave and Nicole Ave
+- [41053](https://lookup.usegis.org/#16-41053): Hanford, near Abby Ln and Malta St
+- [41054](https://lookup.usegis.org/#16-41054): Hanford
+- [41055](https://lookup.usegis.org/#16-41055): Hanford, near W Myrtle St
+- [41056](https://lookup.usegis.org/#16-41056): Hanford, near Center St and 11th St
+- [41057](https://lookup.usegis.org/#16-41057): Hanford, near Vaughn St and Garner Ave
+- [41058](https://lookup.usegis.org/#16-41058): Hanford, near Davis St
+- [41059](https://lookup.usegis.org/#16-41059): Hanford, near San Madina Dr and 11th Ave
+- [41060](https://lookup.usegis.org/#16-41060): Hanford, near W 8th St and W 4th St
+- [41061](https://lookup.usegis.org/#16-41061): Hanford, near W Lacey Blvd
+- [41062](https://lookup.usegis.org/#16-41062): Hanford, near Ford St and Park Ave
+- [41063](https://lookup.usegis.org/#16-41063): Hanford, near University Ave and Della St
+- [41064](https://lookup.usegis.org/#16-41064): Hanford, near Oxford Way and N Williams St
+- [41066](https://lookup.usegis.org/#16-41066): Hanford, near Pleasant Way and Fitzgerald Ln
+- [41067](https://lookup.usegis.org/#16-41067): Hanford, near W Lacey Blvd and Millenium Way
+- [41068](https://lookup.usegis.org/#16-41068): Hanford, near Turner Ln and Shepard Dr
+- [41069](https://lookup.usegis.org/#16-41069): Hanford, near Thompson Dr and W Hanford Armona Rd
+- [41070](https://lookup.usegis.org/#16-41070): Hanford, along 12th Ave
+- [41071](https://lookup.usegis.org/#16-41071): Hanford, near 12 1/2 Ave
+- [41072](https://lookup.usegis.org/#16-41072): Hanford, along Hanford Armona Rd
+- [41073](https://lookup.usegis.org/#16-41073): Houston Ave, 10 1/2 Ave and Thompson Dr
+- [41074](https://lookup.usegis.org/#16-41074): Hanford, near W Ivy St
+- [41075](https://lookup.usegis.org/#16-41075): Hanford, near W Summer Blossom Way
+- [49001](https://lookup.usegis.org/#16-49001): 12th Ave
+- [49002](https://lookup.usegis.org/#16-49002): Home Garden, near Cam Ramon
+- [49003](https://lookup.usegis.org/#16-49003): Armona, near Hood Ave
+- [49004](https://lookup.usegis.org/#16-49004): Hanford Armona Rd, Hume Ave and 15th Ave
+- [49005](https://lookup.usegis.org/#16-49005): Armona, near Houston Ave and 13th Rd W
+- [49007](https://lookup.usegis.org/#16-49007): Armona, along 13th Ave and Front St
+- [49008](https://lookup.usegis.org/#16-49008): Armona, near Larkspur Way and Crocus Way
+- [49009](https://lookup.usegis.org/#16-49009): Along Hanford Armona Rd
+- [49011](https://lookup.usegis.org/#16-49011): Jackson Ave, Iona Ave and 12th Ave
+- [49012](https://lookup.usegis.org/#16-49012): Jersey Ave and 13th Ave
+- [49013](https://lookup.usegis.org/#16-49013): Idaho Ave, Iona Ave and 15th Ave
+- [49014](https://lookup.usegis.org/#16-49014): Armona, near Balm of Gilead Ave and Railroad Ave
+- [49015](https://lookup.usegis.org/#16-49015): Kent Ave, Jersey Ave and 15th Ave
+- [49016](https://lookup.usegis.org/#16-49016): 15th Ave
+- [49017](https://lookup.usegis.org/#16-49017): S 11th Ave and 12th Ave
+- [49018](https://lookup.usegis.org/#16-49018): Near S 11th Ave
+- [49019](https://lookup.usegis.org/#16-49019): Idaho Ave
+- [49020](https://lookup.usegis.org/#16-49020): Near Kansas Ave
+- [49021](https://lookup.usegis.org/#16-49021): Near 14th Ave
+- [49022](https://lookup.usegis.org/#16-49022): 15th Ave
+- [49023](https://lookup.usegis.org/#16-49023): Hanford
+- [49024](https://lookup.usegis.org/#16-49024): S 11th Ave
+- [49025](https://lookup.usegis.org/#16-49025): Kent Ave, 12th Ave and 13th Ave
+- [49026](https://lookup.usegis.org/#16-49026): Kansas Ave
+- [49027](https://lookup.usegis.org/#16-49027): 15th Ave
+- [49028](https://lookup.usegis.org/#16-49028): Along 16th Ave
+- [49029](https://lookup.usegis.org/#16-49029): Along Kent Ave and Kansas Ave
+- [49030](https://lookup.usegis.org/#16-49030): Highway Ave
+- [49031](https://lookup.usegis.org/#16-49031): Armona, near Dan Dr and Sequoia Dr
+- [49032](https://lookup.usegis.org/#16-49032): Armona, near Locust St
+- [49033](https://lookup.usegis.org/#16-49033): Along Locust St
+- [49034](https://lookup.usegis.org/#16-49034): Armona, near Walker St and Alen Way
+- [49035](https://lookup.usegis.org/#16-49035): Armona, near Vista Dr and Matthew Way
+- [49036](https://lookup.usegis.org/#16-49036): Armona, near Ada St and Lyn St
+- [49037](https://lookup.usegis.org/#16-49037): Armona, near 6th St and Front St
+- [49038](https://lookup.usegis.org/#16-49038): Armona, along Hume Ave
+- [49039](https://lookup.usegis.org/#16-49039): Armona, near W Lacey Blvd and 14 1/2 Ave
+- [49040](https://lookup.usegis.org/#16-49040): 16th Ave and Hanford Armona Rd
+- [49041](https://lookup.usegis.org/#16-49041): 13th Ave
+- [49042](https://lookup.usegis.org/#16-49042): 13th Ave
+- [49043](https://lookup.usegis.org/#16-49043): 13th Rd
+- [49044](https://lookup.usegis.org/#16-49044): Highway 198
+- [49045](https://lookup.usegis.org/#16-49045): 14th Ave, 13th Ave and 13 1/4 Ave
+- [49046](https://lookup.usegis.org/#16-49046): 15th Ave
+- [49047](https://lookup.usegis.org/#16-49047): Along Iona Ave and 15th Ave
+- [49048](https://lookup.usegis.org/#16-49048): Hanford
+- [49049](https://lookup.usegis.org/#16-49049): Hanford, along S 11th Ave
+- [49050](https://lookup.usegis.org/#16-49050): Houston Ave and 16th Ave
+- [49051](https://lookup.usegis.org/#16-49051): 16th Rd
+- [49052](https://lookup.usegis.org/#16-49052): Armona, along Hume Ave
+- [51001](https://lookup.usegis.org/#16-51001): Hanford, near Northstar Dr and W Fargo Ave
+- [51002](https://lookup.usegis.org/#16-51002): Hanford, near Aspen St and Sun Dr
+- [51003](https://lookup.usegis.org/#16-51003): Hanford, near Pepper Dr
+- [51004](https://lookup.usegis.org/#16-51004): Hanford, near Timberline Ct and Tamarack Ct
+- [51005](https://lookup.usegis.org/#16-51005): Along Aspen St and Pepper Dr
+- [51006](https://lookup.usegis.org/#16-51006): Michael Way
+- [51007](https://lookup.usegis.org/#16-51007): Hanford, near Tarragon Ave and Pepper Dr
+- [51008](https://lookup.usegis.org/#16-51008): Hanford, near Mansionette Dr and W Sherwood Dr
+- [51009](https://lookup.usegis.org/#16-51009): Hanford, near W Pioneer Way and W Harold Griswold Way
+- [51010](https://lookup.usegis.org/#16-51010): Hanford, near N 10 1/2 Ave and Holly Ct
+- [51011](https://lookup.usegis.org/#16-51011): Hanford, near Central Valley Hwy and Mission Dr
+- [51012](https://lookup.usegis.org/#16-51012): Hanford, near Westport Dr and E Solar Dr
+- [51013](https://lookup.usegis.org/#16-51013): Hanford, near Burl Ct and Stratford Ct
+- [51014](https://lookup.usegis.org/#16-51014): E Adobe Ct, E San Miguel St and E Capistrano St
+- [51015](https://lookup.usegis.org/#16-51015): Hanford, near E Adrian Way and Merlan Way
+- [51016](https://lookup.usegis.org/#16-51016): N Bautista Ave, E Capistrano St and Mission Dr
+- [51017](https://lookup.usegis.org/#16-51017): Hanford, near Miramar Ave and Kensington Ct
+- [51018](https://lookup.usegis.org/#16-51018): Hanford, near Fairmont Dr and Diana Ct
+- [51019](https://lookup.usegis.org/#16-51019): Hanford, near Palm Cir and E Orange St
+- [51020](https://lookup.usegis.org/#16-51020): Hanford, near Fir Ln and W Fargo Ave
+- [51021](https://lookup.usegis.org/#16-51021): Hanford, near W Birch Ave and N Carter Way
+- [51022](https://lookup.usegis.org/#16-51022): Hanford, near Chestnut St and E Fargo Ave
+- [51023](https://lookup.usegis.org/#16-51023): Hanford, near E Birch Ave and N Kensington Way
+- [51024](https://lookup.usegis.org/#16-51024): Hanford, near E Fargo Ave and E Redwood St
+- [51025](https://lookup.usegis.org/#16-51025): Hanford, near W Earl Way and W Magnolia Ave
+- [51026](https://lookup.usegis.org/#16-51026): Hanford, near N 10 1/2 Ave and Carter Way
+- [51027](https://lookup.usegis.org/#16-51027): Hanford, near Carter Way
+- [51028](https://lookup.usegis.org/#16-51028): Hanford, near Leoni Dr and Florence Dr
+- [51029](https://lookup.usegis.org/#16-51029): Hanford, near E Cortner St and E Earl Way
+- [51030](https://lookup.usegis.org/#16-51030): Hanford, near N Fairmont Dr and Stratford Way
+- [51031](https://lookup.usegis.org/#16-51031): Hanford
+- [51032](https://lookup.usegis.org/#16-51032): Hanford, near E Lemmon Way and E Richardson Way
+- [51033](https://lookup.usegis.org/#16-51033): Hanford, near N Kensington Way and E Lemmon Way
+- [51034](https://lookup.usegis.org/#16-51034): Hanford, near N Mayfair Dr and N Woodridge Way
+- [51035](https://lookup.usegis.org/#16-51035): Hanford, near N Kensington Way and E Terrace Dr
+- [51036](https://lookup.usegis.org/#16-51036): Hanford, near N Burl Dr and N 10th Ave
+- [51037](https://lookup.usegis.org/#16-51037): Hanford, near Fairmont Dr
+- [51038](https://lookup.usegis.org/#16-51038): Hanford, near E Terrace Dr and N 10th Ave
+- [51039](https://lookup.usegis.org/#16-51039): Hanford, near Sandy Ln and Arroyo Rd
+- [51040](https://lookup.usegis.org/#16-51040): Hanford, near E Leland Way and E Waterview St
+- [51041](https://lookup.usegis.org/#16-51041): Hanford, near Poplar St and Willow St
+- [51042](https://lookup.usegis.org/#16-51042): Hanford, near Parker Pl and Candlewood Ln
+- [51043](https://lookup.usegis.org/#16-51043): Hanford, near Katie Hammond St and Whitney Dr
+- [51044](https://lookup.usegis.org/#16-51044): Hanford, near Lassen Dr and Connie Dr
+- [51045](https://lookup.usegis.org/#16-51045): Hanford, near Sequoia Cir and Shasta Dr
+- [51046](https://lookup.usegis.org/#16-51046): Hanford, near Gladys Way and E Florinda St
+- [51047](https://lookup.usegis.org/#16-51047): Hanford, near E Florinda St
+- [51048](https://lookup.usegis.org/#16-51048): Eddy St, Carolyn Ave and Curtis St
+- [51049](https://lookup.usegis.org/#16-51049): Hanford, near N Normandie St and Gary St
+- [51050](https://lookup.usegis.org/#16-51050): Hanford, near N Alta Way and E Bass St
+- [51051](https://lookup.usegis.org/#16-51051): Hanford, near E Florinda St and E Cameron St
+- [51052](https://lookup.usegis.org/#16-51052): Hanford, near E 7th St and E 9th St
+- [51053](https://lookup.usegis.org/#16-51053): Hanford, near E Malone St and E Courtney St
+- [51054](https://lookup.usegis.org/#16-51054): Hanford, near E 6th St and Brown St
+- [51055](https://lookup.usegis.org/#16-51055): Hanford, near N White St
+- [51056](https://lookup.usegis.org/#16-51056): Hanford, near E 5th St and E 4th St
+- [51057](https://lookup.usegis.org/#16-51057): E Grangeville Blvd
+- [51058](https://lookup.usegis.org/#16-51058): Hanford, near N 10th Ave
+- [51059](https://lookup.usegis.org/#16-51059): Hanford
+- [51060](https://lookup.usegis.org/#16-51060): Hanford, near N 10th Ave and E 11th St
+- [51061](https://lookup.usegis.org/#16-51061): Hanford, near Wilson Ln and E Lacey Blvd
+- [51062](https://lookup.usegis.org/#16-51062): Hanford, near Tony Dr and Pine Castle Dr
+- [51063](https://lookup.usegis.org/#16-51063): Hanford, near Meadow View Rd and Hillside Ct
+- [51064](https://lookup.usegis.org/#16-51064): Meadow View Rd, Meadow Ct and Highway 43
+- [51065](https://lookup.usegis.org/#16-51065): Hanford, near Sherwood Dr and E Julia Way
+- [51066](https://lookup.usegis.org/#16-51066): Hanford, near 9 1/8 Ave
+- [51067](https://lookup.usegis.org/#16-51067): Hanford, near 8 3/4 Ave and Highway 198
+- [51068](https://lookup.usegis.org/#16-51068): Hanford, near Lacy Blvd and Lacey Blvd
+- [51069](https://lookup.usegis.org/#16-51069): Hanford, near E Lacey Blvd
+- [51070](https://lookup.usegis.org/#16-51070): Hanford, near Mulberry Dr and McKinley Ave
+- [51071](https://lookup.usegis.org/#16-51071): Hanford, near Lotus Dr and Oakes St
+- [51072](https://lookup.usegis.org/#16-51072): Hanford, near W Colonial Dr and Leoni Dr
+- [51073](https://lookup.usegis.org/#16-51073): Hanford, near Central Valley Hwy and 10th Ave
+- [51074](https://lookup.usegis.org/#16-51074): Lacey Blvd, Vista Ave and Coast Ave
+- [51075](https://lookup.usegis.org/#16-51075): Hanford, near Knowlwood Dr and Neill Way
+- [51076](https://lookup.usegis.org/#16-51076): Hanford, near Fairview Pl and 9 1/4 Ave
+- [51077](https://lookup.usegis.org/#16-51077): Hanford, near Fernwood Dr and E Cedarwood St
+- [51078](https://lookup.usegis.org/#16-51078): Hanford, near 9 1/2 Ave
+- [51079](https://lookup.usegis.org/#16-51079): Hanford, near E Elm St and E Myrtle St
+- [51080](https://lookup.usegis.org/#16-51080): Hanford, near E Myrtle St and N Harris St
+- [51081](https://lookup.usegis.org/#16-51081): Hanford, near N 10th Ave and E Cameron St
+- [51082](https://lookup.usegis.org/#16-51082): Hanford, near Elaine Dr and Maxwell Dr
+- [51083](https://lookup.usegis.org/#16-51083): Hanford, near Elm Ct and Van Ct
+- [51084](https://lookup.usegis.org/#16-51084): Hanford, near Summer Field Dr and Fernot Way
+- [51085](https://lookup.usegis.org/#16-51085): Hanford, along 9 1/4 Ave
+- [51086](https://lookup.usegis.org/#16-51086): Hanford, near Whitney Dr
+- [51087](https://lookup.usegis.org/#16-51087): Hanford, near Acacia St and Alder Ave
+- [51088](https://lookup.usegis.org/#16-51088): Hanford, near E Magnolia Ave and E Sycamore Dr
+- [51089](https://lookup.usegis.org/#16-51089): Hanford, near E Birch Ave and N 10th Ave
+- [51090](https://lookup.usegis.org/#16-51090): Hanford, near E Ash Ave and Cedar St
+- [51091](https://lookup.usegis.org/#16-51091): Hanford
+- [51092](https://lookup.usegis.org/#16-51092): Hanford, near E Ivy St and E 8th St
+- [51093](https://lookup.usegis.org/#16-51093): Hanford, near Mary St and E Cameron St
+- [51094](https://lookup.usegis.org/#16-51094): Hanford, along Lacey Blvd
+- [51095](https://lookup.usegis.org/#16-51095): Hanford, near Highway 43
+- [51096](https://lookup.usegis.org/#16-51096): Hanford, near E Elm St and E Myrtle St
+- [51097](https://lookup.usegis.org/#16-51097): Hanford, near E Ivy St and Forrest Way
+- [51098](https://lookup.usegis.org/#16-51098): Hanford
+- [51099](https://lookup.usegis.org/#16-51099): Hanford, near Fargo Pl
+- [51100](https://lookup.usegis.org/#16-51100): Hanford, near Furlong Dr
+- [51101](https://lookup.usegis.org/#16-51101): Hanford, near Urton St and E 5th St
+- [51102](https://lookup.usegis.org/#16-51102): Hanford, near Babe Ruth Dr and E Grangeville Blvd
+- [51103](https://lookup.usegis.org/#16-51103): Hanford, near Kruger Ave and Jessie Ave
+- [51104](https://lookup.usegis.org/#16-51104): Hanford, near Beulah St and Mary St
+- [51105](https://lookup.usegis.org/#16-51105): Along Poplar St
+- [51106](https://lookup.usegis.org/#16-51106): Hanford, near E Grangeville Blvd
+- [51107](https://lookup.usegis.org/#16-51107): Hanford, near Hardcastle Ave and Carey Ave
+- [59001](https://lookup.usegis.org/#16-59001): 232 Ave
+- [59002](https://lookup.usegis.org/#16-59002): Benicia Ave, N 7th Ave and S Bethel Ave
+- [59003](https://lookup.usegis.org/#16-59003): Benicia Ave, N 5th Ave and Barstow Ave
+- [59004](https://lookup.usegis.org/#16-59004): N 4th Ave
+- [59005](https://lookup.usegis.org/#16-59005): Kings River and N 4th Ave
+- [59006](https://lookup.usegis.org/#16-59006): Chico Ave, S 6th Ave and Clinton Ave
+- [59007](https://lookup.usegis.org/#16-59007): 7 1/2 Ave, 8th Ave and S 7th Ave
+- [59008](https://lookup.usegis.org/#16-59008): Corona Ave, Cairo Ave and 8th Ave
+- [59009](https://lookup.usegis.org/#16-59009): Chico Ave
+- [59011](https://lookup.usegis.org/#16-59011): Cairo Ave, 9 1/2 Ave and Denver Ave
+- [59012](https://lookup.usegis.org/#16-59012): Along Cairo Ave
+- [59013](https://lookup.usegis.org/#16-59013): Burris Park Dr, 5 3/4 Ave and Clinton Ave
+- [59015](https://lookup.usegis.org/#16-59015): Boundary Line Rd, Boundry Line Rd and Leonard
+- [59016](https://lookup.usegis.org/#16-59016): Cody Dr, Dover Ave and Maciel Blvd
+- [59017](https://lookup.usegis.org/#16-59017): N 11th Ave
+- [59018](https://lookup.usegis.org/#16-59018): S 8th Ave, Denver Ave and Dover Ave
+- [59019](https://lookup.usegis.org/#16-59019): Dover Ave, Denver Ave and 5th Ave
+- [59020](https://lookup.usegis.org/#16-59020): S 6th Ave and Dover Ave
+- [59021](https://lookup.usegis.org/#16-59021): Ave 336, Excelsior Ave and 4th Ave
+- [59022](https://lookup.usegis.org/#16-59022): 4th Ave
+- [59023](https://lookup.usegis.org/#16-59023): Excelsior Ave and Elder Ave
+- [59024](https://lookup.usegis.org/#16-59024): 8 1/2 Ave, Elder Ave and Highway 43
+- [59025](https://lookup.usegis.org/#16-59025): Hanford, near 8 3/4 Ave and 8 1/2 Ave
+- [59026](https://lookup.usegis.org/#16-59026): N 11th Ave, Elder Ave and Highway 43
+- [59027](https://lookup.usegis.org/#16-59027): Along Flint Ave and N 11th Ave
+- [59028](https://lookup.usegis.org/#16-59028): 7th Rd and Highway 198
+- [59029](https://lookup.usegis.org/#16-59029): Fairway Dr, 10 1/4 Ave and N Douty St
+- [59030](https://lookup.usegis.org/#16-59030): Along State Hwy 43 and 10th Ave
+- [59032](https://lookup.usegis.org/#16-59032): 8 1/2 Ave
+- [59033](https://lookup.usegis.org/#16-59033): N Carolyn Ln, 8 3/4 Ave and Highway 43
+- [59034](https://lookup.usegis.org/#16-59034): Fiction Rd and Highway 43
+- [59035](https://lookup.usegis.org/#16-59035): Grangeville Blvd and Highway 43
+- [59036](https://lookup.usegis.org/#16-59036): Houston Ave, Highway 43 and Hanford Armona Rd
+- [59037](https://lookup.usegis.org/#16-59037): Lacy Blvd and Highway 43
+- [59038](https://lookup.usegis.org/#16-59038): Grangeville Blvd, 6th Ave and Fargo Ave
+- [59039](https://lookup.usegis.org/#16-59039): Flint Ave
+- [59040](https://lookup.usegis.org/#16-59040): Along State Hwy 43
+- [59041](https://lookup.usegis.org/#16-59041): Fargo Ave, 7 1/2 Ave and Highway 43
+- [59042](https://lookup.usegis.org/#16-59042): 7th Ave and 7 1/2 Ave
+- [59043](https://lookup.usegis.org/#16-59043): 6th Ave
+- [59044](https://lookup.usegis.org/#16-59044): Flint Ave and Fargo Ave
+- [59045](https://lookup.usegis.org/#16-59045): Along 6th Ave and Grangeville Blvd
+- [59046](https://lookup.usegis.org/#16-59046): Along 5th Ave
+- [59047](https://lookup.usegis.org/#16-59047): 4th Ave and 5th Ave
+- [59048](https://lookup.usegis.org/#16-59048): 4th Ave
+- [59049](https://lookup.usegis.org/#16-59049): Ponderosa Rd, Lacy Blvd and Edna Way
+- [59050](https://lookup.usegis.org/#16-59050): Along Central Valley Hwy and 8th Ave
+- [59051](https://lookup.usegis.org/#16-59051): Grangeville Blvd, Highway 198 and 5 1/2 Ave
+- [59052](https://lookup.usegis.org/#16-59052): 4th Ave
+- [59053](https://lookup.usegis.org/#16-59053): Along Hanford Expy and Hanford Armona Rd
+- [59054](https://lookup.usegis.org/#16-59054): 7th Ave and Hanford Armona Rd
+- [59055](https://lookup.usegis.org/#16-59055): 6th Ave and Highway 198
+- [59056](https://lookup.usegis.org/#16-59056): 6th Ave
+- [59057](https://lookup.usegis.org/#16-59057): 6th Ave
+- [59058](https://lookup.usegis.org/#16-59058): Rd 28, 2 1/2 Ave and Houston Ave
+- [59059](https://lookup.usegis.org/#16-59059): Grangeville Blvd and Fairfax Ave
+- [59060](https://lookup.usegis.org/#16-59060): 1 1/2 Ave, 2nd Ave and Highway 198
+- [59061](https://lookup.usegis.org/#16-59061): 1st Ave and 320 Ave
+- [59063](https://lookup.usegis.org/#16-59063): 2nd Ave, Rd 44 and 1st Ave
+- [59064](https://lookup.usegis.org/#16-59064): Along Idaho Ave and Ave 264
+- [59069](https://lookup.usegis.org/#16-59069): 6 1/2 Ave, 5 1/2 Ave and 7th Ave
+- [59070](https://lookup.usegis.org/#16-59070): Kansas Ave, Kent Ave and 6th Ave
+- [59071](https://lookup.usegis.org/#16-59071): 7th Ave, Iona Ave and 8th Ave
+- [59072](https://lookup.usegis.org/#16-59072): 4th Ave
+- [59073](https://lookup.usegis.org/#16-59073): Rd 20, 5th Ave and 4th
+- [59074](https://lookup.usegis.org/#16-59074): 5th Ave and 5 1/2 Ave
+- [59075](https://lookup.usegis.org/#16-59075): Near Kansas Ave
+- [59076](https://lookup.usegis.org/#16-59076): Near 7 1/2 Ave
+- [59077](https://lookup.usegis.org/#16-59077): N 5 1/2 Ave, Ave 384 and Boston Ave
+
+---
+
+[All counties](index.md) · [Privacy](../privacy.md)

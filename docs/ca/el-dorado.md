@@ -1,0 +1,466 @@
+# El Dorado County, California
+
+Street ranges are generated for El Dorado County, California, to match 100% of public addresses to a precinct using
+these sources:
+
+- **Precinct map:** El Dorado County's public [precinct map](https://services.arcgis.com/UHg8l1wC48WQyDSO/arcgis/rest/services/Precincts/FeatureServer/0), as of August 2026.
+- **Street guide:** a street guide from the county's Precinct Planning office, November 2026, used but not posted.
+- **Parcels:** the county's public [parcels with site addresses](https://services.arcgis.com/UHg8l1wC48WQyDSO/arcgis/rest/services/Parcels/FeatureServer/1) (filling in).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+
+El Dorado County, California, has 450 precincts:
+
+- [1037501](https://lookup.usegis.org/#09-1037501): Cameron Park, near Silver Springs Pkwy
+- [1187501](https://lookup.usegis.org/#09-1187501): El Dorado Hills, near Encina Dr and Shoreline Pointe
+- [1187503](https://lookup.usegis.org/#09-1187503): El Dorado Hills, near Promontory Point Dr and Crocker Dr
+- [1187505](https://lookup.usegis.org/#09-1187505): El Dorado Hills, near Salmon Falls Rd and Carnelian Cir
+- [1187507](https://lookup.usegis.org/#09-1187507): El Dorado Hills, near Francisco Dr and Outrigger Dr
+- [1187509](https://lookup.usegis.org/#09-1187509): El Dorado Hills, near Kensington Dr and Village Center Dr
+- [1187511](https://lookup.usegis.org/#09-1187511): El Dorado Hills, near Lakeridge Oaks Dr and Mormon Is Dr
+- [1187512](https://lookup.usegis.org/#09-1187512): El Dorado Hills, near Sophia Pkwy and Elmores Way
+- [1187513](https://lookup.usegis.org/#09-1187513): El Dorado Hills, near Rocky Springs Rd and Hidden Acres Dr
+- [1187515](https://lookup.usegis.org/#09-1187515): El Dorado Hills, near Brittany Way and King Edward Dr
+- [1187517](https://lookup.usegis.org/#09-1187517): El Dorado Hills, near Falkirk Way and Fairchild Dr
+- [1187519](https://lookup.usegis.org/#09-1187519): Lennox Dr and W Glenmore Way
+- [1187521](https://lookup.usegis.org/#09-1187521): El Dorado Hills, near Highland Hills Dr and Lomond Rd
+- [1187523](https://lookup.usegis.org/#09-1187523): El Dorado Hills, near Aberdeen Ln and Appian Way
+- [1187525](https://lookup.usegis.org/#09-1187525): Green Springs Rd, Verde Valle Ln and W Green Springs Rd
+- [1187527](https://lookup.usegis.org/#09-1187527): El Dorado Hills, near S Green Springs Rd and E Green Springs Rd
+- [1187529](https://lookup.usegis.org/#09-1187529): El Dorado Hills, near Clarksville Rd and Marden Dr
+- [1187531](https://lookup.usegis.org/#09-1187531): El Dorado Hills, near Howard Dr and Dormity Rd
+- [1187533](https://lookup.usegis.org/#09-1187533): El Dorado Hills, near Bass Lake and Senegal Way
+- [1187535](https://lookup.usegis.org/#09-1187535): El Dorado Hills, near Beckett Dr and Edgehill Dr
+- [1187537](https://lookup.usegis.org/#09-1187537): El Dorado Hills, near Sienna Ridge Rd and Hawk View Rd
+- [1187539](https://lookup.usegis.org/#09-1187539): El Dorado Hills, near Waldwick Cir and Devon Way
+- [1187541](https://lookup.usegis.org/#09-1187541): El Dorado Hills, near Tea Rose Dr and Magnolia Hills Dr
+- [1187543](https://lookup.usegis.org/#09-1187543): El Dorado Hills, near Benevento Dr and Whistlers Bend Way
+- [1187545](https://lookup.usegis.org/#09-1187545): El Dorado Hills, near City Lights Dr and Bass Lake Rd
+- [1187547](https://lookup.usegis.org/#09-1187547): El Dorado Hills, near Terracina Dr and Village Green Dr
+- [1187551](https://lookup.usegis.org/#09-1187551): El Dorado Hills, near Villagio Dr and Garlenda Dr
+- [1187553](https://lookup.usegis.org/#09-1187553): El Dorado Hills, near Greenview Dr and Da Vinci Dr
+- [1187555](https://lookup.usegis.org/#09-1187555): El Dorado Hills, near Gresham Dr and Silva Valley Pkwy
+- [1187557](https://lookup.usegis.org/#09-1187557): El Dorado Hills, near White Rock Rd and Clarkville Xing
+- [1187559](https://lookup.usegis.org/#09-1187559): El Dorado Hills, near Town Center Blvd and Post St
+- [1187561](https://lookup.usegis.org/#09-1187561): Along White Rock Rd
+- [1187563](https://lookup.usegis.org/#09-1187563): El Dorado Hills, near Manchester Dr and Dunnwood Dr
+- [1187564](https://lookup.usegis.org/#09-1187564): El Dorado Hills, near Aristotle Dr and Via Barlogio
+- [1187565](https://lookup.usegis.org/#09-1187565): El Dorado Hills, near Seneca Cir and Montridge Way
+- [1187566](https://lookup.usegis.org/#09-1187566): El Dorado Hills, near Florentino Loop and Terra Alta Dr
+- [1187567](https://lookup.usegis.org/#09-1187567): El Dorado Hills, near Park Dr and Platt Cir
+- [1187569](https://lookup.usegis.org/#09-1187569): El Dorado Hills, near Powers Dr and Via Fiori
+- [1187571](https://lookup.usegis.org/#09-1187571): El Dorado Hills, near Capetanios Dr and Powers Dr
+- [1187573](https://lookup.usegis.org/#09-1187573): El Dorado Hills, near Hensley Cir and Albert Cir
+- [1187575](https://lookup.usegis.org/#09-1187575): El Dorado Hills, near Stanford Ln and Governor Dr
+- [1187577](https://lookup.usegis.org/#09-1187577): El Dorado Hills, near Brisbane Cir and Springburn Way
+- [1187579](https://lookup.usegis.org/#09-1187579): El Dorado Hills, near Meadow Wood Dr and Serrano Pkwy
+- [1187581](https://lookup.usegis.org/#09-1187581): El Dorado Hills, near Bates Cir
+- [1487501](https://lookup.usegis.org/#09-1487501): El Dorado Hills, near Folsom Lake and Access Rd
+- [1487504](https://lookup.usegis.org/#09-1487504): New York Ravine
+- [1487507](https://lookup.usegis.org/#09-1487507): Along Lakehills Dr
+- [1487510](https://lookup.usegis.org/#09-1487510): El Dorado Hills, near Jason Ln and Old Green Valley Rd
+- [1487513](https://lookup.usegis.org/#09-1487513): Along Old Green Valley Rd
+- [1487516](https://lookup.usegis.org/#09-1487516): El Dorado Hills and Cameron Park, near Old Green Valley Rd and Sandhurst Hill Rd
+- [2037501](https://lookup.usegis.org/#09-2037501): Cameron Park and El Dorado Hills, near Pryor Dr and Bridger Dr
+- [2037507](https://lookup.usegis.org/#09-2037507): Cameron Park, near Gateway Dr and Winterhaven Dr
+- [2037510](https://lookup.usegis.org/#09-2037510): Cameron Park, near Mira Loma Dr and Alhambra Dr
+- [2037513](https://lookup.usegis.org/#09-2037513): Cameron Park, near Royal Park Dr and Waverly Dr
+- [2037516](https://lookup.usegis.org/#09-2037516): Cameron Park and El Dorado Hills, near Woodleigh Ln and Wilkinson Rd
+- [2037519](https://lookup.usegis.org/#09-2037519): Along Robles Ct
+- [2037522](https://lookup.usegis.org/#09-2037522): Cameron Park, near Boeing Rd and Western Dr
+- [2037525](https://lookup.usegis.org/#09-2037525): Cameron Park, near Oxford Rd and Sudbury Rd
+- [2037528](https://lookup.usegis.org/#09-2037528): Cameron Park and Shingle Springs, near Sinclair Dr and Braemer Dr
+- [2037531](https://lookup.usegis.org/#09-2037531): Cameron Park, near Chasen Dr and Raben Way
+- [2037534](https://lookup.usegis.org/#09-2037534): Cameron Park, near Toronto Rd and Los Santos Dr
+- [2037537](https://lookup.usegis.org/#09-2037537): Cameron Park and El Dorado Hills, near Cameron Rd and Flying C Rd
+- [2037540](https://lookup.usegis.org/#09-2037540): Cameron Park, near Mc Neil Rd
+- [2037543](https://lookup.usegis.org/#09-2037543): Cameron Park and El Dorado Hills, near Royal Dr and Montclair Rd
+- [2037546](https://lookup.usegis.org/#09-2037546): El Dorado Hills and Cameron Park, near Canfield Cir and Crazy Horse Rd
+- [2037549](https://lookup.usegis.org/#09-2037549): Cameron Park and El Dorado Hills, near Covello Cir and Castana Rd
+- [2037552](https://lookup.usegis.org/#09-2037552): Cameron Park and El Dorado Hills, near Knollwood Dr and Kimberly Rd
+- [2157501](https://lookup.usegis.org/#09-2157501): Freshwater Ln, Sand Ridge Rd and Tripp Rd
+- [2157504](https://lookup.usegis.org/#09-2157504): Quartz Dr, Stope Way and Patriot Rd
+- [2157510](https://lookup.usegis.org/#09-2157510): Near State Hwy 49
+- [2157513](https://lookup.usegis.org/#09-2157513): Along Crystal Blvd
+- [2157519](https://lookup.usegis.org/#09-2157519): Crystal Blvd, Oak Ridge Cir and Sodalite St
+- [2187501](https://lookup.usegis.org/#09-2187501): El Dorado Hills, near Sunbella St and Nicola St
+- [2187504](https://lookup.usegis.org/#09-2187504): El Dorado Hills, near Calypso Cir and Carson Crossings Dr
+- [2187507](https://lookup.usegis.org/#09-2187507): El Dorado Hills, near Monte Mar Dr and Four Seasons Dr
+- [2187510](https://lookup.usegis.org/#09-2187510): El Dorado Hills, near Golden Foothill Pkwy and Suncast Ln
+- [2187513](https://lookup.usegis.org/#09-2187513): El Dorado Hills, near Blackstone Pkwy and Black Hawk Dr
+- [2187514](https://lookup.usegis.org/#09-2187514): El Dorado Hills, near Latrobe Rd and Concordia Dr
+- [2187519](https://lookup.usegis.org/#09-2187519): El Dorado Hills, near Pheasant Ln and Highway 50
+- [2187522](https://lookup.usegis.org/#09-2187522): White Rock Rd
+- [2187525](https://lookup.usegis.org/#09-2187525): Marble Valley Rd
+- [2187528](https://lookup.usegis.org/#09-2187528): El Dorado Hills, near Screech Owl Creek Rd and Marble Mtn Rd
+- [2187531](https://lookup.usegis.org/#09-2187531): El Dorado Hills, near Diablo Trl and Marble Ridge Rd
+- [2187534](https://lookup.usegis.org/#09-2187534): El Dorado Hills, near Aspen Meadows Dr and Cornerstone Dr
+- [2187537](https://lookup.usegis.org/#09-2187537): El Dorado Hills, near Brentford Way and Royal Oaks Dr
+- [2187540](https://lookup.usegis.org/#09-2187540): El Dorado Hills, near Ryan Ranch Rd and Beaver Pond Rd
+- [2187549](https://lookup.usegis.org/#09-2187549): El Dorado Hills
+- [2273103](https://lookup.usegis.org/#09-2273103): Sweeney Rd, Sweeney Dr and Casa Contenta Dr
+- [2273106](https://lookup.usegis.org/#09-2273106): Near Happy Valley Rd
+- [2273109](https://lookup.usegis.org/#09-2273109): Near Happy Valley Rd
+- [2273112](https://lookup.usegis.org/#09-2273112): Near Eagle Canyon Rd
+- [2273115](https://lookup.usegis.org/#09-2273115): Sciaroni Rd, Marshall Mine Rd and Mehaney Ranch Rd
+- [2273118](https://lookup.usegis.org/#09-2273118): Grizzly Flats, near Capps Crossing Rd and Big Canyon Loop Rd
+- [2273121](https://lookup.usegis.org/#09-2273121): Grizzly Flats, near Winding Way and Blue Mountain Dr
+- [2273124](https://lookup.usegis.org/#09-2273124): Rocky Bar Rd and Slug Gulch Rd
+- [2273127](https://lookup.usegis.org/#09-2273127): Alden Way and Stinson Rd
+- [2273130](https://lookup.usegis.org/#09-2273130): Omo Ranch Rd, 8N47 and N South Rd
+- [2275102](https://lookup.usegis.org/#09-2275102): Farnham Ridge Rd, Cedar Creek Rd and Fairplay Rd
+- [2275108](https://lookup.usegis.org/#09-2275108): D'Agostini Dr, Bertone Dr and D Agostini Dr
+- [2275111](https://lookup.usegis.org/#09-2275111): Jaybird Ln, Windhorse Way and Dean Rd
+- [2275114](https://lookup.usegis.org/#09-2275114): Dorado Canyon Rd, Ravine Rd and Spanish Creek Rd
+- [2275135](https://lookup.usegis.org/#09-2275135): Boondock Trl, Gray Rock Rd and Silent Path Rd
+- [2275136](https://lookup.usegis.org/#09-2275136): Slug Gulch Rd, S So Rd and Carrolyn Way
+- [2275137](https://lookup.usegis.org/#09-2275137): Indian Diggins Rd, Omo Ranch Rd and Mountain Dew Ln
+- [2277105](https://lookup.usegis.org/#09-2277105): Cosumnes View Trl, Mary Ann Ln and Gregory Ln
+- [2277134](https://lookup.usegis.org/#09-2277134): High View Dr, Ladies Valley Rd and Cosumnes Vista Rd
+- [2277501](https://lookup.usegis.org/#09-2277501): Painted Pony Rd, Somerset Dr and Sand Ridge Rd
+- [2277504](https://lookup.usegis.org/#09-2277504): Center Reach Rd, Rancho Montes Dr and Morning Canyon Rd
+- [2277507](https://lookup.usegis.org/#09-2277507): Candy Ln, Outingdale Rd and Summerhill Rd
+- [2337501](https://lookup.usegis.org/#09-2337501): El Dorado Hills, near Robert J Mathews Pkwy and Hillsdale Cir
+- [2337504](https://lookup.usegis.org/#09-2337504): Payen Rd, Whiplash Way and Bonnetti Rd
+- [2337507](https://lookup.usegis.org/#09-2337507): El Dorado Hills, near Latrobe Rd and S Shingle Rd
+- [2337510](https://lookup.usegis.org/#09-2337510): Bonnetti Rd and Whiplash Way
+- [2337515](https://lookup.usegis.org/#09-2337515): Thunder Ln, Gild Creek Rd and Cothrin Ranch Rd
+- [2337516](https://lookup.usegis.org/#09-2337516): El Dorado Hills, near Grazing Hill Rd and Cothrin Ranch Rd
+- [2337519](https://lookup.usegis.org/#09-2337519): Near Summer Creek Ct
+- [2337522](https://lookup.usegis.org/#09-2337522): Fernwood Dr, Bullard Dr and Fernwood Loop
+- [2337525](https://lookup.usegis.org/#09-2337525): El Dorado Hills, near Top Rail Ct and Top Rail Ln
+- [2337528](https://lookup.usegis.org/#09-2337528): El Dorado Hills, near Barnett Ranch Rd and Steeple Chase Dr
+- [2453101](https://lookup.usegis.org/#09-2453101): Iron Mountain Rd and N South Rd
+- [2487501](https://lookup.usegis.org/#09-2487501): Cameron Park, near Foxmore Ln and Lambeth Dr
+- [2487504](https://lookup.usegis.org/#09-2487504): Cameron Park, near Bass Lake Rd
+- [2517501](https://lookup.usegis.org/#09-2517501): Carousel Ln and Veld Way
+- [2517504](https://lookup.usegis.org/#09-2517504): Cameron Park, along Cayente Way
+- [2517507](https://lookup.usegis.org/#09-2517507): El Dorado Hills, near Jubilee Trl and La Casa Dr
+- [2517510](https://lookup.usegis.org/#09-2517510): Cameron Park and El Dorado Hills, near Shingle Lime Mine Rd and Deer Creek Rd
+- [2517513](https://lookup.usegis.org/#09-2517513): French Creek Rd, Larelyn Ln and Hidden Cir
+- [2517514](https://lookup.usegis.org/#09-2517514): Near Big Canyon Rd
+- [2517516](https://lookup.usegis.org/#09-2517516): Brandon Rd
+- [2573103](https://lookup.usegis.org/#09-2573103): Dollhouse Rd, Happy Valley Cutoff Rd and Brewers Hill Rd
+- [2573106](https://lookup.usegis.org/#09-2573106): Vogelsang Ln, Mount Aukum Rd and Eagle Canyon Rd
+- [2573109](https://lookup.usegis.org/#09-2573109): Oak Leaf Cir, Nawi Trl and Oak Leaf Ct
+- [2577102](https://lookup.usegis.org/#09-2577102): Near Bucks Bar Cir
+- [2577105](https://lookup.usegis.org/#09-2577105): Bucks Bar Rd
+- [2577108](https://lookup.usegis.org/#09-2577108): Silver Ridge Ln, Paramount Pass and Cumberland Trl
+- [2577111](https://lookup.usegis.org/#09-2577111): Co Hwy 116
+- [2577501](https://lookup.usegis.org/#09-2577501): Buckaroo Trl, Raccoon Rd and Cattle Creek Ln
+- [2577507](https://lookup.usegis.org/#09-2577507): Bucks Bar Cir
+- [2577510](https://lookup.usegis.org/#09-2577510): Bucks Bar Cir
+- [3063103](https://lookup.usegis.org/#09-3063103): Cable Rd, Meyers Rd and White Mt Ranch Rd
+- [3063106](https://lookup.usegis.org/#09-3063106): Pollock Pines, near Eight Mile Rd and Braden Rd
+- [3067107](https://lookup.usegis.org/#09-3067107): Audubon Dr, Larson Reservoir and Kingfisher Ln
+- [3067109](https://lookup.usegis.org/#09-3067109): Camino, near Still Meadow Rd and Camino Heights Dr
+- [3067111](https://lookup.usegis.org/#09-3067111): Camino, near Larsen Dr and Crystal Springs Rd
+- [3067112](https://lookup.usegis.org/#09-3067112): Camino, near Mill Pond and Blakeley Reservoir
+- [3067113](https://lookup.usegis.org/#09-3067113): Cable Rd, Slab Creek Resv Rd and Forebay Rd
+- [3067114](https://lookup.usegis.org/#09-3067114): Along N Canyon Rd
+- [3067501](https://lookup.usegis.org/#09-3067501): Pocket Mine Rd, Holland Dr and Kona Dr
+- [3067502](https://lookup.usegis.org/#09-3067502): Hassler Rd, Mount Olympus Dr and Old Hassler Creek Ln
+- [3067504](https://lookup.usegis.org/#09-3067504): Union Ridge Rd, Fruitridge Rd and Mosquito Rd
+- [3067505](https://lookup.usegis.org/#09-3067505): Mosquito Rd, Dancing Oaks Rd and Keeble Ln
+- [3067506](https://lookup.usegis.org/#09-3067506): Near Union Ridge Rd
+- [3067507](https://lookup.usegis.org/#09-3067507): Mountain Way, Prosperity Ln and Church Ranch Rd
+- [3097501](https://lookup.usegis.org/#09-3097501): Diana St, Bryan Way and Old Toll Rd
+- [3097502](https://lookup.usegis.org/#09-3097502): Mariposite Ln and Bedford Ave
+- [3097504](https://lookup.usegis.org/#09-3097504): Bear Rock Rd, Fortuna Mine Rd and Fortuna Rd
+- [3097505](https://lookup.usegis.org/#09-3097505): Miners Spring Rd
+- [3127501](https://lookup.usegis.org/#09-3127501): Cold Springs Rd, Caswell Rd and Boulder Ln
+- [3157501](https://lookup.usegis.org/#09-3157501): Dawn Ln, Bridgeview Dr and Forni Rd
+- [3157502](https://lookup.usegis.org/#09-3157502): Debbie Ln, Chi Chi Ln and Kelli Dr
+- [3157503](https://lookup.usegis.org/#09-3157503): Oak Knoll Rd, Telemark Ct and Furlong Ln
+- [3157504](https://lookup.usegis.org/#09-3157504): Anthis Dr, Shadow Ln and Anthis Ct
+- [3157507](https://lookup.usegis.org/#09-3157507): Diamond Springs, near El Dorado Rd and Suncrest Dr
+- [3157510](https://lookup.usegis.org/#09-3157510): Diamond Springs, near Black Rice Ln and Finch Rd
+- [3157511](https://lookup.usegis.org/#09-3157511): Diamond Springs, near Forni Rd and China Garden Rd
+- [3157513](https://lookup.usegis.org/#09-3157513): Diamond Springs, near Enterprise Dr and Lindberg Ave
+- [3157516](https://lookup.usegis.org/#09-3157516): Clarion Ct
+- [3157519](https://lookup.usegis.org/#09-3157519): Diamond Springs, along Main St and Pleasant Valley Rd
+- [3157520](https://lookup.usegis.org/#09-3157520): El Dorado St, Toyan Dr and Petersen Ct
+- [3157522](https://lookup.usegis.org/#09-3157522): Diamond Springs, near N Circle Dr and Canyon Valley Rd
+- [3157525](https://lookup.usegis.org/#09-3157525): Diamond Springs, near Forest Lake Rd and Cappella Dr
+- [3157528](https://lookup.usegis.org/#09-3157528): Diamond Springs, near Union Mine Rd and Little Canyon Rd
+- [3157531](https://lookup.usegis.org/#09-3157531): Via Grava Rd
+- [3157534](https://lookup.usegis.org/#09-3157534): Dolomite Dr, Galena Dr and Manganite St
+- [3157537](https://lookup.usegis.org/#09-3157537): Diamond Springs, near Monitor Rd and Gold Country Dr
+- [3157538](https://lookup.usegis.org/#09-3157538): Diamond Springs, near Hagen Ranch Rd and Lambert Ln
+- [3157540](https://lookup.usegis.org/#09-3157540): Diamond Springs, near China Hill Rd and Slate Creek Rd
+- [3157543](https://lookup.usegis.org/#09-3157543): Diamond Springs, near China Hill Rd and Steins Way
+- [3157544](https://lookup.usegis.org/#09-3157544): Diamond Springs, near Oriental St
+- [3157546](https://lookup.usegis.org/#09-3157546): Diamond Springs, near E China Hill Rd and Tioga Ln
+- [3157549](https://lookup.usegis.org/#09-3157549): Diamond Springs, near Sierra Oaks Dr and Spreading Oak Ln
+- [3427501](https://lookup.usegis.org/#09-3427501): Placerville, near Mallard Ln and McIntosh Dr
+- [3427504](https://lookup.usegis.org/#09-3427504): Along Caswell Ct
+- [3427507](https://lookup.usegis.org/#09-3427507): Placerville, near Placerville Dr and Fair Ln
+- [3427510](https://lookup.usegis.org/#09-3427510): Placerville, near Combellac Rd and Oak Crest Cir
+- [3427513](https://lookup.usegis.org/#09-3427513): Placerville, near Tunnel St and Bedford Ave
+- [3427516](https://lookup.usegis.org/#09-3427516): Placerville, near Gold Bug Ln and Bear Rock Rd
+- [3427519](https://lookup.usegis.org/#09-3427519): Placerville, near Morrene Dr and Reservoir Number 4
+- [3427522](https://lookup.usegis.org/#09-3427522): Placerville, near Washington St and Blairs Ln
+- [3427525](https://lookup.usegis.org/#09-3427525): Placerville, near Broadway and Barrett Dr
+- [3453101](https://lookup.usegis.org/#09-3453101): Pollock Pines, near Ridgeway Ct and Andrews Ln
+- [3453104](https://lookup.usegis.org/#09-3453104): Pollock Pines, near Gilmore Rd and Barrett Pass Rd
+- [3453107](https://lookup.usegis.org/#09-3453107): Pollock Pines, near Alder Ln and Douglas Fir Dr
+- [3453108](https://lookup.usegis.org/#09-3453108): Brodeia Ct and Brodiaea Ct
+- [3453110](https://lookup.usegis.org/#09-3453110): Slalom Ln and Lynx Trl
+- [3547102](https://lookup.usegis.org/#09-3547102): Smith Flat School Rd, Jacquier Rd and Parkway Dr
+- [3547103](https://lookup.usegis.org/#09-3547103): Camino, near Ivy Knoll Dr and Newtown Rd
+- [3547104](https://lookup.usegis.org/#09-3547104): Fort Jim Rd, Deer Canyon Rd and Newtown Rd
+- [3547106](https://lookup.usegis.org/#09-3547106): Near Ivy Knoll Dr
+- [3547109](https://lookup.usegis.org/#09-3547109): Jim Valley Rd, Jimtown Way and Green Canyon Rd
+- [3547110](https://lookup.usegis.org/#09-3547110): Near Jim Valley Rd
+- [3547112](https://lookup.usegis.org/#09-3547112): Near Fairover Dr
+- [3547501](https://lookup.usegis.org/#09-3547501): Carson Rd, Glenview Dr and Big Barn Rd
+- [3547502](https://lookup.usegis.org/#09-3547502): Placerville, near Upper Reservoir and Coon Hollow Rd
+- [3547504](https://lookup.usegis.org/#09-3547504): Texas Hill Rd, Gingham Ct and Fairover Dr
+- [3573106](https://lookup.usegis.org/#09-3573106): Pleasant Oak Rd, Newtown Rd and Rainbow Ridge Rd
+- [3573109](https://lookup.usegis.org/#09-3573109): Shooting Star Rd, Clear Creek Rd and Alameda Rd
+- [3573110](https://lookup.usegis.org/#09-3573110): Puerta del Sol Rd, Escondito Cir and Espina Loma Dr
+- [3573112](https://lookup.usegis.org/#09-3573112): Grizzly Run, Starkes Grade Rd and Buena Terra Rd
+- [3573113](https://lookup.usegis.org/#09-3573113): Anne Louise Ln, Rivendale Rd and 5-Spot Rd
+- [3573115](https://lookup.usegis.org/#09-3573115): Manx Rd, Lynx Trl and Lynx Trail Ct
+- [3577102](https://lookup.usegis.org/#09-3577102): Leisure Ln, Kruk Trl and Savage Rd
+- [3577103](https://lookup.usegis.org/#09-3577103): Woodland Dr and Mineral Way
+- [3577105](https://lookup.usegis.org/#09-3577105): Springer Rd, Gemstone Rd and Mineral Way
+- [3577106](https://lookup.usegis.org/#09-3577106): Hidden Hollow Dr, Quarry Ct and Westley Rd
+- [3577107](https://lookup.usegis.org/#09-3577107): Quarry Rd, Cedar Oak Rd and Pretty Good Rd
+- [3577116](https://lookup.usegis.org/#09-3577116): Thorson Dr, Greenhills Rd and Chrome Ridge Rd
+- [3577117](https://lookup.usegis.org/#09-3577117): Glory Hole Dr, Sommer Star Rd N and Tender Trl
+- [3577501](https://lookup.usegis.org/#09-3577501): Diamond Springs, near Oak Hill Rd and Big Oak Rd
+- [3577504](https://lookup.usegis.org/#09-3577504): Horizon Dr, Brandy Ln and High Lonesome Trl
+- [3577507](https://lookup.usegis.org/#09-3577507): Metate Trl, Nashville Trl and Calamity Ln
+- [3577510](https://lookup.usegis.org/#09-3577510): Jackrabbit Ct and Jackrabbit Dr
+- [3577513](https://lookup.usegis.org/#09-3577513): Near Puma Point Ln
+- [4037501](https://lookup.usegis.org/#09-4037501): Cameron Park, near Royce Dr and Bentley Dr
+- [4063101](https://lookup.usegis.org/#09-4063101): Blodgett Forest Rd, Spring Rd and Sand Mt Blvd
+- [4063107](https://lookup.usegis.org/#09-4063107): Stumpy Meadows Lake, Onion Valley Rd and Peavine Point Rd
+- [4063110](https://lookup.usegis.org/#09-4063110): Mosquito Rd, Wentworth Springs Rd and Old Pino
+- [4097103](https://lookup.usegis.org/#09-4097103): South Fork American River, Rock Creek Rd and Mule Skinner Rd
+- [4097106](https://lookup.usegis.org/#09-4097106): S Fork Rd, Rafters Ln and Campfire Cir
+- [4097109](https://lookup.usegis.org/#09-4097109): South Fork American River and Rock Creek Rd
+- [4097501](https://lookup.usegis.org/#09-4097501): Royal View Dr
+- [4097502](https://lookup.usegis.org/#09-4097502): White Water Dr, Coloma Rd and Chili Bar Ln
+- [4127501](https://lookup.usegis.org/#09-4127501): Coloma and Cold Springs, near Clark Mtn Rd and Petersen Ln
+- [4127502](https://lookup.usegis.org/#09-4127502): Lilyama Rd
+- [4127503](https://lookup.usegis.org/#09-4127503): Golfway, Richard Ave and Marva Ln
+- [4127504](https://lookup.usegis.org/#09-4127504): Oleander Ln, Monty Mine Trl and Pawprint Path
+- [4127507](https://lookup.usegis.org/#09-4127507): Luneman Rd, Arrowbee Dr and Hidden Lake Dr
+- [4127510](https://lookup.usegis.org/#09-4127510): El Largo Dr, W El Largo Dr and Stags Leap Rd
+- [4127511](https://lookup.usegis.org/#09-4127511): Near Lilyama Rd
+- [4127513](https://lookup.usegis.org/#09-4127513): Hillock Dr, Lakeview Dr and Saddleback Ct
+- [4127514](https://lookup.usegis.org/#09-4127514): Bacchi Rd and Prospectors Rd
+- [4127515](https://lookup.usegis.org/#09-4127515): Teal Pond Rd, Teal Pond Ct and Sundown Trl
+- [4127516](https://lookup.usegis.org/#09-4127516): Coloma, near Gold Hill Rd and Riverwood Dr
+- [4127517](https://lookup.usegis.org/#09-4127517): Sagebrush Rd
+- [4127519](https://lookup.usegis.org/#09-4127519): Coloma, near Scott Rd and Marshall Rd
+- [4127520](https://lookup.usegis.org/#09-4127520): Serenity Ln, Amoloc Ln and Lodestar
+- [4127522](https://lookup.usegis.org/#09-4127522): Coloma, near Carvers Rd and Beach Ct
+- [4127523](https://lookup.usegis.org/#09-4127523): Prospectors Rd
+- [4127525](https://lookup.usegis.org/#09-4127525): Sagebrush Rd
+- [4127526](https://lookup.usegis.org/#09-4127526): Toad Rd and Bayne Rd
+- [4127528](https://lookup.usegis.org/#09-4127528): Cold Springs Rd, Thompson Hill Rd and Gold Hill Ct
+- [4127530](https://lookup.usegis.org/#09-4127530): Big Sky Ranch Rd
+- [4127531](https://lookup.usegis.org/#09-4127531): Shady Creek Ln, Timber View Dr and Goldorado Rd
+- [4127534](https://lookup.usegis.org/#09-4127534): Sierra Rock Rd, Moonbeam Dr and Lisa Ln
+- [4127537](https://lookup.usegis.org/#09-4127537): Poco Dr
+- [4127540](https://lookup.usegis.org/#09-4127540): Greensboro Rd, Castlerock Rd and Prairie Loop
+- [4127543](https://lookup.usegis.org/#09-4127543): Cold Springs, near Pet Rock Rd and Funny Bug Rd
+- [4127544](https://lookup.usegis.org/#09-4127544): Cold Springs, near Paso Diablo Rd and Cold Springs Rd
+- [4127549](https://lookup.usegis.org/#09-4127549): Petri Ln, Morningdale Ln and Cool Water Ct
+- [4127550](https://lookup.usegis.org/#09-4127550): Loma Cima Dr, Noel Ct and Brookedge Dr
+- [4127552](https://lookup.usegis.org/#09-4127552): Rising Hill Rd, Heather Hill Rd and Pear Blossom Ln
+- [4157501](https://lookup.usegis.org/#09-4157501): Diamond Springs, near Reservation Rd and Silver Lode Dr
+- [4157502](https://lookup.usegis.org/#09-4157502): Diamond Springs, near Davidson Rd and Venture Rd
+- [4157504](https://lookup.usegis.org/#09-4157504): Diamond Springs and Cold Springs, near Indian Creek and Dakota Dr
+- [4157507](https://lookup.usegis.org/#09-4157507): Stagecoach Rd, Countryside Dr and Butterfield Way
+- [4157510](https://lookup.usegis.org/#09-4157510): Diamond Springs, near Mortara Cir and Bear Ct
+- [4157513](https://lookup.usegis.org/#09-4157513): Dragon Springs Rd, Mulberry Ln and Oak Ridge Rd
+- [4157516](https://lookup.usegis.org/#09-4157516): Diamond Springs, near Sundance Trl and White Oak Ridge Rd
+- [4157519](https://lookup.usegis.org/#09-4157519): Near El Dorado Fwy
+- [4157522](https://lookup.usegis.org/#09-4157522): Spice Ln, Secluded Way and Marybelle Ln
+- [4157525](https://lookup.usegis.org/#09-4157525): Diamond Springs, near Merchant Cir and Kingvale Rd
+- [4157526](https://lookup.usegis.org/#09-4157526): Diamond Springs, near Studebaker Rd and Fawn St
+- [4157528](https://lookup.usegis.org/#09-4157528): Bumper Rd, Concept Mountain Rd and Kingvale Ct
+- [4157529](https://lookup.usegis.org/#09-4157529): Irish Port Ln
+- [4187501](https://lookup.usegis.org/#09-4187501): El Dorado Hills, near Salmon Falls Rd
+- [4187504](https://lookup.usegis.org/#09-4187504): El Dorado Hills, near Uplands Dr and Green Valley Rd
+- [4213102](https://lookup.usegis.org/#09-4213102): Flicker Way, Bear Creek Rd and Bar Bach Rd
+- [4213105](https://lookup.usegis.org/#09-4213105): Bear Creek Rd, Darling Cabin Rd and Piper Ln
+- [4213108](https://lookup.usegis.org/#09-4213108): Kelley Pl, Traverse Ct and Sweetbriar Ln
+- [4217111](https://lookup.usegis.org/#09-4217111): Shoo Fly Rd, Spanish Flat Rd and Mule Skinner Rd
+- [4217140](https://lookup.usegis.org/#09-4217140): Dark Canyon Rd, Twisting Trails Rd and Howards Crossing Rd
+- [4217143](https://lookup.usegis.org/#09-4217143): Meadowbrook Rd, Wabasso Ln and Cairndale Ln
+- [4217501](https://lookup.usegis.org/#09-4217501): Syd Rd, Coon Creek Rd and Hoboken Creek Rd
+- [4217504](https://lookup.usegis.org/#09-4217504): Near Magic Ring Rd
+- [4217510](https://lookup.usegis.org/#09-4217510): Georgetown, near Andy Wolf Rd and Rd 878
+- [4217513](https://lookup.usegis.org/#09-4217513): Coloma, near Prospectors Rd and Widowmaker Rd
+- [4217516](https://lookup.usegis.org/#09-4217516): Terra Vw Lp, Tara Vw Lp and Mount Murphy Rd
+- [4217519](https://lookup.usegis.org/#09-4217519): Hancock Rd, Johntown Creek Rd and Sailor Ridge Rd
+- [4217522](https://lookup.usegis.org/#09-4217522): Chrysler Cir, Lazy Brook Trl and Lynx Ridge Rd
+- [4217525](https://lookup.usegis.org/#09-4217525): Near Johntown Creek Rd
+- [4217531](https://lookup.usegis.org/#09-4217531): Sea Ranch Rd and Twin Ridges Rd
+- [4217534](https://lookup.usegis.org/#09-4217534): Bayne Rd, Stewart Mine Rd and Garden Park Dr
+- [4217537](https://lookup.usegis.org/#09-4217537): Ave Chateau and Sourdough Trl
+- [4243102](https://lookup.usegis.org/#09-4243102): Middle Fork American River
+- [4243105](https://lookup.usegis.org/#09-4243105): Hatchkiss Hill Rd, Snow Cap Rd and Rowdy Rd
+- [4243106](https://lookup.usegis.org/#09-4243106): Lion Valley, Lion Aly and Georgetown Lumber Company Pond
+- [4243108](https://lookup.usegis.org/#09-4243108): Georgetown, near Rock Creek Rd and Georgia Slide Rd
+- [4243111](https://lookup.usegis.org/#09-4243111): Volcanoville Rd, Chiquita Lake and Bottle Hill Rd
+- [4243114](https://lookup.usegis.org/#09-4243114): Spider Lake, Lost Lake and Leland Lakes
+- [4243117](https://lookup.usegis.org/#09-4243117): Graeagle Rd, Grey Eagle Rd and Peg Leg Mine Rd
+- [4243120](https://lookup.usegis.org/#09-4243120): Skid Rd, Darling Cabin Ct and Eells Ranch Rd
+- [4243129](https://lookup.usegis.org/#09-4243129): George Town Water Supply Rd and Piolet Creek Rd
+- [4243132](https://lookup.usegis.org/#09-4243132): Sand Mtt Blvd, Piolet Creek Rd and Rock Creek Rd
+- [4247501](https://lookup.usegis.org/#09-4247501): Sliger Mine Rd, Middle Fork American River and Foxgrove Ln
+- [4247504](https://lookup.usegis.org/#09-4247504): Georgetown, near Hotchkiss Hill Rd and Fox Run Rd
+- [4247507](https://lookup.usegis.org/#09-4247507): Georgetown, near Shanti Ln and Tinker's Gulch Rd
+- [4363101](https://lookup.usegis.org/#09-4363101): Dewer Rd and Bear Creek Rd
+- [4363107](https://lookup.usegis.org/#09-4363107): Rock Creek Rd and Slate Mountain Mine Rd
+- [4363110](https://lookup.usegis.org/#09-4363110): One Eye Creek Rd, Rock Creek Rd and South Fork American River
+- [4363113](https://lookup.usegis.org/#09-4363113): Finnon Reservoir, Swansboro Rd and Stope Dr
+- [4363116](https://lookup.usegis.org/#09-4363116): Rock Creek Rd, Triple R Rd and La Paz Rd
+- [4397501](https://lookup.usegis.org/#09-4397501): Rattlesnake Bar Rd, Gallagher Rd and Safari Trl
+- [4397502](https://lookup.usegis.org/#09-4397502): Oak View Dr, Pine Tree Cir and Orchard Ct
+- [4397507](https://lookup.usegis.org/#09-4397507): Miners Valley Rd and Miners Valley Ct
+- [4397508](https://lookup.usegis.org/#09-4397508): Auburn Lake Trails, near Cherry Acres Rd and Knickerbocker Creek
+- [4397511](https://lookup.usegis.org/#09-4397511): Auburn Lake Trails, near Meadowview Acres Rd and Bird Haven Loop
+- [4397513](https://lookup.usegis.org/#09-4397513): Pilot View Dr, Amity Ln and Red Cloud Ln
+- [4397514](https://lookup.usegis.org/#09-4397514): Lazy J Ranch Rd
+- [4397516](https://lookup.usegis.org/#09-4397516): Pedro Hill Rd, Meadow Croft Ln and Quail Hollow Rd
+- [4397517](https://lookup.usegis.org/#09-4397517): Auburn Lake Trails, near Penobscot Rd and Magic Ring Rd
+- [4397519](https://lookup.usegis.org/#09-4397519): Nance Dr
+- [4397520](https://lookup.usegis.org/#09-4397520): Auburn Lake Trails, near Tegra Rd and Tegra Ct
+- [4397523](https://lookup.usegis.org/#09-4397523): Auburn Lake Trails, near Sweetwater Trl and Cascade Trl
+- [4453107](https://lookup.usegis.org/#09-4453107): Union Valley Reservoir, Silver Creek and Jones Fork Power House Rd
+- [4487501](https://lookup.usegis.org/#09-4487501): Folsom Lake, Kanaka Valley Rd and Airborne Rd
+- [4487504](https://lookup.usegis.org/#09-4487504): El Dorado Hills, near Hidden Bridge Rd and Salmon Valley Ln
+- [4487507](https://lookup.usegis.org/#09-4487507): El Dorado Hills, near Fredlena Ln and Malcolm Dixon Rd
+- [4487510](https://lookup.usegis.org/#09-4487510): El Dorado Hills, near Dorado Ridge Trl and Falcons Crest Ln
+- [4487513](https://lookup.usegis.org/#09-4487513): Arroyo Vista Way, Deerhorn Ln and Covey Way
+- [4487516](https://lookup.usegis.org/#09-4487516): Hickok Rd, Harlan Way and Sweet Valley Rd
+- [4487519](https://lookup.usegis.org/#09-4487519): Sweet Valley Rd
+- [4487522](https://lookup.usegis.org/#09-4487522): Sweet Valley Rd
+- [4487528](https://lookup.usegis.org/#09-4487528): El Dorado Hills and Cameron Park, near Deer Valley Rd and Green Valley Rd
+- [4487529](https://lookup.usegis.org/#09-4487529): Near Green Valley Rd
+- [4487531](https://lookup.usegis.org/#09-4487531): Woodsman Rd, Octagon Pl and Jurgens Rd
+- [4487534](https://lookup.usegis.org/#09-4487534): Cameron Park, near Travois Cir and Silverleaf Dr
+- [4487537](https://lookup.usegis.org/#09-4487537): Cameron Park, near Aquamarine Cir and Tourmaline Way
+- [4487540](https://lookup.usegis.org/#09-4487540): Cameron Park, near Fremonts Loop and Starbuck Rd
+- [4487543](https://lookup.usegis.org/#09-4487543): Pineoakyo Ct, Sunnyhill Ct and Pineoakyo Rd
+- [4487546](https://lookup.usegis.org/#09-4487546): Old Meder Rd
+- [4487549](https://lookup.usegis.org/#09-4487549): Shingle Springs, near Carlson Dr and Ponderosa Rd
+- [4487550](https://lookup.usegis.org/#09-4487550): Dunnings Rd, Sabre Ct and Bugle Ct
+- [4487552](https://lookup.usegis.org/#09-4487552): Along Oak Lane Dr and Dos Vistas Dr
+- [4487555](https://lookup.usegis.org/#09-4487555): Black Oak Rd, Black Oak Dr and Wintercrest Ln
+- [4487558](https://lookup.usegis.org/#09-4487558): Cameron Park, near Walnut Dr and Valley View Rd
+- [4487561](https://lookup.usegis.org/#09-4487561): Near Black Oak Rd
+- [4487562](https://lookup.usegis.org/#09-4487562): Near N Shingle Rd
+- [4487564](https://lookup.usegis.org/#09-4487564): Rolling Ranch Rd and Rosa Ln
+- [4487567](https://lookup.usegis.org/#09-4487567): Kenworth Dr, Peaceful Garden Way and Motto Ln
+- [4487568](https://lookup.usegis.org/#09-4487568): Dry Creek Rd, Alpine View Dr and Kelley Creek Ln
+- [4487569](https://lookup.usegis.org/#09-4487569): Dry Creek Rd
+- [4487570](https://lookup.usegis.org/#09-4487570): Sleepy Hollow Dr, Oakvale Dr and Deerwood Dr
+- [4487573](https://lookup.usegis.org/#09-4487573): Rue de Lac Dr, Shingle Springs Dr and Looking Glass Ln
+- [4487576](https://lookup.usegis.org/#09-4487576): Duponte Dr
+- [4487579](https://lookup.usegis.org/#09-4487579): Meesha Ln, Blend O Green Way and Spring Cir
+- [4517501](https://lookup.usegis.org/#09-4517501): Shingle Springs, near Welker Ln and Arabian Way
+- [4517504](https://lookup.usegis.org/#09-4517504): Shingle Springs and Cameron Park, near Loma Dr and Eastview Dr
+- [4517505](https://lookup.usegis.org/#09-4517505): N Shingle Rd
+- [4517507](https://lookup.usegis.org/#09-4517507): Maverick Rd, Equus Way and Equs Way
+- [4517510](https://lookup.usegis.org/#09-4517510): Rancheria Dr, Elen Ct and Casa Redonda Dr
+- [4517511](https://lookup.usegis.org/#09-4517511): Diamond Springs, near Carbine Trl and Barex Ct
+- [4517512](https://lookup.usegis.org/#09-4517512): Diamond Springs, near Bonanza Auto Rd and Hollandview Dr
+- [4517516](https://lookup.usegis.org/#09-4517516): Diamond Springs and Shingle Springs, near Grandview Cir and French Creek Rd
+- [4517517](https://lookup.usegis.org/#09-4517517): Tennessee Dr, Artesia Rd and Rock Barn Rd
+- [4517519](https://lookup.usegis.org/#09-4517519): Shingle Springs, near Crescent Hill Ln and Windy Ridge Rd
+- [4517520](https://lookup.usegis.org/#09-4517520): Marybelle Ln, Chablis Dr and Wegotta Way
+- [4517521](https://lookup.usegis.org/#09-4517521): Ascot Ln, Webwob Way and Hilltop Ln
+- [4517522](https://lookup.usegis.org/#09-4517522): Bumper Rd
+- [4517525](https://lookup.usegis.org/#09-4517525): Shingle Springs, near Holiday Lake and Ridge Dr
+- [4517528](https://lookup.usegis.org/#09-4517528): Shingle Springs, near Milton Ranch Rd and Vega Loop
+- [4517531](https://lookup.usegis.org/#09-4517531): Shingle Springs, near Heinz Rd and Spartan Ln
+- [4517534](https://lookup.usegis.org/#09-4517534): Shingle Springs, near Many Oaks Ln and Calderwood Rd
+- [4517537](https://lookup.usegis.org/#09-4517537): Idle Creek Dr, Creekside Ct and Creekside Dr
+- [4517540](https://lookup.usegis.org/#09-4517540): Shingle Springs, near Product Dr and Business Dr
+- [4517543](https://lookup.usegis.org/#09-4517543): Shingle Springs, near Lakeview Dr
+- [4517546](https://lookup.usegis.org/#09-4517546): Shingle Springs, near Lakeview Dr and Presley Ln
+- [4517549](https://lookup.usegis.org/#09-4517549): Shingle Springs, near Hillwood Dr and Woodside Way
+- [4517552](https://lookup.usegis.org/#09-4517552): Creekside Dr, Deloris Rd and Holly Dr
+- [4517555](https://lookup.usegis.org/#09-4517555): Emil Rd
+- [4517558](https://lookup.usegis.org/#09-4517558): Connie Ln, Lone Pine Rd and Swag Dr
+- [5273101](https://lookup.usegis.org/#09-5273101): 8 N 44, Caldor Logging Rd and 8n 54
+- [5273107](https://lookup.usegis.org/#09-5273107): Highway 88, 8n 45 and 8n 80
+- [5303101](https://lookup.usegis.org/#09-5303101): Twin Lakes, Pyramid Lake and Toem Lake
+- [5303102](https://lookup.usegis.org/#09-5303102): 34 Mile Stone, Kyburz Dump Rd and Riverside
+- [5303104](https://lookup.usegis.org/#09-5303104): Hiking Trl, 11N46 and Alder Creek Rd
+- [5303107](https://lookup.usegis.org/#09-5303107): Alder Ridge Rd and Weber Mill Rd
+- [5303113](https://lookup.usegis.org/#09-5303113): Slippery Ford Trl, 39 Mile Stone and Station Cr Rd
+- [5303116](https://lookup.usegis.org/#09-5303116): Margaret Dr, Strawberry Ln and Cooks Spur Rd
+- [5453101](https://lookup.usegis.org/#09-5453101): Pollock Pines, near Hazel Valley Rd and Silver Lake Rd
+- [5453102](https://lookup.usegis.org/#09-5453102): Pine Tree Ln, Mira Bella Dr and Arundel Rd
+- [5453104](https://lookup.usegis.org/#09-5453104): Pollock Pines, near Forebay Lake and Blair Rd
+- [5453107](https://lookup.usegis.org/#09-5453107): King of the Mountain Rd, King of the Mountain Ct and Flatlander Ln
+- [5453110](https://lookup.usegis.org/#09-5453110): Pollock Pines, near Ridgeway Dr and Poolhouse Rd
+- [5453113](https://lookup.usegis.org/#09-5453113): Pollock Pines, near Forest Rd and Bullion Bend Rd
+- [5453116](https://lookup.usegis.org/#09-5453116): Gemini Ln, Ski Run and Rufous Dr
+- [5453119](https://lookup.usegis.org/#09-5453119): Pollock Pines, near Jenkinson Lake and Gold Ridge Trl
+- [5453120](https://lookup.usegis.org/#09-5453120): Sly Park Rd, Bela Vista Dr and Starkes Grade Rd
+- [5453122](https://lookup.usegis.org/#09-5453122): Sierra Springs Dr, Overland Way and Juarez Rd
+- [5453125](https://lookup.usegis.org/#09-5453125): Aurora Ln and Dolly Varden Ln
+- [5453128](https://lookup.usegis.org/#09-5453128): Casselbarry Ct
+- [5453131](https://lookup.usegis.org/#09-5453131): Ferrari Mill Rd
+- [5453134](https://lookup.usegis.org/#09-5453134): Shealor Lakes, Iron Mountain Rd and Mormon Emigrant Trl
+- [5573101](https://lookup.usegis.org/#09-5573101): Pennyroyal Dr, Begonia Dr and Sly Park Rd
+- [5603101](https://lookup.usegis.org/#09-5603101): South Lake Tahoe, near Saddle Rd and Keller Rd
+- [5603104](https://lookup.usegis.org/#09-5603104): Along Frontier Ct
+- [5603110](https://lookup.usegis.org/#09-5603110): South Lake Tahoe, near Azure Ave and Meadow Rd
+- [5603113](https://lookup.usegis.org/#09-5603113): South Lake Tahoe, near Blackwood Rd and Johnson Blvd
+- [5603116](https://lookup.usegis.org/#09-5603116): South Lake Tahoe, near Fairway Dr
+- [5603119](https://lookup.usegis.org/#09-5603119): South Lake Tahoe, near Al Tahoe Blvd and Johnson Blvd
+- [5603122](https://lookup.usegis.org/#09-5603122): South Lake Tahoe, near Glenwood Way and Walkup Rd
+- [5603125](https://lookup.usegis.org/#09-5603125): South Lake Tahoe, near Sacramento Ave and San Francisco Ave
+- [5603128](https://lookup.usegis.org/#09-5603128): South Lake Tahoe, along Macinaw St
+- [5603131](https://lookup.usegis.org/#09-5603131): South Lake Tahoe, near Springwood Dr and Ruth Ave
+- [5603134](https://lookup.usegis.org/#09-5603134): South Lake Tahoe, near Venice Dr and Sailing Lagoon
+- [5603137](https://lookup.usegis.org/#09-5603137): South Lake Tahoe, near Tahoe Island Dr and Anita Dr
+- [5603140](https://lookup.usegis.org/#09-5603140): South Lake Tahoe, near Rose Ave and Osborne Ave
+- [5603143](https://lookup.usegis.org/#09-5603143): South Lake Tahoe, near College Ave and Al Tahoe Blvd
+- [5603146](https://lookup.usegis.org/#09-5603146): South Lake Tahoe, near Knox Ave and William Ave
+- [5603149](https://lookup.usegis.org/#09-5603149): South Lake Tahoe, near Melba Dr and Winnemucca Ave
+- [5603152](https://lookup.usegis.org/#09-5603152): South Lake Tahoe, along South Ave
+- [5603155](https://lookup.usegis.org/#09-5603155): South Lake Tahoe, along Winnemucca Ave and Meadow Crest Dr
+- [5603158](https://lookup.usegis.org/#09-5603158): South Lake Tahoe, near Bonanza Ave and D St
+- [5603161](https://lookup.usegis.org/#09-5603161): South Lake Tahoe
+- [5603164](https://lookup.usegis.org/#09-5603164): South Lake Tahoe, near Gardner St and Clement Ave
+- [5603167](https://lookup.usegis.org/#09-5603167): South Lake Tahoe, near Glorene Ave and Roger Ave
+- [5633101](https://lookup.usegis.org/#09-5633101): Cold Creek Trl, Del Norte St and Marshall Trl
+- [5633105](https://lookup.usegis.org/#09-5633105): Strawberry Creek Rd, Four Lakes and Shower Lake
+- [5633107](https://lookup.usegis.org/#09-5633107): Meyers, near Grass Lake and S Upper Truckee Rd
+- [5633109](https://lookup.usegis.org/#09-5633109): Hekpa Dr, Tokochi St and Mink Ct
+- [5633113](https://lookup.usegis.org/#09-5633113): Player Dr, Vanderhoof Rd and Vanderhoof Dr
+- [5633115](https://lookup.usegis.org/#09-5633115): Meyers, near Apache Ave and Blitzen Rd
+- [5633117](https://lookup.usegis.org/#09-5633117): Meyers, near Rainbow Rd and Panorama Dr
+- [5633119](https://lookup.usegis.org/#09-5633119): Sierra Ski Ranch Rd, Lake Audrian and Sayles Canyon Trl
+- [5633121](https://lookup.usegis.org/#09-5633121): Lake Margaret and Cody Meadows
+- [5633123](https://lookup.usegis.org/#09-5633123): Near Strawberry Creek Rd
+- [5633127](https://lookup.usegis.org/#09-5633127): Black Bart Ave, Golden Bear Trl and Plateau Cir
+- [5633129](https://lookup.usegis.org/#09-5633129): Along Winnemucca Ave and Silver Tip Ave
+- [5633131](https://lookup.usegis.org/#09-5633131): Pioneer Trl, Onnontioga St and Washoan Blvd
+- [5633133](https://lookup.usegis.org/#09-5633133): Meadow Vale Dr, Pebble Beach Rd and Pebble Beach Dr
+- [5633135](https://lookup.usegis.org/#09-5633135): Cascade Lake, Lake Tahoe Blvd and Sawmill Rd
+- [5633137](https://lookup.usegis.org/#09-5633137): Meyers, near N Upper Truckee Rd and E San Bernardino Ave
+- [5633139](https://lookup.usegis.org/#09-5633139): Angora Lakes, Pacific Crest Trl and Angora Ridge Rd
+- [5633151](https://lookup.usegis.org/#09-5633151): Lily Lake
+- [5633153](https://lookup.usegis.org/#09-5633153): Fallen Leaf Lake, Fallen Leaf Rd and Lily Lake
+- [5633155](https://lookup.usegis.org/#09-5633155): Cascade Rd, Sugar Pine Rd and Lake Tahoe
+- [5633157](https://lookup.usegis.org/#09-5633157): Near State Hwy 89
+- [5663101](https://lookup.usegis.org/#09-5663101): Tahoma, near Mc Kinney Rd and Miami Ave
+- [5663104](https://lookup.usegis.org/#09-5663104): Tahoma, near S Fire Rd and N Fire Rd
+- [5663107](https://lookup.usegis.org/#09-5663107): Lester Beach Rd and Lake Tahoe
+- [5663110](https://lookup.usegis.org/#09-5663110): Near Crest Dr
+
+---
+
+[All counties](index.md) · [Privacy](../privacy.md)

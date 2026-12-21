@@ -1,0 +1,435 @@
+# Yolo County, California
+
+Street ranges are generated for Yolo County, California, to match 99.9% of public addresses to a precinct using these
+sources:
+
+- **Precinct map:** Yolo County's public [precinct map](https://gis.yolocounty.gov/ext/rest/services/Public/Elections___Public/FeatureServer/3), as of August 2026.
+- **Addresses:** the county's public [address points](https://gis.yolocounty.gov/ext/rest/services/Public/Addresses/FeatureServer/0).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+
+Yolo County, California, has 420 precincts:
+
+- [140014](https://lookup.usegis.org/#57-140014): West Sacramento, near Northport Dr and W Capitol Ave
+- [140015](https://lookup.usegis.org/#57-140015): West Sacramento, near Sutter Ave and Houston St
+- [140016](https://lookup.usegis.org/#57-140016): West Sacramento, near Maple St and Pecan St
+- [140017](https://lookup.usegis.org/#57-140017): West Sacramento, near Oxford St and Manzanita Way
+- [140018](https://lookup.usegis.org/#57-140018): West Sacramento, near Portsmouth Ct and Lilac Ln
+- [140019](https://lookup.usegis.org/#57-140019): West Sacramento, near Rockrose Rd and Madrone Ave
+- [140020](https://lookup.usegis.org/#57-140020): West Sacramento, near Triangle Ct and Highway 84
+- [140021](https://lookup.usegis.org/#57-140021): West Sacramento, near F St and G St
+- [140022](https://lookup.usegis.org/#57-140022): West Sacramento, near Riverfront St and Ballpark Dr
+- [140023](https://lookup.usegis.org/#57-140023): West Sacramento, near Lake Rd and Bragi Dr
+- [140024](https://lookup.usegis.org/#57-140024): West Sacramento, near Evergreen Cir and Palomar Ave
+- [140025](https://lookup.usegis.org/#57-140025): West Sacramento, near Terminal St and Del Monte St
+- [140026](https://lookup.usegis.org/#57-140026): West Sacramento, near Merkley Ave and Proctor Ave
+- [140027](https://lookup.usegis.org/#57-140027): West Sacramento, near Washington Lake and Wash Lake
+- [140028](https://lookup.usegis.org/#57-140028): West Sacramento, near Stone Blvd and Industrial Blvd
+- [140029](https://lookup.usegis.org/#57-140029): West Sacramento, near Deerwood St and Fernwood St
+- [140030](https://lookup.usegis.org/#57-140030): West Sacramento, near Meadow Rd and Canna Way
+- [140031](https://lookup.usegis.org/#57-140031): West Sacramento, near 13th St and Park Blvd
+- [140032](https://lookup.usegis.org/#57-140032): West Sacramento, near Norfolk Ave and Norfolk St
+- [140033](https://lookup.usegis.org/#57-140033): West Sacramento, near Virginia Ave and Alameda Blvd
+- [140034](https://lookup.usegis.org/#57-140034): West Sacramento, near 19th St and Stone Blvd
+- [140035](https://lookup.usegis.org/#57-140035): West Sacramento, near Seaport Blvd and Channel Dr
+- [140036](https://lookup.usegis.org/#57-140036): West Sacramento, near Soule St and Drever St
+- [140037](https://lookup.usegis.org/#57-140037): West Sacramento, near Thorp Rd and Westport Pkwy
+- [140038](https://lookup.usegis.org/#57-140038): West Sacramento, near Valley Oak Ln and Barge Canal Acc
+- [140039](https://lookup.usegis.org/#57-140039): West Sacramento, near S River Rd and Linden Rd
+- [140040](https://lookup.usegis.org/#57-140040): West Sacramento, near Ramlo St and Ramco St
+- [140041](https://lookup.usegis.org/#57-140041): West Sacramento, near Betty Way and Janet Dr
+- [140042](https://lookup.usegis.org/#57-140042): West Sacramento, near Independence Ave and Safflower Pl
+- [140043](https://lookup.usegis.org/#57-140043): West Sacramento, near Rogue River Cir and Rogue River Creek
+- [140044](https://lookup.usegis.org/#57-140044): West Sacramento, near Mareca Way and Pitzer Cir
+- [140045](https://lookup.usegis.org/#57-140045): West Sacramento, near Hart Ave and Pheasant Hollow Dr
+- [140046](https://lookup.usegis.org/#57-140046): West Sacramento, near Geary St and Union Square Rd
+- [140047](https://lookup.usegis.org/#57-140047): West Sacramento, near Kauai Rd and Maui St
+- [140048](https://lookup.usegis.org/#57-140048): West Sacramento, near River Rd and Oates St
+- [140049](https://lookup.usegis.org/#57-140049): West Sacramento, near Topaz Rd and Collins St
+- [140050](https://lookup.usegis.org/#57-140050): West Sacramento, near Village Pkwy and S River Rd
+- [140051](https://lookup.usegis.org/#57-140051): West Sacramento, near Ryer Island St and Suisun Bay Rd
+- [140052](https://lookup.usegis.org/#57-140052): West Sacramento, near Cayman Island St and Cooper Isle Rd
+- [140053](https://lookup.usegis.org/#57-140053): West Sacramento, near Columbus Rd and Stonegate Dr
+- [140054](https://lookup.usegis.org/#57-140054): West Sacramento, near Gregory Ave and Burrows Ave
+- [140055](https://lookup.usegis.org/#57-140055): West Sacramento, near Clarksburg Branch Line Trl and Parella Ct
+- [140056](https://lookup.usegis.org/#57-140056): West Sacramento, near Otis Ave and Bridgeway Lakes Dr
+- [140057](https://lookup.usegis.org/#57-140057): West Sacramento, near Seymore Ave and Martis St
+- [140058](https://lookup.usegis.org/#57-140058): West Sacramento, near Linden Rd and Coffeeberry Rd
+- [140060](https://lookup.usegis.org/#57-140060): West Sacramento, near Barona St and Milano St
+- [140061](https://lookup.usegis.org/#57-140061): West Sacramento, near Shasta Way and Rubicon Way
+- [140062](https://lookup.usegis.org/#57-140062): West Sacramento, near Greenbrier Rd and Key Largo St
+- [140063](https://lookup.usegis.org/#57-140063): West Sacramento, near Stable Dr and Rivermont St
+- [140065](https://lookup.usegis.org/#57-140065): West Sacramento, along W Capitol Ave and Highway 84
+- [140068](https://lookup.usegis.org/#57-140068): West Sacramento
+- [140069](https://lookup.usegis.org/#57-140069): West Sacramento, near E St and Harriet Ln
+- [140071](https://lookup.usegis.org/#57-140071): West Sacramento, near Evergreen Ave and Oakmont Way
+- [191401](https://lookup.usegis.org/#57-191401): Along Highway 84
+- [191402](https://lookup.usegis.org/#57-191402): West Sacramento, near Highway 84 and Sacramento River
+- [191403](https://lookup.usegis.org/#57-191403): Elk Slough, Duck Slough and N Courtland Rd
+- [191404](https://lookup.usegis.org/#57-191404): Babel Slough Rd, S River Rd and Rd 140
+- [191405](https://lookup.usegis.org/#57-191405): Clarksburg, near Rd 154 and Main Cnl
+- [192403](https://lookup.usegis.org/#57-192403): Rd 155, Co Rd 5190C and Co Rd 152
+- [192406](https://lookup.usegis.org/#57-192406): Co Rd 34A, Rd 106A and Co Rd 106
+- [192407](https://lookup.usegis.org/#57-192407): Sacramento River Ship Chnnl and Rd 107
+- [192408](https://lookup.usegis.org/#57-192408): Sacramento River Ship Chnnl
+- [220005](https://lookup.usegis.org/#57-220005): Davis, near G St and C St
+- [220006](https://lookup.usegis.org/#57-220006): Davis and University of California-Davis, near Olive Dr and Richards Blvd
+- [220007](https://lookup.usegis.org/#57-220007): Davis, near University Ave and Rice Ln
+- [220008](https://lookup.usegis.org/#57-220008): Davis, near Miller Dr and A St
+- [220009](https://lookup.usegis.org/#57-220009): Davis, near E 7th St and 7th St
+- [220010](https://lookup.usegis.org/#57-220010): Davis, near 9th St and E 8th St
+- [220011](https://lookup.usegis.org/#57-220011): Davis, near 10th St and 11th St
+- [220012](https://lookup.usegis.org/#57-220012): Davis, near Eureka Ave and Mills Dr
+- [220013](https://lookup.usegis.org/#57-220013): Davis, near College Park and Oak Ave
+- [220014](https://lookup.usegis.org/#57-220014): Davis, near Elmwood Dr and Oeste Dr
+- [220015](https://lookup.usegis.org/#57-220015): Davis, near Parkside Dr and W 8th St
+- [220018](https://lookup.usegis.org/#57-220018): Davis, near 12th St and E 14th St
+- [220020](https://lookup.usegis.org/#57-220020): Davis, near Mulberry Ln and Hawthorn Ln
+- [220021](https://lookup.usegis.org/#57-220021): Davis, near Hanover Dr and Redwood Ln
+- [220022](https://lookup.usegis.org/#57-220022): Davis, near Fordham Dr and Radcliffe Dr
+- [220023](https://lookup.usegis.org/#57-220023): Davis, near Linden Ln and Colby Dr
+- [220024](https://lookup.usegis.org/#57-220024): Davis, near Scripps Dr and Citadel Dr
+- [220025](https://lookup.usegis.org/#57-220025): Davis, near Covell Blvd and W Covell Blvd
+- [220026](https://lookup.usegis.org/#57-220026): Davis, near H St and F St
+- [220035](https://lookup.usegis.org/#57-220035): Davis, near Acacia Ln and Cornell Dr
+- [220036](https://lookup.usegis.org/#57-220036): Davis, near Wake Forest Dr and Stanford Dr
+- [220037](https://lookup.usegis.org/#57-220037): Davis, near Oxford Cir and Russell Blvd
+- [220038](https://lookup.usegis.org/#57-220038): Davis, near Eisenhower St and Humboldt Ave
+- [220039](https://lookup.usegis.org/#57-220039): Davis, near Oyster Bay Ave and Chesapeake Bay Ave
+- [220051](https://lookup.usegis.org/#57-220051): Davis and University of California-Davis, near Adams St and Colusa Ave
+- [220052](https://lookup.usegis.org/#57-220052): Davis, near Westernesse Rd and Evenstar Ln
+- [220053](https://lookup.usegis.org/#57-220053): Davis, near Halifax Ave and Marina Cir
+- [220054](https://lookup.usegis.org/#57-220054): Davis, near Breton Ave and Hubble St
+- [220055](https://lookup.usegis.org/#57-220055): Davis, near Portage Bay W and W Portage Bay Ave
+- [220056](https://lookup.usegis.org/#57-220056): Davis, near Lake Stonegate and Lake Terrace Cir
+- [220057](https://lookup.usegis.org/#57-220057): Davis, near Woods Cir and Morro Bay Ave
+- [220058](https://lookup.usegis.org/#57-220058): Davis, near Cabot St and Bienville St
+- [220059](https://lookup.usegis.org/#57-220059): Davis, near Burr St and Barkley St
+- [220060](https://lookup.usegis.org/#57-220060): Davis and University of California-Davis, near Guava Ln and Highway 113
+- [220061](https://lookup.usegis.org/#57-220061): Davis, near Brown Dr and Drake Dr
+- [220074](https://lookup.usegis.org/#57-220074): Davis, near Olympic Dr and Glacier Dr
+- [220080](https://lookup.usegis.org/#57-220080): Davis, near Hudson Ct and Portage Bay W
+- [220089](https://lookup.usegis.org/#57-220089): Davis, near Lake Blvd and Lake Stonegate
+- [220098](https://lookup.usegis.org/#57-220098): Davis, near Hampton Dr and Santa Rosa St
+- [220100](https://lookup.usegis.org/#57-220100): Davis, near Glacier Pl and Isle Royale Ln
+- [220105](https://lookup.usegis.org/#57-220105): Davis, near W Covell Blvd
+- [220110](https://lookup.usegis.org/#57-220110): Davis, near Aggie Ln and Cottage Cir
+- [220111](https://lookup.usegis.org/#57-220111): Davis, near El Capitan St and Pinnacles St
+- [220117](https://lookup.usegis.org/#57-220117): Davis, near W Chiles Rd
+- [280001](https://lookup.usegis.org/#57-280001): Winters, near Russell St and Abbey St
+- [280002](https://lookup.usegis.org/#57-280002): Winters, near Apricot Ave and Village Cir
+- [280003](https://lookup.usegis.org/#57-280003): Winters, near E Baker St and E Edwards St
+- [280004](https://lookup.usegis.org/#57-280004): Winters, near Kennedy Dr and Roosevelt Ave
+- [280005](https://lookup.usegis.org/#57-280005): Winters, near Scotty Way and Ramos Dr
+- [280006](https://lookup.usegis.org/#57-280006): Winters, near Railroad Ave and Walnut Ln
+- [280007](https://lookup.usegis.org/#57-280007): Winters, near Taylor St and Wyatt Ln
+- [280008](https://lookup.usegis.org/#57-280008): Winters, near Moody Slough Rd and Thomas St
+- [280010](https://lookup.usegis.org/#57-280010): Winters, along Co Rd 88 and Moody Slough Rd
+- [280011](https://lookup.usegis.org/#57-280011): Winters, near Creekside Way and Red Bud
+- [290301](https://lookup.usegis.org/#57-290301): Near Co Rd 29
+- [292501](https://lookup.usegis.org/#57-292501): Winters, near Russell Blvd and Co Rd 32
+- [292502](https://lookup.usegis.org/#57-292502): Co Rd 29A, Co Rd 92E and Rd 90A
+- [292503](https://lookup.usegis.org/#57-292503): Myrtle Dr, Myrtle Cir and Fredericks Cir
+- [292504](https://lookup.usegis.org/#57-292504): Feedranchs Dr
+- [292505](https://lookup.usegis.org/#57-292505): Co Rd 92F
+- [294702](https://lookup.usegis.org/#57-294702): Co Rd 92D, Co Rd 27 and Co Rd 28
+- [297001](https://lookup.usegis.org/#57-297001): Aviation Ave, Co Hwy E6 and Estrella Pl
+- [297002](https://lookup.usegis.org/#57-297002): Frontage Rd, Co Rd 99D and Covell Blvd
+- [297003](https://lookup.usegis.org/#57-297003): University of California-Davis, near Arboretum Dr and Solano Park Cir
+- [297004](https://lookup.usegis.org/#57-297004): University of California-Davis, near California Ave and Garrod Dr
+- [297005](https://lookup.usegis.org/#57-297005): University of California-Davis, near La Rue Rd and Old Hutchinson Dr
+- [297006](https://lookup.usegis.org/#57-297006): University of California-Davis, near Hopkins Rd and Blacksmith Rd
+- [297007](https://lookup.usegis.org/#57-297007): Russell Blvd, Pierce Ranch Rd and Co Rd 32
+- [298201](https://lookup.usegis.org/#57-298201): Highway 128, Co Rd 34 and El Camino
+- [298202](https://lookup.usegis.org/#57-298202): Winters, near Co Rd 89 and Castle View Ln
+- [298203](https://lookup.usegis.org/#57-298203): Co Rd 87 E and Putah Creek
+- [298204](https://lookup.usegis.org/#57-298204): Co Rd 89, Co Rd 29 and Co Rd 88
+- [298206](https://lookup.usegis.org/#57-298206): Near Co Rd 89
+- [298207](https://lookup.usegis.org/#57-298207): Rd 87A, The Horseshoe and Co Rd 87 E
+- [340001](https://lookup.usegis.org/#57-340001): West Sacramento, near Riverpoint Cir and Riverside Pkwy
+- [340002](https://lookup.usegis.org/#57-340002): West Sacramento, near Solano St and Riverbank Rd
+- [340003](https://lookup.usegis.org/#57-340003): West Sacramento, near Todhunter Ave and Anna St
+- [340004](https://lookup.usegis.org/#57-340004): West Sacramento, near Marston St and Pierce St
+- [340005](https://lookup.usegis.org/#57-340005): West Sacramento, near Milton St and Rich St
+- [340006](https://lookup.usegis.org/#57-340006): West Sacramento, near Fountain Dr and Barrett Lake Rd
+- [340008](https://lookup.usegis.org/#57-340008): West Sacramento, near River Crest Dr and Co Rd 136
+- [340009](https://lookup.usegis.org/#57-340009): West Sacramento, near Oak St and Citrus Ave
+- [340010](https://lookup.usegis.org/#57-340010): West Sacramento, near Hobson Ave and Somerset Dr
+- [340011](https://lookup.usegis.org/#57-340011): West Sacramento, near Dorothy Adamo Ln and Joan St
+- [340012](https://lookup.usegis.org/#57-340012): West Sacramento, near Reuter Dr and Beardsley Dr
+- [340013](https://lookup.usegis.org/#57-340013): West Sacramento, near Kiline St and C St
+- [340059](https://lookup.usegis.org/#57-340059): West Sacramento, near Fremont Blvd and Greenwood Ave
+- [340064](https://lookup.usegis.org/#57-340064): West Sacramento, near James St and Welland Way
+- [340066](https://lookup.usegis.org/#57-340066): West Sacramento, near N Hobson Ave and Sunset Ave
+- [340067](https://lookup.usegis.org/#57-340067): West Sacramento, near Elder Dr
+- [340070](https://lookup.usegis.org/#57-340070): West Sacramento, near Sand Cir and Mikon St
+- [360001](https://lookup.usegis.org/#57-360001): Woodland, near Dog Gone Aly and Bush St
+- [360011](https://lookup.usegis.org/#57-360011): Woodland, near Memorial Ln and Martin Way
+- [360012](https://lookup.usegis.org/#57-360012): Woodland, near Park Ave and Oak Ave
+- [360013](https://lookup.usegis.org/#57-360013): Woodland, near Westway Dr and Rancho Way
+- [360014](https://lookup.usegis.org/#57-360014): Woodland, near Lincoln Ave and College Ave
+- [360016](https://lookup.usegis.org/#57-360016): Woodland, near Cross St and Craig Ave
+- [360017](https://lookup.usegis.org/#57-360017): Woodland, near Clanton Ave and Pendegast St
+- [360018](https://lookup.usegis.org/#57-360018): Woodland, near Saratoga Dr and Brown Ave
+- [360019](https://lookup.usegis.org/#57-360019): Woodland, near Truckee Way and Camino Way
+- [360020](https://lookup.usegis.org/#57-360020): Woodland, near Homewood Dr and Rosewood Way
+- [360021](https://lookup.usegis.org/#57-360021): Woodland, near Archer Dr and Coloma Way
+- [360022](https://lookup.usegis.org/#57-360022): Woodland, near Granada Dr and Pendegast St
+- [360023](https://lookup.usegis.org/#57-360023): Woodland, near Delta Dr and Monte Vista Dr
+- [360024](https://lookup.usegis.org/#57-360024): Woodland, near Toyon Dr and Madrone Way
+- [360025](https://lookup.usegis.org/#57-360025): Woodland, near Casa Linda Dr and Eunice Dr
+- [360026](https://lookup.usegis.org/#57-360026): Woodland, near Midway Dr and W Miramonte Dr
+- [360027](https://lookup.usegis.org/#57-360027): Woodland, near Amherst Way and W Gibson Rd
+- [360028](https://lookup.usegis.org/#57-360028): Woodland, near Farrell St and Daniels St
+- [360029](https://lookup.usegis.org/#57-360029): Woodland, near Hacienda Ln and Quincy Dr
+- [360030](https://lookup.usegis.org/#57-360030): Woodland, near Harley Dr and Greenwood Dr
+- [360031](https://lookup.usegis.org/#57-360031): Woodland, near Ridgeview Dr and Co Rd 98
+- [360032](https://lookup.usegis.org/#57-360032): Woodland, near W Cross St and W Lincoln Ave
+- [360033](https://lookup.usegis.org/#57-360033): Woodland, near Lewis Ave and Inverness Dr
+- [360034](https://lookup.usegis.org/#57-360034): Woodland, near Donner Way and El Dorado Dr
+- [360035](https://lookup.usegis.org/#57-360035): Woodland, near Muller Dr and Alexander Pl
+- [360036](https://lookup.usegis.org/#57-360036): Woodland, near Christiansen Cir and Banks Dr
+- [360040](https://lookup.usegis.org/#57-360040): Woodland, near Summertree Ln and W Cross St
+- [360053](https://lookup.usegis.org/#57-360053): Woodland, near Bronze Star Dr and Co Hwy E8
+- [360054](https://lookup.usegis.org/#57-360054): Woodland, near Fairview Dr and Meadowood Dr
+- [360059](https://lookup.usegis.org/#57-360059): Woodland, near Gary Way and Boxwood Rd
+- [360062](https://lookup.usegis.org/#57-360062): Woodland, near Sports Park Dr and Co Rd 24B
+- [360063](https://lookup.usegis.org/#57-360063): Woodland, near Wendell Pl and California St
+- [360064](https://lookup.usegis.org/#57-360064): Woodland, near Elizabeth Way and Cottonwood St
+- [360065](https://lookup.usegis.org/#57-360065): Woodland, near Marshall Ave and Eunice Ct
+- [360067](https://lookup.usegis.org/#57-360067): Woodland, along W Lincoln Ave and W Main St
+- [360068](https://lookup.usegis.org/#57-360068): Woodland, near Campos Ave and Mack Way
+- [360076](https://lookup.usegis.org/#57-360076): Woodland, near Sherman St and East St
+- [360077](https://lookup.usegis.org/#57-360077): Woodland, near W Lincoln Ave and Cottonwood St
+- [360082](https://lookup.usegis.org/#57-360082): Woodland, near Somerset Cir and Promenade Dr
+- [360084](https://lookup.usegis.org/#57-360084): Woodland, near Auburn Way
+- [360085](https://lookup.usegis.org/#57-360085): Woodland, near Co Hwy E8
+- [360086](https://lookup.usegis.org/#57-360086): Woodland, near Co Rd 24
+- [360087](https://lookup.usegis.org/#57-360087): Woodland
+- [360088](https://lookup.usegis.org/#57-360088): Woodland, near Brownell St and Henigan Dr
+- [360089](https://lookup.usegis.org/#57-360089): Woodland, near Tyler Dr and Washington Dr
+- [360090](https://lookup.usegis.org/#57-360090): Woodland, near Hadley Dr and Hoffman St
+- [360091](https://lookup.usegis.org/#57-360091): Woodland, near Patriot Way and Griffith Dr
+- [360092](https://lookup.usegis.org/#57-360092): Woodland, near Winne Dr and House Dr
+- [360093](https://lookup.usegis.org/#57-360093): Woodland, near E Gibson Rd and Rd 24
+- [360094](https://lookup.usegis.org/#57-360094): Woodland, near McNary Way and Ball Dr
+- [360095](https://lookup.usegis.org/#57-360095): Woodland, near Nicolson Cir and Allen Cir
+- [360098](https://lookup.usegis.org/#57-360098): Woodland, near Hunt St and Grady Cir
+- [360100](https://lookup.usegis.org/#57-360100): Woodland, near Motta St and Armus St
+- [390201](https://lookup.usegis.org/#57-390201): Monument Hills, near Canvas Back St and Ruddy St
+- [390203](https://lookup.usegis.org/#57-390203): Monument Hills, near Pintail St and Mandarin St
+- [390204](https://lookup.usegis.org/#57-390204): Monument Hills, near Gadwall St and Mallard St
+- [390601](https://lookup.usegis.org/#57-390601): Woodland, near Co Rd 25 and Maxwell Dr
+- [390604](https://lookup.usegis.org/#57-390604): West Sacramento, near Rd 127 and Tule Jake Rd
+- [390606](https://lookup.usegis.org/#57-390606): Along Tule Lake Rd
+- [390804](https://lookup.usegis.org/#57-390804): Along Co Rd 18
+- [391602](https://lookup.usegis.org/#57-391602): Along Co Rd 20
+- [391603](https://lookup.usegis.org/#57-391603): Co Rd 94B
+- [391604](https://lookup.usegis.org/#57-391604): Near Wood Duck St
+- [392602](https://lookup.usegis.org/#57-392602): Co Rd 28H, Co Rd 100A and Co Rd 103
+- [392603](https://lookup.usegis.org/#57-392603): East St, Co Rd 101 and Co Rd 24C
+- [392605](https://lookup.usegis.org/#57-392605): Greens Lake, Co Rd 103 and Rd 102B
+- [392611](https://lookup.usegis.org/#57-392611): Near Co Rd 103
+- [392612](https://lookup.usegis.org/#57-392612): Along Co Hwy E8 and Co Rd 102
+- [392701](https://lookup.usegis.org/#57-392701): Old River Rd, Co Rd 124 and Co Rd 126
+- [393701](https://lookup.usegis.org/#57-393701): Co Rd 117, Rd 107A and Tule Cnl
+- [394211](https://lookup.usegis.org/#57-394211): Co Rd 24 and Gibson Rd
+- [394701](https://lookup.usegis.org/#57-394701): Co Rd 93, Co Rd 26 and Co Rd 25
+- [394703](https://lookup.usegis.org/#57-394703): Co Rd 27, Chandler Pl and Bullard Ln
+- [394704](https://lookup.usegis.org/#57-394704): Co Rd 99, Moeller Ln and Goodner Ln
+- [394705](https://lookup.usegis.org/#57-394705): Myrtle Ln, Rd 99D and Frontage Rd
+- [394706](https://lookup.usegis.org/#57-394706): Co Hwy E7, Harlan Ln and Co Rd 98
+- [394707](https://lookup.usegis.org/#57-394707): Along Co Rd 93
+- [398401](https://lookup.usegis.org/#57-398401): Co Rd 97A, Co Rd 20 and Co Rd 19B
+- [398403](https://lookup.usegis.org/#57-398403): Co Rd 95A, Co Rd 27 and Co Rd 95
+- [398404](https://lookup.usegis.org/#57-398404): Fricke Ln, Co Rd 96A and Co Rd 25A
+- [398405](https://lookup.usegis.org/#57-398405): Merlot Pl and Co Rd 97
+- [398406](https://lookup.usegis.org/#57-398406): Co Rd 24, Gibson Rd and Co Rd 95
+- [398407](https://lookup.usegis.org/#57-398407): Monument Hills, near Co Rd 94 and Hillcrest Dr
+- [398408](https://lookup.usegis.org/#57-398408): Knauer Pl, Heidrick Ln and Koebel Ln
+- [398409](https://lookup.usegis.org/#57-398409): Co Hwy E7
+- [398410](https://lookup.usegis.org/#57-398410): Monument Hills, near Paintridge Rd and Possum Ln
+- [398411](https://lookup.usegis.org/#57-398411): Estrella Pl, Pedrick Rd and Co Rd 96
+- [398413](https://lookup.usegis.org/#57-398413): Monument Hills, near Co Rd 22 and Wild Wings Dr
+- [399402](https://lookup.usegis.org/#57-399402): Co Rd 94B
+- [420001](https://lookup.usegis.org/#57-420001): Davis, near Snyder Dr and Haussler Dr
+- [420002](https://lookup.usegis.org/#57-420002): Davis, near Lehigh Dr and M St
+- [420003](https://lookup.usegis.org/#57-420003): Davis, near Colgate Dr and Duke Dr
+- [420004](https://lookup.usegis.org/#57-420004): Davis, near I St and K St
+- [420016](https://lookup.usegis.org/#57-420016): Davis, near Kendall Way and 5th St
+- [420017](https://lookup.usegis.org/#57-420017): Davis, near Tulane Dr and Union Dr
+- [420019](https://lookup.usegis.org/#57-420019): Davis, near Co Rd 32A and Co Rd 104
+- [420027](https://lookup.usegis.org/#57-420027): Davis, near Columbia Pl and E 8th St
+- [420028](https://lookup.usegis.org/#57-420028): Davis, near J St and Cranbrook Ct
+- [420029](https://lookup.usegis.org/#57-420029): Davis, near Madrone Ln and Chapman Pl
+- [420030](https://lookup.usegis.org/#57-420030): Davis, near Renoir Ave and Picasso Ave
+- [420031](https://lookup.usegis.org/#57-420031): Davis, near Anza Ave and Catalina Dr
+- [420032](https://lookup.usegis.org/#57-420032): Davis, near Encina Ave and Cabrillo Ave
+- [420033](https://lookup.usegis.org/#57-420033): Davis, near Denison Dr and Whittier Dr
+- [420034](https://lookup.usegis.org/#57-420034): Davis, near Blackburn Dr and Belmont Dr
+- [420040](https://lookup.usegis.org/#57-420040): Davis, near Auburn Dr and Menlo Dr
+- [420041](https://lookup.usegis.org/#57-420041): Davis, near Lafayette Dr and Nutmeg Ln
+- [420043](https://lookup.usegis.org/#57-420043): Davis, near La Vida Way and Chiles Rd
+- [420044](https://lookup.usegis.org/#57-420044): Davis, near Luz Pl and Norte Ave
+- [420045](https://lookup.usegis.org/#57-420045): Davis, near Eligio Ln and Alicante St
+- [420046](https://lookup.usegis.org/#57-420046): Davis, near Full Cir and Broken Cir
+- [420047](https://lookup.usegis.org/#57-420047): Davis, near Glide Dr and Tufts St
+- [420048](https://lookup.usegis.org/#57-420048): Davis, near Faro Ave and El Cajon Ave
+- [420049](https://lookup.usegis.org/#57-420049): Davis, near Corona Dr and Fortuna Ct
+- [420050](https://lookup.usegis.org/#57-420050): Davis, near Valencia Ave and Malaga Ave
+- [420062](https://lookup.usegis.org/#57-420062): Davis, near Alvarado Ave
+- [420063](https://lookup.usegis.org/#57-420063): Davis, near Cannery Loop and Pierce Ln
+- [420064](https://lookup.usegis.org/#57-420064): Along J St
+- [420065](https://lookup.usegis.org/#57-420065): Davis, near Concord Ave and Arnold St
+- [420066](https://lookup.usegis.org/#57-420066): Davis, near Koso St and Mono Pl
+- [420067](https://lookup.usegis.org/#57-420067): Davis, near Torrey St and Rosario St
+- [420068](https://lookup.usegis.org/#57-420068): Davis, near Spruce Ln and Pacific Dr
+- [420069](https://lookup.usegis.org/#57-420069): Picasso Ave and Renoir Ave
+- [420070](https://lookup.usegis.org/#57-420070): Davis, near Bidwell Ave and Bidwell St
+- [420071](https://lookup.usegis.org/#57-420071): Davis, near Moore Blvd and Audubon Cir
+- [420072](https://lookup.usegis.org/#57-420072): Davis, near N Davis Farms Rd and Southfield Ct
+- [420073](https://lookup.usegis.org/#57-420073): Davis, along Co Rd 100A and Sycamore Ln
+- [420075](https://lookup.usegis.org/#57-420075): Davis, near Avocet Ave and Grosbeak Ct
+- [420076](https://lookup.usegis.org/#57-420076): Davis, near Ohlone St and Pomo Pl
+- [420077](https://lookup.usegis.org/#57-420077): Davis, near Hamel St and El Cemonte Ave
+- [420078](https://lookup.usegis.org/#57-420078): Davis, near Covell Blvd and Bueno Dr
+- [420079](https://lookup.usegis.org/#57-420079): Alvarado Ave
+- [420081](https://lookup.usegis.org/#57-420081): Davis, near Emerald Bay Dr and Rialto Ln
+- [420082](https://lookup.usegis.org/#57-420082): Davis, near El Macero Dr and Vista Way
+- [420083](https://lookup.usegis.org/#57-420083): Davis, near Falcon Ave and Kestrel Pl
+- [420084](https://lookup.usegis.org/#57-420084): Davis, near Mallorca Ln and Prado Ln
+- [420085](https://lookup.usegis.org/#57-420085): Davis, near Quail St and Antelope Ave
+- [420086](https://lookup.usegis.org/#57-420086): Davis, along Covell Blvd and W Covell Blvd
+- [420087](https://lookup.usegis.org/#57-420087): Davis, near Lillard Dr and S Drummond
+- [420088](https://lookup.usegis.org/#57-420088): Davis, near Monarch Ln and Grinnel Dr
+- [420090](https://lookup.usegis.org/#57-420090): Davis, near Arroyo Ave and Alegre Way
+- [420091](https://lookup.usegis.org/#57-420091): Davis, near Valdora St and Mariposa Cir
+- [420092](https://lookup.usegis.org/#57-420092): Davis, near Hunt Way and I St
+- [420093](https://lookup.usegis.org/#57-420093): Davis, near L St and Covell Pl
+- [420094](https://lookup.usegis.org/#57-420094): Davis, near Bluebird Pl and Isla Pl
+- [420095](https://lookup.usegis.org/#57-420095): Davis, near Sandpiper Dr and Waxwing Pl
+- [420096](https://lookup.usegis.org/#57-420096): Davis, near Arena Dr and Lake Alhambra
+- [420097](https://lookup.usegis.org/#57-420097): Davis, near Research Park Dr and Drew Cir
+- [420099](https://lookup.usegis.org/#57-420099): Davis, near Caravaggio Dr and Hepworth Dr
+- [420101](https://lookup.usegis.org/#57-420101): Davis, near Mesquite Dr and Zaragoza St
+- [420102](https://lookup.usegis.org/#57-420102): Davis, near Atlantis Dr and Frontera Dr
+- [420103](https://lookup.usegis.org/#57-420103): Davis, near Cantrill Dr and Madson Pl
+- [420104](https://lookup.usegis.org/#57-420104): Davis, near Pole Line Rd and Chestnut Ln
+- [420106](https://lookup.usegis.org/#57-420106): Davis, near Pole Line Rd
+- [420107](https://lookup.usegis.org/#57-420107): Eagle Pl, Condor Ct and Hacienda Ave
+- [420108](https://lookup.usegis.org/#57-420108): Davis, near Co Hwy E6
+- [420109](https://lookup.usegis.org/#57-420109): Davis, near Drew Ave and Research Park Dr
+- [420112](https://lookup.usegis.org/#57-420112): Davis, near Albany Ave and Halsey Cir
+- [490006](https://lookup.usegis.org/#57-490006): Along W Chiles Rd
+- [490602](https://lookup.usegis.org/#57-490602): Tule Lake Rd
+- [491801](https://lookup.usegis.org/#57-491801): Co Rd 100A, Co Rd 101A and Highway 113
+- [492401](https://lookup.usegis.org/#57-492401): Meadowbrook Dr, Willowbank Rd and Oakside Dr
+- [492402](https://lookup.usegis.org/#57-492402): Erma Ln, Harvey Way and Morris Way
+- [492404](https://lookup.usegis.org/#57-492404): El Macero, near N El Macero Dr and Country Club Dr
+- [492405](https://lookup.usegis.org/#57-492405): El Macero, near S El Macero Dr and Clubhouse Dr
+- [492409](https://lookup.usegis.org/#57-492409): Co Rd 32B, E Chiles Rd and Chiles Rd
+- [492410](https://lookup.usegis.org/#57-492410): Los Robles St, Montgomery Ave and Slayback Ranch Ln
+- [492411](https://lookup.usegis.org/#57-492411): N Levee Rd, Co Rd 106 and S Levee Rd
+- [493501](https://lookup.usegis.org/#57-493501): Davis, near Co Rd 105 and Co Rd 104A
+- [493502](https://lookup.usegis.org/#57-493502): Rd 30, Howat and Levee Rd
+- [493503](https://lookup.usegis.org/#57-493503): Co Rd 32A
+- [560002](https://lookup.usegis.org/#57-560002): Woodland, near Palm Ave and Hollister Rd
+- [560003](https://lookup.usegis.org/#57-560003): Woodland, near N Cleveland St and Kentucky Ave
+- [560005](https://lookup.usegis.org/#57-560005): Woodland, near Beamer St and Clover St
+- [560006](https://lookup.usegis.org/#57-560006): Woodland, along Aspen St
+- [560007](https://lookup.usegis.org/#57-560007): Woodland, near Imperial St and Riverside Dr
+- [560008](https://lookup.usegis.org/#57-560008): Woodland, near W North St and Coral Dr
+- [560009](https://lookup.usegis.org/#57-560009): Woodland, near Saipan Dr and Maui Dr
+- [560010](https://lookup.usegis.org/#57-560010): Woodland, near N Pioneer Ave and Harter Ave
+- [560015](https://lookup.usegis.org/#57-560015): Woodland, near Barbara Way and Helen Way
+- [560037](https://lookup.usegis.org/#57-560037): Woodland, near Johnston St and Depot St
+- [560038](https://lookup.usegis.org/#57-560038): Woodland, near W Court St and W Main St
+- [560039](https://lookup.usegis.org/#57-560039): Woodland, near Freeman St and Emerald St
+- [560041](https://lookup.usegis.org/#57-560041): Woodland, near W Clover St and Buckeye St
+- [560042](https://lookup.usegis.org/#57-560042): Woodland, near E Main St
+- [560043](https://lookup.usegis.org/#57-560043): Woodland, near Hays Ln and E Main St
+- [560044](https://lookup.usegis.org/#57-560044): Woodland, near Duncan Cir and Bourn Dr
+- [560045](https://lookup.usegis.org/#57-560045): Woodland, near W Elliot St and W Court St
+- [560046](https://lookup.usegis.org/#57-560046): Woodland, near Bemmerly Way and Stone Way
+- [560047](https://lookup.usegis.org/#57-560047): Woodland, near N West St and Tennessee Ave
+- [560048](https://lookup.usegis.org/#57-560048): Woodland, near Crystal Springs Dr and Springdale Dr
+- [560049](https://lookup.usegis.org/#57-560049): Woodland, near Towse Dr and Stetson St
+- [560050](https://lookup.usegis.org/#57-560050): Woodland, near Muir Cir and Mariposa St
+- [560051](https://lookup.usegis.org/#57-560051): Woodland, along N East St
+- [560052](https://lookup.usegis.org/#57-560052): Woodland, near Olive Way and Clover St
+- [560055](https://lookup.usegis.org/#57-560055): Woodland, near Porter St and Kern Ave
+- [560056](https://lookup.usegis.org/#57-560056): Woodland, near Quail Dr and Redwing Dr
+- [560057](https://lookup.usegis.org/#57-560057): Woodland, near Ariel Way and Topaz Way
+- [560058](https://lookup.usegis.org/#57-560058): Woodland, near Springlake Ct and Bourn Dr
+- [560060](https://lookup.usegis.org/#57-560060): Woodland, near Elston Cir and Homestead Way
+- [560061](https://lookup.usegis.org/#57-560061): Woodland, near Blowers Dr and Hershey Dr
+- [560062](https://lookup.usegis.org/#57-560062): Woodland, near Waterman Ln and Andrew Stevens Dr
+- [560069](https://lookup.usegis.org/#57-560069): Woodland, near Churchill Downs Ave and E Kentucky Ave
+- [560070](https://lookup.usegis.org/#57-560070): Woodland, near Anderson Cir and Garcia Dr
+- [560071](https://lookup.usegis.org/#57-560071): Woodland, near Walker St and Olvera Dr
+- [560072](https://lookup.usegis.org/#57-560072): Woodland, near Laugenour Dr and Hatcher Dr
+- [560073](https://lookup.usegis.org/#57-560073): Woodland, near Witham Dr and Leake Cir
+- [560074](https://lookup.usegis.org/#57-560074): Woodland, near North St and Court St
+- [560075](https://lookup.usegis.org/#57-560075): Woodland, near Locust St and College St
+- [560078](https://lookup.usegis.org/#57-560078): Woodland, near Mezger Dr and Hiller St
+- [560079](https://lookup.usegis.org/#57-560079): Woodland, near Court St and Dead Cat Aly
+- [560080](https://lookup.usegis.org/#57-560080): Woodland, near Dead Cat Aly and Elm St
+- [560081](https://lookup.usegis.org/#57-560081): Woodland, near N East St
+- [560083](https://lookup.usegis.org/#57-560083): Woodland, near Donnelly Cir and Dannelly Cir
+- [560088](https://lookup.usegis.org/#57-560088): Woodland, near E Beamer St and Hanson Way
+- [560096](https://lookup.usegis.org/#57-560096): Woodland, near N Ashley Dr and Valleywood Dr
+- [560097](https://lookup.usegis.org/#57-560097): Woodland, near Leisureville Cir and Leo Way
+- [560099](https://lookup.usegis.org/#57-560099): Woodland, near Dodds Dr and Betty Ave
+- [590501](https://lookup.usegis.org/#57-590501): Rd 14, Rd 92B and Rd 12A
+- [590502](https://lookup.usegis.org/#57-590502): Knights Landing, near Co Hwy E11 and Colusa Basin Drainage Cnl
+- [590503](https://lookup.usegis.org/#57-590503): Rd 94, Co Rd 99W and Rd 95
+- [590701](https://lookup.usegis.org/#57-590701): Co Rd 19, Co Rd 92C and Co Rd 20
+- [590702](https://lookup.usegis.org/#57-590702): Co Rd 17 and Co Rd 18
+- [590703](https://lookup.usegis.org/#57-590703): Rd 15B, Co Rd 90A and Rd 90B
+- [590801](https://lookup.usegis.org/#57-590801): Yolo, near Sacramento St and Clay St
+- [590802](https://lookup.usegis.org/#57-590802): Co Rd 17A, Co Rd 99H and Co Rd 100
+- [590803](https://lookup.usegis.org/#57-590803): Co Rd 98A, Co Rd 16A and Co Rd 98
+- [590805](https://lookup.usegis.org/#57-590805): Yolo, near Co Rd 18A and Co Rd 97B
+- [590806](https://lookup.usegis.org/#57-590806): Co Rd 18, Co Rd 94B and Co Rd 95
+- [590807](https://lookup.usegis.org/#57-590807): Along Co Rd 17
+- [590901](https://lookup.usegis.org/#57-590901): Brooks and Esparto, near Rd 8053 and Co Rd 85
+- [590902](https://lookup.usegis.org/#57-590902): Co Hwy E4, Co Rd 85 and Co Rd 86
+- [590903](https://lookup.usegis.org/#57-590903): Esparto, near Co Rd 23 and Co Rd 21A
+- [590904](https://lookup.usegis.org/#57-590904): Esparto, near Fulton & Frank Ln and Jensen Ln
+- [590905](https://lookup.usegis.org/#57-590905): Co Rd 86A
+- [591501](https://lookup.usegis.org/#57-591501): Yolo County Line Rd, Rd 85A and Wildwood Rd
+- [591502](https://lookup.usegis.org/#57-591502): Rd 83, Co Rd 83 and Co Rd P9
+- [592201](https://lookup.usegis.org/#57-592201): Dunnigan, near Sycamore Slough and Co Rd 2
+- [592202](https://lookup.usegis.org/#57-592202): Rd 6, Co Hwy E4 and Rd 86
+- [592601](https://lookup.usegis.org/#57-592601): Co Rd 98B, N Ashley Ave and Aspen St
+- [592604](https://lookup.usegis.org/#57-592604): Along E Gibson Rd
+- [592607](https://lookup.usegis.org/#57-592607): Barnard St, Barnard Ct and West St
+- [592801](https://lookup.usegis.org/#57-592801): Esparto, near Duncan Dr and Craig St
+- [592802](https://lookup.usegis.org/#57-592802): Esparto, near Capay St and Mattie St
+- [592803](https://lookup.usegis.org/#57-592803): Esparto, near Stephens St and Robin St
+- [592901](https://lookup.usegis.org/#57-592901): Yolo, near Co Rd 18 and Cacheville Rd
+- [593001](https://lookup.usegis.org/#57-593001): Guinda and Rumsey, near Rayhouse Rd and Rd 40
+- [593601](https://lookup.usegis.org/#57-593601): Knights Landing, near Reed St and Oak Grove Ave
+- [593602](https://lookup.usegis.org/#57-593602): Co Rd 102, Co Rd 14 and Co Hwy E8
+- [593603](https://lookup.usegis.org/#57-593603): Co Rd 15, Co Rd 100 and Co Rd 101
+- [593604](https://lookup.usegis.org/#57-593604): Knights Landing, near Co Rd 116B and Tule Cnl
+- [593605](https://lookup.usegis.org/#57-593605): Co Rd 102, Co Rd 17 and Cache Creek
+- [593606](https://lookup.usegis.org/#57-593606): Co Rd 14
+- [593607](https://lookup.usegis.org/#57-593607): Along Co Rd 102 and Co Hwy E8
+- [594201](https://lookup.usegis.org/#57-594201): Madison, near Scott St and Quincy St
+- [594202](https://lookup.usegis.org/#57-594202): Madison, near Unnamed Farm Svc Rd and Rd 90
+- [594203](https://lookup.usegis.org/#57-594203): Co Rd 25, Co Rd 26 and Cottonwood Canyon
+- [594204](https://lookup.usegis.org/#57-594204): Madison, near Co Rd 87B and Co Rd 26
+- [594205](https://lookup.usegis.org/#57-594205): Co Rd 88
+- [594206](https://lookup.usegis.org/#57-594206): Esparto, near Oakdale Ranch Ln and Co Rd 88B
+- [594207](https://lookup.usegis.org/#57-594207): Rd 91, Co Rd 90A and Co Rd 26
+- [594209](https://lookup.usegis.org/#57-594209): Co Rd 88, Co Rd 16 and Rd 89
+- [594210](https://lookup.usegis.org/#57-594210): Esparto, near Co Rd 86A and Co Rd 23
+- [595101](https://lookup.usegis.org/#57-595101): Knights Landing Ridge Cut, Co Rd 17 and Levee
+- [595105](https://lookup.usegis.org/#57-595105): Co Rd 18C, E Main St and Best Ranch Rd
+- [595501](https://lookup.usegis.org/#57-595501): Co Rd 27 and Co Rd 88
+- [595502](https://lookup.usegis.org/#57-595502): Along I- 505 and Co Rd 26
+- [599401](https://lookup.usegis.org/#57-599401): Co Rd 20
+
+---
+
+[All counties](index.md) · [Privacy](../privacy.md)

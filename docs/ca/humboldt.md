@@ -1,0 +1,353 @@
+# Humboldt County, California
+
+Street ranges are generated for Humboldt County, California, to match 99.9% of public addresses to a precinct using
+these sources:
+
+- **Precinct map:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c023/mprec_023_p26_v01.geojson.zip).
+- **Precinct map:** [precinct map](https://humboldtgov.org/DocumentCenter/View/587) (Election Precincts shapefile, the 2017 special election's, not used); [precinct map](https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Jurisdiction_Boundaries_Public/MapServer/18) (the same precincts as a layer, patched with SWDB's changes).
+- **Addresses:** the county's public [address points](https://humboldtgov.org/DocumentCenter/View/568) (LIS database, site addresses by parcel number).
+- **Parcels:** the county's public [parcels with site addresses](https://humboldtgov.org/DocumentCenter/View/562), as of October 2026 (shapefile).
+- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+
+Humboldt County, California, has 336 precincts:
+
+- [1CS-1](https://lookup.usegis.org/#12-1CS-1): Cutten, near Hemlock St and Fern St
+- [1CS-2](https://lookup.usegis.org/#12-1CS-2): Cutten, near Cypress St and Excelsior Rd
+- [1CS-3](https://lookup.usegis.org/#12-1CS-3): Pine Hills and Cutten, near Cummings Rd and Walnut Dr
+- [1CS-4](https://lookup.usegis.org/#12-1CS-4): Pine Hills, near Ridgewood Dr and Eggert Rd
+- [1CS-5](https://lookup.usegis.org/#12-1CS-5): Cutten, near La Pointe Rd and Leslie Rd
+- [1CS-6](https://lookup.usegis.org/#12-1CS-6): Cutten and Pine Hills, near Herron Rd and Pleasant Ave
+- [1E-26](https://lookup.usegis.org/#12-1E-26): Eureka, near Ponderosa Ct and Ingley St
+- [1E-27](https://lookup.usegis.org/#12-1E-27): Eureka and Bayview, near Oceanview Cemetary and Weiler Rd
+- [1E-27A](https://lookup.usegis.org/#12-1E-27A): Eureka, near Hilfiker Ln and Elk River
+- [1E-28A](https://lookup.usegis.org/#12-1E-28A): Eureka, near Highway 101
+- [1E-29](https://lookup.usegis.org/#12-1E-29): Eureka, near Pound Rd and Tooby Rd
+- [1E-29A](https://lookup.usegis.org/#12-1E-29A): Eureka
+- [1E-30](https://lookup.usegis.org/#12-1E-30): Eureka, near M St and N St
+- [1E-35](https://lookup.usegis.org/#12-1E-35): Eureka, near Willow St
+- [1E-36](https://lookup.usegis.org/#12-1E-36): Eureka, near E St and G St
+- [1E-36A](https://lookup.usegis.org/#12-1E-36A): Eureka, near Harris St and Williams St
+- [1E-37](https://lookup.usegis.org/#12-1E-37): Eureka, near Harris St and K St
+- [1E-38](https://lookup.usegis.org/#12-1E-38): Eureka and Pine Hills, near Lundblade Dr and Fairway Dr
+- [1E-39](https://lookup.usegis.org/#12-1E-39): Eureka, near Everding St and Hodgson St
+- [1E-47](https://lookup.usegis.org/#12-1E-47): Eureka, near W St and Glatt St
+- [1E-47A](https://lookup.usegis.org/#12-1E-47A): Eureka, near U St and Russ St
+- [1ES-1](https://lookup.usegis.org/#12-1ES-1): Alder St, Spruce St and Laurel St
+- [1ES-2](https://lookup.usegis.org/#12-1ES-2): Bayview and Eureka, near Little Fairfield St and Sea Ave
+- [1ES-3](https://lookup.usegis.org/#12-1ES-3): Cutten, near Glen Paul Ctr and Fern St
+- [1ES-4](https://lookup.usegis.org/#12-1ES-4): Eureka, near Hartman Ln and F St
+- [1F-10](https://lookup.usegis.org/#12-1F-10): Fortuna, near Newburg Rd
+- [1F--1](https://lookup.usegis.org/#12-1F--1): Ferndale, near Berding St and Arlington Ave
+- [1F--7](https://lookup.usegis.org/#12-1F--7): Fortuna, near 9th St Exn and Picnic Ave
+- [1F--8](https://lookup.usegis.org/#12-1F--8): Along Barney St
+- [1F--9](https://lookup.usegis.org/#12-1F--9): Fortuna
+- [1FB-1](https://lookup.usegis.org/#12-1FB-1): Fernbridge St
+- [1FS](https://lookup.usegis.org/#12-1FS): Kingman Pond, Upper Bear River Rd and Bear River Ridge Rd
+- [1FS-1](https://lookup.usegis.org/#12-1FS-1): Fortuna, near Sunny Heights Rd and N Fisher Rd
+- [1FS-2](https://lookup.usegis.org/#12-1FS-2): Fernbridge Dr, Depot St and Palmer Creek Rd
+- [1FS-3](https://lookup.usegis.org/#12-1FS-3): Finch Creek Rd and Fernbridge Dr
+- [1FS-4](https://lookup.usegis.org/#12-1FS-4): Annahy Dr, Palmer Blvd and Valley Rd
+- [1FS-5](https://lookup.usegis.org/#12-1FS-5): Nob Hill Rd
+- [1FS-6](https://lookup.usegis.org/#12-1FS-6): Fortuna, near Bryant Rd and Eel River
+- [1FS-7](https://lookup.usegis.org/#12-1FS-7): Eel River
+- [1FS-8](https://lookup.usegis.org/#12-1FS-8): Schirman Way, Sherman Way and Holman Way
+- [1FS-9](https://lookup.usegis.org/#12-1FS-9): Rio Dell, near Van Duzen River and Metropolitan Rd
+- [1FSF](https://lookup.usegis.org/#12-1FSF): Ferndale, near Grizzly Bluff Rd and Salt River
+- [1FSF-1](https://lookup.usegis.org/#12-1FSF-1): Port Kenyon Rd, Riverside Rd and Meridian Rd
+- [1FSL](https://lookup.usegis.org/#12-1FSL): Cockrobin Island Rd, Ropers Slough and Eel River
+- [1FSL2](https://lookup.usegis.org/#12-1FSL2): Oil Well Rd, Graham Way and Palmer Creek Rd
+- [1FSRF](https://lookup.usegis.org/#12-1FSRF): Price Creek Rd, Howe Creek Rd and Blue Slide Rd
+- [1LU](https://lookup.usegis.org/#12-1LU): Loleta and Eureka, near Table Bluff Rd and Ropers Slough
+- [1LU-1](https://lookup.usegis.org/#12-1LU-1): Fernbridge Dr and Highway 101
+- [1LUR](https://lookup.usegis.org/#12-1LUR): Wiyot Dr, Bay View Dr and Hookton Rd
+- [1LUS](https://lookup.usegis.org/#12-1LUS): Loleta, near Montgomery St and Pershing St
+- [1LUS-1](https://lookup.usegis.org/#12-1LUS-1): Loleta, near Shadowbrook St and Shadowbrook Ct
+- [1MU](https://lookup.usegis.org/#12-1MU): Mattole River, Mattole Rd and Gooshaw Rd
+- [1MUF](https://lookup.usegis.org/#12-1MUF): Chambers Rd, Lighthouse Rd and Conklin Creek Rd
+- [1MUVF](https://lookup.usegis.org/#12-1MUVF): Doody Ridge Rd, Ridge Rd and Soper Rd
+- [1RD](https://lookup.usegis.org/#12-1RD): Monument Rd, Peak Prairie Ranch Rd and Mount Pierce Lookout Rd
+- [1RDF](https://lookup.usegis.org/#12-1RDF): Scotia, near Old Ranch Rd and John Deere Rd
+- [1RDF-1](https://lookup.usegis.org/#12-1RDF-1): Eel River
+- [1RDF-2](https://lookup.usegis.org/#12-1RDF-2): Rio Vista Ln
+- [1RDF-3](https://lookup.usegis.org/#12-1RDF-3): North Rd
+- [1RV-2](https://lookup.usegis.org/#12-1RV-2): Hillras Way, Airport Rd and Drake Hill Rd
+- [1RV-3](https://lookup.usegis.org/#12-1RV-3): Along Loop Rd and Eel River Dr
+- [1SB10](https://lookup.usegis.org/#12-1SB10): Humboldt Hill, near London Dr and Seaview Dr
+- [1SB11](https://lookup.usegis.org/#12-1SB11): Humboldt Hill, near Worthington Rd and Ford Ln
+- [1SB12](https://lookup.usegis.org/#12-1SB12): Humboldt Hill, near College of the Redwoods and Sitka Springs Rd
+- [1SB13](https://lookup.usegis.org/#12-1SB13): Ranch Rd, Hookton Rd and Humboldt Bay
+- [1SB14](https://lookup.usegis.org/#12-1SB14): Catfish Lake, Lundblade Mill Rd and Tompkins Hill Rd
+- [1SB15](https://lookup.usegis.org/#12-1SB15): Pine Hills, near Elk River Rd and Wrigley Rd
+- [1SB-1](https://lookup.usegis.org/#12-1SB-1): Pine Hills and Humboldt Hill, near Pound Rd and Pine Hill Rd
+- [1SB-2](https://lookup.usegis.org/#12-1SB-2): Bayview, near Higgins St and Meyers Ave
+- [1SB-3](https://lookup.usegis.org/#12-1SB-3): Pine Hills, near Noe Ave and Bassford Rd
+- [1SB-3A](https://lookup.usegis.org/#12-1SB-3A): Pine Hills, near Zanone Rd and Elk River Rd
+- [1SB-4](https://lookup.usegis.org/#12-1SB-4): Buhne Dr, Ez Lndg and Sole St
+- [1SB-5](https://lookup.usegis.org/#12-1SB-5): Humboldt Hill and Eureka, near S Broadway St and Hill Rd
+- [1SB-6](https://lookup.usegis.org/#12-1SB-6): Humboldt Hill, near Sunshine Way and Humboldt Hill Rd
+- [1SB-7](https://lookup.usegis.org/#12-1SB-7): Pine Hills and Humboldt Hill, near Ford Ln and Rockway Ln
+- [1SB-7A](https://lookup.usegis.org/#12-1SB-7A): Humboldt Hill, near Haven Hill Rd
+- [1SB-8](https://lookup.usegis.org/#12-1SB-8): Pine Hills and Humboldt Hill, near Berta Rd and Elk River Rd
+- [1SB-8A](https://lookup.usegis.org/#12-1SB-8A): Pine Hills
+- [1SB-9](https://lookup.usegis.org/#12-1SB-9): Fields Landing and Humboldt Hill, near Fields Landing Dr and Bell Hill Rd
+- [1SB-19](https://lookup.usegis.org/#12-1SB-19): Bayview and Eureka, near Herrick Ave and Barview Ln
+- [1SB-20](https://lookup.usegis.org/#12-1SB-20): Bayview, near Alpha St and Sunset Rd
+- [1SCD](https://lookup.usegis.org/#12-1SCD): Scotia, near Bridge St and Main St
+- [1SU](https://lookup.usegis.org/#12-1SU): Redcrest, near Shively Rd and Pacific Lumber Company Rd
+- [1SUF](https://lookup.usegis.org/#12-1SUF): Redcrest, near Holmes Flat Rd and Shively Flat Rd
+- [1SUF-1](https://lookup.usegis.org/#12-1SUF-1): Scotia, near Eagle Prairie Brg and N Ct
+- [2BV-1](https://lookup.usegis.org/#12-2BV-1): Stapp Rd, Gorden Rd and Showers Pass Rd
+- [2BV-2](https://lookup.usegis.org/#12-2BV-2): Last Chance Trl, Forest 3N10 and Whiting Ridge Trl
+- [2BV-3](https://lookup.usegis.org/#12-2BV-3): Buck Mountain Rd, Sway Back and Crook Rdg
+- [2BV-5](https://lookup.usegis.org/#12-2BV-5): Chalk Mountain Rd and Little Golden Ga Dr
+- [2BVF](https://lookup.usegis.org/#12-2BVF): Sweasey Lake, Burr Valley Rd and Pacific Lambert Company Rd
+- [2CU](https://lookup.usegis.org/#12-2CU): Hydesville, near Redwood House Rd and Cummings Creek Rd
+- [2CUS](https://lookup.usegis.org/#12-2CUS): Wilder Rd, Quiet Ln and Monroe Ln
+- [2F--1](https://lookup.usegis.org/#12-2F--1): Fortuna, near Home Ave and Quail Hollow Ln
+- [2F--2](https://lookup.usegis.org/#12-2F--2): Fortuna, near S Main St and Vancil St
+- [2F--3](https://lookup.usegis.org/#12-2F--3): Fortuna, near Newell Dr and Elizabeth Barcus Way
+- [2F--3A](https://lookup.usegis.org/#12-2F--3A): Fortuna, near Joseph St and Lawndale Dr
+- [2F--4](https://lookup.usegis.org/#12-2F--4): Fortuna, near Riverwalk Dr and S 12th St
+- [2F--5](https://lookup.usegis.org/#12-2F--5): Fortuna, along Garland Ave
+- [2F--6](https://lookup.usegis.org/#12-2F--6): Fortuna, near Crest Dr and Empire Dr
+- [2F-R1](https://lookup.usegis.org/#12-2F-R1): Fortuna, near Redwood Way and S Fortuna Blvd
+- [2F-R2](https://lookup.usegis.org/#12-2F-R2): Fortuna, near Kenmar Rd and Ross Hill Rd
+- [2F-R3](https://lookup.usegis.org/#12-2F-R3): Fortuna, near Thelma St and Ronald Ave
+- [2F-R4](https://lookup.usegis.org/#12-2F-R4): Fortuna, near Forest Hills Dr and Forest Hill Dr
+- [2F-R5](https://lookup.usegis.org/#12-2F-R5): Fortuna, near Sunset View Dr and Traci Way
+- [2F-R6](https://lookup.usegis.org/#12-2F-R6): Fortuna, along School St Exn
+- [2FS-3](https://lookup.usegis.org/#12-2FS-3): Northwestern Ave and Eel River
+- [2HV-1](https://lookup.usegis.org/#12-2HV-1): Fisher Rd
+- [2HV-2](https://lookup.usegis.org/#12-2HV-2): Hydesville, near P L Haul Rd and N Fisher Rd
+- [2HVF](https://lookup.usegis.org/#12-2HVF): Hydesville, near Riverbar Rd and Fisher Rd
+- [2HVW](https://lookup.usegis.org/#12-2HVW): Hydesville, near Johnson Rd and Hill Ln
+- [2MR](https://lookup.usegis.org/#12-2MR): Salyer Mad River Rd, Bear Creek Rd and Anderson Ford Rd
+- [2R--1](https://lookup.usegis.org/#12-2R--1): Rio Dell, near Dinsmore Ranch Rd and Edwards Dr
+- [2R--2](https://lookup.usegis.org/#12-2R--2): Rio Dell, near Belleview Ave and Northwestern Ave
+- [2RV-1](https://lookup.usegis.org/#12-2RV-1): Fortuna and Hydesville, near Dick Smith Rd and Mill St
+- [2SH4G](https://lookup.usegis.org/#12-2SH4G): Barnum Timber la Rd
+- [2SH-1](https://lookup.usegis.org/#12-2SH-1): Shelter Cove, near Kings Peak Rd and Huckleberry Ln
+- [2SH-2](https://lookup.usegis.org/#12-2SH-2): Alderpoint, near Rancho Sequoia Dr and Hoagland Rd
+- [2SH-3](https://lookup.usegis.org/#12-2SH-3): Cemetery Rd, Sunset Ridge Rd and Pine Mtn Ln
+- [2SH-4](https://lookup.usegis.org/#12-2SH-4): Benbow and Garberville, near Harris Rd and Lauffer Rd
+- [2SH-4A](https://lookup.usegis.org/#12-2SH-4A): Island Mountain Rd, A2 Rd and Bell Springs Rd
+- [2SH-4B](https://lookup.usegis.org/#12-2SH-4B): Garberville, near County Yard Rd and Bushnell Rd
+- [2SH-5](https://lookup.usegis.org/#12-2SH-5): Miranda and Phillipsville, near Ave of the Giants and Bear Butte Rd
+- [2SH-5A](https://lookup.usegis.org/#12-2SH-5A): Phillipsville, near Crook Ln and Spring Canyon Ln
+- [2SH-6](https://lookup.usegis.org/#12-2SH-6): Eel Rock Rd, Whitlow Rd and Oldham Rd
+- [2SH-6N](https://lookup.usegis.org/#12-2SH-6N): Myers Flat, near Williford Rd and Barnum Rd
+- [2SH-7](https://lookup.usegis.org/#12-2SH-7): Redway, near Dean Creek Rd and Wood Ranch Rd
+- [2SH-8](https://lookup.usegis.org/#12-2SH-8): Weott, near Panther Gap Rd and Bull Creek Flats Rd
+- [2SH-9](https://lookup.usegis.org/#12-2SH-9): Baker Creek Rd and Moody Rd
+- [2SHF1](https://lookup.usegis.org/#12-2SHF1): Briceland Thorn Rd, Gibson Creek Rd and Stagecoach Ln
+- [2SHF3](https://lookup.usegis.org/#12-2SHF3): Gold Ridge Ln and Alderpoint Rd
+- [2SHF4](https://lookup.usegis.org/#12-2SHF4): Benbow and Garberville, near Sprowel Creek Rd and Twin Trees Rd
+- [2SHF6](https://lookup.usegis.org/#12-2SHF6): Myers Flat, near Boy Scout Rd and Camp Rd
+- [2SHF7](https://lookup.usegis.org/#12-2SHF7): Redway, near Evergreen Rd and Oakridge Dr
+- [2SHF9](https://lookup.usegis.org/#12-2SHF9): Redway, near Crooked Prairie Rd and Elk Ridge Rd
+- [2SHGF4](https://lookup.usegis.org/#12-2SHGF4): Garberville, near Sawmill Rd and Mahan Rd
+- [2SHM8](https://lookup.usegis.org/#12-2SHM8): Weott, near Newton Rd and Madrone Rd
+- [2SHR1](https://lookup.usegis.org/#12-2SHR1): Shelter Cove, near Telegraph Creek Rd and Toth Rd
+- [2SHR2](https://lookup.usegis.org/#12-2SHR2): Shelter Cove, near Upper Pacific Dr and Lower Pacific Dr
+- [2SHS4](https://lookup.usegis.org/#12-2SHS4): Garberville, near Wallan Rd and Arthur Rd
+- [2SHS4A](https://lookup.usegis.org/#12-2SHS4A): Garberville, near Bear Canyon Rd and Redwood Dr
+- [2SHS4B](https://lookup.usegis.org/#12-2SHS4B): Kimtu Ct and Alice Ave
+- [2SHS4C](https://lookup.usegis.org/#12-2SHS4C): Bushnell Rd
+- [2SHS4D](https://lookup.usegis.org/#12-2SHS4D): Garberville, near Hillcrest Dr and Melville Rd
+- [2SHS4E](https://lookup.usegis.org/#12-2SHS4E): Garberville, near Leino Rd and Sprowl Creek Rd
+- [2SHS5](https://lookup.usegis.org/#12-2SHS5): Miranda, near Ave of the Giants and Woodside Rd
+- [2SHS7](https://lookup.usegis.org/#12-2SHS7): Redway, near Redway Dr and Empire Ave
+- [2SHS8](https://lookup.usegis.org/#12-2SHS8): Weott, near Sewell Blvd and Lum St
+- [2SHS9](https://lookup.usegis.org/#12-2SHS9): Orchard Rd, School St and Cemetery Rd
+- [2SHSC5](https://lookup.usegis.org/#12-2SHSC5): Thomas Rd, Salmon Creek Rd and Lower Thomas Rd
+- [2SHSC6](https://lookup.usegis.org/#12-2SHSC6): Chapman Ranch Rd, Rossi Ranch Ln and Thomas Rd
+- [2SHVF](https://lookup.usegis.org/#12-2SHVF): Ettersburg Honeydew Rd, Ettersburg Rd and Eubanks Rd
+- [2SHW2](https://lookup.usegis.org/#12-2SHW2): Alderpoint, near Alder Ave and Alden Ave
+- [3A-10](https://lookup.usegis.org/#12-3A-10): Arcata, near Wisteria Way and Heather Ln
+- [3A-11](https://lookup.usegis.org/#12-3A-11): Arcata, near Sunset Ave and Jay St
+- [3A-12](https://lookup.usegis.org/#12-3A-12): Arcata, near Granite Ave and Plaza Ave
+- [3A-13](https://lookup.usegis.org/#12-3A-13): Arcata, near E California Ave and Terrace Ave
+- [3A-14](https://lookup.usegis.org/#12-3A-14): Arcata, near Stromberg Ave and Stewart Ave
+- [3A--1](https://lookup.usegis.org/#12-3A--1): Arcata, near S G St and S I St
+- [3A--2](https://lookup.usegis.org/#12-3A--2): Arcata, near Beverly Dr and Samoa Blvd
+- [3A--3](https://lookup.usegis.org/#12-3A--3): Arcata, near Bayside Rd and Shirley Blvd
+- [3A--3A](https://lookup.usegis.org/#12-3A--3A): Arcata, near E 13th St and Redwood Park Rd
+- [3A--4](https://lookup.usegis.org/#12-3A--4): Arcata, near Community Park Way and 7th St
+- [3A--5](https://lookup.usegis.org/#12-3A--5): Arcata, near G St and 16th St
+- [3A--5A](https://lookup.usegis.org/#12-3A--5A): Arcata, near Rossow St and Bayview Ct
+- [3A--6](https://lookup.usegis.org/#12-3A--6): Arcata, near 14th St and 12th St
+- [3A--7](https://lookup.usegis.org/#12-3A--7): Arcata, near 10th St and K St
+- [3A--8](https://lookup.usegis.org/#12-3A--8): Villa Way and Janes Rd
+- [3A--9](https://lookup.usegis.org/#12-3A--9): Arcata, near Haeger Ave and Zehndner Ave
+- [3A-J1](https://lookup.usegis.org/#12-3A-J1): Arcata, near Oxidation Pond and Old Arcata Rd
+- [3A-J2](https://lookup.usegis.org/#12-3A-J2): Arcata, near Margaret Ln and Charles Ave
+- [3A-J3](https://lookup.usegis.org/#12-3A-J3): Arcata
+- [3A-J4](https://lookup.usegis.org/#12-3A-J4): Arcata, along Del Mar Vis and Margaret Ln
+- [3A-JW](https://lookup.usegis.org/#12-3A-JW): Arcata, near Old Arcata Rd and Noga Ln
+- [3A-JWA](https://lookup.usegis.org/#12-3A-JWA): Arcata, near Bayside Cutoff and Myrtle Ave
+- [3A-P1](https://lookup.usegis.org/#12-3A-P1): Arcata, along Vaissade Rd and Moxon Ln
+- [3A-P2](https://lookup.usegis.org/#12-3A-P2): Arcata, near Weeot Way and Spear Ave
+- [3A-P2A](https://lookup.usegis.org/#12-3A-P2A): Arcata, near Giuntoli Ln and Courtyard Cir
+- [3A-P3](https://lookup.usegis.org/#12-3A-P3): Arcata, near W End Rd and Coombs Ct
+- [3A-P4](https://lookup.usegis.org/#12-3A-P4): Arcata, near Janes Creek Dr and Meadow Creek Way
+- [3A-P5](https://lookup.usegis.org/#12-3A-P5): Arcata, near Spear Ave
+- [3A-P6](https://lookup.usegis.org/#12-3A-P6): Arcata, near Mustang Ln and Guintoli Ln
+- [3A-P7](https://lookup.usegis.org/#12-3A-P7): Arcata, near Mad River Pkwy E and Mad River Pkwy W
+- [3A-P8](https://lookup.usegis.org/#12-3A-P8): Arcata, near Sierra Way and Kit St
+- [3A-P10](https://lookup.usegis.org/#12-3A-P10): Arcata, near S Boyd Rd
+- [3AS10](https://lookup.usegis.org/#12-3AS10): Hatchery Rd
+- [3AS-1](https://lookup.usegis.org/#12-3AS-1): Along Samoa Blvd and State Hwy 255
+- [3AS-2](https://lookup.usegis.org/#12-3AS-2): Arcata, near Foster Ave and Janes Rd
+- [3AS-3](https://lookup.usegis.org/#12-3AS-3): Aldergrove Rd, Hilton Ln and Hammer Ln
+- [3AS-4](https://lookup.usegis.org/#12-3AS-4): Hilton Ln
+- [3AS-5](https://lookup.usegis.org/#12-3AS-5): Del Mar Vis, Boynton Prairie Rd and Boynton Prarie Rd
+- [3AS-7](https://lookup.usegis.org/#12-3AS-7): Near Glendale Dr
+- [3AS-9](https://lookup.usegis.org/#12-3AS-9): Blue Lake, near Mad River and Old Fish Hatchery
+- [3AS-12](https://lookup.usegis.org/#12-3AS-12): Russell Ln and W End Rd
+- [3B--1](https://lookup.usegis.org/#12-3B--1): Blue Lake, near Chartin Rd and S Railroad Ave
+- [3ES-6](https://lookup.usegis.org/#12-3ES-6): Myrtletown, near Oak Ridge Terrace Ln and Eureka Slough
+- [3ES-7](https://lookup.usegis.org/#12-3ES-7): Myrtletown and Cutten, near Freese Ave and Lucia Ave
+- [3ES-9](https://lookup.usegis.org/#12-3ES-9): Myrtletown and Cutten, near Redwood Acres Fairgrounds and Hubbard Ln
+- [3ES-10](https://lookup.usegis.org/#12-3ES-10): Cummings Rd
+- [3ES-11](https://lookup.usegis.org/#12-3ES-11): Near Mitchell Rd
+- [3ESS6](https://lookup.usegis.org/#12-3ESS6): Mitchell Rd, Lentell Rd and Browns Rd
+- [3FW](https://lookup.usegis.org/#12-3FW): Greenwood Heights Dr, Green Rd and Tree Ln
+- [3FWF](https://lookup.usegis.org/#12-3FWF): Greenwood Heights Dr, His Ln and Shale Rd
+- [3FWF-A](https://lookup.usegis.org/#12-3FWF-A): Indianola, near Ole Hansen Rd and Blue Blossom Ln
+- [3FWS](https://lookup.usegis.org/#12-3FWS): Pigeon Point Rd, Pidgeon Point Rd and Myrtle Ave
+- [3FWS-A](https://lookup.usegis.org/#12-3FWS-A): Heaven Ln and Cummings Rd
+- [3GF](https://lookup.usegis.org/#12-3GF): Palco Rd, Cummings Rd and Elk River Rd
+- [3GFF](https://lookup.usegis.org/#12-3GFF): Kneeland Rd and Pacific Lumber Camp Rd
+- [3GFF-A](https://lookup.usegis.org/#12-3GFF-A): Langlois Ln, Howard Heights Rd and Howard Heights Dr
+- [3JC-R](https://lookup.usegis.org/#12-3JC-R): Nature Ln, Vista Ln and Fickle Hill Rd
+- [3JCFR](https://lookup.usegis.org/#12-3JCFR): Idyle Bear Ln, Golf Course Rd and Simmons Ln
+- [3JCFRA](https://lookup.usegis.org/#12-3JCFRA): Indianola, near Rocky Creek Rd and Old Arcata Rd
+- [3JCFRB](https://lookup.usegis.org/#12-3JCFRB): Eureka, near Bayside Cutoff and Arcata Bay
+- [3JCFRC](https://lookup.usegis.org/#12-3JCFRC): Lindholm Ln
+- [3JCM](https://lookup.usegis.org/#12-3JCM): Fickle Hill Rd, Jacoby Creek Rd and Robert Heights Rd
+- [3JCM-1](https://lookup.usegis.org/#12-3JCM-1): Near Fickle Hill Rd
+- [3JCW](https://lookup.usegis.org/#12-3JCW): Garden Ln, Eric Ln and Robert Heights Ln
+- [3JCWF](https://lookup.usegis.org/#12-3JCWF): S Quarry Rd
+- [3JCWR](https://lookup.usegis.org/#12-3JCWR): Jacoby Creek Rd, Graham Rd and Fairview Dr
+- [3JCWRA](https://lookup.usegis.org/#12-3JCWRA): Stephans Ln, Stevens Ln and Deer Fern Ln
+- [3KL](https://lookup.usegis.org/#12-3KL): Mountain View Rd, Tom Shaw Rd and Showers Pass Rd
+- [3KL-1](https://lookup.usegis.org/#12-3KL-1): Pacific Lambert Company Rd, Tim Mullen Rd and Barry Rd
+- [3MA-1](https://lookup.usegis.org/#12-3MA-1): Manila, near Victor Blvd and Peninsula Dr
+- [3MA-2](https://lookup.usegis.org/#12-3MA-2): Manila, near Gun Club Dr and Carlson Dr
+- [3MA-3](https://lookup.usegis.org/#12-3MA-3): Old Samoa Rd, Pacheco Rd and V St
+- [3PA-1](https://lookup.usegis.org/#12-3PA-1): Upper Bay Rd, Bay School Rd and Marilann Ct
+- [3PA-2](https://lookup.usegis.org/#12-3PA-2): Arcata, near Ernest Way and Parton Ln
+- [3PA-3](https://lookup.usegis.org/#12-3PA-3): McKinleyville and Arcata, near Wymore Rd and Miller Ln
+- [3PA-3A](https://lookup.usegis.org/#12-3PA-3A): McKinleyville, near Lanphere Rd and Mad River Slough
+- [3PA-4](https://lookup.usegis.org/#12-3PA-4): McKinleyville, near Warren Creek Rd and W End Rd
+- [3PA-5](https://lookup.usegis.org/#12-3PA-5): Mad River Slough
+- [3PA-6](https://lookup.usegis.org/#12-3PA-6): 27th St and Foster Ave
+- [3PESF](https://lookup.usegis.org/#12-3PESF): Manila, near Pedro Ln and Vance Rd
+- [4E-4F](https://lookup.usegis.org/#12-4E-4F): Eureka, near Indianola Rd and Walker Point Rd
+- [4E-4J](https://lookup.usegis.org/#12-4E-4J): Eureka, near Indianola Cutoff and Indianola Rd
+- [4E-11](https://lookup.usegis.org/#12-4E-11): Eureka, near W Washington St and Waterfront Dr
+- [4E-12](https://lookup.usegis.org/#12-4E-12): Eureka, near W 14th St and W Wabash Ave
+- [4E-13](https://lookup.usegis.org/#12-4E-13): Eureka, near W Buhne St and W Sonoma St
+- [4E-14](https://lookup.usegis.org/#12-4E-14): Eureka, near B St and Huntoon St
+- [4E-15](https://lookup.usegis.org/#12-4E-15): Eureka, near Vigo St and W Del Norte St
+- [4E-20](https://lookup.usegis.org/#12-4E-20): Eureka, near Tomlinson St and Mall Entrance
+- [4E-21](https://lookup.usegis.org/#12-4E-21): Eureka, near W Dollison St and Pine St
+- [4E-22](https://lookup.usegis.org/#12-4E-22): Eureka, near W Henderson St and W Creighton St
+- [4E-23](https://lookup.usegis.org/#12-4E-23): Eureka, near Cottage St and Fort Ave
+- [4E-24](https://lookup.usegis.org/#12-4E-24): Eureka, near Nevada St and Oregon St
+- [4E-25](https://lookup.usegis.org/#12-4E-25): Eureka, near Elizabeth St and W Everding St
+- [4E-31](https://lookup.usegis.org/#12-4E-31): Eureka, near Buhne St and Grotto St
+- [4E-32](https://lookup.usegis.org/#12-4E-32): Eureka, near Humboldt St and Sonoma St
+- [4E-33](https://lookup.usegis.org/#12-4E-33): Eureka, near Del Norte St and Huntoon St
+- [4E-34](https://lookup.usegis.org/#12-4E-34): Eureka, near Hayes St and Buhne St
+- [4E-34A](https://lookup.usegis.org/#12-4E-34A): Eureka, near J St and Carson St
+- [4E-40](https://lookup.usegis.org/#12-4E-40): Eureka, near 7th St and P St
+- [4E-41](https://lookup.usegis.org/#12-4E-41): Eureka, near Jacobs Ave and Eureka Slough
+- [4E-42](https://lookup.usegis.org/#12-4E-42): Eureka, near R St and S St
+- [4E-43](https://lookup.usegis.org/#12-4E-43): Eureka, near Eastwood Dr and O St
+- [4E-44](https://lookup.usegis.org/#12-4E-44): Eureka, near West Ave and East Ave
+- [4E-45](https://lookup.usegis.org/#12-4E-45): Eureka, near Huntoon Ln and Heather Ln
+- [4E-46](https://lookup.usegis.org/#12-4E-46): Eureka, near Buhne St and Linda Ln
+- [4E-46A](https://lookup.usegis.org/#12-4E-46A): Eureka, near Claire Ct and P St
+- [4E-49](https://lookup.usegis.org/#12-4E-49): Eureka and Manila, near McFarlan St and Dean St
+- [4E-51](https://lookup.usegis.org/#12-4E-51): Eureka, near Snug Aly and Opera Aly
+- [4E-52](https://lookup.usegis.org/#12-4E-52): Eureka, near Startare Dr and W Waterfront Dr
+- [4E-53](https://lookup.usegis.org/#12-4E-53): Eureka, near G St and Grant St
+- [4E-54](https://lookup.usegis.org/#12-4E-54): Eureka, near J St and M St
+- [4E-55](https://lookup.usegis.org/#12-4E-55): Eureka, near 8th St and 9th St
+- [4E-56](https://lookup.usegis.org/#12-4E-56): Eureka, near Wabash Ave and Viewer Aly
+- [4E-57](https://lookup.usegis.org/#12-4E-57): Eureka, near J St and 17th St
+- [4ES-3](https://lookup.usegis.org/#12-4ES-3): Myrtletown, near Hoover St and Vernon St
+- [4ES-4](https://lookup.usegis.org/#12-4ES-4): Myrtletown, near 18th St and Nedra Ave
+- [4ES-5](https://lookup.usegis.org/#12-4ES-5): Myrtletown, near Edgewood Rd and Middlefield Ln
+- [4ES-6](https://lookup.usegis.org/#12-4ES-6): Myrtletown, near Pennsylvania Ave and Glenwood St
+- [4ES-7](https://lookup.usegis.org/#12-4ES-7): Myrtletown, near Harrison Ave and Lucas St
+- [4ES-8](https://lookup.usegis.org/#12-4ES-8): Myrtletown, near Hall Ave and Viale Ave
+- [4PE](https://lookup.usegis.org/#12-4PE): Samoa and Fairhaven, near New Navy Base Rd and Vance Rd
+- [4PE-2](https://lookup.usegis.org/#12-4PE-2): Samoa Boat Ramp
+- [4PEF](https://lookup.usegis.org/#12-4PEF): New Navy Base Rd and Lincoln Rd
+- [5AS-4](https://lookup.usegis.org/#12-5AS-4): Fieldbrook
+- [5AS-5](https://lookup.usegis.org/#12-5AS-5): McKinleyville and Fieldbrook, near Essex Pond and Timmons Rd
+- [5AS-5A](https://lookup.usegis.org/#12-5AS-5A): Sunny Acres St, Timmons Rd and Stolpe Ln
+- [5AS-6](https://lookup.usegis.org/#12-5AS-6): Essex Pond, Fieldbrook Rd and Glendale Mobile Estate
+- [5AS-7](https://lookup.usegis.org/#12-5AS-7): McKinleyville, near Essex Gulch Rd and Glendale Dr
+- [5BL](https://lookup.usegis.org/#12-5BL): Korbel Dr, Maple Creek Rd and Bald Mountain Rd
+- [5BL-1](https://lookup.usegis.org/#12-5BL-1): Old Hwy 200, Liscom Hill Rd and Blue Lake Blvd
+- [5BLF](https://lookup.usegis.org/#12-5BLF): Blue Lake, near Blue Lake Blvd and Buckley Rd
+- [5BLF-1](https://lookup.usegis.org/#12-5BLF-1): Liscom Hill Rd, Laurelwood Ln and Dry Creek Ln
+- [5BLF-2](https://lookup.usegis.org/#12-5BLF-2): Near Liscom Hill Rd
+- [5BLF-3](https://lookup.usegis.org/#12-5BLF-3): Along Liscom Hill Rd and Hilltop Ln
+- [5BLFS](https://lookup.usegis.org/#12-5BLFS): Glendale Dr and Underpass
+- [5BLFS-1](https://lookup.usegis.org/#12-5BLFS-1): McAdams Ranch Rd, McAdams Rd and Walton Ln
+- [5BLS](https://lookup.usegis.org/#12-5BLS): Fieldbrook, near Sawdust Trl and Grassy Creek Rd
+- [5BM](https://lookup.usegis.org/#12-5BM): Lake Prairie, Titlow Hill Rd and High Prairie Rd
+- [5BU](https://lookup.usegis.org/#12-5BU): Big Lagoon, near Hammond Log Pond and Hammond Truck Rd
+- [5BUS](https://lookup.usegis.org/#12-5BUS): Westgate Dr, Jennings Rd and Stagecoach Rd
+- [5BUS-1](https://lookup.usegis.org/#12-5BUS-1): Big Lagoon, near Roundhouse Creek Rd and Oceanview Dr
+- [5FB](https://lookup.usegis.org/#12-5FB): Fieldbrook, near L 2000 and Old Railroad Grade Rd
+- [5FBS](https://lookup.usegis.org/#12-5FBS): Fieldbrook and McKinleyville, near Rock Pit Rd and Crockett Crossing Rd
+- [5GP](https://lookup.usegis.org/#12-5GP): Old Dolly Varden Rd, Stover Rd and Bair Rd
+- [5KT-1](https://lookup.usegis.org/#12-5KT-1): Willow Creek, near Big Lake and Friday Ridge Rd
+- [5KT-2](https://lookup.usegis.org/#12-5KT-2): Willow Creek, near Horse Linto Creek Rd and F S N 7N31
+- [5KT-3](https://lookup.usegis.org/#12-5KT-3): Willow Creek and Hoopa, near Mill Creek Trl and Mill Creek Lakes
+- [5KT-4](https://lookup.usegis.org/#12-5KT-4): Hoopa, near Big Hill Rd and Upper Mill Creek Rd
+- [5KT-5](https://lookup.usegis.org/#12-5KT-5): Hoopa, near Telescope Rd and Bair Rd
+- [5KT-6](https://lookup.usegis.org/#12-5KT-6): Hoopa, near Hundred Acre Pra Rd and Redwood Grove Rd
+- [5KT-7](https://lookup.usegis.org/#12-5KT-7): Hoopa and Weitchpec, near Bald Hills Rd and Mosquito Lake
+- [5KTF1](https://lookup.usegis.org/#12-5KTF1): Willow Creek, near Gypo Ln and South Fork Trinity River
+- [5KTF2](https://lookup.usegis.org/#12-5KTF2): Willow Creek, near Patterson Rd and Trinity River
+- [5KTF3](https://lookup.usegis.org/#12-5KTF3): Willow Creek, near Bradburn Ln and Patrica Ln
+- [5KTS3](https://lookup.usegis.org/#12-5KTS3): Perch Creek Rd, W Perla Creek Rd and Orleans School Rd
+- [5MC](https://lookup.usegis.org/#12-5MC): Snow Camp Lake, P G and E Rd and Maple Creek Rd
+- [5MCK](https://lookup.usegis.org/#12-5MCK): Ward Rd, Maple Creek Rd and Barr Rd
+- [5MK-1](https://lookup.usegis.org/#12-5MK-1): McKinleyville, near School Rd and Fischer Rd
+- [5MK-2](https://lookup.usegis.org/#12-5MK-2): McKinleyville, near Essex Ln and Turner Rd
+- [5MK-3](https://lookup.usegis.org/#12-5MK-3): McKinleyville, near Bird Ave and Ocean Dr
+- [5MK-4](https://lookup.usegis.org/#12-5MK-4): McKinleyville, near Holly Dr and Heartwood Dr
+- [5MK-4A](https://lookup.usegis.org/#12-5MK-4A): McKinleyville, near Dragonfly Dr and Sutter Rd
+- [5MK-4B](https://lookup.usegis.org/#12-5MK-4B): McKinleyville, near Blackhawk Ln and Sandpiper Ln
+- [5MK-5](https://lookup.usegis.org/#12-5MK-5): McKinleyville, near Letz Ave and Letz Ln
+- [5MK-5A](https://lookup.usegis.org/#12-5MK-5A): McKinleyville, near Little Pond St and Halfway Ave
+- [5MK-6](https://lookup.usegis.org/#12-5MK-6): McKinleyville, near E Bates Rd and Railroad Dr
+- [5MK-6A](https://lookup.usegis.org/#12-5MK-6A): McKinleyville, near Thiel Ave and McKinleyville Ave
+- [5MK-7](https://lookup.usegis.org/#12-5MK-7): McKinleyville, near Murray Rd and Babler Rd
+- [5MK-8](https://lookup.usegis.org/#12-5MK-8): McKinleyville, near Arthur Ln and Dows Prairie Rd
+- [5MK-9A](https://lookup.usegis.org/#12-5MK-9A): Fieldbrook, near Tip Top Ridge Rd and K and K Rd
+- [5MK-9B](https://lookup.usegis.org/#12-5MK-9B): Fieldbrook, along Tip Top Ridge Rd
+- [5MKS8](https://lookup.usegis.org/#12-5MKS8): McKinleyville, near Patrick Creek Dr
+- [5MKS8-1](https://lookup.usegis.org/#12-5MKS8-1): McKinleyville, near Patrick Creek Dr
+- [5MKS9](https://lookup.usegis.org/#12-5MKS9): Fieldbrook, near Old RR Grade N and St Co L 1000
+- [5OR](https://lookup.usegis.org/#12-5OR): Orick, near Davison Rd and Freshwater Lagoon
+- [5ORS](https://lookup.usegis.org/#12-5ORS): Orick, near Hufford Rd and Gunst Rd
+- [5PA-3](https://lookup.usegis.org/#12-5PA-3): McKinleyville, near Hunts Dr
+- [5PA-3A](https://lookup.usegis.org/#12-5PA-3A): McKinleyville, near Silva Rd and Reserve Rd
+- [5PAS](https://lookup.usegis.org/#12-5PAS): McKinleyville, near Clay Rd and Hunts Dr
+- [5T--1](https://lookup.usegis.org/#12-5T--1): Trinidad, near Ocean and Edwards St
+- [5TU-1](https://lookup.usegis.org/#12-5TU-1): Westhaven-Moonstone and Fieldbrook, near K and K Rd and Truck Rd
+- [5TU-2](https://lookup.usegis.org/#12-5TU-2): Westhaven-Moonstone, near Stagecoach Rd and Patricks Point Dr
+- [5TU-3](https://lookup.usegis.org/#12-5TU-3): Westhaven-Moonstone and McKinleyville, near Crannell Rd and Adams Fox Farm Rd
+- [5TU-4](https://lookup.usegis.org/#12-5TU-4): Westhaven-Moonstone, near 6th Ave and Westhaven Dr S
+
+---
+
+[All counties](index.md) · [Privacy](../privacy.md)
