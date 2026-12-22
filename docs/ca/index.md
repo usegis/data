@@ -67,8 +67,6 @@ In this table, stacked layers <img src="../icons/layer-blue.svg" alt="Layer, cur
 
 <img src="../icons/swatch-green.svg" alt="" height="12"> Attributes are streets or addresses listed with their precincts, the best data. Where there are none, the lookup places each address on the precinct map.<br><img src="../icons/swatch-blue.svg" alt="" height="12"> Current county precincts or address points.<br><img src="../icons/swatch-orange.svg" alt="" height="12"> Any older or partial data, such as a dated map, a patched map, or parcels in place of address points.
 
-👥 Population, the Census Bureau's July 2025 estimate.
-
 ---
 
 [Sources](sources.md) · [Privacy](../privacy.md)
