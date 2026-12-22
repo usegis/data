@@ -28,7 +28,8 @@ An address on a precinct line can appear twice, once for each precinct, and the 
 
 ## Making the file
 
-- **DIMS:** the Street Detail Full report (300.11) is already this file.
+- **DIMS:** the Street Detail Full report (300.11) has all eight columns, so a CSV or Excel copy of the report works as
+  it is.
 - **DFM:** the street extract (`SGMJ001`) lists every address with its precinct, plus many columns a lookup doesn't
   use. Open [usegis.org/convert](https://usegis.org/convert) and choose the extract to turn it into this file, leaving
   every other column out. It runs in the browser, so the extract stays on your own computer. With Node.js, this command
