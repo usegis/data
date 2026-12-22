@@ -1,0 +1,23 @@
+th button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+th button::after {
+  display: inline-block;
+  width: 1em;
+  margin-left: 0.25em;
+  color: #57606a;
+  content: "↕";
+  opacity: 0.5;
+}
+
+th[aria-sort="ascending"] button::after { content: "▲"; opacity: 1; }
+th[aria-sort="descending"] button::after { content: "▼"; opacity: 1; }
+
+td { white-space: nowrap; }

@@ -11,7 +11,7 @@ The icons on the [California](../ca/index.md) table, drawn as SVG files. The sha
 
 | Color | Data |
 | --- | --- |
-| <img src="swatch-green.svg" alt="" height="12"> | Addresses attributed with precincts, the best data |
+| <img src="swatch-green.svg" alt="" height="12"> | Streets or addresses listed with their precincts, the best data |
 | <img src="swatch-blue.svg" alt="" height="12"> | Current county precincts or address points |
 | <img src="swatch-orange.svg" alt="" height="12"> | Older or partial data, such as a dated map, a patched map, or parcels in place of address points |
 
