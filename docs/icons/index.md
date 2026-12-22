@@ -8,6 +8,7 @@ The icons on the [California](../ca/index.md) table, drawn as SVG files. The sha
 | <img src="download-blue.svg" alt="Download, current" height="22" align="absmiddle"> | A file posted on a county website |
 | <img src="file-blue.svg" alt="On request, current" height="22" align="absmiddle"> | Data the county sent on request |
 | <img src="file-gray.svg" alt="On request, stand-in" height="22" align="absmiddle"> | A stand-in that is not the county's own: SWDB's precinct map or Census TIGER |
+| <img src="fee.svg" alt="Fee" height="22" align="absmiddle"> | Data the county charges a fee for, so the UseGIS project doesn't use it |
 
 | Color | Data |
 | --- | --- |
