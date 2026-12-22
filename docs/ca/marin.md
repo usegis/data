@@ -1,13 +1,14 @@
 # Marin County, California
 
-Street ranges are generated for Marin County, California, to match 99.9% of public addresses to a precinct using these
+Street ranges are generated for Marin County, California, to match 100% of public addresses to a precinct using these
 sources:
 
 - **Precinct map:** Marin County's public [precinct map](https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/Subprecincts/FeatureServer/7), as of September 2026.
+- **Street guide:** a street guide from the county's Elections office, December 2026, used but not posted.
 - **Addresses:** the county's public [address points](https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/SITUS_ADDRESS_POINT/FeatureServer/0).
 - **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Marin County, California, has 262 precincts:
+Marin County, California, has 263 precincts:
 
 - [10903](https://lookup.usegis.org/#ca-21-10903): San Rafael, near Bamboo Ter and Butternut Dr
 - [10905](https://lookup.usegis.org/#ca-21-10905): San Rafael, near Surrey Ln and Forest Ln
@@ -187,6 +188,7 @@ Marin County, California, has 262 precincts:
 - [40236](https://lookup.usegis.org/#ca-21-40236): Corte Madera, near El Camino Dr and Granada Park
 - [40237](https://lookup.usegis.org/#ca-21-40237): Corte Madera, near Golden Hind Psge and Corte Madera
 - [40238](https://lookup.usegis.org/#ca-21-40238): Corte Madera and Tiburon, near Sonora Way and Prince Royal Dr
+- [40421](https://lookup.usegis.org/#ca-21-40421): Larkspur and Corte Madera, near Crown Rd and Huckleberry Trl
 - [40422](https://lookup.usegis.org/#ca-21-40422): Larkspur and Corte Madera, near Marina Vista Ave and Piedmont Rd
 - [40433](https://lookup.usegis.org/#ca-21-40433): Larkspur and Corte Madera, near Larkspur Landing Cir and Lincoln Village Cir
 - [40610](https://lookup.usegis.org/#ca-21-40610): Novato, near Michele Cir and Stasia Dr
