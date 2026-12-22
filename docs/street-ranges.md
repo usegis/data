@@ -30,11 +30,12 @@ An address on a precinct line can appear twice, once for each precinct, and the 
 
 - **DIMS:** the Street Detail Full report (300.11) is already this file.
 - **DFM:** the street extract (`SGMJ001`) lists every address with its precinct, plus many columns a lookup doesn't
-  use. The [street-ranges](https://github.com/usegis/street-ranges#converting-a-street-extract-to-ranges) converter
-  turns it into this file on your own computer, leaving every other column out:
+  use. Open [usegis.org/convert](https://usegis.org/convert) and choose the extract to turn it into this file, leaving
+  every other column out. It runs in the browser, so the extract stays on your own computer. With Node.js, this command
+  does the same:
 
   ```
-  npm run convert -- SGMJ001_StreetExtract.TXT ranges.csv
+  npx sgmj001-to-dims SGMJ001_StreetExtract.TXT
   ```
 
 - **Any other system:** a street guide or street index report with the same columns works, in any order and with
