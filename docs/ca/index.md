@@ -2,7 +2,7 @@
 
 Where each county's precincts and addresses come from, A to Z. Each county links to its page, with its sources and every precinct.
 
-| County | Population | Precinct Maps | Addresses | Street Precincts |
+| County | <span role="img" aria-label="Population" title="Population">👥</span> | Precinct Maps | Addresses | Street Precincts |
 | --- | ---: | --- | --- | --- |
 | [Alameda](alameda.md) | 1.6M | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Live | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Points |  |
 | [Alpine](alpine.md) | 1.0K | <img src="../icons/file-gray.svg" alt="On request, stand-in" height="22" align="absmiddle"> _SWDB_ | <img src="../icons/layer-orange.svg" alt="Layer, older or partial" height="22" align="absmiddle"> Parcels |  |
@@ -67,7 +67,7 @@ In this table, stacked layers <img src="../icons/layer-blue.svg" alt="Layer, cur
 
 <img src="../icons/swatch-green.svg" alt="" height="12"> Street Precincts list streets or addresses with their precincts, the best data. Where this is blank, the lookup places each address on the precinct map.<br><img src="../icons/swatch-blue.svg" alt="" height="12"> Current county precincts or address points.<br><img src="../icons/swatch-orange.svg" alt="" height="12"> Any older or partial data, such as a dated map, a patched map, or parcels in place of address points.
 
-Population is the Census Bureau's July 2025 estimate.
+👥 Population, the Census Bureau's July 2025 estimate.
 
 ---
 

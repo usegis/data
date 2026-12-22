@@ -32,7 +32,7 @@ function sortBy(column, direction) {
 headings.forEach((heading, column) => {
   const button = document.createElement("button");
   button.type = "button";
-  button.textContent = heading.textContent;
+  button.append(...heading.childNodes);
   button.addEventListener("click", () => {
     const first = column === 0 ? "ascending" : "descending";
     const other = column === 0 ? "descending" : "ascending";
