@@ -2,7 +2,7 @@
 
 Where each county's precincts and addresses come from, A to Z. Each county links to its page, with its sources and every precinct.
 
-| County | <span role="img" aria-label="Population" title="Population">👥</span> | Precinct Maps | Addresses | Street Precincts |
+| County | <span role="img" aria-label="Population" title="Population">👥</span> | Precincts | Addresses | Attributes |
 | --- | ---: | --- | --- | --- |
 | [Alameda](alameda.md) | 1.6M | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Live | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Points |  |
 | [Alpine](alpine.md) | 1.0K | <img src="../icons/file-gray.svg" alt="On request, stand-in" height="22" align="absmiddle"> _SWDB_ | <img src="../icons/layer-orange.svg" alt="Layer, older or partial" height="22" align="absmiddle"> Parcels |  |
@@ -65,7 +65,7 @@ Where each county's precincts and addresses come from, A to Z. Each county links
 
 In this table, stacked layers <img src="../icons/layer-blue.svg" alt="Layer, current" height="16" align="absmiddle"> mark a live GIS layer, which stays as current as the county keeps it. A download arrow <img src="../icons/download-blue.svg" alt="Download, current" height="16" align="absmiddle"> marks a file posted on a county website, and a cube <img src="../icons/file-blue.svg" alt="On request, current" height="16" align="absmiddle"> marks data sent on request. A cylinder <img src="../icons/file-gray.svg" alt="On request, stand-in" height="16" align="absmiddle"> marks a stand-in that is not the county's own: the state's precinct map from the [Statewide Database](https://statewidedatabase.org/) (SWDB), or the street ranges in [Census TIGER](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html). See [usegis.org/tools](https://usegis.org/tools/) for details.
 
-<img src="../icons/swatch-green.svg" alt="" height="12"> Street Precincts list streets or addresses with their precincts, the best data. Where this is blank, the lookup places each address on the precinct map.<br><img src="../icons/swatch-blue.svg" alt="" height="12"> Current county precincts or address points.<br><img src="../icons/swatch-orange.svg" alt="" height="12"> Any older or partial data, such as a dated map, a patched map, or parcels in place of address points.
+<img src="../icons/swatch-green.svg" alt="" height="12"> Attributes are streets or addresses listed with their precincts, the best data. Where this is blank, the lookup places each address on the precinct map.<br><img src="../icons/swatch-blue.svg" alt="" height="12"> Current county precincts or address points.<br><img src="../icons/swatch-orange.svg" alt="" height="12"> Any older or partial data, such as a dated map, a patched map, or parcels in place of address points.
 
 👥 Population, the Census Bureau's July 2025 estimate.
 
