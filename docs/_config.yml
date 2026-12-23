@@ -1,3 +1,6 @@
 title: UseGIS data
+# Without these, a GitHub build that loses its network guesses the address and every page loses its styling.
+url: https://usegis.org
+baseurl: /data
 # A page is served without .html (ca/fresno), and its .md links are written the same way; index pages stay ca/.
 permalink: /:title
