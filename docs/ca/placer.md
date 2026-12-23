@@ -1,13 +1,14 @@
 # Placer County, California
 
-Street ranges are generated for Placer County, California, to match 99.9% of public addresses to a precinct using these
+Street ranges are generated for Placer County, California, to match 100% of public addresses to a precinct using these
 sources:
 
 - **Precinct map:** a precinct map from the county's Elections office, September 2026, used but not posted.
 - **Addresses:** the county's public [address points](https://services3.arcgis.com/KkgpUIloCxkczPwY/arcgis/rest/services/Placer_County_Address_Points/FeatureServer/0).
+- **Street guide:** a street guide from the county's Elections office, December 2026, used but not posted.
 - **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Placer County, California, has 881 precincts:
+Placer County, California, has 880 precincts:
 
 - [131101](https://lookup.usegis.org/#ca-31-131101): Browning St, Lowell St and Locust Rd
 - [131102](https://lookup.usegis.org/#ca-31-131102): Colburn St, El Verano Rd and El Modena Ave
@@ -370,6 +371,7 @@ Placer County, California, has 881 precincts:
 - [356023](https://lookup.usegis.org/#ca-31-356023): Rocklin, near Pebble Creek Dr and Gold Cir
 - [356024](https://lookup.usegis.org/#ca-31-356024): Rocklin, near Ford Rd and Stoney Rd
 - [356025](https://lookup.usegis.org/#ca-31-356025): Rocklin, along Midas Ave
+- [356026](https://lookup.usegis.org/#ca-31-356026): Rocklin, near Sunset Blvd
 - [356027](https://lookup.usegis.org/#ca-31-356027): Rocklin, near Midas Ave and Whitney Blvd
 - [356028](https://lookup.usegis.org/#ca-31-356028): Rocklin, near Antelope Way and Baltic Cir
 - [356029](https://lookup.usegis.org/#ca-31-356029): Rocklin and Loomis, near Fenway Cir and Lakebreeze Dr
@@ -555,8 +557,7 @@ Placer County, California, has 881 precincts:
 - [457397](https://lookup.usegis.org/#ca-31-457397): Roseville, near Central Park Dr and Five Star Blvd
 - [457398](https://lookup.usegis.org/#ca-31-457398): Roseville, near Taylor Rd and N Sunrise Ave
 - [457399](https://lookup.usegis.org/#ca-31-457399): Roseville, near Carradale Dr and Halverson Way
-- [511528](https://lookup.usegis.org/#ca-31-511528): Lake Clementine, Old Auburn Foresthill Rd and North Fork Lake
-- [511530](https://lookup.usegis.org/#ca-31-511530): Lake Clementine and North Fork Lake
+- [511528](https://lookup.usegis.org/#ca-31-511528): Lake Clementine, North Fork Lake and Old Auburn Foresthill Rd
 - [511531](https://lookup.usegis.org/#ca-31-511531): Wild Oak Ln
 - [511541](https://lookup.usegis.org/#ca-31-511541): Lake Theodore, Pepper Ranch Rd and Cerro Vista Dr
 - [511551](https://lookup.usegis.org/#ca-31-511551): Applegate Rd, Boole Rd and Red Feather Cir
@@ -689,7 +690,6 @@ Placer County, California, has 881 precincts:
 - [551362](https://lookup.usegis.org/#ca-31-551362): Krag Ln, Wise Rd and Country Ln
 - [551363](https://lookup.usegis.org/#ca-31-551363): Near Wise Rd
 - [551364](https://lookup.usegis.org/#ca-31-551364): Baxter Grade Rd
-- [551365](https://lookup.usegis.org/#ca-31-551365): Along Fawn Hill Ln
 - [551366](https://lookup.usegis.org/#ca-31-551366): Along Ayres Holmes Rd
 - [551367](https://lookup.usegis.org/#ca-31-551367): Ayres Holmes Rd
 - [551368](https://lookup.usegis.org/#ca-31-551368): Along Ayres Holmes Rd
