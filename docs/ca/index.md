@@ -5,7 +5,7 @@ Where each county's precincts and addresses come from, A to Z. Each county links
 | County | <span role="img" aria-label="Population" title="Population">👥</span> | Precincts | Addresses | Attributes |
 | --- | ---: | --- | --- | --- |
 | [Alameda](alameda.md) | 1.6M | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Live | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Points |  |
-| [Alpine](alpine.md) | 1.0K | <img src="../icons/file-gray.svg" alt="On request, stand-in" height="22" align="absmiddle"> _SWDB_ | <img src="../icons/layer-orange.svg" alt="Layer, older or partial" height="22" align="absmiddle"> Parcels |  |
+| [Alpine](alpine.md) | 1.0K | <img src="../icons/layer-orange.svg" alt="Layer, older or partial" height="22" align="absmiddle"> Patched | <img src="../icons/layer-orange.svg" alt="Layer, older or partial" height="22" align="absmiddle"> Parcels |  |
 | [Amador](amador.md) | 42K | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Live | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Points |  |
 | [Butte](butte.md) | 209K | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Live | <img src="../icons/layer-orange.svg" alt="Layer, older or partial" height="22" align="absmiddle"> Points 2024 |  |
 | [Calaveras](calaveras.md) | 47K | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Live | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Points |  |
