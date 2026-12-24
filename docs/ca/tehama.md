@@ -82,4 +82,4 @@ Tehama County, California, has 69 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

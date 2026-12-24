@@ -73,4 +73,4 @@ Colusa County, California, has 60 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

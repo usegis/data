@@ -86,7 +86,7 @@ Here, `addresses.csv` has the columns `number`, `street`, `zip` and `precinct`, 
 `precinct-lookup`'s `normalizeStreet()` writes it (`OAK CT`, not `Oak Court`), so it matches what people type.
 
 A county's election system can write its street ranges out directly, in the format described in
-[Street ranges from an election system](https://usegis.org/data/street-ranges), and
+[Street ranges](https://usegis.org/tools/ranges), and
 [usegis.org/convert](https://usegis.org/convert) makes that file from a DFM street extract (`SGMJ001`).
 
 Counties that don't publish their addresses this way are built from their precinct maps, their address points and

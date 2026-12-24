@@ -1003,4 +1003,4 @@ Contra Costa County, California, has 991 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

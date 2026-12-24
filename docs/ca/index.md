@@ -69,4 +69,4 @@ In this table, stacked layers <img src="../icons/layer-blue.svg" alt="Layer, cur
 
 ---
 
-[Sources](sources.md) · [Privacy](../privacy.md)
+[Home](../index.md) · [Sources](sources.md)

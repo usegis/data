@@ -4,4 +4,4 @@
 
 ---
 
-[Home](../index.md) · [Privacy](../privacy.md)
+[Home](../index.md)

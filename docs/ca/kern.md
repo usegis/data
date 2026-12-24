@@ -1844,4 +1844,4 @@ Kern County, California, has 1,827 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

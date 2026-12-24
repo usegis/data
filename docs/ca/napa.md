@@ -224,4 +224,4 @@ Napa County, California, has 211 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

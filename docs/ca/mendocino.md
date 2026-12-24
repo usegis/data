@@ -430,4 +430,4 @@ Mendocino County, California, has 417 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

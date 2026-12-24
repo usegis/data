@@ -1802,4 +1802,4 @@ Alameda County, California, has 1,790 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

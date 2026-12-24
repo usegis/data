@@ -36,4 +36,4 @@ Modoc County, California, has 23 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

@@ -1262,4 +1262,4 @@ Ventura County, California, has 1,250 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

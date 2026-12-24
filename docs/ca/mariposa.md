@@ -38,4 +38,4 @@ Mariposa County, California, has 26 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

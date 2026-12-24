@@ -38,4 +38,4 @@ Calaveras County, California, has 25 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

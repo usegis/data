@@ -68,4 +68,4 @@ Lassen County, California, has 57 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

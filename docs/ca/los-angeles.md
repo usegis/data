@@ -32505,4 +32505,4 @@ Los Angeles County, California, has 32,493 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

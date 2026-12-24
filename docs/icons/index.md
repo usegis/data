@@ -19,4 +19,4 @@ The icons on the [California](../ca/index.md) table, drawn as SVG files. The sha
 
 ---
 
-[Home](../index.md) · [Privacy](../privacy.md)
+[Home](../index.md)

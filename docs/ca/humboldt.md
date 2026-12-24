@@ -350,4 +350,4 @@ Humboldt County, California, has 336 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

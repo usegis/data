@@ -416,4 +416,4 @@ Washoe County, Nevada, has 393 precincts with addresses, each linked to the look
 
 ---
 
-[Nevada](index.md) · [Privacy](../privacy.md)
+[Nevada](index.md)

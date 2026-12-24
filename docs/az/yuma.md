@@ -65,4 +65,4 @@ Yuma County, Arizona, has 44 precincts with addresses, each linked to the lookup
 
 ---
 
-[Arizona](index.md) · [Privacy](../privacy.md)
+[Arizona](index.md)

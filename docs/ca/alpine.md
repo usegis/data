@@ -19,4 +19,4 @@ Alpine County, California, has 5 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

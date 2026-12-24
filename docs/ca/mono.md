@@ -24,4 +24,4 @@ Mono County, California, has 12 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

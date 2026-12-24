@@ -34,7 +34,7 @@ for dir in $(find docs -type d ! -path 'docs/_*' | sort); do
     echo
     echo "---"
     echo
-    echo "[Home](${up}index.md) · [Privacy](${up}privacy.md)"
+    echo "[Home](${up}index.md)"
   } > "$dir/index.md"
   echo "Wrote $dir/index.md"
 done

@@ -734,4 +734,4 @@ Santa Barbara County, California, has 722 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

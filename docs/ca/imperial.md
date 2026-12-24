@@ -302,4 +302,4 @@ Imperial County, California, has 290 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

@@ -2080,4 +2080,4 @@ Tulare County, California, has 2,067 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

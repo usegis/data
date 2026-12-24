@@ -94,4 +94,4 @@ Lake County, California, has 81 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)

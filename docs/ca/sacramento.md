@@ -1480,4 +1480,4 @@ Sacramento County, California, has 1,468 precincts:
 
 ---
 
-[All counties](index.md) · [Privacy](../privacy.md)
+[All counties](index.md)
