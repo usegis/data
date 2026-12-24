@@ -1,6 +1,6 @@
 # Marin County, California
 
-Street ranges are generated for Marin County, California, to match 100% of public addresses to a precinct using these
+Street ranges are generated for Marin County, California, to match 99.99% of public addresses to a precinct using these
 sources:
 
 - **Precinct shapes:** Marin County's public [precinct map](https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/Subprecincts/FeatureServer/7), as of September 2026.

@@ -1,6 +1,6 @@
 # Napa County, California
 
-Street ranges are generated for Napa County, California, to match 100% of public addresses to a precinct using these
+Street ranges are generated for Napa County, California, to match 99.99% of public addresses to a precinct using these
 sources:
 
 - **Precinct shapes:** Napa County's public [precinct map](https://gis.napacounty.gov/arcgis/rest/services/Hosted/Precincts_2022/FeatureServer/8), as of December 2026.

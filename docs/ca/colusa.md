@@ -1,6 +1,6 @@
 # Colusa County, California
 
-Street ranges are generated for Colusa County, California, to match 100% of public addresses to a precinct using these
+Street ranges are generated for Colusa County, California, to match 99.97% of public addresses to a precinct using these
 sources:
 
 - **Precinct shapes:** from the county's Clerk office, December 2022.

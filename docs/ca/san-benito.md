@@ -1,6 +1,6 @@
 # San Benito County, California
 
-Street ranges are generated for San Benito County, California, to match 99.9% of public addresses to a precinct using
+Street ranges are generated for San Benito County, California, to match 99.99% of public addresses to a precinct using
 these sources:
 
 - **Precinct shapes:** San Benito County's public [precinct map](https://services2.arcgis.com/NjMFCzThTMQy3AJa/arcgis/rest/services/San_Benito_County_Base_Precincts_2026/FeatureServer/2), as of June 2026.
