@@ -8,7 +8,7 @@ sources:
 - **Addresses:** the county's public [address points](https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Addresses_Public/FeatureServer/0).
 - **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Napa County, California, has 212 precincts:
+Napa County, California, has 211 precincts:
 
 - [1013410](https://lookup.usegis.org/#ca-28-1013410): S Terrace Dr
 - [1013440](https://lookup.usegis.org/#ca-28-1013440): Mallard Ct, Capitola Dr and Terrace Dr
@@ -121,7 +121,6 @@ Napa County, California, has 212 precincts:
 - [3040771](https://lookup.usegis.org/#ca-28-3040771): Angwin and Deer Park, near Lake Ellen and Howell Mountain Rd
 - [3050770](https://lookup.usegis.org/#ca-28-3050770): Harness Dr, Stagecoach Canyon Rd and Lariat Dr
 - [3050771](https://lookup.usegis.org/#ca-28-3050771): Pope Valley Rd, Pope Canyon Rd and Aetna Springs Rd
-- [3050772](https://lookup.usegis.org/#ca-28-3050772): Near Harness Dr
 - [3111660](https://lookup.usegis.org/#ca-28-3111660): Napa, near Meadowlark Dr and Rockwood Ave
 - [3111661](https://lookup.usegis.org/#ca-28-3111661): Napa, near Moffitt Dr and Sandalwood St
 - [3111662](https://lookup.usegis.org/#ca-28-3111662): Napa, near Solomon Ave and Dillon Dr
