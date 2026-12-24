@@ -4,7 +4,7 @@ Street ranges are generated for Butte County, California, to match 99.9% of publ
 sources:
 
 - **Precinct shapes:** Butte County's public [precinct map](https://services.arcgis.com/3t3QfTXFRFX44zo8/arcgis/rest/services/Election_Precincts_BCD/FeatureServer/0), as of November 2026.
-- **Address points:** the county's public [address points](https://gisportal.buttecounty.net/arcgis/rest/services/Addresses_with_Supervisor/FeatureServer/0).
+- **Address points:** the county's public [address points](https://gisportal.buttecounty.net/arcgis/rest/services/Addresses/FeatureServer/1), as of December 2026.
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Butte County, California, has 355 precincts:
