@@ -1,6 +1,6 @@
 # Kern County, California
 
-Street ranges are generated for Kern County, California, to put about 96% of addresses in the right precinct, an
+Street ranges are generated for Kern County, California, to put about 98% of addresses in the right precinct, an
 estimate, using these sources:
 
 - **Precinct shapes:** Kern County's public [precinct map](https://services5.arcgis.com/Y8jwjGUWbRjuqpG5/arcgis/rest/services/Precinct_Boundaries_gdb/FeatureServer/0), as of December 2026.
