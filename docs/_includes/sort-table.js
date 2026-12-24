@@ -1,5 +1,5 @@
-// Click a heading to sort the page's table: names A to Z, population largest first, icons by color, best first,
-// then blanks, then fees.
+// Click a heading to sort the page's table: names A to Z, population largest first, icons by color, best first, and
+// newest first within a color, then blanks, then fees.
 const COLORS = ["green", "blue", "orange", "gray"];
 const UNITS = { K: 1e3, M: 1e6 };
 
@@ -15,16 +15,27 @@ function quality(cell) {
   return COLORS.length - COLORS.findIndex((color) => icon.src.endsWith(`-${color}.svg`));
 }
 
+// 9/26 and Parcels 2010 have a date; a row without one, such as Live, is current.
+function date(cell) {
+  const [, month = 0, year] = cell.textContent.match(/(?:(\d+)\/|\b20)(\d\d)\s*$/) ?? [];
+  return year ? Number(year) * 12 + Number(month) : Infinity;
+}
+
+function compare(a, b, column) {
+  if (column === 1) return population(a) - population(b);
+  const [first, second] = [date(a), date(b)];
+  return quality(a) - quality(b) || (first === second ? 0 : first - second);
+}
+
 const table = document.querySelector("table");
 const headings = [...table.tHead.rows[0].cells];
 const body = table.tBodies[0];
 const counties = [...body.rows];
 
 function sortBy(column, direction) {
-  const value = column === 1 ? population : quality;
   const sign = direction === "ascending" ? 1 : -1;
   const sorted = [...counties];
-  if (column > 0) sorted.sort((a, b) => sign * (value(a.cells[column]) - value(b.cells[column])));
+  if (column > 0) sorted.sort((a, b) => sign * compare(a.cells[column], b.cells[column], column));
   else if (direction === "descending") sorted.reverse();
   body.append(...sorted);
   headings.forEach((heading) => heading.removeAttribute("aria-sort"));
