@@ -4,8 +4,8 @@ Street ranges are generated for Colusa County, California, to match 100% of publ
 sources:
 
 - **Precinct shapes:** from the county's Clerk office, December 2022.
-- **Parcels:** the county's public [parcels with site addresses](https://services5.arcgis.com/RHVBVx0fVmUtvfJV/arcgis/rest/services/Colusa_County_Tax_Parcels/FeatureServer/0).
-- **Attributed extract:** from the county's Clerk office, December 2026.
+- **Address parcels:** the county's public [parcels with site addresses](https://services5.arcgis.com/RHVBVx0fVmUtvfJV/arcgis/rest/services/Colusa_County_Tax_Parcels/FeatureServer/0).
+- **Attributed data:** from the county's Clerk office, December 2026.
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Colusa County, California, has 60 precincts:

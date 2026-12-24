@@ -4,7 +4,7 @@ Street ranges are generated for Glenn County, California, to match 99.9% of publ
 sources:
 
 - **Precinct shapes:** Glenn County's public [precinct map](https://services3.arcgis.com/GUHJKBhKMcD5JjTe/arcgis/rest/services/Precincts_2_19_26/FeatureServer/0), as of February 2026.
-- **Parcels:** the county's public [parcels with site addresses](https://services3.arcgis.com/GUHJKBhKMcD5JjTe/arcgis/rest/services/Zoning_Finder/FeatureServer/0).
+- **Address parcels:** the county's public [parcels with site addresses](https://services3.arcgis.com/GUHJKBhKMcD5JjTe/arcgis/rest/services/Zoning_Finder/FeatureServer/0).
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Glenn County, California, has 112 precincts:

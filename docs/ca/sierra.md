@@ -5,7 +5,7 @@ sources:
 
 - **Precinct shapes:** from the county's Clerk-Recorder office, January 2022.
 - **Address points:** from the county's Planning office, November 2026.
-- **Parcels:** from the county, January 2022.
+- **Address parcels:** from the county, January 2022.
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Sierra County, California, has 19 precincts:

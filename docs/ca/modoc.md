@@ -5,7 +5,7 @@ sources:
 
 - **Precinct shapes:** Modoc County's public [precinct map](https://services6.arcgis.com/MIuDOWgDqUpHjCEg/arcgis/rest/services/Voting_Precincts___10_14_25_WFL1/FeatureServer/13), as of October 2025.
 - **Address points:** from the county's Assessor's Office, November 2026.
-- **Parcels:** from the county's Assessor's Office, June 2010.
+- **Address parcels:** from the county's Assessor's Office, June 2010.
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Modoc County, California, has 23 precincts:

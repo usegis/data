@@ -5,7 +5,7 @@ sources:
 
 - **Precinct shapes:** from the county's Elections office, September 2026.
 - **Address points:** the county's public [address points](https://services3.arcgis.com/KkgpUIloCxkczPwY/arcgis/rest/services/Placer_County_Address_Points/FeatureServer/0).
-- **Attributed extract:** from the county's Elections office, December 2026.
+- **Attributed data:** from the county's Elections office, December 2026.
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Placer County, California, has 880 precincts:

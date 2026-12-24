@@ -4,7 +4,7 @@ Street ranges are generated for Tuolumne County, California, to match 99.8% of p
 these sources:
 
 - **Precinct shapes:** Tuolumne County's public [precinct map](https://www.tuolumnecounty.ca.gov/DocumentCenter/View/3080), as of September 2022.
-- **Parcels:** the county's public [parcels with site addresses](https://services3.arcgis.com/afQpMaliVrwHS7Ud/arcgis/rest/services/Parcels_WithSiteAddress/FeatureServer/2).
+- **Address parcels:** the county's public [parcels with site addresses](https://services3.arcgis.com/afQpMaliVrwHS7Ud/arcgis/rest/services/Parcels_WithSiteAddress/FeatureServer/2).
 - **Road ranges:** the county's public [road map](https://services3.arcgis.com/afQpMaliVrwHS7Ud/arcgis/rest/services/Road_Operational_Status_and_Closures_2023_VIEW/FeatureServer/1).
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 

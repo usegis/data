@@ -4,7 +4,7 @@ Street ranges are generated for Lake County, California, to match 99.9% of publi
 sources:
 
 - **Precinct shapes:** Lake County's public [precinct map](https://gis.lakecountyca.gov/server/rest/services/Districts/Districts/MapServer/1) (2025, names only; numbers from Elections).
-- **Parcels:** the county's public [parcels with site addresses](https://gis.lakecountyca.gov/server/rest/services/Parcels/MapServer/0).
+- **Address parcels:** the county's public [parcels with site addresses](https://gis.lakecountyca.gov/server/rest/services/Parcels/MapServer/0).
 - **Road ranges:** the county's public [road map](https://gis.lakecountyca.gov/server/rest/services/Elections/Roads/MapServer/1).
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 

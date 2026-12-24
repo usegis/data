@@ -5,7 +5,7 @@ these sources:
 
 - **Precinct shapes:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c093/mprec_093_p26_v01.geojson.zip).
 - **Precinct shapes:** the county's public [precinct map](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/ElectionPrecincts2022/FeatureServer/108) (June 2022, patched with SWDB's pieces).
-- **Attributed extract:** from the county's Registrar office, December 2026.
+- **Attributed data:** from the county's Registrar office, December 2026.
 - **Address points:** the county's public [address points](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Siskiyou_County_Public_Address_Points/FeatureServer/0).
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
