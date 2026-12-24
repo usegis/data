@@ -5,7 +5,8 @@ for legal purposes.
 
 SOURCES
 
-Precinct map is a June 2026 snapshot from the Statewide Database. Address file
-is a 2025 snapshot of parcels published by Alpine County. Road centerlines are a
-live layer published by Alpine County, last edited January 2026. Streets with no
-address on record use Census TIGER address ranges.
+Precinct map is drawn from the Census blocks listed for each district in the
+Alpine County Code, as adopted in 2021. Address file is a 2025 snapshot of
+parcels published by Alpine County. Road centerlines are a live layer published
+by Alpine County, last edited January 2026. Streets with no address on record
+use Census TIGER address ranges.
