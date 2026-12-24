@@ -1,6 +1,6 @@
 # Siskiyou County, California
 
-Street ranges are generated for Siskiyou County, California, to match 99.81% of public addresses to a precinct using
+Street ranges are generated for Siskiyou County, California, to match 99.84% of public addresses to a precinct using
 these sources:
 
 - **Precinct shapes:** Siskiyou County's public [precinct map](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/ElectionPrecincts2022/FeatureServer/108), as of December 2026.
