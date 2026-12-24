@@ -3,11 +3,11 @@
 Street ranges are generated for Los Angeles County, California, to match 99.9% of public addresses to a precinct using
 these sources:
 
-- **Precinct map:** Los Angeles County's public [precinct map](https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services/Registrar_Recorder_Precincts/FeatureServer/0), as of September 2026.
+- **Precinct map:** Los Angeles County's public [precinct map](https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services/Registrar_Recorder_Precincts/FeatureServer/0), as of December 2026.
 - **Addresses:** the county's public [address points](https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services/eGIS_Addressing_ADDRESS_POINTSv2/FeatureServer/0).
 - **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Los Angeles County, California, has 32,473 precincts:
+Los Angeles County, California, has 32,493 precincts:
 
 - [50001B](https://lookup.usegis.org/#ca-19-50001B): E Carson Mesa Rd, Richter Ln and Carrollton Ct
 - [50001C](https://lookup.usegis.org/#ca-19-50001C): Vincent View Rd, W Carson Mesa Rd and Harbea-Carson Mesa Rd
@@ -62,8 +62,8 @@ Los Angeles County, California, has 32,473 precincts:
 - [50063A](https://lookup.usegis.org/#ca-19-50063A): Acton, near Sand Creek Dr and Acton Canyon Rd
 - [50063B](https://lookup.usegis.org/#ca-19-50063B): Acton, near Desert Rd and Cresta Trl
 - [70001A](https://lookup.usegis.org/#ca-19-70001A): Fremantle Ln, Newcastle Ln and Mureau Rd
-- [70001B](https://lookup.usegis.org/#ca-19-70001B): Old Scandia Ln, Schumacher Rd and Ventura Blvd
 - [70001C](https://lookup.usegis.org/#ca-19-70001C): Crummer Canyon Rd, Colette Way and Newcastle Ln
+- [70001D](https://lookup.usegis.org/#ca-19-70001D): Mureau Rd
 - [70002A](https://lookup.usegis.org/#ca-19-70002A): Marks Rd, Davids Rd and Kays Ln
 - [70003A](https://lookup.usegis.org/#ca-19-70003A): Hi Point Rd, Lake Vista Dr and Laguna Circle Dr
 - [70003B](https://lookup.usegis.org/#ca-19-70003B): Mesa Peak Mtwy
@@ -2521,6 +2521,7 @@ Los Angeles County, California, has 32,473 precincts:
 - [1000023A](https://lookup.usegis.org/#ca-19-1000023A): Calabasas, near Park Belmonte and Park Andorra
 - [1000024A](https://lookup.usegis.org/#ca-19-1000024A): Calabasas, near Park Capri and Park Granada
 - [1000024B](https://lookup.usegis.org/#ca-19-1000024B): Calabasas, near Calabasas Rd and Park Sorrento
+- [1000025A](https://lookup.usegis.org/#ca-19-1000025A): Old Scandia Ln, Schumacher Rd and Ventura Blvd
 - [1000028A](https://lookup.usegis.org/#ca-19-1000028A): Calabasas, near Federalist Rd and Ticonderoga Rd
 - [1000028C](https://lookup.usegis.org/#ca-19-1000028C): Calabasas, near Schuylkill Dr and Brandywine Dr
 - [1000028F](https://lookup.usegis.org/#ca-19-1000028F): Calabasas, near Declaration Ave and America Way
@@ -2956,9 +2957,9 @@ Los Angeles County, California, has 32,473 precincts:
 - [1040018B](https://lookup.usegis.org/#ca-19-1040018B): Val Verde, near Trevyelon St and Lexington Dr
 - [1040019A](https://lookup.usegis.org/#ca-19-1040019A): Castaic, near Cherry Dr and Tobiah Pl
 - [1040019B](https://lookup.usegis.org/#ca-19-1040019B): Countryside Ln, Riverdale Pl and Brookside Ct
+- [1040020A](https://lookup.usegis.org/#ca-19-1040020A): Castaic, near Fantastic Ln
 - [1040020B](https://lookup.usegis.org/#ca-19-1040020B): Castaic, near Castaic Rd and Violin Canyon Rd
 - [1040020C](https://lookup.usegis.org/#ca-19-1040020C): Castaic, along Ridge Route Rd
-- [1040020D](https://lookup.usegis.org/#ca-19-1040020D): Castaic, near Fantastic Ln
 - [1040020E](https://lookup.usegis.org/#ca-19-1040020E): Castaic, near Violin Canyon Rd
 - [1040021D](https://lookup.usegis.org/#ca-19-1040021D): Castaic, near N Red Oak Ct
 - [1040022A](https://lookup.usegis.org/#ca-19-1040022A): Along I- 5 and Golden State Fwy
@@ -6240,7 +6241,7 @@ Los Angeles County, California, has 32,473 precincts:
 - [2550005C](https://lookup.usegis.org/#ca-19-2550005C): Glendale, near Dunsmore Ave and Paraiso Way
 - [2550005D](https://lookup.usegis.org/#ca-19-2550005D): Glendale, near Willalee Ave and Fairesta St
 - [2550006A](https://lookup.usegis.org/#ca-19-2550006A): Glendale and Los Angeles, near El Moreno St and Los Olivos Ln
-- [2550006E](https://lookup.usegis.org/#ca-19-2550006E): Glendale, near Boston Ave and Los Amigos St
+- [2550006E](https://lookup.usegis.org/#ca-19-2550006E): Glendale, near Boston Ave and El Caminito St
 - [2550007A](https://lookup.usegis.org/#ca-19-2550007A): Glendale, near Lirio Ln and Abella St
 - [2550007C](https://lookup.usegis.org/#ca-19-2550007C): Glendale and Los Angeles, near Lowell Ave and Anderson Ave
 - [2550007D](https://lookup.usegis.org/#ca-19-2550007D): Glendale, near Boston Ave and 1st Ave
@@ -6294,7 +6295,7 @@ Los Angeles County, California, has 32,473 precincts:
 - [2550021A](https://lookup.usegis.org/#ca-19-2550021A): Glendale, near Oak Circle Dr and Roselawn Ave
 - [2550021B](https://lookup.usegis.org/#ca-19-2550021B): Glendale, near Urquidez Ave and Mildine Dr
 - [2550021C](https://lookup.usegis.org/#ca-19-2550021C): Glendale, near Malafia Dr and Shirlyjean St
-- [2550022A](https://lookup.usegis.org/#ca-19-2550022A): Glendale, near Ocean View Blvd and Rosemary Ave
+- [2550022A](https://lookup.usegis.org/#ca-19-2550022A): Glendale, near Rosemary Ave and Ocean View Blvd
 - [2550022B](https://lookup.usegis.org/#ca-19-2550022B): Glendale, near Buena Vista Ave and Sunview Dr
 - [2550022C](https://lookup.usegis.org/#ca-19-2550022C): Glendale, near Sunview Dr and Broadview Dr
 - [2550022D](https://lookup.usegis.org/#ca-19-2550022D): Glendale, near Buena Vista Ave and Triangle Pl
@@ -7738,6 +7739,7 @@ Los Angeles County, California, has 32,473 precincts:
 - [2780002A](https://lookup.usegis.org/#ca-19-2780002A): Hidden Hills, near Jim Bridger Rd and Jed Smith Rd
 - [2780002B](https://lookup.usegis.org/#ca-19-2780002B): Hidden Hills, near Eldorado Meadow Rd and Clear Valley Rd
 - [2780002C](https://lookup.usegis.org/#ca-19-2780002C): Hidden Hills, near Round Meadow Rd and Jed Smith Rd
+- [2780004A](https://lookup.usegis.org/#ca-19-2780004A): Near Ventura Blvd
 - [2850001A](https://lookup.usegis.org/#ca-19-2850001A): Huntington Park, near Riverside Ave
 - [2850001B](https://lookup.usegis.org/#ca-19-2850001B): Huntington Park, near Riverside Ave and E 61st St
 - [2850001C](https://lookup.usegis.org/#ca-19-2850001C): Huntington Park, near Corona Ave and Riverside Ave
@@ -8308,9 +8310,12 @@ Los Angeles County, California, has 32,473 precincts:
 - [3150004A](https://lookup.usegis.org/#ca-19-3150004A): La CaÃ±ada Flintridge, near Donna Marie Ln and El Vago
 - [3150004B](https://lookup.usegis.org/#ca-19-3150004B): La CaÃ±ada Flintridge, near Vista Miguel Dr and Vista del Valle Rd
 - [3150004G](https://lookup.usegis.org/#ca-19-3150004G): La CaÃ±ada Flintridge, near Journeys End Dr and El Vago St
+- [3150005A](https://lookup.usegis.org/#ca-19-3150005A): La CaÃ±ada Flintridge
+- [3150005B](https://lookup.usegis.org/#ca-19-3150005B): Briggs Ave and Foothill Blvd
 - [3150006A](https://lookup.usegis.org/#ca-19-3150006A): La CaÃ±ada Flintridge, near Revlon Dr and Burgoyne Ln
 - [3150006B](https://lookup.usegis.org/#ca-19-3150006B): La CaÃ±ada Flintridge, near San Juan Way and Crown Ave
 - [3150006C](https://lookup.usegis.org/#ca-19-3150006C): Alminar Ave and Crown Ave
+- [3150007A](https://lookup.usegis.org/#ca-19-3150007A): Rosebank Dr
 - [3150008A](https://lookup.usegis.org/#ca-19-3150008A): La CaÃ±ada Flintridge, near Vista Lejana Ln and Harter Ln
 - [3150008D](https://lookup.usegis.org/#ca-19-3150008D): La CaÃ±ada Flintridge, near Summit Crest Dr and Bay Tree Rd
 - [3150008E](https://lookup.usegis.org/#ca-19-3150008E): La CaÃ±ada Flintridge, near Haskell St and Lavender Ln
@@ -8384,10 +8389,24 @@ Los Angeles County, California, has 32,473 precincts:
 - [3150037A](https://lookup.usegis.org/#ca-19-3150037A): La CaÃ±ada Flintridge, near El Camino Corto St and Torcida Dr
 - [3150037B](https://lookup.usegis.org/#ca-19-3150037B): La CaÃ±ada Flintridge, near Hillard Ave and La Granada Way
 - [3150037C](https://lookup.usegis.org/#ca-19-3150037C): La CaÃ±ada Flintridge, near Palm Terrace Ct and Palm Dr
-- [3150038A](https://lookup.usegis.org/#ca-19-3150038A): La CaÃ±ada Flintridge, near Lyans Dr and Orchard Ln
+- [3150038A](https://lookup.usegis.org/#ca-19-3150038A): La CaÃ±ada Flintridge, near Orchard Ln and Lyans Dr
 - [3150038B](https://lookup.usegis.org/#ca-19-3150038B): La CaÃ±ada Flintridge, near Palm Dr
-- [3150038C](https://lookup.usegis.org/#ca-19-3150038C): La CaÃ±ada Flintridge, near Lombardy Dr and Tondolea Ln
+- [3150038C](https://lookup.usegis.org/#ca-19-3150038C): La CaÃ±ada Flintridge, near Lombardy Dr and Lone Pine Ln
 - [3150038D](https://lookup.usegis.org/#ca-19-3150038D): La CaÃ±ada Flintridge, near Alcorn Dr and Rancho Canada Rd
+- [3150040A](https://lookup.usegis.org/#ca-19-3150040A): La CaÃ±ada Flintridge, near Sunnybank Dr and Escalante Dr
+- [3150040B](https://lookup.usegis.org/#ca-19-3150040B): La CaÃ±ada Flintridge
+- [3150040C](https://lookup.usegis.org/#ca-19-3150040C): La CaÃ±ada Flintridge, near Colmena St
+- [3150040D](https://lookup.usegis.org/#ca-19-3150040D): La CaÃ±ada Flintridge, near San Gorgonio Rd and Ocean View Blvd
+- [3150040E](https://lookup.usegis.org/#ca-19-3150040E): La CaÃ±ada Flintridge, near Ocean View Blvd and Richey Dr
+- [3150040F](https://lookup.usegis.org/#ca-19-3150040F): Along Castle Rd and Cross St
+- [3150041A](https://lookup.usegis.org/#ca-19-3150041A): La CaÃ±ada Flintridge, near Ocean View Blvd and Bristow Dr
+- [3150041B](https://lookup.usegis.org/#ca-19-3150041B): La CaÃ±ada Flintridge, near Rock Castle Rd and Fairhurst Dr
+- [3150060A](https://lookup.usegis.org/#ca-19-3150060A): La CaÃ±ada Flintridge, near Patagonia Dr and Lyans Dr
+- [3150060B](https://lookup.usegis.org/#ca-19-3150060B): La CaÃ±ada Flintridge, near Foothill Blvd and Young Dr
+- [3150060C](https://lookup.usegis.org/#ca-19-3150060C): La CaÃ±ada Flintridge, near Leir Dr and Conle Way
+- [3150060D](https://lookup.usegis.org/#ca-19-3150060D): La CaÃ±ada Flintridge, near La Canada Crest Dr and La Canada Plaza Rd
+- [3150060G](https://lookup.usegis.org/#ca-19-3150060G): La CaÃ±ada Flintridge
+- [3150060H](https://lookup.usegis.org/#ca-19-3150060H): La CaÃ±ada Flintridge, near Rockland Pl and Castle Ln
 - [3150064A](https://lookup.usegis.org/#ca-19-3150064A): La CaÃ±ada Flintridge, near Wasatch Dr and Rancho Canada Rd
 - [3150064C](https://lookup.usegis.org/#ca-19-3150064C): La CaÃ±ada Flintridge, near La Barranca Rd and La Granada Way
 - [3150064D](https://lookup.usegis.org/#ca-19-3150064D): La CaÃ±ada Flintridge, near La Granada Way and Parkdale Pl
@@ -8428,7 +8447,7 @@ Los Angeles County, California, has 32,473 precincts:
 - [3200008A](https://lookup.usegis.org/#ca-19-3200008A): La Crescenta-Montrose, near Briggs Ave and El Moreno St
 - [3200008B](https://lookup.usegis.org/#ca-19-3200008B): La Crescenta-Montrose, near Laughlin Ave and Orange Ave
 - [3200008E](https://lookup.usegis.org/#ca-19-3200008E): La Crescenta-Montrose
-- [3200008F](https://lookup.usegis.org/#ca-19-3200008F): La Crescenta-Montrose, near Laughlin Ave and Los Amigos St
+- [3200008F](https://lookup.usegis.org/#ca-19-3200008F): La Crescenta-Montrose, near Laughlin Ave and Kemper Ave
 - [3200008G](https://lookup.usegis.org/#ca-19-3200008G): La Crescenta-Montrose, near Caracas St and Orange Cove Ave
 - [3200009A](https://lookup.usegis.org/#ca-19-3200009A): La Crescenta-Montrose, near Frances St and Harmony Pl
 - [3200009B](https://lookup.usegis.org/#ca-19-3200009B): La Crescenta-Montrose, near Upper Ter and Rockdell St
@@ -12726,7 +12745,7 @@ Los Angeles County, California, has 32,473 precincts:
 - [4500092B](https://lookup.usegis.org/#ca-19-4500092B): Monterey Park, near Avalanche Way and Schoolside Ave
 - [4610001A](https://lookup.usegis.org/#ca-19-4610001A): La Crescenta-Montrose, near Young Dr and Barton Ln
 - [4610001B](https://lookup.usegis.org/#ca-19-4610001B): La Crescenta-Montrose, near Waltonia Dr and Crescent Ave
-- [4610001C](https://lookup.usegis.org/#ca-19-4610001C): La Crescenta-Montrose, near Luana Ln and Barton Ln
+- [4610001C](https://lookup.usegis.org/#ca-19-4610001C): La Crescenta-Montrose, near Luana Ln and Collins Ln
 - [4610001D](https://lookup.usegis.org/#ca-19-4610001D): La Crescenta-Montrose, near Ocean View Blvd and Luana Ln
 - [4610017A](https://lookup.usegis.org/#ca-19-4610017A): La Crescenta-Montrose, near Carol Park Pl and Evelyn St
 - [4610017B](https://lookup.usegis.org/#ca-19-4610017B): La Crescenta-Montrose, near Caldero Ln and Barton Ln
@@ -14557,7 +14576,7 @@ Los Angeles County, California, has 32,473 precincts:
 - [5230034A](https://lookup.usegis.org/#ca-19-5230034A): Pico Rivera, near Passons Blvd and Danbridge St
 - [5230034B](https://lookup.usegis.org/#ca-19-5230034B): Pico Rivera, near Canford St and Nan St
 - [5230034C](https://lookup.usegis.org/#ca-19-5230034C): Pico Rivera, near Passons Blvd
-- [5230034D](https://lookup.usegis.org/#ca-19-5230034D): Pico Rivera, near Danbridge St and Lindsey Ave
+- [5230034D](https://lookup.usegis.org/#ca-19-5230034D): Pico Rivera, near Rex Rd and Danbridge St
 - [5230034E](https://lookup.usegis.org/#ca-19-5230034E): Pico Rivera, near Bequette Ave and Canford St
 - [5230034F](https://lookup.usegis.org/#ca-19-5230034F): Canford St and Nan St
 - [5230035A](https://lookup.usegis.org/#ca-19-5230035A): Pico Rivera, near Kilgarry Ave and Lemoran Ave
@@ -16659,9 +16678,9 @@ Los Angeles County, California, has 32,473 precincts:
 - [6220040B](https://lookup.usegis.org/#ca-19-6220040B): Santa Clarita, near Kerry Robin Dr and Markel Dr
 - [6220040C](https://lookup.usegis.org/#ca-19-6220040C): Santa Clarita, near La Glorita Cir and Markel Dr
 - [6220040D](https://lookup.usegis.org/#ca-19-6220040D): Santa Clarita, near Hawkbryn Ave and Lisa Kelton Pl
+- [6220040E](https://lookup.usegis.org/#ca-19-6220040E): Santa Clarita, near Hawkbryn Ave and Wabuska St
 - [6220040G](https://lookup.usegis.org/#ca-19-6220040G): Along Wabuska St
 - [6220040H](https://lookup.usegis.org/#ca-19-6220040H): Stevenson Ranch, near Hawkbryn Ave
-- [6220040J](https://lookup.usegis.org/#ca-19-6220040J): Santa Clarita, near Hawkbryn Ave and Wabuska St
 - [6220041A](https://lookup.usegis.org/#ca-19-6220041A): Wheeler Rd, Powell Dr and Evans Ave
 - [6220041B](https://lookup.usegis.org/#ca-19-6220041B): Santa Clarita, near Highspring Ave and Peachland Ave
 - [6220041C](https://lookup.usegis.org/#ca-19-6220041C): Santa Clarita, along Peachland Ave and Lyons Ave
@@ -16882,7 +16901,7 @@ Los Angeles County, California, has 32,473 precincts:
 - [6220090D](https://lookup.usegis.org/#ca-19-6220090D): Santa Clarita, near Cachuma Ln and Gwenalda Ln
 - [6220090E](https://lookup.usegis.org/#ca-19-6220090E): Santa Clarita, near Circle-G Dr and Circle G Dr
 - [6220090F](https://lookup.usegis.org/#ca-19-6220090F): Along Live Oak Springs Canyon Rd
-- [6220090G](https://lookup.usegis.org/#ca-19-6220090G): Santa Clarita, near Live Oak Springs Canyon Rd
+- [6220090G](https://lookup.usegis.org/#ca-19-6220090G): Eaglehelm Dr
 - [6220090H](https://lookup.usegis.org/#ca-19-6220090H): Santa Clarita, near Live Oak Springs Canyon Rd
 - [6220090J](https://lookup.usegis.org/#ca-19-6220090J): Trail Ridge Rd
 - [6220090K](https://lookup.usegis.org/#ca-19-6220090K): Santa Clarita, near Sand Canyon Rd
@@ -16890,6 +16909,7 @@ Los Angeles County, California, has 32,473 precincts:
 - [6220090M](https://lookup.usegis.org/#ca-19-6220090M): Santa Clarita, near Sand Canyon Rd
 - [6220090N](https://lookup.usegis.org/#ca-19-6220090N): Santa Clarita, near Sand Canyon Rd
 - [6220090P](https://lookup.usegis.org/#ca-19-6220090P): Along Clearlake Dr
+- [6220090R](https://lookup.usegis.org/#ca-19-6220090R): Along Circle-G Dr and Circle G Dr
 - [6220091A](https://lookup.usegis.org/#ca-19-6220091A): Santa Clarita, near Tannahill Ave and Triumph Ave
 - [6220091B](https://lookup.usegis.org/#ca-19-6220091B): Santa Clarita, near Ravenhill Rd and Pineview Rd
 - [6220091C](https://lookup.usegis.org/#ca-19-6220091C): Santa Clarita, near Warm Springs Dr and Sand Canyon Rd
@@ -16923,7 +16943,7 @@ Los Angeles County, California, has 32,473 precincts:
 - [6220101L](https://lookup.usegis.org/#ca-19-6220101L): Santa Clarita, near Haskell Vista Ln
 - [6220101R](https://lookup.usegis.org/#ca-19-6220101R): Santa Clarita, near Greencrest Dr and Oakbridge Ln
 - [6220101X](https://lookup.usegis.org/#ca-19-6220101X): Cross Mtwy
-- [6220101Y](https://lookup.usegis.org/#ca-19-6220101Y): Santa Clarita, near Cross St and Cross Mtwy
+- [6220101Y](https://lookup.usegis.org/#ca-19-6220101Y): Santa Clarita, near Cross Mtwy and Cross St
 - [6220102A](https://lookup.usegis.org/#ca-19-6220102A): Santa Clarita, near Galeton Rd and Lost Springs Rd
 - [6220102C](https://lookup.usegis.org/#ca-19-6220102C): Magic Mountain Ln
 - [6220102D](https://lookup.usegis.org/#ca-19-6220102D): Along Hatridge Ln
