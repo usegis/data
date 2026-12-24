@@ -1,22 +1,22 @@
 # Napa County, California
 
-Street ranges are generated for Napa County, California, to match 99.9% of public addresses to a precinct using these
+Street ranges are generated for Napa County, California, to match 100% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** Napa County's public [precinct map](https://gis.napacounty.gov/arcgis/rest/services/Hosted/Precincts_2022/FeatureServer/8), as of November 2026.
+- **Precinct map:** Napa County's public [precinct map](https://gis.napacounty.gov/arcgis/rest/services/Hosted/Precincts_2022/FeatureServer/8), as of December 2026.
+- **Street guide:** a street guide from the county's Election Division office, December 2026, used but not posted.
 - **Addresses:** the county's public [address points](https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Addresses_Public/FeatureServer/0).
 - **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Napa County, California, has 213 precincts:
+Napa County, California, has 212 precincts:
 
 - [1013410](https://lookup.usegis.org/#ca-28-1013410): S Terrace Dr
 - [1013440](https://lookup.usegis.org/#ca-28-1013440): Mallard Ct, Capitola Dr and Terrace Dr
 - [1014110](https://lookup.usegis.org/#ca-28-1014110): Duhig Rd, Las Amigas Rd and Los Carneros Ave
-- [1014111](https://lookup.usegis.org/#ca-28-1014111): Napa, near Foster Rd and Grandview Dr
+- [1014111](https://lookup.usegis.org/#ca-28-1014111): Napa, near Foster Rd and Golden Gate Dr
 - [1014112](https://lookup.usegis.org/#ca-28-1014112): Old Sonoma Rd
 - [1014113](https://lookup.usegis.org/#ca-28-1014113): Highway 37, Milton Rd and Skaggs Island Rd
 - [1014140](https://lookup.usegis.org/#ca-28-1014140): Cuttings Wharf Rd, Stanly Crossroad and Milton Rd
-- [1014141](https://lookup.usegis.org/#ca-28-1014141): Golden Gate Dr and Napa River
 - [1017110](https://lookup.usegis.org/#ca-28-1017110): Congress Valley Rd and Old Sonoma Rd
 - [1017111](https://lookup.usegis.org/#ca-28-1017111): Old Sonoma Rd
 - [1017112](https://lookup.usegis.org/#ca-28-1017112): Sunrise Dr
@@ -83,7 +83,6 @@ Napa County, California, has 213 precincts:
 - [2117553](https://lookup.usegis.org/#ca-28-2117553): Napa, near Dover St and Norfolk St
 - [2117554](https://lookup.usegis.org/#ca-28-2117554): Napa, near Maher St and Briarwood St
 - [2117750](https://lookup.usegis.org/#ca-28-2117750): Napa, near Flagstone Dr and Allegheny Dr
-- [2117770](https://lookup.usegis.org/#ca-28-2117770): Napa
 - [2216220](https://lookup.usegis.org/#ca-28-2216220): Napa, near Waverly St and Euclid Ave
 - [2216221](https://lookup.usegis.org/#ca-28-2216221): Napa, near Coffield Ave and W Lincoln Ave
 - [2216550](https://lookup.usegis.org/#ca-28-2216550): Napa, near Linda Vista Ave and W Pueblo Ave
@@ -122,6 +121,7 @@ Napa County, California, has 213 precincts:
 - [3040771](https://lookup.usegis.org/#ca-28-3040771): Angwin and Deer Park, near Lake Ellen and Howell Mountain Rd
 - [3050770](https://lookup.usegis.org/#ca-28-3050770): Harness Dr, Stagecoach Canyon Rd and Lariat Dr
 - [3050771](https://lookup.usegis.org/#ca-28-3050771): Pope Valley Rd, Pope Canyon Rd and Aetna Springs Rd
+- [3050772](https://lookup.usegis.org/#ca-28-3050772): Near Harness Dr
 - [3111660](https://lookup.usegis.org/#ca-28-3111660): Napa, near Meadowlark Dr and Rockwood Ave
 - [3111661](https://lookup.usegis.org/#ca-28-3111661): Napa, near Moffitt Dr and Sandalwood St
 - [3111662](https://lookup.usegis.org/#ca-28-3111662): Napa, near Solomon Ave and Dillon Dr
