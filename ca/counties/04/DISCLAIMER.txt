@@ -9,5 +9,5 @@ before making decisions based on this information.
 SOURCES
 
 Precinct map is a live layer published by Butte County, last edited November
-2026. Address file is a 2024 snapshot published by Butte County. Streets with no
+2026. Address file is a live layer published by Butte County. Streets with no
 address on record use Census TIGER address ranges.
