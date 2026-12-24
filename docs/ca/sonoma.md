@@ -1,13 +1,14 @@
 # Sonoma County, California
 
-Street ranges are generated for Sonoma County, California, to match 99.9% of public addresses to a precinct using these
+Street ranges are generated for Sonoma County, California, to match 99.99% of public addresses to a precinct using these
 sources:
 
 - **Precinct shapes:** Sonoma County's public [precinct map](https://socogis.sonomacounty.ca.gov/map/rest/services/rovpublic/Precincts/FeatureServer/0).
 - **Address points:** the county's public [address points](https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Addresses_Public/MapServer/0).
+- **Attributed data:** from the county's Registrar of Voters office, December 2026.
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Sonoma County, California, has 1,416 precincts:
+Sonoma County, California, has 1,431 precincts:
 
 - [100001](https://lookup.usegis.org/#ca-49-100001): Deer Trail Ct, Twin Pillar Way and Deer Trail Rd
 - [100002](https://lookup.usegis.org/#ca-49-100002): Along Jaylee Dr
@@ -62,6 +63,7 @@ Sonoma County, California, has 1,416 precincts:
 - [100054](https://lookup.usegis.org/#ca-49-100054): Glen Ellen, near O'Donnell Ln and Carmel Ave
 - [100055](https://lookup.usegis.org/#ca-49-100055): Glen Ellen, near Hill Rd and Chauvet Rd
 - [100056](https://lookup.usegis.org/#ca-49-100056): Eldridge, near Sonoma Glen Cir and Thomas St
+- [100057](https://lookup.usegis.org/#ca-49-100057): Burbank Dr
 - [100058](https://lookup.usegis.org/#ca-49-100058): Saddle Rd
 - [100059](https://lookup.usegis.org/#ca-49-100059): Glen Ellen, near Lakeside Rd and Lake Idel
 - [100060](https://lookup.usegis.org/#ca-49-100060): Arroyada Rd, Mound Ave and Dunbar Rd
@@ -108,6 +110,7 @@ Sonoma County, California, has 1,416 precincts:
 - [100104](https://lookup.usegis.org/#ca-49-100104): Harris Rd, Archer Rd and Arnold Dr
 - [100105](https://lookup.usegis.org/#ca-49-100105): Franz Valley School Rd, Ellis Rd and Chandler Rd
 - [100106](https://lookup.usegis.org/#ca-49-100106): Schoonover Rd and Mountain Home Ranch Rd
+- [100107](https://lookup.usegis.org/#ca-49-100107): Along Mark West Springs Rd
 - [100108](https://lookup.usegis.org/#ca-49-100108): Fetters Hot Springs-Agua Caliente and Boyes Hot Springs, near Highlands Blvd and Mountain Ave
 - [100109](https://lookup.usegis.org/#ca-49-100109): Fetters Hot Springs-Agua Caliente and Boyes Hot Springs, near Vista Dr and Vailetti Dr
 - [100110](https://lookup.usegis.org/#ca-49-100110): Fetters Hot Springs-Agua Caliente, near Keaton Ave and Richards Blvd
@@ -178,6 +181,7 @@ Sonoma County, California, has 1,416 precincts:
 - [100180](https://lookup.usegis.org/#ca-49-100180): Near Warm Springs Rd
 - [100181](https://lookup.usegis.org/#ca-49-100181): Fetters Hot Springs-Agua Caliente, near Cedar Ave and Casabella
 - [100183](https://lookup.usegis.org/#ca-49-100183): Gehricke Rd, Hale Rd and Holsworth Rd
+- [100184](https://lookup.usegis.org/#ca-49-100184): Along Cavedale Rd
 - [100185](https://lookup.usegis.org/#ca-49-100185): Roberts Ranch Rd, Pepperwood Dr and Acacia Way
 - [100186](https://lookup.usegis.org/#ca-49-100186): Redwood Hill Rd, Heights Rd and Mark West Springs Rd
 - [100187](https://lookup.usegis.org/#ca-49-100187): Fetters Hot Springs-Agua Caliente, near Hemlock Ave and Hillside Ave
@@ -248,6 +252,7 @@ Sonoma County, California, has 1,416 precincts:
 - [100252](https://lookup.usegis.org/#ca-49-100252): Near Sonoma Mountain Rd
 - [100253](https://lookup.usegis.org/#ca-49-100253): Along Viewcrest Dr
 - [100254](https://lookup.usegis.org/#ca-49-100254): Aberdeen St, Aberdeen Ave and Venado Ct
+- [100256](https://lookup.usegis.org/#ca-49-100256): Near Orr Ranch Rd
 - [100258](https://lookup.usegis.org/#ca-49-100258): Pepperwood Ln, Eagle Ridge Rd and Fawn Ln
 - [100259](https://lookup.usegis.org/#ca-49-100259): Orr Ranch Rd, Summit View Ranch Rd and Crystal Lake Ranch Rd
 - [100260](https://lookup.usegis.org/#ca-49-100260): Lichau Rd, Round Oak Rd and Soldiers Rd
@@ -506,14 +511,17 @@ Sonoma County, California, has 1,416 precincts:
 - [200115](https://lookup.usegis.org/#ca-49-200115): Along Old Redwood Hwy N and Ely Rd
 - [200116](https://lookup.usegis.org/#ca-49-200116): Petaluma, near Corona Rd and Fujita Rd
 - [200117](https://lookup.usegis.org/#ca-49-200117): Ely Rd S, S Ely Rd and Browns Ln
+- [200118](https://lookup.usegis.org/#ca-49-200118): Near Buckeye Rd
 - [200119](https://lookup.usegis.org/#ca-49-200119): Stevenson Rd and Sonoma Mountain Rd
 - [200120](https://lookup.usegis.org/#ca-49-200120): Sonoma Mountain Rd and Lynch Creek
 - [200121](https://lookup.usegis.org/#ca-49-200121): Roblar Rd and Steinbeck Rd
 - [200122](https://lookup.usegis.org/#ca-49-200122): Smith Ln
 - [200123](https://lookup.usegis.org/#ca-49-200123): Woodworth Rd, Bartleson Rd and Llano Rd
-- [200125](https://lookup.usegis.org/#ca-49-200125): Gilchrist Rd, Woodworth Rd and Highway 116
+- [200124](https://lookup.usegis.org/#ca-49-200124): Woodworth Rd
+- [200125](https://lookup.usegis.org/#ca-49-200125): Gilchrist Rd, Highway 116 and Woodworth Rd
 - [200126](https://lookup.usegis.org/#ca-49-200126): Nahmens Rd and Stony Glen Ln
 - [200127](https://lookup.usegis.org/#ca-49-200127): Martinoni Rd, Smith Rd and Carmody Rd
+- [200128](https://lookup.usegis.org/#ca-49-200128): Near Valley Ford Rd
 - [200129](https://lookup.usegis.org/#ca-49-200129): Bloomfield, near Burnside Rd
 - [200130](https://lookup.usegis.org/#ca-49-200130): Rebecca Dr
 - [200131](https://lookup.usegis.org/#ca-49-200131): Eastside Ave, Herrerias Way and Casa Grande Rd
@@ -871,6 +879,7 @@ Sonoma County, California, has 1,416 precincts:
 - [400103](https://lookup.usegis.org/#ca-49-400103): Mill Creek Rd, Mill Creek Ln and Wallace Creek Rd
 - [400104](https://lookup.usegis.org/#ca-49-400104): Palmer Creek Rd and Ridge Rd
 - [400105](https://lookup.usegis.org/#ca-49-400105): Sweetwater Springs Rd and Russian River
+- [400106](https://lookup.usegis.org/#ca-49-400106): Warm Springs Ranch
 - [400108](https://lookup.usegis.org/#ca-49-400108): Brack Rd, Chemise Rd and Big Ridge Rd
 - [400109](https://lookup.usegis.org/#ca-49-400109): Wine Creek Rd, Peck Rd and Koch Rd
 - [400110](https://lookup.usegis.org/#ca-49-400110): Sweetwater Springs Rd and Vacherie Way
@@ -988,6 +997,7 @@ Sonoma County, California, has 1,416 precincts:
 - [410038](https://lookup.usegis.org/#ca-49-410038): Santa Rosa, near Zieber Rd
 - [410039](https://lookup.usegis.org/#ca-49-410039): Santa Rosa, near Woodland Shadows Pl and Happy Valley Ct
 - [410040](https://lookup.usegis.org/#ca-49-410040): Along Fountaingrove Pkwy
+- [410041](https://lookup.usegis.org/#ca-49-410041): Santa Rosa
 - [410042](https://lookup.usegis.org/#ca-49-410042): Santa Rosa, near Loretta Way and Clare St
 - [410043](https://lookup.usegis.org/#ca-49-410043): Santa Rosa, near Bicentennial Way
 - [410044](https://lookup.usegis.org/#ca-49-410044): Santa Rosa, near Butte Dr and Modoc Dr
@@ -1183,6 +1193,7 @@ Sonoma County, California, has 1,416 precincts:
 - [500112](https://lookup.usegis.org/#ca-49-500112): Redwood Glade, Redwood Dr and Crescent Ave
 - [500113](https://lookup.usegis.org/#ca-49-500113): Guerneville, near Duncan Rd
 - [500114](https://lookup.usegis.org/#ca-49-500114): Upper Terrace Rd, Cnopius Rd and Old Monte Rio Rd
+- [500115](https://lookup.usegis.org/#ca-49-500115): Near Upper Terrace Rd
 - [500116](https://lookup.usegis.org/#ca-49-500116): Along Old Monte Rio Rd
 - [500119](https://lookup.usegis.org/#ca-49-500119): Saint Dorothy Ave, Lakeside Ave and Redwood Ave
 - [500120](https://lookup.usegis.org/#ca-49-500120): Near Green Valley Rd
@@ -1201,6 +1212,7 @@ Sonoma County, California, has 1,416 precincts:
 - [500133](https://lookup.usegis.org/#ca-49-500133): Jenner, near Muniz Ranch Rd and Willig Dr
 - [500134](https://lookup.usegis.org/#ca-49-500134): Willow Creek Rd
 - [500135](https://lookup.usegis.org/#ca-49-500135): Muniz Ranch Rd
+- [500136](https://lookup.usegis.org/#ca-49-500136): Near River Rd
 - [500137](https://lookup.usegis.org/#ca-49-500137): Bodega Bay and Salmon Creek, near Doran Beach Rd and Bay Flat Rd
 - [500138](https://lookup.usegis.org/#ca-49-500138): Bodega Bay and Salmon Creek, near Coleman Valley Rd and Bay Hill Rd
 - [500139](https://lookup.usegis.org/#ca-49-500139): Bodega Bay, near Estero Ln and Bodega Bay
@@ -1269,8 +1281,10 @@ Sonoma County, California, has 1,416 precincts:
 - [500205](https://lookup.usegis.org/#ca-49-500205): Near Green Valley Rd
 - [500206](https://lookup.usegis.org/#ca-49-500206): Forestville, near Giusti Rd and Mirabel Rd
 - [500207](https://lookup.usegis.org/#ca-49-500207): Forestville, near Martinelli Rd and Denno Ln
+- [500208](https://lookup.usegis.org/#ca-49-500208): Near Stoetz Ln
 - [500209](https://lookup.usegis.org/#ca-49-500209): Forestville, near Argonne Way and Champs de Elysees
 - [500210](https://lookup.usegis.org/#ca-49-500210): Mark West Creek, Spring Dr and Grape Ave
+- [500211](https://lookup.usegis.org/#ca-49-500211): Forestville, near River Rd
 - [500212](https://lookup.usegis.org/#ca-49-500212): Guerneville, near Wright Dr and Riverlands Rd
 - [500213](https://lookup.usegis.org/#ca-49-500213): Guerneville, near Center Way and Guernewood Rd
 - [500214](https://lookup.usegis.org/#ca-49-500214): Guerneville, near Northern Ave and Eastern Ave
@@ -1297,10 +1311,12 @@ Sonoma County, California, has 1,416 precincts:
 - [500237](https://lookup.usegis.org/#ca-49-500237): Guerneville, near Hidden Valley Rd and Old Monte Rio Rd
 - [500238](https://lookup.usegis.org/#ca-49-500238): Along Summerhome Park Rd
 - [500239](https://lookup.usegis.org/#ca-49-500239): Guerneville, near Gabes Rock Rd and Watson Rd
+- [500240](https://lookup.usegis.org/#ca-49-500240): Along Sweetwater Springs Rd
 - [500241](https://lookup.usegis.org/#ca-49-500241): Guerneville, near Pool Ridge Rd and Armstrong Woods Rd
 - [500242](https://lookup.usegis.org/#ca-49-500242): Sweetwater Springs Rd
 - [500243](https://lookup.usegis.org/#ca-49-500243): Sweetwater Springs Rd
 - [500244](https://lookup.usegis.org/#ca-49-500244): Guerneville, near Cutten Dr and Valley Ln
+- [500245](https://lookup.usegis.org/#ca-49-500245): Fire Rd
 - [500247](https://lookup.usegis.org/#ca-49-500247): Guerneville, near Woodland Dr and Palo Alto Dr
 - [500248](https://lookup.usegis.org/#ca-49-500248): Guerneville, near Guerneville School
 - [500249](https://lookup.usegis.org/#ca-49-500249): Guerneville, near Sweetwater Springs Rd
@@ -1413,7 +1429,6 @@ Sonoma County, California, has 1,416 precincts:
 - [510035](https://lookup.usegis.org/#ca-49-510035): Santa Rosa, near Countryside Cir and Saddleback Ct
 - [510036](https://lookup.usegis.org/#ca-49-510036): Santa Rosa, near Surrey Dr and Westbrook Dr
 - [510037](https://lookup.usegis.org/#ca-49-510037): Santa Rosa, near Countryside Dr and Preakness Ct
-- [510038](https://lookup.usegis.org/#ca-49-510038): Santa Rosa
 - [570001](https://lookup.usegis.org/#ca-49-570001): Sebastopol, near Eileen Dr and Hansen Ln
 - [570002](https://lookup.usegis.org/#ca-49-570002): Sebastopol, near Morris St and Laguna Park Way
 - [570003](https://lookup.usegis.org/#ca-49-570003): Sebastopol, near Hill Dr and Covert Ln
@@ -1424,6 +1439,7 @@ Sonoma County, California, has 1,416 precincts:
 - [570008](https://lookup.usegis.org/#ca-49-570008): Sebastopol, near W Hills Cir and Ragle Rd S
 - [570009](https://lookup.usegis.org/#ca-49-570009): Sebastopol, near High St and Jewell Ave
 - [570010](https://lookup.usegis.org/#ca-49-570010): Sebastopol, near Beattie Ln
+- [570011](https://lookup.usegis.org/#ca-49-570011): Sebastopol
 - [9999999](https://lookup.usegis.org/#ca-49-9999999): Santa Rosa and Windsor, near Lake Islanjo and S Burma Trl
 
 ---
