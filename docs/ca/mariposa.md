@@ -3,9 +3,9 @@
 Street ranges are generated for Mariposa County, California, to match 99.9% of public addresses to a precinct using
 these sources:
 
-- **Precinct map:** Mariposa County's public [precinct map](https://services2.arcgis.com/wEula7SYiezXcdRv/arcgis/rest/services/Voting_Precincts_2021_public_view/FeatureServer/15), as of September 2025.
-- **Addresses:** the county's public [address points](https://services2.arcgis.com/wEula7SYiezXcdRv/arcgis/rest/services/Mariposa_County_Current_Site_Addresses_and_Entrance_Points_view/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** Mariposa County's public [precinct map](https://services2.arcgis.com/wEula7SYiezXcdRv/arcgis/rest/services/Voting_Precincts_2021_public_view/FeatureServer/15), as of September 2025.
+- **Address points:** the county's public [address points](https://services2.arcgis.com/wEula7SYiezXcdRv/arcgis/rest/services/Mariposa_County_Current_Site_Addresses_and_Entrance_Points_view/FeatureServer/0).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Mariposa County, California, has 26 precincts:
 

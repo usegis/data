@@ -3,9 +3,9 @@
 Street ranges are generated for Alameda County, California, to match 99.9% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** Alameda County's public [precinct map](https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Voter_Precincts/FeatureServer/0), as of October 2026.
-- **Addresses:** the county's public [address points](https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Address_Points/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** Alameda County's public [precinct map](https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Voter_Precincts/FeatureServer/0), as of October 2026.
+- **Address points:** the county's public [address points](https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/ArcGIS/rest/services/Address_Points/FeatureServer/0).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Alameda County, California, has 1,790 precincts:
 

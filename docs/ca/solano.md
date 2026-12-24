@@ -3,9 +3,9 @@
 Street ranges are generated for Solano County, California, to match 99.9% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** Solano County's public [precinct map](https://services8.arcgis.com/yZMpWjUY470LlO5I/arcgis/rest/services/current_election_precincts/FeatureServer/0), as of October 2026.
-- **Addresses:** the county's public [address points](https://services2.arcgis.com/SCn6czzcqKAFwdGU/arcgis/rest/services/Address_Points/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** Solano County's public [precinct map](https://services8.arcgis.com/yZMpWjUY470LlO5I/arcgis/rest/services/current_election_precincts/FeatureServer/0), as of October 2026.
+- **Address points:** the county's public [address points](https://services2.arcgis.com/SCn6czzcqKAFwdGU/arcgis/rest/services/Address_Points/FeatureServer/0).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Solano County, California, has 681 precincts:
 

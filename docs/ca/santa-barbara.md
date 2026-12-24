@@ -3,9 +3,9 @@
 Street ranges are generated for Santa Barbara County, California, to match 99.9% of public addresses to a precinct using
 these sources:
 
-- **Precinct map:** Santa Barbara County's public [precinct map](https://www.countyofsb.org/acr-elections-maps), as of October 2026 (Box folder).
-- **Addresses:** the county's public [address points](https://services.arcgis.com/KkJhFbLnXVqahKz2/arcgis/rest/services/Address_Points/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** Santa Barbara County's public [precinct map](https://www.countyofsb.org/acr-elections-maps), as of October 2026 (Box folder).
+- **Address points:** the county's public [address points](https://services.arcgis.com/KkJhFbLnXVqahKz2/arcgis/rest/services/Address_Points/FeatureServer/0).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Santa Barbara County, California, has 722 precincts:
 

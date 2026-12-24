@@ -3,10 +3,10 @@
 Street ranges are generated for El Dorado County, California, to match 100% of public addresses to a precinct using
 these sources:
 
-- **Precinct map:** El Dorado County's public [precinct map](https://services.arcgis.com/UHg8l1wC48WQyDSO/arcgis/rest/services/Precincts/FeatureServer/0), as of August 2026.
-- **Street guide:** a street guide from the county's Precinct Planning office, November 2026, used but not posted.
+- **Precinct shapes:** El Dorado County's public [precinct map](https://services.arcgis.com/UHg8l1wC48WQyDSO/arcgis/rest/services/Precincts/FeatureServer/0), as of August 2026.
 - **Parcels:** the county's public [parcels with site addresses](https://services.arcgis.com/UHg8l1wC48WQyDSO/arcgis/rest/services/Parcels/FeatureServer/1) (filling in).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Attributed extract:** from the county's Precinct Planning office, November 2026.
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 El Dorado County, California, has 450 precincts:
 

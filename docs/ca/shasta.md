@@ -3,9 +3,9 @@
 Street ranges are generated for Shasta County, California, to match 99.9% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** Shasta County's public [precinct map](https://gis.shastacounty.gov/arcgis/rest/services/Internet/November_2026_General_Election/FeatureServer/8).
-- **Addresses:** the county's public [address points](https://gis.shastacounty.gov/arcgis/rest/services/OpenData/Address_Points/FeatureServer/1).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** Shasta County's public [precinct map](https://gis.shastacounty.gov/arcgis/rest/services/Internet/November_2026_General_Election/FeatureServer/8).
+- **Address points:** the county's public [address points](https://gis.shastacounty.gov/arcgis/rest/services/OpenData/Address_Points/FeatureServer/1).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Shasta County, California, has 276 precincts:
 

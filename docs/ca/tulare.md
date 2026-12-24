@@ -3,10 +3,10 @@
 Street ranges are generated for Tulare County, California, to match 100% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** a precinct map from the county, October 2026, used but not posted.
-- **Addresses:** the county's public [address points](https://services2.arcgis.com/bYBANhmQGwSSLC0l/ArcGIS/rest/services/SiteStructureAddressPoints/FeatureServer/0).
-- **Street guide:** a street guide from the county's Registrar of Voters office, December 2026, used but not posted.
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** from the county, October 2026.
+- **Address points:** the county's public [address points](https://services2.arcgis.com/bYBANhmQGwSSLC0l/ArcGIS/rest/services/SiteStructureAddressPoints/FeatureServer/0).
+- **Attributed extract:** from the county's Registrar of Voters office, December 2026.
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Tulare County, California, has 2,067 precincts:
 

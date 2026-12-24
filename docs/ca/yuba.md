@@ -3,11 +3,11 @@
 Street ranges are generated for Yuba County, California, to match 99.9% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** Yuba County's public [precinct map](https://services5.arcgis.com/THtdW72WxYCCmIVL/arcgis/rest/services/ConsolidatedVotingPrecinct_082026/FeatureServer/0) (consolidated precincts only).
-- **Precinct map:** the county's public [precinct map](https://gis.yuba.org/arcgis/rest/services/Public_MapService_MIL1/MapServer) (not current).
-- **Addresses:** the county's public [address points](https://gis.yuba.org/arcgis/rest/services/Addressing/Addressing_public/FeatureServer/0).
-- **Precinct map:** a precinct map from the county, August 2026, used but not posted.
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** Yuba County's public [precinct map](https://services5.arcgis.com/THtdW72WxYCCmIVL/arcgis/rest/services/ConsolidatedVotingPrecinct_082026/FeatureServer/0) (consolidated precincts only).
+- **Precinct shapes:** the county's public [precinct map](https://gis.yuba.org/arcgis/rest/services/Public_MapService_MIL1/MapServer) (not current).
+- **Address points:** the county's public [address points](https://gis.yuba.org/arcgis/rest/services/Addressing/Addressing_public/FeatureServer/0).
+- **Precinct shapes:** from the county, August 2026.
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Yuba County, California, has 77 precincts:
 

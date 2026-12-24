@@ -3,11 +3,11 @@
 Street ranges are generated for Siskiyou County, California, to match 99.81% of public addresses to a precinct using
 these sources:
 
-- **Precinct map:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c093/mprec_093_p26_v01.geojson.zip).
-- **Precinct map:** the county's public [precinct map](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/ElectionPrecincts2022/FeatureServer/108) (June 2022, patched with SWDB's pieces).
-- **Street guide:** a street guide from the county's Registrar office, December 2026, used but not posted.
-- **Addresses:** the county's public [address points](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Siskiyou_County_Public_Address_Points/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c093/mprec_093_p26_v01.geojson.zip).
+- **Precinct shapes:** the county's public [precinct map](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/ElectionPrecincts2022/FeatureServer/108) (June 2022, patched with SWDB's pieces).
+- **Attributed extract:** from the county's Registrar office, December 2026.
+- **Address points:** the county's public [address points](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Siskiyou_County_Public_Address_Points/FeatureServer/0).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Siskiyou County, California, has 85 precincts:
 

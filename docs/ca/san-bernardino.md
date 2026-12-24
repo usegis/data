@@ -3,9 +3,9 @@
 Street ranges are generated for San Bernardino County, California, to match 99.9% of public addresses to a precinct
 using these sources:
 
-- **Precinct map:** San Bernardino County's public [precinct map](https://services.arcgis.com/aA3snZwJfFkVyDuP/ArcGIS/rest/services/ROV_Precincts/FeatureServer/0), as of September 2026.
-- **Addresses:** the county's public [address points](https://maps.sbcounty.gov/gis/rest/services/AddressDataManagement/SBC_Site_Addresses/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** San Bernardino County's public [precinct map](https://services.arcgis.com/aA3snZwJfFkVyDuP/ArcGIS/rest/services/ROV_Precincts/FeatureServer/0), as of September 2026.
+- **Address points:** the county's public [address points](https://maps.sbcounty.gov/gis/rest/services/AddressDataManagement/SBC_Site_Addresses/FeatureServer/0).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 San Bernardino County, California, has 1,708 precincts:
 

@@ -3,10 +3,10 @@
 Street ranges are generated for Plumas County, California, to match 100% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** a precinct map from the county's GIS Coordinator, February 2026, used but not posted.
-- **Addresses:** the county's public [address points](https://plumascounty.us/DocumentCenter/View/8506), as of July 2026.
-- **Street guide:** a street guide from the county's Elections office, December 2026, used but not posted.
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** from the county's GIS Coordinator, February 2026.
+- **Address points:** the county's public [address points](https://plumascounty.us/DocumentCenter/View/8506), as of July 2026.
+- **Attributed extract:** from the county's Elections office, December 2026.
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Plumas County, California, has 176 precincts:
 

@@ -3,10 +3,10 @@
 Street ranges are generated for Trinity County, California, to match 99.9% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** a precinct map from the county's Elections office, October 2024, used but not posted.
-- **Addresses:** the county's public [address points](https://services2.arcgis.com/32siQkg0O6da8zFF/arcgis/rest/services/Address_Locations/FeatureServer/0).
-- **Street guide:** the same [address points](https://services2.arcgis.com/32siQkg0O6da8zFF/arcgis/rest/services/Address_Locations/FeatureServer/0), each with a precinct number.
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** from the county's Elections office, October 2024.
+- **Address points:** the county's public [address points](https://services2.arcgis.com/32siQkg0O6da8zFF/arcgis/rest/services/Address_Locations/FeatureServer/0).
+- **Attributed extract:** the same [address points](https://services2.arcgis.com/32siQkg0O6da8zFF/arcgis/rest/services/Address_Locations/FeatureServer/0), each with a precinct number.
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Trinity County, California, has 59 precincts:
 

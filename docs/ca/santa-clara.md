@@ -3,10 +3,10 @@
 Street ranges are generated for Santa Clara County, California, to match 99.9% of public addresses to a precinct using
 these sources:
 
-- **Precinct map:** a precinct map from the county, November 2026, used but not posted.
-- **Addresses:** the county's public [address points](https://maps.santaclaracounty.gov/server/rest/services/opendata/SCCGISHUB/MapServer/8) (2020).
+- **Precinct shapes:** from the county, November 2026.
+- **Address points:** the county's public [address points](https://maps.santaclaracounty.gov/server/rest/services/opendata/SCCGISHUB/MapServer/8) (2020).
 - **Parcels:** the county's public [parcels with site addresses](https://data.sccgov.org/Government/Parcels/ubcd-cewv/about_data) (filling in).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Santa Clara County, California, has 2,515 precincts:
 

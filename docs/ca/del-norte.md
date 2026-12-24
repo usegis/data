@@ -3,9 +3,9 @@
 Street ranges are generated for Del Norte County, California, to match 99.9% of public addresses to a precinct using
 these sources:
 
-- **Precinct map:** Del Norte County's public [precinct map](https://services3.arcgis.com/IkUDY1vRIUWiVvcz/arcgis/rest/services/Precincts2021/FeatureServer/0), as of May 2022.
+- **Precinct shapes:** Del Norte County's public [precinct map](https://services3.arcgis.com/IkUDY1vRIUWiVvcz/arcgis/rest/services/Precincts2021/FeatureServer/0), as of May 2022.
 - **Parcels:** the county's public [parcels with site addresses](https://services3.arcgis.com/IkUDY1vRIUWiVvcz/arcgis/rest/services/Parcels_20241125/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Del Norte County, California, has 19 precincts:
 

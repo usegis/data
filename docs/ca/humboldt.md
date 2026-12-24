@@ -3,11 +3,11 @@
 Street ranges are generated for Humboldt County, California, to match 99.9% of public addresses to a precinct using
 these sources:
 
-- **Precinct map:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c023/mprec_023_p26_v01.geojson.zip).
-- **Precinct map:** [precinct map](https://humboldtgov.org/DocumentCenter/View/587) (Election Precincts shapefile, the 2017 special election's, not used); [precinct map](https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Jurisdiction_Boundaries_Public/MapServer/18) (the same precincts as a layer, patched with SWDB's changes).
-- **Addresses:** the county's public [address points](https://humboldtgov.org/DocumentCenter/View/568) (LIS database, site addresses by parcel number).
+- **Precinct shapes:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c023/mprec_023_p26_v01.geojson.zip).
+- **Precinct shapes:** [precinct map](https://humboldtgov.org/DocumentCenter/View/587) (Election Precincts shapefile, the 2017 special election's, not used); [precinct map](https://cty-gis-web.co.humboldt.ca.us/server/rest/services/Web/Jurisdiction_Boundaries_Public/MapServer/18) (the same precincts as a layer, patched with SWDB's changes).
+- **Address points:** the county's public [address points](https://humboldtgov.org/DocumentCenter/View/568) (LIS database, site addresses by parcel number).
 - **Parcels:** the county's public [parcels with site addresses](https://humboldtgov.org/DocumentCenter/View/562), as of October 2026 (shapefile).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Humboldt County, California, has 336 precincts:
 

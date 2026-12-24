@@ -3,9 +3,9 @@
 Street ranges are generated for Monterey County, California, to match 100% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** Monterey County's public [precinct map](https://www.countyofmonterey.gov/government/departments-a-h/elections/candidates/voter-data-and-gis-shape-files/), as of August 2026.
-- **Addresses:** the county's public [address points](https://maps.co.monterey.ca.us/server/rest/services/Locations/Addresses/FeatureServer/0), though the lookup uses the street guide.
-- **Street guide:** the county's public [street guide](https://www.countyofmonterey.gov/government/departments-a-h/elections/candidates/voter-data-and-gis-shape-files/), as of August 2026.
+- **Precinct shapes:** Monterey County's public [precinct map](https://www.countyofmonterey.gov/government/departments-a-h/elections/candidates/voter-data-and-gis-shape-files/), as of August 2026.
+- **Address points:** the county's public [address points](https://maps.co.monterey.ca.us/server/rest/services/Locations/Addresses/FeatureServer/0), though the lookup uses the extract.
+- **Attributed extract:** the county's public [extract](https://www.countyofmonterey.gov/government/departments-a-h/elections/candidates/voter-data-and-gis-shape-files/), as of August 2026.
 
 Monterey County, California, has 457 precincts:
 

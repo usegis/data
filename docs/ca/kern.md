@@ -3,14 +3,14 @@
 Street ranges are generated for Kern County, California, to put about 96% of addresses in the right precinct, an
 estimate, using these sources:
 
-- **Precinct map:** Kern County's public [precinct map](https://services5.arcgis.com/Y8jwjGUWbRjuqpG5/arcgis/rest/services/Precinct_Boundaries_gdb/FeatureServer/0), as of December 2026.
-- **Addresses:** Bakersfield's public [address points](https://gis.bakersfieldcity.us/webmaps/rest/services/General/Addresses/MapServer/0).
+- **Precinct shapes:** Kern County's public [precinct map](https://services5.arcgis.com/Y8jwjGUWbRjuqpG5/arcgis/rest/services/Precinct_Boundaries_gdb/FeatureServer/0), as of December 2026.
+- **Address points:** Bakersfield's public [address points](https://gis.bakersfieldcity.us/webmaps/rest/services/General/Addresses/MapServer/0).
 - **Parcels:** Ridgecrest's public [parcels with site addresses](https://services7.arcgis.com/CIKEHhFZvmGqSSdD/arcgis/rest/services/Ridgecrest_Parcels/FeatureServer/0).
 - **Parcels:** Shafter's public [parcels with site addresses](https://services1.arcgis.com/4usxdjWKL0Lq9x6D/arcgis/rest/services/Shafter_Parcels_2026/FeatureServer/0).
 - **Parcels:** Delano's public [parcels with site addresses](https://services3.arcgis.com/DBTMLM7aNO6MIQcc/arcgis/rest/services/delano_tax_parcels_smartgov_2025/FeatureServer/1).
 - **Parcels:** the county's public [parcels with site addresses](https://services5.arcgis.com/Ocbw5yCqFWsnoj5b/arcgis/rest/services/2026FinalParcels/FeatureServer/0) (Tehachapi, Arvin).
 - **Road ranges:** the county's public [road map](https://services5.arcgis.com/Y8jwjGUWbRjuqpG5/arcgis/rest/services/Centerline_Roads/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Kern County, California, has 1,827 precincts:
 

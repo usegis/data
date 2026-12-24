@@ -3,10 +3,10 @@
 Street ranges are generated for Calaveras County, California, to match 100% of public addresses to a precinct using
 these sources:
 
-- **Precinct map:** Calaveras County's public [precinct map](https://gisportal.calaverascounty.gov/server/rest/services/Hosted/VOTER_PRECINCTS_PORTIONS/FeatureServer/0), as of September 2026.
-- **Addresses:** the county's public [address points](https://gisportal.calaverascounty.gov/server/rest/services/Hosted/ADDRESSING_POINTS_PUBLIC/FeatureServer/0).
-- **Street guide:** a street guide from the county's Elections office, December 2026, used but not posted.
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** Calaveras County's public [precinct map](https://gisportal.calaverascounty.gov/server/rest/services/Hosted/VOTER_PRECINCTS_PORTIONS/FeatureServer/0), as of September 2026.
+- **Address points:** the county's public [address points](https://gisportal.calaverascounty.gov/server/rest/services/Hosted/ADDRESSING_POINTS_PUBLIC/FeatureServer/0).
+- **Attributed extract:** from the county's Elections office, December 2026.
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Calaveras County, California, has 25 precincts:
 

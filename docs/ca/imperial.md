@@ -3,9 +3,9 @@
 Street ranges are generated for Imperial County, California, to match 99.9% of public addresses to a precinct using
 these sources:
 
-- **Precinct map:** Imperial County's public [precinct map](https://services7.arcgis.com/RomaVqqozKczDNgd/arcgis/rest/services/ElectionGeography_public_15dd531d79d148a29be12ba72c150cc2/FeatureServer/1), as of October 2026.
+- **Precinct shapes:** Imperial County's public [precinct map](https://services7.arcgis.com/RomaVqqozKczDNgd/arcgis/rest/services/ElectionGeography_public_15dd531d79d148a29be12ba72c150cc2/FeatureServer/1), as of October 2026.
 - **Parcels:** the county's public [parcels with site addresses](https://services7.arcgis.com/RomaVqqozKczDNgd/arcgis/rest/services/Parcels_Oct_2023/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Imperial County, California, has 290 precincts:
 

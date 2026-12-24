@@ -3,10 +3,10 @@
 Street ranges are generated for Sierra County, California, to match 99.3% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** a precinct map from the county's Clerk-Recorder office, January 2022, used but not posted.
-- **Addresses:** a list of addresses from the county's Planning office, November 2026, used but not posted.
-- **Parcels:** a parcel file from the county, January 2022, used but not posted.
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** from the county's Clerk-Recorder office, January 2022.
+- **Address points:** from the county's Planning office, November 2026.
+- **Parcels:** from the county, January 2022.
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Sierra County, California, has 19 precincts:
 

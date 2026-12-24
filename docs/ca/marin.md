@@ -3,10 +3,10 @@
 Street ranges are generated for Marin County, California, to match 100% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** Marin County's public [precinct map](https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/Subprecincts/FeatureServer/7), as of September 2026.
-- **Addresses:** the county's public [address points](https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/SITUS_ADDRESS_POINT/FeatureServer/0).
-- **Street guide:** a street guide from the county's Elections office, December 2026, used but not posted.
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** Marin County's public [precinct map](https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/Subprecincts/FeatureServer/7), as of September 2026.
+- **Address points:** the county's public [address points](https://services6.arcgis.com/T8eS7sop5hLmgRRH/arcgis/rest/services/SITUS_ADDRESS_POINT/FeatureServer/0).
+- **Attributed extract:** from the county's Elections office, December 2026.
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Marin County, California, has 263 precincts:
 

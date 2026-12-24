@@ -3,9 +3,9 @@
 Street ranges are generated for Sonoma County, California, to match 99.9% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** Sonoma County's public [precinct map](https://socogis.sonomacounty.ca.gov/map/rest/services/rovpublic/Precincts/FeatureServer/0).
-- **Addresses:** the county's public [address points](https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Addresses_Public/MapServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** Sonoma County's public [precinct map](https://socogis.sonomacounty.ca.gov/map/rest/services/rovpublic/Precincts/FeatureServer/0).
+- **Address points:** the county's public [address points](https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Addresses_Public/MapServer/0).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Sonoma County, California, has 1,416 precincts:
 

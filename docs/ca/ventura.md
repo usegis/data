@@ -3,9 +3,9 @@
 Street ranges are generated for Ventura County, California, to match 99.9% of public addresses to a precinct using these
 sources:
 
-- **Precinct map:** Ventura County's public [precinct map](https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/MapServer/1), as of July 2026.
-- **Addresses:** the county's public [address points](https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Precinct shapes:** Ventura County's public [precinct map](https://maps.ventura.org/arcgis/rest/services/DataDownloads/Political/MapServer/1), as of July 2026.
+- **Address points:** the county's public [address points](https://maps.ventura.org/arcgis/rest/services/DataDownloads/Address/FeatureServer/0).
+- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Ventura County, California, has 1,250 precincts:
 
