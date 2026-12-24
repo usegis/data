@@ -749,7 +749,7 @@ Sonoma County, California, has 1,416 precincts:
 - [360012](https://lookup.usegis.org/#ca-49-360012): Rohnert Park, near Circle Dr and Cornell Ave
 - [360013](https://lookup.usegis.org/#ca-49-360013): Rohnert Park, near Commerce Blvd and State Farm Dr
 - [360014](https://lookup.usegis.org/#ca-49-360014): Rohnert Park, near Bonnie Ave and Brett Ave
-- [360015](https://lookup.usegis.org/#ca-49-360015): Rohnert Park, near CÃ­r Grande and CÃ­r Lacruz
+- [360015](https://lookup.usegis.org/#ca-49-360015): Rohnert Park, near Cír Grande and Cír Lacruz
 - [360016](https://lookup.usegis.org/#ca-49-360016): Rohnert Park, near San Francisco Way and San Benito Dr
 - [360017](https://lookup.usegis.org/#ca-49-360017): Rohnert Park, near Walnut Cir and Rustic Ln
 - [360018](https://lookup.usegis.org/#ca-49-360018): Rohnert Park, near Firethorn Dr and Fairway Dr

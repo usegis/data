@@ -4,6 +4,7 @@ Street ranges are generated for San Francisco County, California, to match 100% 
 these sources:
 
 - **Precinct map:** San Francisco County's public [precinct map](https://sfelections.org/tools/election_data/datasets.php), as of December 2025.
+- **Addresses:** the county's public [address points](https://data.sfgov.org/Geographic-Locations-and-Boundaries/San-Francisco-Addresses-with-Units-Enterprise-Addr/ramy-di5m), though the lookup uses the street guide.
 - **Street guide:** the county's public [street guide](https://sfelections.org/tools/election_data/datasets.php), as of October 2026.
 - **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 

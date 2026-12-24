@@ -2216,7 +2216,7 @@ San Diego County, California, has 7,253 precincts:
 - [404210](https://lookup.usegis.org/#ca-37-404210): Oceanside, near Cypress Rd and Ponderosa Dr
 - [404220](https://lookup.usegis.org/#ca-37-404220): Oceanside, near Santa Vela Dr and San Gabriel Dr
 - [404230](https://lookup.usegis.org/#ca-37-404230): Oceanside, near Estancia Dr and Cadena Dr
-- [404240](https://lookup.usegis.org/#ca-37-404240): Oceanside, near CÃ­r del Lagos and Vis de Los Montanas
+- [404240](https://lookup.usegis.org/#ca-37-404240): Oceanside, near Cír del Lagos and Vis de Los Montanas
 - [404250](https://lookup.usegis.org/#ca-37-404250): Oceanside, near Mayfair St and Fireside St
 - [404260](https://lookup.usegis.org/#ca-37-404260): Oceanside, near Natoma Way and Los Alamos Way
 - [404270](https://lookup.usegis.org/#ca-37-404270): Oceanside, near Brisbane Way and Rainier Way
@@ -2487,7 +2487,7 @@ San Diego County, California, has 7,253 precincts:
 - [408420](https://lookup.usegis.org/#ca-37-408420): Carlsbad, near Buena Vista Lagoon
 - [408440](https://lookup.usegis.org/#ca-37-408440): Carlsbad, near Cll Timiteo and Cll Cancuna
 - [408450](https://lookup.usegis.org/#ca-37-408450): Carlsbad, near Cll Conifera and Pso Capuchina
-- [408460](https://lookup.usegis.org/#ca-37-408460): Carlsbad, near CÃ­r Adorno and Maverick Way
+- [408460](https://lookup.usegis.org/#ca-37-408460): Carlsbad, near Cír Adorno and Maverick Way
 - [408490](https://lookup.usegis.org/#ca-37-408490): Carlsbad, near Faraday Ave and Hemingway Dr
 - [408500](https://lookup.usegis.org/#ca-37-408500): Carlsbad, near Pine Ave and Oak Ave
 - [408501](https://lookup.usegis.org/#ca-37-408501): Carlsbad, near Madison St and Roosevelt St
@@ -6133,7 +6133,7 @@ San Diego County, California, has 7,253 precincts:
 - [533150](https://lookup.usegis.org/#ca-37-533150): Chula Vista, near Heatherwood Ave and Oakpoint Ave
 - [533160](https://lookup.usegis.org/#ca-37-533160): Santa Victoria Rd and Santa Venetia St
 - [533170](https://lookup.usegis.org/#ca-37-533170): Chula Vista, near Olympic Pkwy and Promenade St
-- [533180](https://lookup.usegis.org/#ca-37-533180): Chula Vista, near CÃ­r Coronado and Mt Miguel Rd
+- [533180](https://lookup.usegis.org/#ca-37-533180): Chula Vista, near Cír Coronado and Mt Miguel Rd
 - [533190](https://lookup.usegis.org/#ca-37-533190): Chula Vista, near Falling Star Dr and Porch Swing St
 - [533200](https://lookup.usegis.org/#ca-37-533200): Chula Vista, near Discovery Falls Dr and Cripple Creek Dr
 - [533210](https://lookup.usegis.org/#ca-37-533210): Chula Vista, near Santa Rita E and Santa Andrea

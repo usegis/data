@@ -4,8 +4,8 @@ Street ranges are generated for San Mateo County, California, to match 100% of p
 these sources:
 
 - **Precinct map:** San Mateo County's public [precinct map](https://gis.smcgov.org/maps25/rest/services/ACRE/ACRE_GIS/MapServer/0).
-- **Street guide:** a street guide from the county's Elections office, November 2026, used but not posted.
 - **Addresses:** the county's public [address points](https://gis.smcgov.org/maps25/rest/services/PLANNING/PLN_LAYERS_DMZ/MapServer/33) (filling in).
+- **Street guide:** a street guide from the county's Elections office, November 2026, used but not posted.
 - **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 San Mateo County, California, has 1,009 precincts:

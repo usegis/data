@@ -4,8 +4,8 @@ Street ranges are generated for Inyo County, California, to match 100% of public
 sources:
 
 - **Precinct map:** Inyo County's public [precinct map](https://gis.inyo.gov/server/rest/services/Election_Precincts/FeatureServer/1).
-- **Street guide:** the county's public [street guide](https://gis.inyo.gov/server/rest/services/AttributedAddresses/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Addresses:** the county's public [address points](https://gis.inyo.gov/server/rest/services/AttributedAddresses/FeatureServer/0).
+- **Street guide:** the same [address points](https://gis.inyo.gov/server/rest/services/AttributedAddresses/FeatureServer/0), each with its precinct.
 
 Inyo County, California, has 100 precincts:
 

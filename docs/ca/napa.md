@@ -4,8 +4,8 @@ Street ranges are generated for Napa County, California, to match 100% of public
 sources:
 
 - **Precinct map:** Napa County's public [precinct map](https://gis.napacounty.gov/arcgis/rest/services/Hosted/Precincts_2022/FeatureServer/8), as of December 2026.
-- **Street guide:** a street guide from the county's Election Division office, December 2026, used but not posted.
 - **Addresses:** the county's public [address points](https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Addresses_Public/FeatureServer/0).
+- **Street guide:** a street guide from the county's Election Division office, December 2026, used but not posted.
 - **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Napa County, California, has 211 precincts:

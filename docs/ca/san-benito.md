@@ -4,8 +4,8 @@ Street ranges are generated for San Benito County, California, to match 99.9% of
 these sources:
 
 - **Precinct map:** San Benito County's public [precinct map](https://services2.arcgis.com/NjMFCzThTMQy3AJa/arcgis/rest/services/San_Benito_County_Base_Precincts_2026/FeatureServer/2), as of June 2026.
-- **Street guide:** the county's public [street guide](https://services2.arcgis.com/NjMFCzThTMQy3AJa/arcgis/rest/services/ArcOnline_Addresses/FeatureServer/0).
-- **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Addresses:** the county's public [address points](https://services2.arcgis.com/NjMFCzThTMQy3AJa/arcgis/rest/services/ArcOnline_Addresses/FeatureServer/0).
+- **Street guide:** the same [address points](https://services2.arcgis.com/NjMFCzThTMQy3AJa/arcgis/rest/services/ArcOnline_Addresses/FeatureServer/0), each with its precinct.
 
 San Benito County, California, has 193 precincts:
 

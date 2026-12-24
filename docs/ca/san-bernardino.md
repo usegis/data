@@ -899,9 +899,9 @@ San Bernardino County, California, has 1,708 precincts:
 - [1118](https://lookup.usegis.org/#ca-36-1118): Arrowhead Way, Baldy Mesa Rd and Vinton Rd
 - [1119](https://lookup.usegis.org/#ca-36-1119): Oak Hills and Hesperia, near Braceo St and Anaconda Ave
 - [1120](https://lookup.usegis.org/#ca-36-1120): Phelan, near Buttemere Rd and Shasta Rd
-- [1121](https://lookup.usegis.org/#ca-36-1121): PiÃ±on Hills and Phelan, near Green Rd and Desert Front Rd
-- [1122](https://lookup.usegis.org/#ca-36-1122): Phelan and PiÃ±on Hills, near Goss Rd and Smoke Tree Rd
-- [1123](https://lookup.usegis.org/#ca-36-1123): Phelan and PiÃ±on Hills, near Sacramento Rd and Duncan Rd
+- [1121](https://lookup.usegis.org/#ca-36-1121): Piñon Hills and Phelan, near Green Rd and Desert Front Rd
+- [1122](https://lookup.usegis.org/#ca-36-1122): Phelan and Piñon Hills, near Goss Rd and Smoke Tree Rd
+- [1123](https://lookup.usegis.org/#ca-36-1123): Phelan and Piñon Hills, near Sacramento Rd and Duncan Rd
 - [1124](https://lookup.usegis.org/#ca-36-1124): Barker Rd, Monte Vista Rd and Columbine Rd
 - [1125](https://lookup.usegis.org/#ca-36-1125): Redlands, near Marion Rd and Reservoir Rd
 - [1126](https://lookup.usegis.org/#ca-36-1126): Redlands, along S Wabash Ave
@@ -946,7 +946,7 @@ San Bernardino County, California, has 1,708 precincts:
 - [1172](https://lookup.usegis.org/#ca-36-1172): Big River, near Deerpath Rd and Modoc Trl
 - [1174](https://lookup.usegis.org/#ca-36-1174): Iron Mountain Pump Plant Rd, Cadiz Rd and Turtle Mountain Rd
 - [1175](https://lookup.usegis.org/#ca-36-1175): Near Highway 62
-- [1178](https://lookup.usegis.org/#ca-36-1178): Wrightwood and PiÃ±on Hills, near Twin Lakes and Highway 2
+- [1178](https://lookup.usegis.org/#ca-36-1178): Wrightwood and Piñon Hills, near Twin Lakes and Highway 2
 - [1181](https://lookup.usegis.org/#ca-36-1181): Lytle Creek, near Lytle Creek Wash and Lytle Creek
 - [1182](https://lookup.usegis.org/#ca-36-1182): Lytle Creek, near Big Tree Truck Rd and In 35
 - [1184](https://lookup.usegis.org/#ca-36-1184): Lytle Creek, near Sheep Creek Truck Trl and Middle Fork Rd

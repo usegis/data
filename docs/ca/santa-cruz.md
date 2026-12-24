@@ -4,8 +4,8 @@ Street ranges are generated for Santa Cruz County, California, to match 100% of 
 these sources:
 
 - **Precinct map:** Santa Cruz County's public [precinct map](https://services1.arcgis.com/jJfZghspGKh8J9Jm/arcgis/rest/services/Precincts/FeatureServer/4), as of June 2026.
-- **Street guide:** a street guide from the county's Elections Department, December 2026, used but not posted.
 - **Addresses:** the county's public [address points](https://services1.arcgis.com/jJfZghspGKh8J9Jm/arcgis/rest/services/Address_Point/FeatureServer/1).
+- **Street guide:** a street guide from the county's Elections Department, December 2026, used but not posted.
 - **Streets with no address on record:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Santa Cruz County, California, has 637 precincts:

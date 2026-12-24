@@ -866,7 +866,7 @@ Los Angeles County, California, has 32,493 precincts:
 - [350054E](https://lookup.usegis.org/#ca-19-350054E): Arcadia, near Tulip Ln and E Norman Ave
 - [350054G](https://lookup.usegis.org/#ca-19-350054G): Arcadia, near 7th Pl and E Wistaria Ave
 - [350055A](https://lookup.usegis.org/#ca-19-350055A): Arcadia, near Peck Rd
-- [350055C](https://lookup.usegis.org/#ca-19-350055C): Arcadia, near RÃ­o Hondo
+- [350055C](https://lookup.usegis.org/#ca-19-350055C): Arcadia, near Río Hondo
 - [350056A](https://lookup.usegis.org/#ca-19-350056A): Arcadia, near Leda Ln and S 6th Ave
 - [350056B](https://lookup.usegis.org/#ca-19-350056B): Arcadia, near Leda Ln and S 4th Ave
 - [350057A](https://lookup.usegis.org/#ca-19-350057A): Arcadia, near Rosemarie Dr and Florence Ave
@@ -1798,7 +1798,7 @@ Los Angeles County, California, has 32,493 precincts:
 - [800016A](https://lookup.usegis.org/#ca-19-800016A): Bell Gardens, near Purdy Ave and Priory St
 - [800016B](https://lookup.usegis.org/#ca-19-800016B): Bell Gardens, near Ira Ave and Fry St
 - [800016C](https://lookup.usegis.org/#ca-19-800016C): Bell Gardens, near Priory St
-- [800017B](https://lookup.usegis.org/#ca-19-800017B): Bell Gardens, near Shull St and RÃ­o Hondo
+- [800017B](https://lookup.usegis.org/#ca-19-800017B): Bell Gardens, near Shull St and Río Hondo
 - [800017C](https://lookup.usegis.org/#ca-19-800017C): Bell Gardens, near Fostoria St and Shull St
 - [800017D](https://lookup.usegis.org/#ca-19-800017D): Bell Gardens, near Cecilia St and Fostoria St
 - [800017E](https://lookup.usegis.org/#ca-19-800017E): Bell Gardens, near Jaboneria Rd and Muller St
@@ -4552,7 +4552,7 @@ Los Angeles County, California, has 32,493 precincts:
 - [1780018B](https://lookup.usegis.org/#ca-19-1780018B): Diamond Bar, near Cypress Grove Ln and Butternut Way
 - [1780019B](https://lookup.usegis.org/#ca-19-1780019B): Diamond Bar, near Tintah Dr and Valpico Pl
 - [1780019C](https://lookup.usegis.org/#ca-19-1780019C): Diamond Bar, near Lark Spring Ter and Aspen Grove Ln
-- [1780019E](https://lookup.usegis.org/#ca-19-1780019E): Diamond Bar, near AÃ±o Nuevo Dr and Kiowa Crest Dr
+- [1780019E](https://lookup.usegis.org/#ca-19-1780019E): Diamond Bar, near Año Nuevo Dr and Kiowa Crest Dr
 - [1780019G](https://lookup.usegis.org/#ca-19-1780019G): Diamond Bar, near Acacia Hill Rd and Fox Glen Dr
 - [1780020A](https://lookup.usegis.org/#ca-19-1780020A): Diamond Bar, near Tierra Loma Dr and Chestnut Creek Rd
 - [1780020D](https://lookup.usegis.org/#ca-19-1780020D): Diamond Bar, near Roundtree Cir and Running River Ct
@@ -4846,7 +4846,7 @@ Los Angeles County, California, has 32,493 precincts:
 - [1850043A](https://lookup.usegis.org/#ca-19-1850043A): Downey, near Cleargrove Dr and Glencliff Dr
 - [1850043B](https://lookup.usegis.org/#ca-19-1850043B): Downey, near Calmcrest Dr and Glencliff Dr
 - [1850043C](https://lookup.usegis.org/#ca-19-1850043C): Downey, near Wiley Burke Ave and Richeon Ave
-- [1850044A](https://lookup.usegis.org/#ca-19-1850044A): Downey, near RÃ­o Hondo and Otto St
+- [1850044A](https://lookup.usegis.org/#ca-19-1850044A): Downey, near Río Hondo and Otto St
 - [1850044B](https://lookup.usegis.org/#ca-19-1850044B): Downey, near Bluff Rd
 - [1850045A](https://lookup.usegis.org/#ca-19-1850045A): Downey, near Dos Rios Rd and Cleargrove Dr
 - [1850045B](https://lookup.usegis.org/#ca-19-1850045B): Shady Oak Dr, Cleargrove Dr and Finevale Dr
@@ -4856,7 +4856,7 @@ Los Angeles County, California, has 32,493 precincts:
 - [1850046C](https://lookup.usegis.org/#ca-19-1850046C): Downey, near Parrot Ave and Brookgreen Rd
 - [1850046D](https://lookup.usegis.org/#ca-19-1850046D): Downey, near Lowman Ave and Crider Ave
 - [1850046E](https://lookup.usegis.org/#ca-19-1850046E): Downey, near Blandwood Rd and Brookgreen Rd
-- [1850047A](https://lookup.usegis.org/#ca-19-1850047A): Downey, near Guatemala Ave and RÃ­o Hondo
+- [1850047A](https://lookup.usegis.org/#ca-19-1850047A): Downey, near Guatemala Ave and Río Hondo
 - [1850047B](https://lookup.usegis.org/#ca-19-1850047B): Downey, near Botany St and Alderdale St
 - [1850047C](https://lookup.usegis.org/#ca-19-1850047C): Downey, near Bairnsdale St and Smallwood Ave
 - [1850049A](https://lookup.usegis.org/#ca-19-1850049A): Downey, near Rivergrove Dr
@@ -4980,7 +4980,7 @@ Los Angeles County, California, has 32,493 precincts:
 - [1850090A](https://lookup.usegis.org/#ca-19-1850090A): Downey, near Tecum Rd and Norlain Ave
 - [1850090B](https://lookup.usegis.org/#ca-19-1850090B): Downey, near Tecum Rd and Dinsdale St
 - [1850091A](https://lookup.usegis.org/#ca-19-1850091A): Downey, near Hopeland Ave and Irwingrove Dr
-- [1850091B](https://lookup.usegis.org/#ca-19-1850091B): Downey, near RÃ­o Hondo
+- [1850091B](https://lookup.usegis.org/#ca-19-1850091B): Downey, near Río Hondo
 - [1850092A](https://lookup.usegis.org/#ca-19-1850092A): Along Myrtle St
 - [1850092B](https://lookup.usegis.org/#ca-19-1850092B): Downey, near Myrtle St
 - [1850093A](https://lookup.usegis.org/#ca-19-1850093A): Downey, near Cedartree Rd and Songfest Dr
@@ -5721,7 +5721,7 @@ Los Angeles County, California, has 32,493 precincts:
 - [2100101A](https://lookup.usegis.org/#ca-19-2100101A): El Monte, near Lower Azusa Rd and Civic St
 - [2100101B](https://lookup.usegis.org/#ca-19-2100101B): El Monte
 - [2100101G](https://lookup.usegis.org/#ca-19-2100101G): El Monte, near Ranger Ave and Whitney Dr
-- [2100102A](https://lookup.usegis.org/#ca-19-2100102A): El Monte, near W Hondo Pkwy and RÃ­o Hondo
+- [2100102A](https://lookup.usegis.org/#ca-19-2100102A): El Monte, near W Hondo Pkwy and Río Hondo
 - [2100102B](https://lookup.usegis.org/#ca-19-2100102B): El Monte, near Monte Vis and Sierra Vis
 - [2100102C](https://lookup.usegis.org/#ca-19-2100102C): El Monte, along Fairhall St
 - [2100103A](https://lookup.usegis.org/#ca-19-2100103A): El Monte, near Ranchito St and Maxson Rd
@@ -8297,128 +8297,128 @@ Los Angeles County, California, has 32,493 precincts:
 - [3080004C](https://lookup.usegis.org/#ca-19-3080004C): Barhite St and Fairpoint St
 - [3080004D](https://lookup.usegis.org/#ca-19-3080004D): Along Ranch Top Rd
 - [3080004F](https://lookup.usegis.org/#ca-19-3080004F): Pasadena Glen Rd, Shaw Ranch Rd and Old Grove Rd
-- [3150001A](https://lookup.usegis.org/#ca-19-3150001A): La CaÃ±ada Flintridge, near Bubbling Well Ln and Bonita Vista Dr
-- [3150001B](https://lookup.usegis.org/#ca-19-3150001B): La CaÃ±ada Flintridge
-- [3150001E](https://lookup.usegis.org/#ca-19-3150001E): La CaÃ±ada Flintridge, near Jessen Dr and La Forest Dr
-- [3150001F](https://lookup.usegis.org/#ca-19-3150001F): La CaÃ±ada Flintridge, near Alta Canyada Rd and Linda Vista Dr
-- [3150001M](https://lookup.usegis.org/#ca-19-3150001M): La CaÃ±ada Flintridge
-- [3150001N](https://lookup.usegis.org/#ca-19-3150001N): La CaÃ±ada Flintridge, near Solliden Ln and Hall Canyon Dr
-- [3150002A](https://lookup.usegis.org/#ca-19-3150002A): La CaÃ±ada Flintridge, near Riendo Ln and Alta Canyada Rd
-- [3150002C](https://lookup.usegis.org/#ca-19-3150002C): La CaÃ±ada Flintridge, near Lasheart Dr and Flanders Rd
-- [3150002D](https://lookup.usegis.org/#ca-19-3150002D): La CaÃ±ada Flintridge, near Fernside Dr
-- [3150003A](https://lookup.usegis.org/#ca-19-3150003A): La CaÃ±ada Flintridge, near Berkshire Pl
-- [3150004A](https://lookup.usegis.org/#ca-19-3150004A): La CaÃ±ada Flintridge, near Donna Marie Ln and El Vago
-- [3150004B](https://lookup.usegis.org/#ca-19-3150004B): La CaÃ±ada Flintridge, near Vista Miguel Dr and Vista del Valle Rd
-- [3150004G](https://lookup.usegis.org/#ca-19-3150004G): La CaÃ±ada Flintridge, near Journeys End Dr and El Vago St
-- [3150005A](https://lookup.usegis.org/#ca-19-3150005A): La CaÃ±ada Flintridge
+- [3150001A](https://lookup.usegis.org/#ca-19-3150001A): La Cañada Flintridge, near Bubbling Well Ln and Bonita Vista Dr
+- [3150001B](https://lookup.usegis.org/#ca-19-3150001B): La Cañada Flintridge
+- [3150001E](https://lookup.usegis.org/#ca-19-3150001E): La Cañada Flintridge, near Jessen Dr and La Forest Dr
+- [3150001F](https://lookup.usegis.org/#ca-19-3150001F): La Cañada Flintridge, near Alta Canyada Rd and Linda Vista Dr
+- [3150001M](https://lookup.usegis.org/#ca-19-3150001M): La Cañada Flintridge
+- [3150001N](https://lookup.usegis.org/#ca-19-3150001N): La Cañada Flintridge, near Solliden Ln and Hall Canyon Dr
+- [3150002A](https://lookup.usegis.org/#ca-19-3150002A): La Cañada Flintridge, near Riendo Ln and Alta Canyada Rd
+- [3150002C](https://lookup.usegis.org/#ca-19-3150002C): La Cañada Flintridge, near Lasheart Dr and Flanders Rd
+- [3150002D](https://lookup.usegis.org/#ca-19-3150002D): La Cañada Flintridge, near Fernside Dr
+- [3150003A](https://lookup.usegis.org/#ca-19-3150003A): La Cañada Flintridge, near Berkshire Pl
+- [3150004A](https://lookup.usegis.org/#ca-19-3150004A): La Cañada Flintridge, near Donna Marie Ln and El Vago
+- [3150004B](https://lookup.usegis.org/#ca-19-3150004B): La Cañada Flintridge, near Vista Miguel Dr and Vista del Valle Rd
+- [3150004G](https://lookup.usegis.org/#ca-19-3150004G): La Cañada Flintridge, near Journeys End Dr and El Vago St
+- [3150005A](https://lookup.usegis.org/#ca-19-3150005A): La Cañada Flintridge
 - [3150005B](https://lookup.usegis.org/#ca-19-3150005B): Briggs Ave and Foothill Blvd
-- [3150006A](https://lookup.usegis.org/#ca-19-3150006A): La CaÃ±ada Flintridge, near Revlon Dr and Burgoyne Ln
-- [3150006B](https://lookup.usegis.org/#ca-19-3150006B): La CaÃ±ada Flintridge, near San Juan Way and Crown Ave
+- [3150006A](https://lookup.usegis.org/#ca-19-3150006A): La Cañada Flintridge, near Revlon Dr and Burgoyne Ln
+- [3150006B](https://lookup.usegis.org/#ca-19-3150006B): La Cañada Flintridge, near San Juan Way and Crown Ave
 - [3150006C](https://lookup.usegis.org/#ca-19-3150006C): Alminar Ave and Crown Ave
 - [3150007A](https://lookup.usegis.org/#ca-19-3150007A): Rosebank Dr
-- [3150008A](https://lookup.usegis.org/#ca-19-3150008A): La CaÃ±ada Flintridge, near Vista Lejana Ln and Harter Ln
-- [3150008D](https://lookup.usegis.org/#ca-19-3150008D): La CaÃ±ada Flintridge, near Summit Crest Dr and Bay Tree Rd
-- [3150008E](https://lookup.usegis.org/#ca-19-3150008E): La CaÃ±ada Flintridge, near Haskell St and Lavender Ln
-- [3150008F](https://lookup.usegis.org/#ca-19-3150008F): La CaÃ±ada Flintridge, near Valley Crest St and Princess Anne Rd
-- [3150008G](https://lookup.usegis.org/#ca-19-3150008G): La CaÃ±ada Flintridge, near Big Briar Way and Haskell St
+- [3150008A](https://lookup.usegis.org/#ca-19-3150008A): La Cañada Flintridge, near Vista Lejana Ln and Harter Ln
+- [3150008D](https://lookup.usegis.org/#ca-19-3150008D): La Cañada Flintridge, near Summit Crest Dr and Bay Tree Rd
+- [3150008E](https://lookup.usegis.org/#ca-19-3150008E): La Cañada Flintridge, near Haskell St and Lavender Ln
+- [3150008F](https://lookup.usegis.org/#ca-19-3150008F): La Cañada Flintridge, near Valley Crest St and Princess Anne Rd
+- [3150008G](https://lookup.usegis.org/#ca-19-3150008G): La Cañada Flintridge, near Big Briar Way and Haskell St
 - [3150008H](https://lookup.usegis.org/#ca-19-3150008H): Evening Canyon Dr, Briartree Dr and Bramblewood Rd
-- [3150009A](https://lookup.usegis.org/#ca-19-3150009A): La CaÃ±ada Flintridge, near Hayman Ave and Angeles Crest Cir
-- [3150009B](https://lookup.usegis.org/#ca-19-3150009B): La CaÃ±ada Flintridge, near Flanders Rd
-- [3150009C](https://lookup.usegis.org/#ca-19-3150009C): La CaÃ±ada Flintridge, near Flanders Rd and Olive Ln
-- [3150009D](https://lookup.usegis.org/#ca-19-3150009D): La CaÃ±ada Flintridge, near Salisbury Ct and Fairview Dr
-- [3150009E](https://lookup.usegis.org/#ca-19-3150009E): La CaÃ±ada Flintridge, near Valley Sun Ln and Hill St
-- [3150010A](https://lookup.usegis.org/#ca-19-3150010A): La CaÃ±ada Flintridge, near La Canada Blvd and Green Ln
+- [3150009A](https://lookup.usegis.org/#ca-19-3150009A): La Cañada Flintridge, near Hayman Ave and Angeles Crest Cir
+- [3150009B](https://lookup.usegis.org/#ca-19-3150009B): La Cañada Flintridge, near Flanders Rd
+- [3150009C](https://lookup.usegis.org/#ca-19-3150009C): La Cañada Flintridge, near Flanders Rd and Olive Ln
+- [3150009D](https://lookup.usegis.org/#ca-19-3150009D): La Cañada Flintridge, near Salisbury Ct and Fairview Dr
+- [3150009E](https://lookup.usegis.org/#ca-19-3150009E): La Cañada Flintridge, near Valley Sun Ln and Hill St
+- [3150010A](https://lookup.usegis.org/#ca-19-3150010A): La Cañada Flintridge, near La Canada Blvd and Green Ln
 - [3150010B](https://lookup.usegis.org/#ca-19-3150010B): Pequena Ln, Flanders Ln and Olive Ln
-- [3150010C](https://lookup.usegis.org/#ca-19-3150010C): La CaÃ±ada Flintridge, near Caroli Ln and La Canada Blvd
-- [3150010D](https://lookup.usegis.org/#ca-19-3150010D): La CaÃ±ada Flintridge, near Alta Canyada Rd and El Vago St
-- [3150011A](https://lookup.usegis.org/#ca-19-3150011A): La CaÃ±ada Flintridge, near Harter Ln and Linda Vista Dr
-- [3150012A](https://lookup.usegis.org/#ca-19-3150012A): La CaÃ±ada Flintridge, near Starlane Dr and Stardust Rd
-- [3150012B](https://lookup.usegis.org/#ca-19-3150012B): La CaÃ±ada Flintridge, near Explorer Rd and Mariners View Ln
-- [3150012C](https://lookup.usegis.org/#ca-19-3150012C): La CaÃ±ada Flintridge, near Stardust Rd and Mero Ln
-- [3150013A](https://lookup.usegis.org/#ca-19-3150013A): La CaÃ±ada Flintridge, near Viro Rd and Kirst St
-- [3150013B](https://lookup.usegis.org/#ca-19-3150013B): La CaÃ±ada Flintridge, near Alveo Rd and Viro Rd
-- [3150013E](https://lookup.usegis.org/#ca-19-3150013E): La CaÃ±ada Flintridge, near Daleridge Rd and Baptiste Way
-- [3150014A](https://lookup.usegis.org/#ca-19-3150014A): La CaÃ±ada Flintridge, near Louise Dr and Terracita Ln
-- [3150014B](https://lookup.usegis.org/#ca-19-3150014B): La CaÃ±ada Flintridge, along Linda Vista Dr
-- [3150014C](https://lookup.usegis.org/#ca-19-3150014C): La CaÃ±ada Flintridge, near Earl Dr and Earlmont Ave
-- [3150014D](https://lookup.usegis.org/#ca-19-3150014D): La CaÃ±ada Flintridge, near Lila Ln and Hillard Ave
-- [3150015A](https://lookup.usegis.org/#ca-19-3150015A): La CaÃ±ada Flintridge, near Redwillow Ln and Crown Ave
-- [3150015B](https://lookup.usegis.org/#ca-19-3150015B): La CaÃ±ada Flintridge, near Mellow Ln and Noren St
-- [3150015C](https://lookup.usegis.org/#ca-19-3150015C): La CaÃ±ada Flintridge, near Paulette Pl and Knight Way
-- [3150015D](https://lookup.usegis.org/#ca-19-3150015D): La CaÃ±ada Flintridge, near Venado Vista Dr
-- [3150016A](https://lookup.usegis.org/#ca-19-3150016A): La CaÃ±ada Flintridge, near Orange Knoll Ave and Craig Ave
-- [3150016D](https://lookup.usegis.org/#ca-19-3150016D): La CaÃ±ada Flintridge, near Rinetti Ln and Indianola Way
-- [3150016E](https://lookup.usegis.org/#ca-19-3150016E): La CaÃ±ada Flintridge, near La Porte Dr and Sport Chalet Dr
-- [3150016F](https://lookup.usegis.org/#ca-19-3150016F): La CaÃ±ada Flintridge, near Milmada Dr and Chehalem Rd
-- [3150016G](https://lookup.usegis.org/#ca-19-3150016G): La CaÃ±ada Flintridge, near Wiladonda Dr and Flanders Rd
-- [3150017A](https://lookup.usegis.org/#ca-19-3150017A): La CaÃ±ada Flintridge, near Lynnhaven Ln and Old Landmark Ln
-- [3150017B](https://lookup.usegis.org/#ca-19-3150017B): La CaÃ±ada Flintridge, near Hook Tree Rd and Stoneglen Rd
-- [3150017C](https://lookup.usegis.org/#ca-19-3150017C): La CaÃ±ada Flintridge, near Walmar Ave and Fallhaven Ln
+- [3150010C](https://lookup.usegis.org/#ca-19-3150010C): La Cañada Flintridge, near Caroli Ln and La Canada Blvd
+- [3150010D](https://lookup.usegis.org/#ca-19-3150010D): La Cañada Flintridge, near Alta Canyada Rd and El Vago St
+- [3150011A](https://lookup.usegis.org/#ca-19-3150011A): La Cañada Flintridge, near Harter Ln and Linda Vista Dr
+- [3150012A](https://lookup.usegis.org/#ca-19-3150012A): La Cañada Flintridge, near Starlane Dr and Stardust Rd
+- [3150012B](https://lookup.usegis.org/#ca-19-3150012B): La Cañada Flintridge, near Explorer Rd and Mariners View Ln
+- [3150012C](https://lookup.usegis.org/#ca-19-3150012C): La Cañada Flintridge, near Stardust Rd and Mero Ln
+- [3150013A](https://lookup.usegis.org/#ca-19-3150013A): La Cañada Flintridge, near Viro Rd and Kirst St
+- [3150013B](https://lookup.usegis.org/#ca-19-3150013B): La Cañada Flintridge, near Alveo Rd and Viro Rd
+- [3150013E](https://lookup.usegis.org/#ca-19-3150013E): La Cañada Flintridge, near Daleridge Rd and Baptiste Way
+- [3150014A](https://lookup.usegis.org/#ca-19-3150014A): La Cañada Flintridge, near Louise Dr and Terracita Ln
+- [3150014B](https://lookup.usegis.org/#ca-19-3150014B): La Cañada Flintridge, along Linda Vista Dr
+- [3150014C](https://lookup.usegis.org/#ca-19-3150014C): La Cañada Flintridge, near Earl Dr and Earlmont Ave
+- [3150014D](https://lookup.usegis.org/#ca-19-3150014D): La Cañada Flintridge, near Lila Ln and Hillard Ave
+- [3150015A](https://lookup.usegis.org/#ca-19-3150015A): La Cañada Flintridge, near Redwillow Ln and Crown Ave
+- [3150015B](https://lookup.usegis.org/#ca-19-3150015B): La Cañada Flintridge, near Mellow Ln and Noren St
+- [3150015C](https://lookup.usegis.org/#ca-19-3150015C): La Cañada Flintridge, near Paulette Pl and Knight Way
+- [3150015D](https://lookup.usegis.org/#ca-19-3150015D): La Cañada Flintridge, near Venado Vista Dr
+- [3150016A](https://lookup.usegis.org/#ca-19-3150016A): La Cañada Flintridge, near Orange Knoll Ave and Craig Ave
+- [3150016D](https://lookup.usegis.org/#ca-19-3150016D): La Cañada Flintridge, near Rinetti Ln and Indianola Way
+- [3150016E](https://lookup.usegis.org/#ca-19-3150016E): La Cañada Flintridge, near La Porte Dr and Sport Chalet Dr
+- [3150016F](https://lookup.usegis.org/#ca-19-3150016F): La Cañada Flintridge, near Milmada Dr and Chehalem Rd
+- [3150016G](https://lookup.usegis.org/#ca-19-3150016G): La Cañada Flintridge, near Wiladonda Dr and Flanders Rd
+- [3150017A](https://lookup.usegis.org/#ca-19-3150017A): La Cañada Flintridge, near Lynnhaven Ln and Old Landmark Ln
+- [3150017B](https://lookup.usegis.org/#ca-19-3150017B): La Cañada Flintridge, near Hook Tree Rd and Stoneglen Rd
+- [3150017C](https://lookup.usegis.org/#ca-19-3150017C): La Cañada Flintridge, near Walmar Ave and Fallhaven Ln
 - [3150017D](https://lookup.usegis.org/#ca-19-3150017D): Vista Canada Pl and Arroyo Summit Dr
-- [3150018A](https://lookup.usegis.org/#ca-19-3150018A): La CaÃ±ada Flintridge, near Meadow Grove St and Flintridge Oaks Dr
-- [3150018B](https://lookup.usegis.org/#ca-19-3150018B): La CaÃ±ada Flintridge, near Beulah Dr and Commonwealth Ave
-- [3150018C](https://lookup.usegis.org/#ca-19-3150018C): La CaÃ±ada Flintridge, near Hobbs Dr and Commonwealth Ave
-- [3150018D](https://lookup.usegis.org/#ca-19-3150018D): La CaÃ±ada Flintridge, near Woodleigh Ln and Berkshire Ave
-- [3150018E](https://lookup.usegis.org/#ca-19-3150018E): La CaÃ±ada Flintridge, near Georgian Rd and Chula Senda Ln
-- [3150018F](https://lookup.usegis.org/#ca-19-3150018F): La CaÃ±ada Flintridge, near Foothill Blvd and Berkshire Pl
-- [3150021A](https://lookup.usegis.org/#ca-19-3150021A): La CaÃ±ada Flintridge, near Foxwood Rd and Cathcart Dr
-- [3150021B](https://lookup.usegis.org/#ca-19-3150021B): La CaÃ±ada Flintridge, near Flintridge Ave and Highland Dr
-- [3150021C](https://lookup.usegis.org/#ca-19-3150021C): La CaÃ±ada Flintridge, near Madison Rd and Inverness Dr
-- [3150021D](https://lookup.usegis.org/#ca-19-3150021D): La CaÃ±ada Flintridge, near Berwick Dr and Keswick Rd
-- [3150021E](https://lookup.usegis.org/#ca-19-3150021E): La CaÃ±ada Flintridge, near Starland Dr and Hampstead Rd
-- [3150022A](https://lookup.usegis.org/#ca-19-3150022A): La CaÃ±ada Flintridge, near Robin Hill Rd and Flintridge Cir
-- [3150022B](https://lookup.usegis.org/#ca-19-3150022B): La CaÃ±ada Flintridge, near Hampstead Rd and Chevy Chase Dr
-- [3150023A](https://lookup.usegis.org/#ca-19-3150023A): La CaÃ±ada Flintridge, near Forest Green Dr and Greenridge Dr
-- [3150023B](https://lookup.usegis.org/#ca-19-3150023B): La CaÃ±ada Flintridge, near Ivafern Ln and Gleneagles Pl
-- [3150023C](https://lookup.usegis.org/#ca-19-3150023C): La CaÃ±ada Flintridge, near Godbey Dr and Burning Tree Dr
-- [3150023D](https://lookup.usegis.org/#ca-19-3150023D): La CaÃ±ada Flintridge, near Starlight Heights Dr and Greenridge Dr
-- [3150025A](https://lookup.usegis.org/#ca-19-3150025A): La CaÃ±ada Flintridge, near Beulah Dr
-- [3150025C](https://lookup.usegis.org/#ca-19-3150025C): La CaÃ±ada Flintridge, near Beresford Way and Hampstead Rd
+- [3150018A](https://lookup.usegis.org/#ca-19-3150018A): La Cañada Flintridge, near Meadow Grove St and Flintridge Oaks Dr
+- [3150018B](https://lookup.usegis.org/#ca-19-3150018B): La Cañada Flintridge, near Beulah Dr and Commonwealth Ave
+- [3150018C](https://lookup.usegis.org/#ca-19-3150018C): La Cañada Flintridge, near Hobbs Dr and Commonwealth Ave
+- [3150018D](https://lookup.usegis.org/#ca-19-3150018D): La Cañada Flintridge, near Woodleigh Ln and Berkshire Ave
+- [3150018E](https://lookup.usegis.org/#ca-19-3150018E): La Cañada Flintridge, near Georgian Rd and Chula Senda Ln
+- [3150018F](https://lookup.usegis.org/#ca-19-3150018F): La Cañada Flintridge, near Foothill Blvd and Berkshire Pl
+- [3150021A](https://lookup.usegis.org/#ca-19-3150021A): La Cañada Flintridge, near Foxwood Rd and Cathcart Dr
+- [3150021B](https://lookup.usegis.org/#ca-19-3150021B): La Cañada Flintridge, near Flintridge Ave and Highland Dr
+- [3150021C](https://lookup.usegis.org/#ca-19-3150021C): La Cañada Flintridge, near Madison Rd and Inverness Dr
+- [3150021D](https://lookup.usegis.org/#ca-19-3150021D): La Cañada Flintridge, near Berwick Dr and Keswick Rd
+- [3150021E](https://lookup.usegis.org/#ca-19-3150021E): La Cañada Flintridge, near Starland Dr and Hampstead Rd
+- [3150022A](https://lookup.usegis.org/#ca-19-3150022A): La Cañada Flintridge, near Robin Hill Rd and Flintridge Cir
+- [3150022B](https://lookup.usegis.org/#ca-19-3150022B): La Cañada Flintridge, near Hampstead Rd and Chevy Chase Dr
+- [3150023A](https://lookup.usegis.org/#ca-19-3150023A): La Cañada Flintridge, near Forest Green Dr and Greenridge Dr
+- [3150023B](https://lookup.usegis.org/#ca-19-3150023B): La Cañada Flintridge, near Ivafern Ln and Gleneagles Pl
+- [3150023C](https://lookup.usegis.org/#ca-19-3150023C): La Cañada Flintridge, near Godbey Dr and Burning Tree Dr
+- [3150023D](https://lookup.usegis.org/#ca-19-3150023D): La Cañada Flintridge, near Starlight Heights Dr and Greenridge Dr
+- [3150025A](https://lookup.usegis.org/#ca-19-3150025A): La Cañada Flintridge, near Beulah Dr
+- [3150025C](https://lookup.usegis.org/#ca-19-3150025C): La Cañada Flintridge, near Beresford Way and Hampstead Rd
 - [3150025E](https://lookup.usegis.org/#ca-19-3150025E): Cornishon Ave, Lanterman Ln and Homewood Ln
-- [3150025F](https://lookup.usegis.org/#ca-19-3150025F): La CaÃ±ada Flintridge, near Atlee Dr and Hayman Ave
-- [3150025G](https://lookup.usegis.org/#ca-19-3150025G): La CaÃ±ada Flintridge, near Bel Aire Dr and Foothill Blvd
-- [3150026A](https://lookup.usegis.org/#ca-19-3150026A): La CaÃ±ada Flintridge and Pasadena, near Dover Rd and Berkshire Ave
-- [3150026C](https://lookup.usegis.org/#ca-19-3150026C): La CaÃ±ada Flintridge, near Inverness Dr and Bramley Way
-- [3150026D](https://lookup.usegis.org/#ca-19-3150026D): La CaÃ±ada Flintridge and Pasadena, near Saint Katherine Dr and Palmerstone Dr
-- [3150027A](https://lookup.usegis.org/#ca-19-3150027A): La CaÃ±ada Flintridge, near Forest Hill Dr and Mesa Vista Dr
-- [3150032A](https://lookup.usegis.org/#ca-19-3150032A): La CaÃ±ada Flintridge, near Canon de Paraiso Ln and Oliveta Pl
-- [3150032B](https://lookup.usegis.org/#ca-19-3150032B): La CaÃ±ada Flintridge, near Del Monte Rd and Carmel Rd
-- [3150033A](https://lookup.usegis.org/#ca-19-3150033A): La CaÃ±ada Flintridge, near De Nova St and Durwood Dr
-- [3150033B](https://lookup.usegis.org/#ca-19-3150033B): La CaÃ±ada Flintridge, near Indianola Way and Vineta Ave
-- [3150033C](https://lookup.usegis.org/#ca-19-3150033C): La CaÃ±ada Flintridge, near Houseman St and Vineta Ave
-- [3150037A](https://lookup.usegis.org/#ca-19-3150037A): La CaÃ±ada Flintridge, near El Camino Corto St and Torcida Dr
-- [3150037B](https://lookup.usegis.org/#ca-19-3150037B): La CaÃ±ada Flintridge, near Hillard Ave and La Granada Way
-- [3150037C](https://lookup.usegis.org/#ca-19-3150037C): La CaÃ±ada Flintridge, near Palm Terrace Ct and Palm Dr
-- [3150038A](https://lookup.usegis.org/#ca-19-3150038A): La CaÃ±ada Flintridge, near Orchard Ln and Lyans Dr
-- [3150038B](https://lookup.usegis.org/#ca-19-3150038B): La CaÃ±ada Flintridge, near Palm Dr
-- [3150038C](https://lookup.usegis.org/#ca-19-3150038C): La CaÃ±ada Flintridge, near Lombardy Dr and Lone Pine Ln
-- [3150038D](https://lookup.usegis.org/#ca-19-3150038D): La CaÃ±ada Flintridge, near Alcorn Dr and Rancho Canada Rd
-- [3150040A](https://lookup.usegis.org/#ca-19-3150040A): La CaÃ±ada Flintridge, near Sunnybank Dr and Escalante Dr
-- [3150040B](https://lookup.usegis.org/#ca-19-3150040B): La CaÃ±ada Flintridge
-- [3150040C](https://lookup.usegis.org/#ca-19-3150040C): La CaÃ±ada Flintridge, near Colmena St
-- [3150040D](https://lookup.usegis.org/#ca-19-3150040D): La CaÃ±ada Flintridge, near San Gorgonio Rd and Ocean View Blvd
-- [3150040E](https://lookup.usegis.org/#ca-19-3150040E): La CaÃ±ada Flintridge, near Ocean View Blvd and Richey Dr
+- [3150025F](https://lookup.usegis.org/#ca-19-3150025F): La Cañada Flintridge, near Atlee Dr and Hayman Ave
+- [3150025G](https://lookup.usegis.org/#ca-19-3150025G): La Cañada Flintridge, near Bel Aire Dr and Foothill Blvd
+- [3150026A](https://lookup.usegis.org/#ca-19-3150026A): La Cañada Flintridge and Pasadena, near Dover Rd and Berkshire Ave
+- [3150026C](https://lookup.usegis.org/#ca-19-3150026C): La Cañada Flintridge, near Inverness Dr and Bramley Way
+- [3150026D](https://lookup.usegis.org/#ca-19-3150026D): La Cañada Flintridge and Pasadena, near Saint Katherine Dr and Palmerstone Dr
+- [3150027A](https://lookup.usegis.org/#ca-19-3150027A): La Cañada Flintridge, near Forest Hill Dr and Mesa Vista Dr
+- [3150032A](https://lookup.usegis.org/#ca-19-3150032A): La Cañada Flintridge, near Canon de Paraiso Ln and Oliveta Pl
+- [3150032B](https://lookup.usegis.org/#ca-19-3150032B): La Cañada Flintridge, near Del Monte Rd and Carmel Rd
+- [3150033A](https://lookup.usegis.org/#ca-19-3150033A): La Cañada Flintridge, near De Nova St and Durwood Dr
+- [3150033B](https://lookup.usegis.org/#ca-19-3150033B): La Cañada Flintridge, near Indianola Way and Vineta Ave
+- [3150033C](https://lookup.usegis.org/#ca-19-3150033C): La Cañada Flintridge, near Houseman St and Vineta Ave
+- [3150037A](https://lookup.usegis.org/#ca-19-3150037A): La Cañada Flintridge, near El Camino Corto St and Torcida Dr
+- [3150037B](https://lookup.usegis.org/#ca-19-3150037B): La Cañada Flintridge, near Hillard Ave and La Granada Way
+- [3150037C](https://lookup.usegis.org/#ca-19-3150037C): La Cañada Flintridge, near Palm Terrace Ct and Palm Dr
+- [3150038A](https://lookup.usegis.org/#ca-19-3150038A): La Cañada Flintridge, near Orchard Ln and Lyans Dr
+- [3150038B](https://lookup.usegis.org/#ca-19-3150038B): La Cañada Flintridge, near Palm Dr
+- [3150038C](https://lookup.usegis.org/#ca-19-3150038C): La Cañada Flintridge, near Lombardy Dr and Lone Pine Ln
+- [3150038D](https://lookup.usegis.org/#ca-19-3150038D): La Cañada Flintridge, near Alcorn Dr and Rancho Canada Rd
+- [3150040A](https://lookup.usegis.org/#ca-19-3150040A): La Cañada Flintridge, near Sunnybank Dr and Escalante Dr
+- [3150040B](https://lookup.usegis.org/#ca-19-3150040B): La Cañada Flintridge
+- [3150040C](https://lookup.usegis.org/#ca-19-3150040C): La Cañada Flintridge, near Colmena St
+- [3150040D](https://lookup.usegis.org/#ca-19-3150040D): La Cañada Flintridge, near San Gorgonio Rd and Ocean View Blvd
+- [3150040E](https://lookup.usegis.org/#ca-19-3150040E): La Cañada Flintridge, near Ocean View Blvd and Richey Dr
 - [3150040F](https://lookup.usegis.org/#ca-19-3150040F): Along Castle Rd and Cross St
-- [3150041A](https://lookup.usegis.org/#ca-19-3150041A): La CaÃ±ada Flintridge, near Ocean View Blvd and Bristow Dr
-- [3150041B](https://lookup.usegis.org/#ca-19-3150041B): La CaÃ±ada Flintridge, near Rock Castle Rd and Fairhurst Dr
-- [3150060A](https://lookup.usegis.org/#ca-19-3150060A): La CaÃ±ada Flintridge, near Patagonia Dr and Lyans Dr
-- [3150060B](https://lookup.usegis.org/#ca-19-3150060B): La CaÃ±ada Flintridge, near Foothill Blvd and Young Dr
-- [3150060C](https://lookup.usegis.org/#ca-19-3150060C): La CaÃ±ada Flintridge, near Leir Dr and Conle Way
-- [3150060D](https://lookup.usegis.org/#ca-19-3150060D): La CaÃ±ada Flintridge, near La Canada Crest Dr and La Canada Plaza Rd
-- [3150060G](https://lookup.usegis.org/#ca-19-3150060G): La CaÃ±ada Flintridge
-- [3150060H](https://lookup.usegis.org/#ca-19-3150060H): La CaÃ±ada Flintridge, near Rockland Pl and Castle Ln
-- [3150064A](https://lookup.usegis.org/#ca-19-3150064A): La CaÃ±ada Flintridge, near Wasatch Dr and Rancho Canada Rd
-- [3150064C](https://lookup.usegis.org/#ca-19-3150064C): La CaÃ±ada Flintridge, near La Barranca Rd and La Granada Way
-- [3150064D](https://lookup.usegis.org/#ca-19-3150064D): La CaÃ±ada Flintridge, near La Granada Way and Parkdale Pl
-- [3150064E](https://lookup.usegis.org/#ca-19-3150064E): La CaÃ±ada Flintridge, near Foothill Blvd and Curran St
-- [3150064F](https://lookup.usegis.org/#ca-19-3150064F): La CaÃ±ada Flintridge, near Saint Francis Pl and Alta Canyada Rd
-- [3150064H](https://lookup.usegis.org/#ca-19-3150064H): La CaÃ±ada Flintridge, near Hilldale Dr and Highway 2
-- [3150064J](https://lookup.usegis.org/#ca-19-3150064J): La CaÃ±ada Flintridge, along Verdugo Blvd and Highway 2
-- [3150064K](https://lookup.usegis.org/#ca-19-3150064K): La CaÃ±ada Flintridge, near Hilldale Dr
+- [3150041A](https://lookup.usegis.org/#ca-19-3150041A): La Cañada Flintridge, near Ocean View Blvd and Bristow Dr
+- [3150041B](https://lookup.usegis.org/#ca-19-3150041B): La Cañada Flintridge, near Rock Castle Rd and Fairhurst Dr
+- [3150060A](https://lookup.usegis.org/#ca-19-3150060A): La Cañada Flintridge, near Patagonia Dr and Lyans Dr
+- [3150060B](https://lookup.usegis.org/#ca-19-3150060B): La Cañada Flintridge, near Foothill Blvd and Young Dr
+- [3150060C](https://lookup.usegis.org/#ca-19-3150060C): La Cañada Flintridge, near Leir Dr and Conle Way
+- [3150060D](https://lookup.usegis.org/#ca-19-3150060D): La Cañada Flintridge, near La Canada Crest Dr and La Canada Plaza Rd
+- [3150060G](https://lookup.usegis.org/#ca-19-3150060G): La Cañada Flintridge
+- [3150060H](https://lookup.usegis.org/#ca-19-3150060H): La Cañada Flintridge, near Rockland Pl and Castle Ln
+- [3150064A](https://lookup.usegis.org/#ca-19-3150064A): La Cañada Flintridge, near Wasatch Dr and Rancho Canada Rd
+- [3150064C](https://lookup.usegis.org/#ca-19-3150064C): La Cañada Flintridge, near La Barranca Rd and La Granada Way
+- [3150064D](https://lookup.usegis.org/#ca-19-3150064D): La Cañada Flintridge, near La Granada Way and Parkdale Pl
+- [3150064E](https://lookup.usegis.org/#ca-19-3150064E): La Cañada Flintridge, near Foothill Blvd and Curran St
+- [3150064F](https://lookup.usegis.org/#ca-19-3150064F): La Cañada Flintridge, near Saint Francis Pl and Alta Canyada Rd
+- [3150064H](https://lookup.usegis.org/#ca-19-3150064H): La Cañada Flintridge, near Hilldale Dr and Highway 2
+- [3150064J](https://lookup.usegis.org/#ca-19-3150064J): La Cañada Flintridge, along Verdugo Blvd and Highway 2
+- [3150064K](https://lookup.usegis.org/#ca-19-3150064K): La Cañada Flintridge, near Hilldale Dr
 - [3150064L](https://lookup.usegis.org/#ca-19-3150064L): Lenzgrove Ln
-- [3150065A](https://lookup.usegis.org/#ca-19-3150065A): La CaÃ±ada Flintridge, near Wishing Hill Dr and Verdugo Blvd
-- [3150065B](https://lookup.usegis.org/#ca-19-3150065B): La CaÃ±ada Flintridge, near Encinas Dr and Leycross Dr
-- [3150065C](https://lookup.usegis.org/#ca-19-3150065C): La CaÃ±ada Flintridge, near Shepherds Ln and Encinas Dr
+- [3150065A](https://lookup.usegis.org/#ca-19-3150065A): La Cañada Flintridge, near Wishing Hill Dr and Verdugo Blvd
+- [3150065B](https://lookup.usegis.org/#ca-19-3150065B): La Cañada Flintridge, near Encinas Dr and Leycross Dr
+- [3150065C](https://lookup.usegis.org/#ca-19-3150065C): La Cañada Flintridge, near Shepherds Ln and Encinas Dr
 - [3200001A](https://lookup.usegis.org/#ca-19-3200001A): La Crescenta-Montrose, near Willow Haven Dr and Pinelawn Dr
 - [3200001D](https://lookup.usegis.org/#ca-19-3200001D): La Crescenta-Montrose, near Cloudcrest Rd and Markridge Rd
 - [3200001E](https://lookup.usegis.org/#ca-19-3200001E): La Crescenta-Montrose, near Hopeton Rd and Hawkridge Dr
@@ -12231,7 +12231,7 @@ Los Angeles County, California, has 32,493 precincts:
 - [4400004A](https://lookup.usegis.org/#ca-19-4400004A): Monrovia, near Patterson Dr and W Scenic Dr
 - [4400004C](https://lookup.usegis.org/#ca-19-4400004C): Monrovia, near Hidden Valley Ave and N Alta Vista Ave
 - [4400004D](https://lookup.usegis.org/#ca-19-4400004D): Monrovia, near N Heather Heights Ct and Heather Heights Ct
-- [4400005A](https://lookup.usegis.org/#ca-19-4400005A): Monrovia, near Spreading Basin and RÃ­o Hondo
+- [4400005A](https://lookup.usegis.org/#ca-19-4400005A): Monrovia, near Spreading Basin and Río Hondo
 - [4400006A](https://lookup.usegis.org/#ca-19-4400006A): Monrovia, near S Canyon Blvd and S Ivy Ave
 - [4400006B](https://lookup.usegis.org/#ca-19-4400006B): Monrovia, near S California Ave and S Canyon Blvd
 - [4400007A](https://lookup.usegis.org/#ca-19-4400007A): Monrovia, near N Myrtle Ave and N Encinitas Ave
@@ -12460,7 +12460,7 @@ Los Angeles County, California, has 32,493 precincts:
 - [4450029C](https://lookup.usegis.org/#ca-19-4450029C): Montebello, near N Greenwood Ave and N 10th St
 - [4450030A](https://lookup.usegis.org/#ca-19-4450030A): Montebello, near Bluff Rd and Rio Walk Ln
 - [4450030B](https://lookup.usegis.org/#ca-19-4450030B): Montebello, near Hughes Ave and S 5th St
-- [4450030C](https://lookup.usegis.org/#ca-19-4450030C): Montebello, near Bluff Rd and RÃ­o Hondo
+- [4450030C](https://lookup.usegis.org/#ca-19-4450030C): Montebello, near Bluff Rd and Río Hondo
 - [4450030E](https://lookup.usegis.org/#ca-19-4450030E): Montebello, near S 4th St and Hughes Ave
 - [4450031A](https://lookup.usegis.org/#ca-19-4450031A): Montebello, near S 3rd St and S 4th St
 - [4450031B](https://lookup.usegis.org/#ca-19-4450031B): Montebello, near Los Angeles Ave and W Los Angeles Ave
@@ -15768,7 +15768,7 @@ Los Angeles County, California, has 32,493 precincts:
 - [5550098E](https://lookup.usegis.org/#ca-19-5550098E): Redondo Beach, near N Prospect Ave
 - [5550099A](https://lookup.usegis.org/#ca-19-5550099A): Redondo Beach, near Meyer Ln and Margaret Ct
 - [5550099B](https://lookup.usegis.org/#ca-19-5550099B): Earle Ln, Meyer Ln and Glick Ct
-- [5600001A](https://lookup.usegis.org/#ca-19-5600001A): Diversion Chnnl and RÃ­o Hondo
+- [5600001A](https://lookup.usegis.org/#ca-19-5600001A): Diversion Chnnl and Río Hondo
 - [5600003A](https://lookup.usegis.org/#ca-19-5600003A): Siphon Rd, Diversion Chnnl and San Gabriel Blvd
 - [5600004A](https://lookup.usegis.org/#ca-19-5600004A): Lerma Rd, Highway 60 and Loma Ave
 - [5600005B](https://lookup.usegis.org/#ca-19-5600005B): Near Parkway Dr
@@ -15931,7 +15931,7 @@ Los Angeles County, California, has 32,493 precincts:
 - [5750032A](https://lookup.usegis.org/#ca-19-5750032A): Rosemead, near Baruch St and Pine St
 - [5750032B](https://lookup.usegis.org/#ca-19-5750032B): Rosemead, near Kelburn Ave and Falling Leaf Ave
 - [5750033A](https://lookup.usegis.org/#ca-19-5750033A): Rosemead, near Stingle Ave and River Ave
-- [5750033C](https://lookup.usegis.org/#ca-19-5750033C): Rosemead, near Diversion Chnnl and RÃ­o Hondo
+- [5750033C](https://lookup.usegis.org/#ca-19-5750033C): Rosemead, near Diversion Chnnl and Río Hondo
 - [5750033F](https://lookup.usegis.org/#ca-19-5750033F): Rosemead, near Dubonnet Ave and Muscatel Ave
 - [5750033H](https://lookup.usegis.org/#ca-19-5750033H): Rosemead, near Jade Ln and Fern Ave
 - [5750034A](https://lookup.usegis.org/#ca-19-5750034A): Rosemead, near Paljay Ave and La Presa Ave
