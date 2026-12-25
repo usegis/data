@@ -10,7 +10,7 @@ UseGIS publishes free street ranges and precinct outlines for all 58 California 
 
 ## For county staff
 
-The [lookup tools](https://usegis.org/tools/) pages explain what makes a lookup accurate. Best of all are [attributed addresses](https://usegis.org/tools/attributed), each site address with its precinct, and an election system can write out the [street ranges](https://usegis.org/tools/ranges) itself.
+The [lookup tools](https://usegis.org/tools/) pages explain what makes a lookup accurate. Best of all is an [attributed list](https://usegis.org/tools/attributed), each site address with its precinct, and an election system can write out the [street ranges](https://usegis.org/tools/ranges) itself.
 
 ## Other states
 

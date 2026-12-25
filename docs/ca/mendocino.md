@@ -5,7 +5,7 @@ these sources:
 
 - **Precinct shapes:** Mendocino County's public [precinct map](https://services5.arcgis.com/8y4r60VTvWj2wnDH/arcgis/rest/services/Voter_Precincts_2026_view/FeatureServer/0), as of September 2026.
 - **Address points:** from the county's GIS Coordinator, November 2026.
-- **Attributed data:** from the county's Elections office, December 2026.
+- **Attributed list:** each street range with its precinct, from the county's Elections office, December 2026.
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Mendocino County, California, has 417 precincts:

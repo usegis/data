@@ -5,7 +5,7 @@ sources:
 
 - **Precinct shapes:** Sonoma County's public [precinct map](https://socogis.sonomacounty.ca.gov/map/rest/services/rovpublic/Precincts/FeatureServer/0).
 - **Address points:** the county's public [address points](https://socogis.sonomacounty.ca.gov/map/rest/services/BASEPublic/Addresses_Public/MapServer/0).
-- **Attributed data:** from the county's Registrar of Voters office, December 2026.
+- **Attributed list:** each address with its precinct, from the county's Registrar of Voters office, December 2026.
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Sonoma County, California, has 1,431 precincts:

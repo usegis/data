@@ -5,7 +5,7 @@ sources:
 
 - **Precinct shapes:** from the county's GIS Coordinator, February 2026.
 - **Address points:** the county's public [address points](https://plumascounty.us/DocumentCenter/View/8506), as of July 2026.
-- **Attributed data:** from the county's Elections office, December 2026.
+- **Attributed list:** each address with its precinct, from the county's Elections office, December 2026.
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Plumas County, California, has 176 precincts:
