@@ -54,6 +54,17 @@ current they are.
 A street range is `[low, high, precinct]`, where `low` and `high` are on one side of the street (both odd or both
 even), and the precinct number starts with the county's number: `4144013` is San Mateo's precinct 44013.
 
+An address in two precincts has a range of its own with both. Where two towns in a zipcode have the same address, as
+Palos Verdes Dr N does in 90274, that street's ranges are inside each town's name, so check for an object in place of
+a list:
+
+```json
+"PALOS VERDES DR N": {
+  "Palos Verdes Estates": [[3717, 3717, "195050012D"]],
+  "Rolling Hills Estates": [[3717, 3717, "195730001A"]]
+}
+```
+
 ## Make ranges from a county's addresses
 
 Some counties publish each address with its precinct. From a list like that, ranges take one step: on each side of
