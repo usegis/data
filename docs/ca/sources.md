@@ -76,21 +76,7 @@ San Francisco's street guide, ignored and then used as the answer key, measures 
 themselves. Estimating from Census ranges and SWDB alone missed about 6,500 of its 223,562 homes:
 corner lots, new homes and houses along a precinct line, the addresses the county already knows.
 
-```mermaid
-flowchart LR
-  S["Attributed<br/>addresses"] --> E(["Exact"])
-  M["Precinct map"] --> A(["99.9% answered"])
-  P["Address points"] --> A
-  C["Census and Statewide<br/>Database estimates"] --> X(["About 97% right"])
-  classDef good fill:#dff0d8,stroke:#3c763d
-  classDef warn fill:#fff4c2,stroke:#d4a017
-  classDef county fill:#d5f5ef,stroke:#0d9488
-  classDef other fill:#f1f1f1,stroke:#999999
-  class E,A good
-  class X warn
-  class S,M,P county
-  class C other
-```
+![Attributed addresses are exact. A precinct map with address points answers 99.9%. Census and Statewide Database estimates are about 97% right.](accuracy.svg)
 
 ## Counties leading the way
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="458" height="244" viewBox="0 0 458 244" role="img" aria-label="How accurate each source is">
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#666"/></marker></defs>
+<g fill="none" stroke="#666" stroke-width="1.5">
+  <path d="M190 34 L297 34" marker-end="url(#tip)"/>
+  <path d="M190 96 L297 116" marker-end="url(#tip)"/>
+  <path d="M190 148 L297 128" marker-end="url(#tip)"/>
+  <path d="M190 210 L297 210" marker-end="url(#tip)"/>
+</g>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="none" stroke-width="1">
+  <rect x="8" y="8" width="182" height="52" rx="3" fill="#d5f5ef" stroke="#0d9488"/>
+  <text fill="#222" x="99" y="30">Attributed</text>
+  <text fill="#222" x="99" y="48">addresses</text>
+  <rect x="8" y="76" width="182" height="40" rx="3" fill="#d5f5ef" stroke="#0d9488"/>
+  <text fill="#222" x="99" y="101">Precinct map</text>
+  <rect x="8" y="128" width="182" height="40" rx="3" fill="#d5f5ef" stroke="#0d9488"/>
+  <text fill="#222" x="99" y="153">Address points</text>
+  <rect x="8" y="184" width="182" height="52" rx="3" fill="#f1f1f1" stroke="#999999"/>
+  <text fill="#222" x="99" y="206">Census and Statewide</text>
+  <text fill="#222" x="99" y="224">Database estimates</text>
+  <rect x="300" y="14" width="150" height="40" rx="20" fill="#dff0d8" stroke="#3c763d"/>
+  <text fill="#222" x="375" y="39">Exact</text>
+  <rect x="300" y="102" width="150" height="40" rx="20" fill="#dff0d8" stroke="#3c763d"/>
+  <text fill="#222" x="375" y="127">99.9% answered</text>
+  <rect x="300" y="190" width="150" height="40" rx="20" fill="#fff4c2" stroke="#d4a017"/>
+  <text fill="#222" x="375" y="215">About 97% right</text>
+</g>
+</svg>
