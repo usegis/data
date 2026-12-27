@@ -68,9 +68,7 @@ sources stand in for it:
 
 ## Checking the results
 
-For each county, the build measures the share of its own addresses the ranges answer, and
-`npm run civic` tries every county's elections office and the largest counties' courthouses and
-jails.
+For each county, the build measures the share of its own addresses the ranges answer.
 
 San Francisco's street guide, ignored and then used as the answer key, measures the methods
 themselves. Estimating from Census ranges and SWDB alone missed about 6,500 of its 223,562 homes:
@@ -78,23 +76,15 @@ corner lots, new homes and houses along a precinct line, the addresses the count
 
 ![An attributed list is exact. A precinct map with address points answers 99.9%. Census and Statewide Database estimates are about 97% right.](accuracy.svg)
 
-## Counties leading the way
+## Providing accurate data
 
-- **Each address with its precinct:** San Francisco, Monterey, San Benito and Inyo publish it,
-  and El Dorado's can be requested. Nothing to guess: the county's own answer, address by
-  address.
-  Plumas's Elections office sent its street extract within an hour of being asked, Santa
-  Cruz's within two hours, and Siskiyou's Registrar shared its street guide, every street range
-  with its precinct, the same day. Mendocino's Elections office sent the same kind of report
-  the next morning.
-- **Current precincts, ready for the next election:** Los Angeles, San Diego, Sacramento,
-  Alameda, Solano, Butte and others keep a live precinct layer; Santa Barbara posts each
-  election's shapefile, and Placer sent its September map within days of being asked.
-- **Every address, kept current:** most counties publish address points as a live layer, and
-  San Joaquin's Public Works posts parcels with site addresses, updated this month.
+Counties publish their data in a few ways:
 
-Inyo shows how far a small county can go: its GIS team publishes every address with its
-precinct, supervisor and districts, and its ranges are 99.9% right.
+- **Attributed list:** San Francisco and Monterey post their street data extracts as downloads. Inyo, San Benito, Tehama
+  and Trinity have each address's precinct on a public layer.
+- **Precinct map:** most counties have a live layer, among them Los Angeles, San Diego, Sacramento, Alameda, Solano and
+  Butte. Santa Barbara posts a shapefile for each election.
+- **Address points:** most counties publish these as a live layer.
 
 ## A little more goes a long way
 
