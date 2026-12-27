@@ -35,7 +35,7 @@ sources stand in for it:
 
 [GIS data by county](index.md) lists what each county publishes and which way it's built.
 
-- **Attributed addresses:** the most accurate source, each site address with the precinct the county itself
+- **Attributed list:** the most accurate source, each site address with the precinct the county itself
   assigns it. Each side of a street starts as TIGER's possible numbers, and the county's addresses
   decide its precinct and where it changes, so no range is wrong for an address the county placed.
 - **Address points:** most counties publish each address with its location, but not its
@@ -76,7 +76,7 @@ San Francisco's street guide, ignored and then used as the answer key, measures 
 themselves. Estimating from Census ranges and SWDB alone missed about 6,500 of its 223,562 homes:
 corner lots, new homes and houses along a precinct line, the addresses the county already knows.
 
-![Attributed addresses are exact. A precinct map with address points answers 99.9%. Census and Statewide Database estimates are about 97% right.](accuracy.svg)
+![An attributed list is exact. A precinct map with address points answers 99.9%. Census and Statewide Database estimates are about 97% right.](accuracy.svg)
 
 ## Counties leading the way
 
@@ -107,10 +107,12 @@ keeps anyway:
 - **Addresses with a location,** as address points or parcels with a site address: house number,
   street and zipcode.
 
-Better still are **[attributed addresses](https://usegis.org/tools/attributed),** each site address with
-its precinct, so the lookup gives the county's own answer. Elections offices often have them already,
-in a report called a street guide or street data extract, and a GIS team can publish the same thing as a precinct column on its address points, as
-Inyo does.
+Best of all is an **[attributed list](https://usegis.org/tools/attributed),** each site address with its precinct,
+so the lookup gives the county's own answer. It can come from either office:
+
+- **Elections Office:** the election system's street guide, also called the street data extract, street file or
+  street index.
+- **GIS or Planning:** a precinct column on the address layer the county already publishes, as Inyo does.
 
 Any format works: a shapefile, GeoJSON, a CSV with latitude and longitude, or a link to a public
 map layer.

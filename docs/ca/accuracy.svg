@@ -7,9 +7,8 @@
   <path d="M190 210 L297 210" marker-end="url(#tip)"/>
 </g>
 <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="none" stroke-width="1">
-  <rect x="8" y="8" width="182" height="52" rx="3" fill="#d5f5ef" stroke="#0d9488"/>
-  <text fill="#222" x="99" y="30">Attributed</text>
-  <text fill="#222" x="99" y="48">addresses</text>
+  <rect x="8" y="14" width="182" height="40" rx="3" fill="#d5f5ef" stroke="#0d9488"/>
+  <text fill="#222" x="99" y="39">Attributed list</text>
   <rect x="8" y="76" width="182" height="40" rx="3" fill="#d5f5ef" stroke="#0d9488"/>
   <text fill="#222" x="99" y="101">Precinct map</text>
   <rect x="8" y="128" width="182" height="40" rx="3" fill="#d5f5ef" stroke="#0d9488"/>
