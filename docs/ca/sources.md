@@ -100,8 +100,8 @@ keeps anyway:
 Best of all is an **[attributed list](https://usegis.org/tools/attributed),** each site address with its precinct,
 so the lookup gives the county's own answer. It can come from either office:
 
-- **Elections Office:** the election system's street guide, also called the street data extract, street file or
-  street index.
+- **Elections Office:** one report from the election system, a list of addresses or street ranges with their
+  precincts.
 - **GIS or Planning:** a precinct column on the address layer the county already publishes, as Inyo does.
 
 Any format works: a shapefile, GeoJSON, a CSV with latitude and longitude, or a link to a public
