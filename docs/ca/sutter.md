@@ -1,13 +1,14 @@
 # Sutter County, California
 
-Street ranges are generated for Sutter County, California, to match 99.9% of public addresses to a precinct using these
-sources:
+Street ranges are generated for Sutter County, California, to match 99.997% of public addresses to a precinct using
+these sources:
 
 - **Precinct shapes:** Sutter County's public [precinct map](https://services6.arcgis.com/rHMUPKWdiOvdGXkw/arcgis/rest/services/Elections_Precincts/FeatureServer/0), as of June 2026.
 - **Address points:** the county's public [address points](https://services6.arcgis.com/rHMUPKWdiOvdGXkw/arcgis/rest/services/Address_Points/FeatureServer/0).
+- **Attributed list:** each address with its precinct, from the county's Elections office, December 2026.
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Sutter County, California, has 213 precincts:
+Sutter County, California, has 212 precincts:
 
 - [1002](https://lookup.usegis.org/#ca-51-1002): N Township Rd, Pease Rd and Nuestro Rd
 - [1003](https://lookup.usegis.org/#ca-51-1003): Onstott Frontage Rd, Kent Ave and Koch Ln
@@ -175,7 +176,6 @@ Sutter County, California, has 213 precincts:
 - [4092](https://lookup.usegis.org/#ca-51-4092): Yuba City, near Littlejohn Rd and Parkview Ave
 - [4093](https://lookup.usegis.org/#ca-51-4093): Yuba City, near Gidda Loop and Sanborn Rd
 - [4094](https://lookup.usegis.org/#ca-51-4094): Yuba City, near El Margarita Rd and Imperial Way
-- [4095](https://lookup.usegis.org/#ca-51-4095): Yuba City, along S Industrial Dr
 - [4096](https://lookup.usegis.org/#ca-51-4096): Franklin Rd, Glidden Ln and N Township Rd
 - [4097](https://lookup.usegis.org/#ca-51-4097): Along Lincoln Rd
 - [4098](https://lookup.usegis.org/#ca-51-4098): Pershing Ave, Salem Dr and Sunset Ave
