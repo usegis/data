@@ -1,6 +1,6 @@
 # California counties
 
-Where each county's precincts and addresses come from, A to Z. Each county links to its page, with its sources and every precinct.
+Where each county's precincts and addresses come from. Each county links to its page, with its sources and every precinct.
 
 | County | <span role="img" aria-label="Population" title="Population">👥</span> | Precincts | Addresses | Attributes |
 | --- | ---: | --- | --- | --- |
