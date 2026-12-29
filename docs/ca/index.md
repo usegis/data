@@ -2,7 +2,7 @@
 
 Where each county's precincts and addresses come from, A to Z. Each county links to its page, with its sources and every precinct.
 
-| County | <span role="img" aria-label="Population" title="Population">👥</span> | Precincts | Addresses | Attributed |
+| County | <span role="img" aria-label="Population" title="Population">👥</span> | Precincts | Addresses | Attributes |
 | --- | ---: | --- | --- | --- |
 | [Alameda](alameda.md) | 1.6M | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Live | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> Points |  |
 | [Alpine](alpine.md) | 1.0K | <img src="../icons/layer-blue.svg" alt="Layer, current" height="22" align="absmiddle"> 9/26 | <img src="../icons/layer-orange.svg" alt="Layer, older or partial" height="22" align="absmiddle"> Parcels |  |
