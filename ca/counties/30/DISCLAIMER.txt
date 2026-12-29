@@ -8,6 +8,6 @@ before making decisions based on this information.
 
 SOURCES
 
-Precinct map is an August 2026 snapshot published by Orange County. Address file
-is a live layer published by Orange County, last edited August 2026. Streets
-with no address on record use Census TIGER address ranges.
+Precinct map is a November 2026 snapshot published by Orange County. Address
+file is a live layer published by Orange County, last edited August 2026.
+Streets with no address on record use Census TIGER address ranges.

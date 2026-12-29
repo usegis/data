@@ -8,6 +8,6 @@ before making decisions based on this information.
 
 SOURCES
 
-Precinct map is a December 2025 snapshot published by San Francisco County.
-Street file is an October 2026 snapshot published by San Francisco County.
-Streets with no address on record use Census TIGER address ranges.
+Precinct map is a live layer published by San Francisco County. Street file is
+an October 2026 snapshot published by San Francisco County. Streets with no
+address on record use Census TIGER address ranges.
