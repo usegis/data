@@ -1,7 +1,10 @@
 // Click a heading to sort the page's table: names A to Z, population largest first, icons by color, best first, and
 // newest first within a color, with composites ahead of parcels, then blanks, then fees.
+// Attributed lists from CURRENT on are equally good until the 2028 election, so they stay A to Z.
 const COLORS = ["green", "blue", "orange", "gray"];
 const UNITS = { K: 1e3, M: 1e6 };
+const ATTRIBUTED = 4;
+const CURRENT = 26 * 12 + 10; // 10/26, as date() counts months
 
 function population(cell) {
   const [, number, unit] = cell.textContent.match(/([\d.]+)([KM])/);
@@ -22,9 +25,14 @@ function date(cell) {
   return year ? Number(year) * 12 + Number(month) : Infinity;
 }
 
+function age(cell, column) {
+  const months = date(cell);
+  return column === ATTRIBUTED && months !== Infinity ? Math.min(months, CURRENT) : months;
+}
+
 function compare(a, b, column) {
   if (column === 1) return population(a) - population(b);
-  const [first, second] = [date(a), date(b)];
+  const [first, second] = [age(a, column), age(b, column)];
   return quality(a) - quality(b) || (first === second ? 0 : first - second);
 }
 
