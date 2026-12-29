@@ -4,7 +4,7 @@ Street ranges are generated for Lassen County, California, to put about 84% of a
 estimate, using these sources:
 
 - **Precinct shapes:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c035/mprec_035_p26_v01.geojson.zip).
-- **Address points:** none; Census TIGER address ranges stand in.
+- **Address points:** none; Census TIGER address ranges stand in, with rural house numbers filled in from the county's numbering system, which follows map coordinates.
 
 Lassen County, California, has 57 precincts:
 
