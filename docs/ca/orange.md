@@ -3,7 +3,7 @@
 Street ranges are generated for Orange County, California, to match 99.9% of public addresses to a precinct using these
 sources:
 
-- **Precinct shapes:** Orange County's public [precinct map](https://ocvote.gov/bin/maps/shapefiles/zip/Precincts_KMZ/OC_Precinct_2026_GE.zip), as of August 2026.
+- **Precinct shapes:** Orange County's public [precinct map](https://ocvote.gov/bin/maps/shapefiles/zip/Precincts_KMZ/OC_Precinct_2026_GE.zip), as of November 2026.
 - **Address points:** the county's public [address points](https://services7.arcgis.com/vhU7TaevMOAtV9Qd/arcgis/rest/services/OC_Addresses_20260811/FeatureServer/0).
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
