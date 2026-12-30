@@ -1,15 +1,16 @@
 # San Joaquin County, California
 
-Street ranges are generated for San Joaquin County, California, to match 99.9% of public addresses to a precinct using
+Street ranges are generated for San Joaquin County, California, to match 99.996% of public addresses to a precinct using
 these sources:
 
 - **Precinct shapes:** San Joaquin County's public [precinct map](https://services2.arcgis.com/GQhSReJEO6f7tsvy/arcgis/rest/services/Precincts_24G_JV/FeatureServer/16), as of September 2026.
 - **Address points:** the county's public [address points](https://sjmap.org/server/rest/services/Apps/DistrictViewerSvc/MapServer/1).
 - **Address parcels:** the county's public [parcels with site addresses](https://san-joaquin-county-public-works-sjc-gis.hub.arcgis.com/api/download/v1/items/03f97b03d2614a6b8505dd16962a0922/geojson?layers=0) (filling in).
+- **Attributed list:** each address with its precinct, from the county's Registrar of Voters office, December 2026.
 - **Road ranges:** the county's public [road map](https://sjmap.org/gisdata/Streets.zip).
 - **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-San Joaquin County, California, has 1,176 precincts:
+San Joaquin County, California, has 1,175 precincts:
 
 - [10101](https://lookup.usegis.org/#ca-39-10101): Stockton, near Port Trinity Cir and Hawaii Ave
 - [10102](https://lookup.usegis.org/#ca-39-10102): Stockton, near W 2nd St and Moss Garden Ave
@@ -406,7 +407,6 @@ San Joaquin County, California, has 1,176 precincts:
 - [34535](https://lookup.usegis.org/#ca-39-34535): Tracy, near Tracy Hills Dr and Needham St
 - [34536](https://lookup.usegis.org/#ca-39-34536): Tracy, near Tracy Hills Dr and Sacramento Dr
 - [34537](https://lookup.usegis.org/#ca-39-34537): Tracy
-- [34538](https://lookup.usegis.org/#ca-39-34538): Near S Corral Hollow Rd
 - [34539](https://lookup.usegis.org/#ca-39-34539): Near S Corral Hollow Rd
 - [41401](https://lookup.usegis.org/#ca-39-41401): Lodi, near Cammie Ln and Wisteria Dr
 - [41402](https://lookup.usegis.org/#ca-39-41402): Lodi, near Hickory Ln and Satin Leaf St
