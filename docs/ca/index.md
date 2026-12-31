@@ -2,7 +2,7 @@
 
 Where each county's precincts and addresses come from. Each county links to its page, with its sources and every precinct.
 
-Placing a county's **Addresses** on its **Precincts** shapes gives the street ranges the lookup reads. With an attributed list, in the **Attributes** column, the county names each precinct itself, so the ranges come from that list and the addresses matter much less.
+Placing a county's **Addresses** on its **Precincts** shapes gives the street ranges the lookup reads. With an attributed list, in the **Attributes** column, points and parcels are no longer as important, because each precinct comes directly from the county, often from its election system.
 
 | County | <span role="img" aria-label="Population" title="Population">👥</span> | Precincts | Addresses | Attributes |
 | --- | ---: | --- | --- | --- |
