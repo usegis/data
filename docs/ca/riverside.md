@@ -1,13 +1,14 @@
 # Riverside County, California
 
-Street ranges are generated for Riverside County, California, to match 99.9% of public addresses to a precinct using
+Street ranges are generated for Riverside County, California, to match 99.999% of public addresses to a precinct using
 these sources:
 
 - **Precinct shapes:** Riverside County's public [precinct map](https://services1.arcgis.com/pWmBUdSlVpXStHU6/arcgis/rest/services/Regular_Precincts_from_Feb_2/FeatureServer/0), as of June 2026.
 - **Address points:** the county's public [address points](https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/General/MapServer/10).
+- **Attributed list:** available from the county on request.
 - **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Riverside County, California, has 3,957 precincts:
+Riverside County, California, has 3,955 precincts:
 
 - [101100](https://lookup.usegis.org/#ca-33-101100): Jurupa Valley, near Summer Blossom St and Woodrose St
 - [101101](https://lookup.usegis.org/#ca-33-101101): Jurupa Valley, near Reagan Rd and De Anza Plz
@@ -432,6 +433,7 @@ Riverside County, California, has 3,957 precincts:
 - [126025](https://lookup.usegis.org/#ca-33-126025): Riverside, near Sierra Pines Mhp and Ponderosa Dr
 - [126026](https://lookup.usegis.org/#ca-33-126026): Riverside, near The Village Mhp and Palm Terrace Mhp
 - [126027](https://lookup.usegis.org/#ca-33-126027): Shandell Ct
+- [126028](https://lookup.usegis.org/#ca-33-126028): Along Indiana Ave
 - [126029](https://lookup.usegis.org/#ca-33-126029): Riverside, near Minuteman Dr and Sterling Ave
 - [126030](https://lookup.usegis.org/#ca-33-126030): Riverside, near Rancho Riverside Mhp and Town & Country Dr
 - [126031](https://lookup.usegis.org/#ca-33-126031): Riverside, near Park Sierra Dr and Diana Ave
@@ -694,7 +696,7 @@ Riverside County, California, has 3,957 precincts:
 - [218003](https://lookup.usegis.org/#ca-33-218003): Lake Mathews, near Harley John Rd and Sussex Rd
 - [218004](https://lookup.usegis.org/#ca-33-218004): Lake Mathews, near Seven Springs Way and Scottsdale Rd
 - [218005](https://lookup.usegis.org/#ca-33-218005): Lake Mathews, near Cabletina Cir and Alder St
-- [218006](https://lookup.usegis.org/#ca-33-218006): Eagle Canyon Rd, Cajalco Rd and Tin Mine Rd
+- [218006](https://lookup.usegis.org/#ca-33-218006): Eagle Canyon Rd, Cajalco Rd and La Sierra Ave
 - [218007](https://lookup.usegis.org/#ca-33-218007): Farley Ave, Poppy Canyon Rd and Ox Bow Ln
 - [218008](https://lookup.usegis.org/#ca-33-218008): Lake Mathews, near Lake Mathews and Cajalco Rd
 - [218009](https://lookup.usegis.org/#ca-33-218009): Lake Mathews, near Multiview Dr and Onaknoll Dr
@@ -821,6 +823,7 @@ Riverside County, California, has 3,957 precincts:
 - [228070](https://lookup.usegis.org/#ca-33-228070): El Sobrante, near Lyon Ave and Old Heritage Rd
 - [228071](https://lookup.usegis.org/#ca-33-228071): El Sobrante, near Lake Knoll Pkwy and Summer Springs Way
 - [228072](https://lookup.usegis.org/#ca-33-228072): El Sobrante, near Village Meadow Dr and Spring Canyon Pl
+- [228073](https://lookup.usegis.org/#ca-33-228073): Tin Mine Rd and Walking Trl
 - [228074](https://lookup.usegis.org/#ca-33-228074): El Sobrante, near Lakepointe Dr and La Sierra Ave
 - [228075](https://lookup.usegis.org/#ca-33-228075): El Sobrante, near Orchard View Ln and Abington St
 - [228076](https://lookup.usegis.org/#ca-33-228076): El Sobrante, near Praed St and Canyonwind Rd
@@ -1095,6 +1098,7 @@ Riverside County, California, has 3,957 precincts:
 - [253028](https://lookup.usegis.org/#ca-33-253028): Corona, near Desert Willow Ln and Wintergreen Ln
 - [253029](https://lookup.usegis.org/#ca-33-253029): Corona, near W Francis St and Cindy Ct
 - [253030](https://lookup.usegis.org/#ca-33-253030): Corona, near E Kendall St and Gay St
+- [254000](https://lookup.usegis.org/#ca-33-254000): Corona, near Santa Ana River Trl and Lower Aliso Canyon Trl
 - [254001](https://lookup.usegis.org/#ca-33-254001): Corona, near Chadwick Rd and Norgate Cir
 - [254002](https://lookup.usegis.org/#ca-33-254002): Corona, near Golden Ridge Dr and Feather River Rd
 - [254003](https://lookup.usegis.org/#ca-33-254003): Corona, near Arrowhead and Mountainside
@@ -1177,6 +1181,7 @@ Riverside County, California, has 3,957 precincts:
 - [255032](https://lookup.usegis.org/#ca-33-255032): Corona, near Tuscany St and Tom Barnes St
 - [255033](https://lookup.usegis.org/#ca-33-255033): Corona, near Cabot Dr and Blue Springs Dr
 - [255034](https://lookup.usegis.org/#ca-33-255034): Corona, near Fashion Dr and Temescal Canyon Rd
+- [255035](https://lookup.usegis.org/#ca-33-255035): Corona
 - [255038](https://lookup.usegis.org/#ca-33-255038): Corona, along Glen Rd
 - [255039](https://lookup.usegis.org/#ca-33-255039): Corona, near Rexford Way and Camden Ln
 - [261100](https://lookup.usegis.org/#ca-33-261100): Lake Elsinore, near Bromley Ave and Shrier Dr
@@ -1200,13 +1205,11 @@ Riverside County, California, has 3,957 precincts:
 - [261122](https://lookup.usegis.org/#ca-33-261122): Lake Elsinore, near S Poe St and Lakeshore Dr
 - [261123](https://lookup.usegis.org/#ca-33-261123): Lake Elsinore, near Marian St and Lake Park St
 - [261124](https://lookup.usegis.org/#ca-33-261124): Lake Elsinore, near Lake Elsinore and Cereal St
-- [261125](https://lookup.usegis.org/#ca-33-261125): Lake Elsinore, near Lake Elsinore Levee and Lake Elsinore
 - [261127](https://lookup.usegis.org/#ca-33-261127): Lake Elsinore, near Stonewood Way and Applewood Way
 - [261128](https://lookup.usegis.org/#ca-33-261128): Lake Elsinore, near Ontario Way and Olive Tree Ct
 - [262100](https://lookup.usegis.org/#ca-33-262100): Lake Elsinore, near Lake St
 - [262101](https://lookup.usegis.org/#ca-33-262101): Lake Elsinore, near Big Canyon Dr and Lake St
 - [262104](https://lookup.usegis.org/#ca-33-262104): Billings Ln and Carver Ln
-- [262105](https://lookup.usegis.org/#ca-33-262105): Lake Elsinore, near Lake St
 - [262106](https://lookup.usegis.org/#ca-33-262106): Lake Elsinore, near Alberhill Ranch Rd and Alderwood Pl
 - [262107](https://lookup.usegis.org/#ca-33-262107): Lake Elsinore, near Hudson Ln and Coal Ave
 - [262108](https://lookup.usegis.org/#ca-33-262108): Lake Elsinore, near Driftwood Ln and Lakeshore Dr
@@ -1228,6 +1231,7 @@ Riverside County, California, has 3,957 precincts:
 - [262125](https://lookup.usegis.org/#ca-33-262125): Lake Elsinore, near Simplex St and Bankhall St
 - [262126](https://lookup.usegis.org/#ca-33-262126): Lake Elsinore, near W Minthorn St and Collier Ave
 - [262127](https://lookup.usegis.org/#ca-33-262127): Lake Elsinore, near Cam del Norte and Lugonia St
+- [262128](https://lookup.usegis.org/#ca-33-262128): Lake Elsinore
 - [262130](https://lookup.usegis.org/#ca-33-262130): Lake Elsinore, near Saddle Ridge Dr and Scenic Ridge Dr
 - [262131](https://lookup.usegis.org/#ca-33-262131): Lake Elsinore, near Willow View Pl and High Crest Dr
 - [262132](https://lookup.usegis.org/#ca-33-262132): Lake Elsinore, near Canyon Ridge Dr and Old Newport Rd
@@ -1315,6 +1319,7 @@ Riverside County, California, has 3,957 precincts:
 - [270020](https://lookup.usegis.org/#ca-33-270020): Steel Head Dr and Clear Water Dr
 - [270021](https://lookup.usegis.org/#ca-33-270021): Fair Weather Dr and Swan Point Dr
 - [270022](https://lookup.usegis.org/#ca-33-270022): Canyon Lake, near Canyon Lake Dr N
+- [301000](https://lookup.usegis.org/#ca-33-301000): Menifee, near Goetz Rd
 - [301002](https://lookup.usegis.org/#ca-33-301002): Menifee, along Denali Peak Rd and Butte Dr
 - [301003](https://lookup.usegis.org/#ca-33-301003): Menifee, near Smokey Quartz St and Cll Emiliano
 - [301004](https://lookup.usegis.org/#ca-33-301004): Menifee, near Turfwood St and Thornton Ave
@@ -1357,7 +1362,7 @@ Riverside County, California, has 3,957 precincts:
 - [302005](https://lookup.usegis.org/#ca-33-302005): Menifee, near Stage Coach Rd and Wild View Rd
 - [302006](https://lookup.usegis.org/#ca-33-302006): Menifee, near Cheyenne Canyon Dr and Escalante Rd
 - [302007](https://lookup.usegis.org/#ca-33-302007): Menifee, near Puerto Vallarta Way and San Quintin Rd
-- [302008](https://lookup.usegis.org/#ca-33-302008): Menifee, near S Canyon Dr and Goetz Rd
+- [302008](https://lookup.usegis.org/#ca-33-302008): Menifee, near S Canyon Dr and N Canyon Dr
 - [302009](https://lookup.usegis.org/#ca-33-302009): Menifee, near Corson Ave and Hawthorne St
 - [302010](https://lookup.usegis.org/#ca-33-302010): Menifee, near Napa St and Hanford St
 - [302011](https://lookup.usegis.org/#ca-33-302011): Menifee, near Diablo Way and Big Country Dr
@@ -1582,7 +1587,6 @@ Riverside County, California, has 3,957 precincts:
 - [319072](https://lookup.usegis.org/#ca-33-319072): Homeland, near Charina Ln and Alicante Rd
 - [319074](https://lookup.usegis.org/#ca-33-319074): Homeland, near Ranch House Rd and Sedona Ln
 - [319075](https://lookup.usegis.org/#ca-33-319075): Homeland, near Highway 74
-- [319076](https://lookup.usegis.org/#ca-33-319076): Sultanas Rd
 - [319078](https://lookup.usegis.org/#ca-33-319078): Homeland, near Emperor Rd and McLaughlin Rd
 - [319080](https://lookup.usegis.org/#ca-33-319080): Homeland, near Paradise Palm Ave and Allen Rd
 - [319081](https://lookup.usegis.org/#ca-33-319081): Homeland, near El Tecolote Rd and Triple Crown Rd
@@ -1621,7 +1625,7 @@ Riverside County, California, has 3,957 precincts:
 - [321033](https://lookup.usegis.org/#ca-33-321033): Murrieta, near Arron Ct and Bouvier Ct
 - [321034](https://lookup.usegis.org/#ca-33-321034): Murrieta, near Engelmann Oak St and Morning Glory Dr
 - [321035](https://lookup.usegis.org/#ca-33-321035): Murrieta, near Via Olivia and Sierra Oak Dr
-- [321037](https://lookup.usegis.org/#ca-33-321037): Murrieta, near Scenic View Dr and Shauna Charmain Ln
+- [321037](https://lookup.usegis.org/#ca-33-321037): Murrieta, near Scenic View Dr and Wright Rd
 - [322000](https://lookup.usegis.org/#ca-33-322000): Murrieta, near Mapleton Ave and Nandina Ln
 - [322001](https://lookup.usegis.org/#ca-33-322001): Murrieta, near Poinsettia St and Lavatera Ave
 - [322002](https://lookup.usegis.org/#ca-33-322002): Murrieta, near Azara St and Mapleton St
@@ -1723,6 +1727,7 @@ Riverside County, California, has 3,957 precincts:
 - [324015](https://lookup.usegis.org/#ca-33-324015): Murrieta, near Westhaven Ct and Gitano Dr
 - [324018](https://lookup.usegis.org/#ca-33-324018): Murrieta, near Monroe Ave
 - [324019](https://lookup.usegis.org/#ca-33-324019): Murrieta, near White Leaf Ln and Via Espana
+- [324028](https://lookup.usegis.org/#ca-33-324028): Murrieta, near Murrieta Hot Springs Rd and Rogersdale Ave
 - [324031](https://lookup.usegis.org/#ca-33-324031): Murrieta, near Vis Murrieta and Walsh Center Dr
 - [324032](https://lookup.usegis.org/#ca-33-324032): Murrieta, near Via Las Lomas and Parkcrest Dr
 - [324033](https://lookup.usegis.org/#ca-33-324033): Murrieta, near Ave Acacias and Ave Miguel Oeste
@@ -1786,6 +1791,7 @@ Riverside County, California, has 3,957 precincts:
 - [331014](https://lookup.usegis.org/#ca-33-331014): Temecula, near E Loma Linda Rd and Via Gilberto
 - [331015](https://lookup.usegis.org/#ca-33-331015): Temecula, near Via Nubes and Via Vella
 - [331016](https://lookup.usegis.org/#ca-33-331016): Temecula, near Hickory Pl and Redwood Rd
+- [331017](https://lookup.usegis.org/#ca-33-331017): Temecula, along Via Rio Temecula
 - [331018](https://lookup.usegis.org/#ca-33-331018): Temecula, near Via Cordoba and Via San Carlos
 - [331019](https://lookup.usegis.org/#ca-33-331019): Temecula, near Pso Parallon and Via Seron
 - [331020](https://lookup.usegis.org/#ca-33-331020): Temecula, near Pheasant Pl and Wallaby Way
@@ -1888,7 +1894,7 @@ Riverside County, California, has 3,957 precincts:
 - [334028](https://lookup.usegis.org/#ca-33-334028): Butterfield Stage Rd, Cercle Latour and Cercle Beauregard
 - [334029](https://lookup.usegis.org/#ca-33-334029): Temecula, near Cam del Este and Cam Verde
 - [334030](https://lookup.usegis.org/#ca-33-334030): Temecula, near Chantemar Way and Cam Campos Verde
-- [334031](https://lookup.usegis.org/#ca-33-334031): Temecula, near Murrieta Hot Springs Rd and Sweetwater Cir
+- [334031](https://lookup.usegis.org/#ca-33-334031): Temecula, near Sweetwater Cir and Murrieta Hot Springs Rd
 - [334032](https://lookup.usegis.org/#ca-33-334032): Temecula, near Crystalaire Dr and Honors Dr
 - [334033](https://lookup.usegis.org/#ca-33-334033): Temecula, near Roripaugh Valley Rd
 - [334034](https://lookup.usegis.org/#ca-33-334034): Temecula, near Wgasa Pl and Cantrell Rd
@@ -1920,6 +1926,7 @@ Riverside County, California, has 3,957 precincts:
 - [335019](https://lookup.usegis.org/#ca-33-335019): Temecula, near Harveston Way and Harveston Dr
 - [335020](https://lookup.usegis.org/#ca-33-335020): Temecula, near Knollridge Dr and Creative Dr
 - [335021](https://lookup.usegis.org/#ca-33-335021): Temecula, near Pasadena Dr and Balboa Dr
+- [356000](https://lookup.usegis.org/#ca-33-356000): Shauna Charmain Ln
 - [357000](https://lookup.usegis.org/#ca-33-357000): Via Vista Grande, Ave de Arboles and Via Majorca
 - [357001](https://lookup.usegis.org/#ca-33-357001): Cll Bandido, Hombre Ln and Vis del Bosque
 - [357002](https://lookup.usegis.org/#ca-33-357002): Cll de Suenos, Ave Castilla and The Trails Cir
@@ -2049,7 +2056,6 @@ Riverside County, California, has 3,957 precincts:
 - [367015](https://lookup.usegis.org/#ca-33-367015): Sidney Cir, Judith Rd and Rebecca St
 - [367016](https://lookup.usegis.org/#ca-33-367016): Grigg Rd, Speziali Rd and Alden Rd
 - [367017](https://lookup.usegis.org/#ca-33-367017): French Valley, along Skyview Rd
-- [367018](https://lookup.usegis.org/#ca-33-367018): Along Via Santa Elena
 - [367019](https://lookup.usegis.org/#ca-33-367019): French Valley, near Via del Paso and Via Santa Catalina
 - [367020](https://lookup.usegis.org/#ca-33-367020): French Valley, near Blazing Star St and Wisteria Loop
 - [367021](https://lookup.usegis.org/#ca-33-367021): French Valley, near Cherokee Rose St and Abelia St
@@ -2090,13 +2096,13 @@ Riverside County, California, has 3,957 precincts:
 - [367058](https://lookup.usegis.org/#ca-33-367058): Skinner Reservoir and Warren Rd
 - [367060](https://lookup.usegis.org/#ca-33-367060): Borel Rd and Skinner Reservoir
 - [367062](https://lookup.usegis.org/#ca-33-367062): Indian Knoll Rd and Summitville St
-- [367063](https://lookup.usegis.org/#ca-33-367063): Otis Rd
 - [367064](https://lookup.usegis.org/#ca-33-367064): French Valley, near Duke Ct and Galleano Ave
 - [367065](https://lookup.usegis.org/#ca-33-367065): French Valley, near Shrimp Ln and Galleano Ave
 - [367066](https://lookup.usegis.org/#ca-33-367066): French Valley, near Van Eyck Ct and Gabriel Metsu St
 - [367067](https://lookup.usegis.org/#ca-33-367067): French Valley, near Apple Gate Rd and Allen St
 - [367069](https://lookup.usegis.org/#ca-33-367069): Spring Canyon Dr, Rose Arbor Ct and Promontory Pkwy
 - [367070](https://lookup.usegis.org/#ca-33-367070): Summerfield Ln, Rockinghorse Rd and Whitedove Ln
+- [367071](https://lookup.usegis.org/#ca-33-367071): Near Leon Rd
 - [367072](https://lookup.usegis.org/#ca-33-367072): Brookdale Way, Windwalk Dr and Fairfield Hts
 - [367073](https://lookup.usegis.org/#ca-33-367073): French Valley, near Pompei Ln and Umbria Ln
 - [368000](https://lookup.usegis.org/#ca-33-368000): Ave Lynell and Santana Dr
@@ -2145,7 +2151,7 @@ Riverside County, California, has 3,957 precincts:
 - [368045](https://lookup.usegis.org/#ca-33-368045): Pso del Traza and Cll Maraca
 - [368046](https://lookup.usegis.org/#ca-33-368046): Los Corralitos Rd, Pauba Rd and Los Caballos Rd
 - [368047](https://lookup.usegis.org/#ca-33-368047): Along Highway 79 and Woodchuck Rd
-- [368048](https://lookup.usegis.org/#ca-33-368048): James Dr, Anja Ave and Highway 79
+- [368048](https://lookup.usegis.org/#ca-33-368048): Anja Ave, James Dr and Highway 79
 - [368049](https://lookup.usegis.org/#ca-33-368049): Vail Lake, Pulgas Creek Rd and Vail Lake Rd
 - [368050](https://lookup.usegis.org/#ca-33-368050): Near Highway 79
 - [368051](https://lookup.usegis.org/#ca-33-368051): Cll Anita
@@ -2156,7 +2162,7 @@ Riverside County, California, has 3,957 precincts:
 - [368057](https://lookup.usegis.org/#ca-33-368057): Calle Fresca Way, Manning Rd and Gregg Way
 - [368058](https://lookup.usegis.org/#ca-33-368058): Along Rock Creek Cir
 - [368059](https://lookup.usegis.org/#ca-33-368059): Woodchuck Rd, Yampa Church Rd and Yampa Ranch Rd
-- [368060](https://lookup.usegis.org/#ca-33-368060): Palomar Divide Truck Trl, Anja Ave and Woodchuck Rd
+- [368060](https://lookup.usegis.org/#ca-33-368060): Palomar Divide Truck Trl, Woodchuck Rd and Anja Ave
 - [368061](https://lookup.usegis.org/#ca-33-368061): Near Highway 79
 - [368062](https://lookup.usegis.org/#ca-33-368062): Crosley Truck Trl and Highway 79
 - [368063](https://lookup.usegis.org/#ca-33-368063): Along E Benton Rd
@@ -2210,10 +2216,9 @@ Riverside County, California, has 3,957 precincts:
 - [369035](https://lookup.usegis.org/#ca-33-369035): Green Meadow Rd, Songbird Dr and Remuda Dr
 - [369036](https://lookup.usegis.org/#ca-33-369036): Shadedup Ct and Green Meadow Rd
 - [369037](https://lookup.usegis.org/#ca-33-369037): Sage, along Vawter Ranch Rd and Green Meadow Rd
-- [369038](https://lookup.usegis.org/#ca-33-369038): Cll Portillo, Denise Rd and Cll Segovia
+- [369038](https://lookup.usegis.org/#ca-33-369038): Denise Rd, Cll Portillo and Cll Segovia
 - [369039](https://lookup.usegis.org/#ca-33-369039): Offsite Rd
 - [369041](https://lookup.usegis.org/#ca-33-369041): Lake Riverside, near Whitlock Rd and Wilson Valley Rd
-- [369042](https://lookup.usegis.org/#ca-33-369042): Denise Rd
 - [369043](https://lookup.usegis.org/#ca-33-369043): Sage, near Transeanummer Ln and Melody Ln
 - [369044](https://lookup.usegis.org/#ca-33-369044): Sage, near King Trl and Mipas Rd
 - [369045](https://lookup.usegis.org/#ca-33-369045): Sage, along Intrepid Rd and Voyager Rd
@@ -2266,13 +2271,11 @@ Riverside County, California, has 3,957 precincts:
 - [377063](https://lookup.usegis.org/#ca-33-377063): Rawlings Rd and Arroyo Olivares
 - [377064](https://lookup.usegis.org/#ca-33-377064): Citrus View Dr, Mandarin Dr and Arroyo Olivares
 - [377066](https://lookup.usegis.org/#ca-33-377066): Near Fairview Ave
-- [377067](https://lookup.usegis.org/#ca-33-377067): Near Fairview Ave
 - [377068](https://lookup.usegis.org/#ca-33-377068): Bautista Creek
 - [377070](https://lookup.usegis.org/#ca-33-377070): Valle Vista, near Adobe Rd and Bautista Canyon Rd
 - [377071](https://lookup.usegis.org/#ca-33-377071): Bautista Rd, Bautista Creek and Fairview Ave
 - [377072](https://lookup.usegis.org/#ca-33-377072): Bautista Canyon Rd
 - [377073](https://lookup.usegis.org/#ca-33-377073): Bautista Canyon Rd and Bautista Creek
-- [377074](https://lookup.usegis.org/#ca-33-377074): Near Fairview Ave
 - [377075](https://lookup.usegis.org/#ca-33-377075): Along Bautista Rd
 - [377076](https://lookup.usegis.org/#ca-33-377076): Valle Vista, near Bautista Canyon Rd and Bautista Creek
 - [377077](https://lookup.usegis.org/#ca-33-377077): Pleasant St
@@ -2543,7 +2546,7 @@ Riverside County, California, has 3,957 precincts:
 - [415115](https://lookup.usegis.org/#ca-33-415115): Palm Springs, near E Bogert Trl and N Andreas Palms Dr
 - [415116](https://lookup.usegis.org/#ca-33-415116): Palm Springs, near Andreas Hills Dr and E Bogert Trl
 - [415117](https://lookup.usegis.org/#ca-33-415117): Palm Springs, near Dunn Rd and Palm Canyon Wash
-- [421000](https://lookup.usegis.org/#ca-33-421000): Cathedral City, near Ramon Rd and Cll Agate
+- [421000](https://lookup.usegis.org/#ca-33-421000): Cathedral City, near Cll Agate and Ramon Rd
 - [421001](https://lookup.usegis.org/#ca-33-421001): Cathedral City, near Shifting Sands Trl and Mission Indian Trl
 - [421002](https://lookup.usegis.org/#ca-33-421002): Cathedral City, near Pueblo Trl and Cathedral Canyon Dr
 - [421004](https://lookup.usegis.org/#ca-33-421004): Cathedral City, near Cll Mora and Lakeland Dr
@@ -2585,7 +2588,7 @@ Riverside County, California, has 3,957 precincts:
 - [423009](https://lookup.usegis.org/#ca-33-423009): Cathedral City, near San Ysidro Ave and San Ardo Ave
 - [423011](https://lookup.usegis.org/#ca-33-423011): Cathedral City, along Rio del Sol Rd
 - [423013](https://lookup.usegis.org/#ca-33-423013): Cathedral City, near Kenwood Dr and Northhampton Ave
-- [423014](https://lookup.usegis.org/#ca-33-423014): Cathedral City, near Via Campanile and Ramon Rd
+- [423014](https://lookup.usegis.org/#ca-33-423014): Cathedral City, near Via Campanile and Via Genova
 - [423015](https://lookup.usegis.org/#ca-33-423015): Cathedral City, near Golf Course Dr and Ficus Dr
 - [423016](https://lookup.usegis.org/#ca-33-423016): Cathedral City, near Linda Way and Bion Way
 - [423017](https://lookup.usegis.org/#ca-33-423017): Cathedral City, near Nilda Dr and Serenity Rd
@@ -2645,6 +2648,7 @@ Riverside County, California, has 3,957 precincts:
 - [427049](https://lookup.usegis.org/#ca-33-427049): Bull Canyon Rd, Loop Rd and Highway 74
 - [427050](https://lookup.usegis.org/#ca-33-427050): Nf-3S08, Vis Grande and Twin Pines Rd
 - [427052](https://lookup.usegis.org/#ca-33-427052): Azalea Trl, Marion Mtn and Black Mountain Truck Trl
+- [427053](https://lookup.usegis.org/#ca-33-427053): Along Forest Rte 4S02 and Azalea Trl
 - [427058](https://lookup.usegis.org/#ca-33-427058): Along Forest Rte 4S02 and Forest Rte 4S01
 - [427059](https://lookup.usegis.org/#ca-33-427059): Bee Canyon Truck Trl
 - [428000](https://lookup.usegis.org/#ca-33-428000): Along Rio del Sol
@@ -2742,6 +2746,7 @@ Riverside County, California, has 3,957 precincts:
 - [430031](https://lookup.usegis.org/#ca-33-430031): Rancho Mirage, near Lake Shore Dr and Clancy Ln
 - [430032](https://lookup.usegis.org/#ca-33-430032): Rancho Mirage, near Ave Las Palmas and White Sun Way
 - [430033](https://lookup.usegis.org/#ca-33-430033): Rancho Mirage, along Rio del Sol Rd
+- [430035](https://lookup.usegis.org/#ca-33-430035): Rancho Mirage, near Ramon Rd
 - [430036](https://lookup.usegis.org/#ca-33-430036): Rancho Mirage, along Fairway Dunes Rd
 - [441000](https://lookup.usegis.org/#ca-33-441000): Palm Desert, near Fleetwood Cir and Parkview Dr
 - [441001](https://lookup.usegis.org/#ca-33-441001): Palm Desert, near Arboleda Dr and Paseo Vista Cir
@@ -2832,6 +2837,7 @@ Riverside County, California, has 3,957 precincts:
 - [450006](https://lookup.usegis.org/#ca-33-450006): Indian Wells, near Dakota Trl and Miles Ave
 - [450009](https://lookup.usegis.org/#ca-33-450009): Indian Wells and La Quinta, near Iroquois Dr and Manitou Dr
 - [450010](https://lookup.usegis.org/#ca-33-450010): Indian Wells, near Indian Wells Ln and Via Montelena
+- [459001](https://lookup.usegis.org/#ca-33-459001): Thousand Palms Canyon Rd
 - [459003](https://lookup.usegis.org/#ca-33-459003): Near Hotwell Rd
 - [459005](https://lookup.usegis.org/#ca-33-459005): Indio Hills, near Happy Valley Dr and Hotwell Rd
 - [459006](https://lookup.usegis.org/#ca-33-459006): Indio Hills, near Old Aqueduct Rd and Berdoo Canyon Rd
@@ -2840,8 +2846,6 @@ Riverside County, California, has 3,957 precincts:
 - [459009](https://lookup.usegis.org/#ca-33-459009): Along Coyote Song Way
 - [459010](https://lookup.usegis.org/#ca-33-459010): Indio Hills, near Dillon Rd and Sunny Rock Rd
 - [459011](https://lookup.usegis.org/#ca-33-459011): 40th Ave
-- [459012](https://lookup.usegis.org/#ca-33-459012): Along N Shore Dr
-- [459020](https://lookup.usegis.org/#ca-33-459020): Vis del Norte and Highway 86
 - [459021](https://lookup.usegis.org/#ca-33-459021): Indio, near Lingayan Ave and Corregidor Ave
 - [459022](https://lookup.usegis.org/#ca-33-459022): Indio, near 48th Ave and Ave 48
 - [460000](https://lookup.usegis.org/#ca-33-460000): Along Hidden River Rd
@@ -2963,7 +2967,6 @@ Riverside County, California, has 3,957 precincts:
 - [471123](https://lookup.usegis.org/#ca-33-471123): Indio, near Heritage Palms Dr S and Royal Troon Dr
 - [471124](https://lookup.usegis.org/#ca-33-471124): Indio, along Fred Waring Dr
 - [471125](https://lookup.usegis.org/#ca-33-471125): Indio, near Ave Romero and Ave Gonzalez
-- [471126](https://lookup.usegis.org/#ca-33-471126): Indio
 - [471127](https://lookup.usegis.org/#ca-33-471127): Indio, near Alberta Ave and Francis Ave
 - [471128](https://lookup.usegis.org/#ca-33-471128): Indio, near Jasper Park Ave and Westward Ho Dr
 - [472100](https://lookup.usegis.org/#ca-33-472100): Indio
@@ -3097,7 +3100,6 @@ Riverside County, California, has 3,957 precincts:
 - [480037](https://lookup.usegis.org/#ca-33-480037): Coachella, near Tyler St
 - [480038](https://lookup.usegis.org/#ca-33-480038): Coachella, along Highway 111 and 54th Ave
 - [480039](https://lookup.usegis.org/#ca-33-480039): Coachella, near Airport Blvd and Highway 86
-- [480040](https://lookup.usegis.org/#ca-33-480040): Along 55th Ave
 - [480042](https://lookup.usegis.org/#ca-33-480042): Coachella
 - [480043](https://lookup.usegis.org/#ca-33-480043): Coachella, near Chiapas Dr and Mazatlan Dr
 - [480044](https://lookup.usegis.org/#ca-33-480044): Coachella, near 51st Ave and Ave 52
@@ -3110,7 +3112,6 @@ Riverside County, California, has 3,957 precincts:
 - [488010](https://lookup.usegis.org/#ca-33-488010): Airport Blvd and Highway 86
 - [488053](https://lookup.usegis.org/#ca-33-488053): El Dorado Mine Rd, Park Blvd and Mecca Dale Rd
 - [488070](https://lookup.usegis.org/#ca-33-488070): Desert Edge, near Cam Zangri and Gail Rd
-- [488071](https://lookup.usegis.org/#ca-33-488071): Along Johnson Rd
 - [488072](https://lookup.usegis.org/#ca-33-488072): Desert Edge
 - [488073](https://lookup.usegis.org/#ca-33-488073): Desert Edge, near Merganzer Rd and Corkill Rd
 - [488074](https://lookup.usegis.org/#ca-33-488074): Desert Edge, near East Ave and Quail Valley Ave
@@ -3203,7 +3204,6 @@ Riverside County, California, has 3,957 precincts:
 - [501034](https://lookup.usegis.org/#ca-33-501034): Moreno Valley, near Andretti St and Penske St
 - [501035](https://lookup.usegis.org/#ca-33-501035): Moreno Valley, near Suncrest Ave and Running Horse Dr
 - [501036](https://lookup.usegis.org/#ca-33-501036): Moreno Valley, near Myers Ave and Atwood Ave
-- [502000](https://lookup.usegis.org/#ca-33-502000): Along Pigeon Pass Rd
 - [502001](https://lookup.usegis.org/#ca-33-502001): Moreno Valley, near Cartagena Dr and Country Crest Dr
 - [502002](https://lookup.usegis.org/#ca-33-502002): Moreno Valley, near Sycamore Canyon Rd and Pebble Brook Dr
 - [502003](https://lookup.usegis.org/#ca-33-502003): Moreno Valley, near Country Gate Rd and Springdale Dr
@@ -3331,7 +3331,7 @@ Riverside County, California, has 3,957 precincts:
 - [504025](https://lookup.usegis.org/#ca-33-504025): Moreno Valley, near Century St and Saddlebrook Ln
 - [504026](https://lookup.usegis.org/#ca-33-504026): Moreno Valley, near Rockvale Ter
 - [504027](https://lookup.usegis.org/#ca-33-504027): Moreno Valley, near Ocean Dunes St and Englewood St
-- [504028](https://lookup.usegis.org/#ca-33-504028): Moreno Valley, near Tarland St and La Costa Alta Dr
+- [504028](https://lookup.usegis.org/#ca-33-504028): Moreno Valley, near Via del Lago and De la Valle Dr
 - [504029](https://lookup.usegis.org/#ca-33-504029): Moreno Valley, near Big Horn Ave and Willow Leaf Rd
 - [504030](https://lookup.usegis.org/#ca-33-504030): Moreno Valley, near Rockwood Ave and Hastings Dr
 - [504031](https://lookup.usegis.org/#ca-33-504031): Moreno Valley, near La Casa Dr and Legendary Dr
@@ -3445,7 +3445,8 @@ Riverside County, California, has 3,957 precincts:
 - [519008](https://lookup.usegis.org/#ca-33-519008): S California Ave, David Mountain Rd and Relay Dr
 - [519009](https://lookup.usegis.org/#ca-33-519009): S California Ave, California Ave and Highway 79
 - [519010](https://lookup.usegis.org/#ca-33-519010): Highway 79
-- [519021](https://lookup.usegis.org/#ca-33-519021): Lake Perris, Moreno Beach Dr and Alta Calle
+- [519019](https://lookup.usegis.org/#ca-33-519019): Alta Calle, Transition Rd and La Costa Alta Dr
+- [519021](https://lookup.usegis.org/#ca-33-519021): Lake Perris, Moreno Beach Dr and La Costa Alta Dr
 - [519022](https://lookup.usegis.org/#ca-33-519022): Lake Perris Dr
 - [519023](https://lookup.usegis.org/#ca-33-519023): Lake Perris, Ramona Expy and Bernasconi Rd
 - [519024](https://lookup.usegis.org/#ca-33-519024): Alta Calle, Lake Perris Dr and Lake Perris
@@ -3527,8 +3528,8 @@ Riverside County, California, has 3,957 precincts:
 - [528051](https://lookup.usegis.org/#ca-33-528051): Soboba Rd and San Jacinto River
 - [528052](https://lookup.usegis.org/#ca-33-528052): Alessandro Ave, Jordan Ave and N San Jacinto Ave
 - [528053](https://lookup.usegis.org/#ca-33-528053): San Jose Dr, Bridle Rd and Granite View Dr
-- [528060](https://lookup.usegis.org/#ca-33-528060): Castile Canyon Rd, Soboba Rd and Indian Creek Rd
-- [528062](https://lookup.usegis.org/#ca-33-528062): Valle Vista, near Indian Creek Rd and Indian Canyon Rd
+- [528055](https://lookup.usegis.org/#ca-33-528055): Near Poppet Flat Rd
+- [528060](https://lookup.usegis.org/#ca-33-528060): Indian Creek Rd, Castile Canyon Rd and Soboba Rd
 - [529022](https://lookup.usegis.org/#ca-33-529022): Reche Canyon Rd and Covey Rd
 - [529023](https://lookup.usegis.org/#ca-33-529023): Reche Canyon Rd and Console Rd
 - [529024](https://lookup.usegis.org/#ca-33-529024): Winship Way and Reche Cir
@@ -3563,6 +3564,7 @@ Riverside County, California, has 3,957 precincts:
 - [530011](https://lookup.usegis.org/#ca-33-530011): Calimesa, near Woodhouse Rd and Singleton Rd
 - [530012](https://lookup.usegis.org/#ca-33-530012): Oak Valley Pkwy
 - [530014](https://lookup.usegis.org/#ca-33-530014): Calimesa, near Garden Air Ct and Garden Air Way
+- [530015](https://lookup.usegis.org/#ca-33-530015): Calimesa, near Cooper Dr
 - [530016](https://lookup.usegis.org/#ca-33-530016): Calimesa, near Desert Lawn Dr and Palmer Ave
 - [530017](https://lookup.usegis.org/#ca-33-530017): Calimesa, near Plantation Dr and Magnolia Way
 - [530018](https://lookup.usegis.org/#ca-33-530018): Calimesa
@@ -3576,6 +3578,7 @@ Riverside County, California, has 3,957 precincts:
 - [530028](https://lookup.usegis.org/#ca-33-530028): Calimesa, near Redlands Rd
 - [530029](https://lookup.usegis.org/#ca-33-530029): Calimesa, near Beckwith Ave and Weller Rd
 - [530031](https://lookup.usegis.org/#ca-33-530031): Calimesa, near Calimesa Blvd
+- [530032](https://lookup.usegis.org/#ca-33-530032): Along Calimesa Blvd
 - [530033](https://lookup.usegis.org/#ca-33-530033): Calimesa
 - [530034](https://lookup.usegis.org/#ca-33-530034): Calimesa, near Cherry Valley Blvd
 - [530035](https://lookup.usegis.org/#ca-33-530035): Calimesa, near Little Leaf Ct and Coriander St
@@ -3657,7 +3660,6 @@ Riverside County, California, has 3,957 precincts:
 - [540083](https://lookup.usegis.org/#ca-33-540083): Beaumont, near Brutus Way and High Ridge Dr
 - [540084](https://lookup.usegis.org/#ca-33-540084): Beaumont, near Western Knolls Ave
 - [540086](https://lookup.usegis.org/#ca-33-540086): Beaumont, near Veile Ave and W 5th Pl
-- [540087](https://lookup.usegis.org/#ca-33-540087): Beaumont, along Edgar Ave
 - [540088](https://lookup.usegis.org/#ca-33-540088): Beaumont, near Myrl Dr and Elm Ave
 - [540089](https://lookup.usegis.org/#ca-33-540089): Beaumont, near Claiborne West Ave and W 10th St
 - [540090](https://lookup.usegis.org/#ca-33-540090): Beaumont, near E 8th St and N California Ave
@@ -3670,7 +3672,6 @@ Riverside County, California, has 3,957 precincts:
 - [540097](https://lookup.usegis.org/#ca-33-540097): Along Antonell Ct
 - [540098](https://lookup.usegis.org/#ca-33-540098): Beaumont, near Pennsylvania Ave and Michigan Ave
 - [540099](https://lookup.usegis.org/#ca-33-540099): Beaumont, near Moss Rose Way and Jade Moon Ln
-- [540100](https://lookup.usegis.org/#ca-33-540100): Beaumont
 - [540101](https://lookup.usegis.org/#ca-33-540101): Beaumont, near Edgar Ave and E 13th St
 - [540102](https://lookup.usegis.org/#ca-33-540102): Beaumont, near Euclid Ave
 - [540103](https://lookup.usegis.org/#ca-33-540103): Beaumont, near E 12th St and Beaumont Ave
@@ -3735,13 +3736,12 @@ Riverside County, California, has 3,957 precincts:
 - [554105](https://lookup.usegis.org/#ca-33-554105): Banning, near San Gorgonio River and Bluff St
 - [554107](https://lookup.usegis.org/#ca-33-554107): Banning, near N Highland Home Rd
 - [554108](https://lookup.usegis.org/#ca-33-554108): Banning, near Meadowline Way and Landmark Way
-- [554109](https://lookup.usegis.org/#ca-33-554109): Banning, near Dysart Dr and Sloping Valley Dr
+- [554109](https://lookup.usegis.org/#ca-33-554109): Banning, near Highland Home Rd and Dysart Dr
 - [554110](https://lookup.usegis.org/#ca-33-554110): Banning, near Brinton Rd and G Ct
 - [554113](https://lookup.usegis.org/#ca-33-554113): Banning, near Moon Beam Dr and W Wilson St
 - [554114](https://lookup.usegis.org/#ca-33-554114): Banning, near W Gilman St and Wyte Way
 - [554115](https://lookup.usegis.org/#ca-33-554115): Banning, near Linda Vista Dr and N 4th Pl
 - [554116](https://lookup.usegis.org/#ca-33-554116): Banning, near Meadow Way and Marlboro Way
-- [554117](https://lookup.usegis.org/#ca-33-554117): Banning, near Highland Home Rd
 - [554118](https://lookup.usegis.org/#ca-33-554118): Banning, near W Ramsey St and Dorothy Anna Dr
 - [554119](https://lookup.usegis.org/#ca-33-554119): Banning, near Rockcress Ln and Creekside Ave
 - [555100](https://lookup.usegis.org/#ca-33-555100): Banning, near N San Gorgonio Ave and Ensign St
@@ -3779,7 +3779,6 @@ Riverside County, California, has 3,957 precincts:
 - [560024](https://lookup.usegis.org/#ca-33-560024): San Jacinto, near Polzin Way and Ave del Rio
 - [560025](https://lookup.usegis.org/#ca-33-560025): San Jacinto, near S Grand Ave and Eleventh St
 - [560026](https://lookup.usegis.org/#ca-33-560026): San Jacinto, near N Brinton St and N Victoria Ave
-- [560027](https://lookup.usegis.org/#ca-33-560027): S Buena Vista St and Buena Vista St
 - [560028](https://lookup.usegis.org/#ca-33-560028): San Jacinto
 - [560029](https://lookup.usegis.org/#ca-33-560029): San Jacinto, near S Santa Fe Ave and W Esplanade Ave
 - [560030](https://lookup.usegis.org/#ca-33-560030): San Jacinto, near S Athol Pl and E 7th St
@@ -3803,6 +3802,7 @@ Riverside County, California, has 3,957 precincts:
 - [560049](https://lookup.usegis.org/#ca-33-560049): San Jacinto, near Park Ave
 - [560050](https://lookup.usegis.org/#ca-33-560050): San Jacinto, near Heritage Ranch Rd and Western Dr
 - [560051](https://lookup.usegis.org/#ca-33-560051): San Jacinto, near Soboba View Dr and Soboba Springs Dr
+- [560052](https://lookup.usegis.org/#ca-33-560052): San Jacinto, along Soboba Rd
 - [560053](https://lookup.usegis.org/#ca-33-560053): San Jacinto, near Tiger Ln
 - [560054](https://lookup.usegis.org/#ca-33-560054): San Jacinto, near Lori Ann St and Pepperwood St
 - [560055](https://lookup.usegis.org/#ca-33-560055): San Jacinto, near N Scovell Ave and N Dillon Ave
@@ -3939,7 +3939,6 @@ Riverside County, California, has 3,957 precincts:
 - [575014](https://lookup.usegis.org/#ca-33-575014): Hemet, near Magnolia Cir and Gardenia Cir
 - [575015](https://lookup.usegis.org/#ca-33-575015): Hemet, near Barber Dr and Crenshaw Dr
 - [575016](https://lookup.usegis.org/#ca-33-575016): Hemet, near S Santa Fe St
-- [575017](https://lookup.usegis.org/#ca-33-575017): Chambers St
 - [575018](https://lookup.usegis.org/#ca-33-575018): Hemet, near Heshmet St and Natalie Joy St
 - [575020](https://lookup.usegis.org/#ca-33-575020): Hemet, near McSweeny Pkwy and Forestrun St
 - [575021](https://lookup.usegis.org/#ca-33-575021): East Hemet, near S San Jacinto St
