@@ -6,7 +6,7 @@ sources:
 - **Precinct shapes:** Tehama County's public [precinct map](https://services2.arcgis.com/3iNbxbY9zhyxPvde/arcgis/rest/services/Precinct_Blocks_2025_By_Registered_Voters/FeatureServer/0), as of September 2025.
 - **Address parcels:** the county's public [parcels with site addresses](https://services2.arcgis.com/3iNbxbY9zhyxPvde/arcgis/rest/services/Tehama_County_Parcels_Public_2025_11_04/FeatureServer/0) (filling in).
 - **Attributed list:** each street range with its precinct, from the county's Elections office, December 2026.
-- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Tehama County, California, has 69 precincts:
 

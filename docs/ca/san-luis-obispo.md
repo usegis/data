@@ -5,7 +5,7 @@ using these sources:
 
 - **Precinct shapes:** San Luis Obispo County's public [precinct map](https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/94).
 - **Address points:** the county's public [address points](https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/0).
-- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 San Luis Obispo County, California, has 411 precincts:
 

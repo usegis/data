@@ -8,7 +8,7 @@ these sources:
 - **Address parcels:** the county's public [parcels with site addresses](https://san-joaquin-county-public-works-sjc-gis.hub.arcgis.com/api/download/v1/items/03f97b03d2614a6b8505dd16962a0922/geojson?layers=0) (filling in).
 - **Attributed list:** each address with its precinct, from the county's Registrar of Voters office, December 2026.
 - **Road ranges:** the county's public [road map](https://sjmap.org/gisdata/Streets.zip).
-- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 San Joaquin County, California, has 1,175 precincts:
 

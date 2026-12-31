@@ -10,7 +10,7 @@ estimate, using these sources:
 - **Address parcels:** Delano's public [parcels with site addresses](https://services3.arcgis.com/DBTMLM7aNO6MIQcc/arcgis/rest/services/delano_tax_parcels_smartgov_2025/FeatureServer/1).
 - **Address parcels:** the county's public [parcels with site addresses](https://services5.arcgis.com/Ocbw5yCqFWsnoj5b/arcgis/rest/services/2026FinalParcels/FeatureServer/0) (Tehachapi, Arvin).
 - **Road ranges:** the county's public [road map](https://services5.arcgis.com/Y8jwjGUWbRjuqpG5/arcgis/rest/services/Centerline_Roads/FeatureServer/0).
-- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Kern County, California, has 1,827 precincts:
 

@@ -5,7 +5,7 @@ sources:
 
 - **Precinct shapes:** Mono County's public [precinct map](https://gis.mono.ca.gov/webgis/rest/services/OpenData/Districts/MapServer/22), as of June 2024.
 - **Address points:** the county's public [address points](https://gis.mono.ca.gov/webgis/rest/services/OpenData/e911/MapServer/2).
-- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Mono County, California, has 12 precincts:
 

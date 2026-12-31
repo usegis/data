@@ -5,7 +5,7 @@ sources:
 
 - **Precinct shapes:** Merced County's public [precinct map](https://gis.countyofmerced.com/server/rest/services/Hosted/Precincts_2026/FeatureServer/0).
 - **Address points:** the county's public [address points](https://gis.countyofmerced.com/server/rest/services/Site_Address_Points/FeatureServer/0).
-- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Merced County, California, has 705 precincts:
 

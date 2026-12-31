@@ -6,7 +6,7 @@ these sources:
 - **Precinct shapes:** Sutter County's public [precinct map](https://services6.arcgis.com/rHMUPKWdiOvdGXkw/arcgis/rest/services/Elections_Precincts/FeatureServer/0), as of June 2026.
 - **Address points:** the county's public [address points](https://services6.arcgis.com/rHMUPKWdiOvdGXkw/arcgis/rest/services/Address_Points/FeatureServer/0).
 - **Attributed list:** each address with its precinct, from the county's Elections office, December 2026.
-- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Sutter County, California, has 212 precincts:
 

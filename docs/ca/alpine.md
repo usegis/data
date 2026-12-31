@@ -7,7 +7,7 @@ sources:
 - **Precinct lines:** the five precincts are the five supervisor districts, on the county's map of [Board of Supervisors Election District Boundaries 2026](https://gis-alpinecounty.opendata.arcgis.com/maps/3df226ff6c6d4fbcbfca6f5216a87b4c). They match the Census blocks listed for each district in the [county code](https://www.codepublishing.com/CA/AlpineCounty/html/AlpineCounty01/AlpineCounty0108.html) (Ord. 745, 2021).
 - **Address parcels:** the county's public [parcels with site addresses](https://services1.arcgis.com/9z9tEfqo0TExR9C8/arcgis/rest/services/AlpineCountyParcels_Viewer/FeatureServer/0).
 - **Road ranges:** the county's public [road map](https://services1.arcgis.com/9z9tEfqo0TExR9C8/arcgis/rest/services/CountyStreets911_22_23/FeatureServer/1).
-- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Alpine County, California, has 5 precincts:
 

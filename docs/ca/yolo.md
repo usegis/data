@@ -5,7 +5,7 @@ sources:
 
 - **Precinct shapes:** Yolo County's public [precinct map](https://gis.yolocounty.gov/ext/rest/services/Public/Elections___Public/FeatureServer/3), as of August 2026.
 - **Address points:** the county's public [address points](https://gis.yolocounty.gov/ext/rest/services/Public/Addresses/FeatureServer/0).
-- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Yolo County, California, has 420 precincts:
 

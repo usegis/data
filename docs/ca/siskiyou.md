@@ -7,7 +7,7 @@ these sources:
 - **Precinct lines:** Dunsmuir and Weed, one precinct each in the layer, are each split in two by the Registrar's street guide.
 - **Address points:** the county's public [address points](https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Siskiyou_County_Public_Address_Points/FeatureServer/0).
 - **Attributed list:** each street range with its precinct, from the county's Registrar office, December 2026.
-- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Siskiyou County, California, has 85 precincts:
 

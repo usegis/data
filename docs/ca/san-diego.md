@@ -5,7 +5,7 @@ these sources:
 
 - **Precinct shapes:** San Diego County's public [precinct map](https://geo.sandag.org/server/rest/services/Hosted/Voter_Home_Precinct_2026_08_03/FeatureServer/0), as of August 2026.
 - **Address points:** the county's public [address points](https://geo.sandag.org/server/rest/services/Hosted/Address_Points/FeatureServer/0).
-- **Baseline data:** the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 San Diego County, California, has 7,253 precincts:
 
