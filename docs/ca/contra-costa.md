@@ -1,13 +1,14 @@
 # Contra Costa County, California
 
-Street ranges are generated for Contra Costa County, California, to match 99.9% of public addresses to a precinct using
-these sources:
+Street ranges are generated for Contra Costa County, California, to match 99.997% of public addresses to a precinct
+using these sources:
 
 - **Precinct shapes:** Contra Costa County's public [precinct map](https://services3.arcgis.com/42Dx6OWonqK9LoEE/arcgis/rest/services/Precinct_Boundary/FeatureServer/0), as of July 2026.
 - **Address points:** the county's public [address points](https://gis.cccounty.us/Downloads/General%20County%20Data/CCC_DOIT_AddressData.zip), as of October 2025.
+- **Attributed list:** available from the county on request.
 - **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Contra Costa County, California, has 991 precincts:
+Contra Costa County, California, has 987 precincts:
 
 - [ALHA101](https://lookup.usegis.org/#ca-07-ALHA101): Alhambra Valley, near Oak Bridge Ln and Chelsea Dr
 - [ALHA102](https://lookup.usegis.org/#ca-07-ALHA102): Alhambra Valley, near Brookwood Dr
@@ -217,7 +218,7 @@ Contra Costa County, California, has 991 precincts:
 - [BRHL804](https://lookup.usegis.org/#ca-07-BRHL804): Spengler Trl, Alhambra Creek Trl and Briones Crest Trl
 - [BRVL101](https://lookup.usegis.org/#ca-07-BRVL101): Clayton, along Marsh Creek Rd
 - [BRVL102](https://lookup.usegis.org/#ca-07-BRVL102): Marsh Creek Rd
-- [BRVL103](https://lookup.usegis.org/#ca-07-BRVL103): Trail Ride Rd, Upper Trl and Marsh Creek Rd
+- [BRVL103](https://lookup.usegis.org/#ca-07-BRVL103): Trail Ride Rd, Marsh Creek Rd and Upper Trl
 - [BRVL104](https://lookup.usegis.org/#ca-07-BRVL104): Curry Canyon Rd, Morgan Territory Rd and Finley Rd
 - [BRVL105](https://lookup.usegis.org/#ca-07-BRVL105): Leon Dr, Morgan Territory Rd and Leon Ct
 - [BRVL106](https://lookup.usegis.org/#ca-07-BRVL106): Diablo Downs Dr, Coachman Pl and Mitchell Canyon Rd
@@ -239,6 +240,7 @@ Contra Costa County, California, has 991 precincts:
 - [BYRN106](https://lookup.usegis.org/#ca-07-BYRN106): Byron, near Hoffman Ln and Kellogg Creek Rd
 - [BYRN107](https://lookup.usegis.org/#ca-07-BYRN107): Bruns Rd, Holey Rd and Clifton Court Rd
 - [BYRN801](https://lookup.usegis.org/#ca-07-BYRN801): Co Hwy J4, Byron Hwy and Clifton Court Rd
+- [BYRN802](https://lookup.usegis.org/#ca-07-BYRN802): Co Hwy J4, N Bruns Way and Byron Hwy
 - [BYRN803](https://lookup.usegis.org/#ca-07-BYRN803): Byron, near Byron Hot Springs Rd
 - [BYRN805](https://lookup.usegis.org/#ca-07-BYRN805): Los Vaqueros Trl, Los Vaqueros Reservoir and East Cv
 - [BYRN806](https://lookup.usegis.org/#ca-07-BYRN806): Sellers Ave
@@ -267,13 +269,13 @@ Contra Costa County, California, has 991 precincts:
 - [CANY802](https://lookup.usegis.org/#ca-07-CANY802): Pinehurst Rd and Manzanita Dr
 - [CANY804](https://lookup.usegis.org/#ca-07-CANY804): Pinehurst Rd
 - [CANY805](https://lookup.usegis.org/#ca-07-CANY805): Pinehurst Rd, Ridge Top Rd and E Ridge Trl
-- [CASR101](https://lookup.usegis.org/#ca-07-CASR101): North Gate and Walnut Creek, near Castle Rock Rd and Pine Creek Rd
+- [CANY807](https://lookup.usegis.org/#ca-07-CANY807): E Ridge Trl, Ridge Top Rd and Park Entrance
+- [CASR101](https://lookup.usegis.org/#ca-07-CASR101): North Gate and Walnut Creek, near Pine Creek Rd and Castle Rock Rd
 - [CASR102](https://lookup.usegis.org/#ca-07-CASR102): North Gate, near Castle Rock Rd
 - [CASR103](https://lookup.usegis.org/#ca-07-CASR103): Along Pine Creek Rd
 - [CASR104](https://lookup.usegis.org/#ca-07-CASR104): North Gate, near Trails End Dr and Northgate Woods Ct
 - [CASR801](https://lookup.usegis.org/#ca-07-CASR801): Along Castle Rock Rd
 - [CASR802](https://lookup.usegis.org/#ca-07-CASR802): N Gate Rd and Briones To Mt Diablo Regional
-- [CASR902](https://lookup.usegis.org/#ca-07-CASR902): North Gate, near Pine Creek Rd
 - [CHIL101](https://lookup.usegis.org/#ca-07-CHIL101): Castle Hill, near Castle Hill Ranch Rd and Montecillo Dr
 - [CHIL801](https://lookup.usegis.org/#ca-07-CHIL801): Alamo
 - [CLAY101](https://lookup.usegis.org/#ca-07-CLAY101): Clayton, near Mitchell Canyon Ln and Panadero Way
@@ -415,9 +417,7 @@ Contra Costa County, California, has 991 precincts:
 - [ELSO809](https://lookup.usegis.org/#ca-07-ELSO809): Ingroff Rd and Monte Verde Rd
 - [ELSO810](https://lookup.usegis.org/#ca-07-ELSO810): Along Laurel Ln
 - [ELSO811](https://lookup.usegis.org/#ca-07-ELSO811): Old San Pablo Dam Rd, San Pablo Reservoir and Bear Creek Rd
-- [ELSO812](https://lookup.usegis.org/#ca-07-ELSO812): El Sobrante, near Valley View Rd
 - [ELSO813](https://lookup.usegis.org/#ca-07-ELSO813): Fieldcrest Dr
-- [ELSO902](https://lookup.usegis.org/#ca-07-ELSO902): Oursan Trl, Briones Reservoir and Hampton Rd
 - [ELSO903](https://lookup.usegis.org/#ca-07-ELSO903): Along Castro Ranch Rd
 - [ELSO904](https://lookup.usegis.org/#ca-07-ELSO904): San Pablo Reservoir, Old San Pablo Dam Rd and San Pablo Dam Rd
 - [ELSO905](https://lookup.usegis.org/#ca-07-ELSO905): Bay Area Ridge Trl, Fire Trl 74-18 and Pinole Valley Rd
@@ -509,10 +509,9 @@ Contra Costa County, California, has 991 precincts:
 - [MARC801](https://lookup.usegis.org/#ca-07-MARC801): Near Sycamore Springs Rd
 - [MARC802](https://lookup.usegis.org/#ca-07-MARC802): Church Rd
 - [MARC803](https://lookup.usegis.org/#ca-07-MARC803): Near Walnut Ave
+- [MARC804](https://lookup.usegis.org/#ca-07-MARC804): Near Hoffman
 - [MARC805](https://lookup.usegis.org/#ca-07-MARC805): Hamand Ln
-- [MARC905](https://lookup.usegis.org/#ca-07-MARC905): Lydia Ln and Vasco Rd
 - [MARC909](https://lookup.usegis.org/#ca-07-MARC909): W Loop Trl
-- [MARC911](https://lookup.usegis.org/#ca-07-MARC911): Marsh Creek Rd
 - [MART101](https://lookup.usegis.org/#ca-07-MART101): Martinez, near Valley Orchard Ct
 - [MART102](https://lookup.usegis.org/#ca-07-MART102): Begonia Ct, Gardenia Ct and Fushia Ct
 - [MART103](https://lookup.usegis.org/#ca-07-MART103): Martinez, near Maywood Ln and Eastgate Ln
@@ -592,7 +591,6 @@ Contra Costa County, California, has 991 precincts:
 - [NCYN801](https://lookup.usegis.org/#ca-07-NCYN801): San Ramon, near Cree Ct
 - [NCYN802](https://lookup.usegis.org/#ca-07-NCYN802): Norris Canyon, along Winford Ct
 - [NCYN803](https://lookup.usegis.org/#ca-07-NCYN803): Norris Canyon, along Norris Canyon Rd
-- [NCYN804](https://lookup.usegis.org/#ca-07-NCYN804): Norris Canyon, along Norris Canyon Rd
 - [NCYN805](https://lookup.usegis.org/#ca-07-NCYN805): Norris Canyon, near Norris Canyon Rd
 - [NCYN806](https://lookup.usegis.org/#ca-07-NCYN806): Norris Canyon, near Norris Canyon Rd
 - [NICH801](https://lookup.usegis.org/#ca-07-NICH801): Bay Point, near Nichols Rd and Avila Rd
@@ -701,7 +699,6 @@ Contra Costa County, California, has 991 precincts:
 - [PINL110](https://lookup.usegis.org/#ca-07-PINL110): Pinole, near Estates Ave and Ponderosa Trl
 - [PINL801](https://lookup.usegis.org/#ca-07-PINL801): Pinole, near N Rancho Ct
 - [PINL802](https://lookup.usegis.org/#ca-07-PINL802): Along Appian Way
-- [PINL903](https://lookup.usegis.org/#ca-07-PINL903): Pinole, near Pinole Valley Rd
 - [PLHL101](https://lookup.usegis.org/#ca-07-PLHL101): Pleasant Hill, near Flaming Oak Dr and Scarlet Oak Ct
 - [PLHL102](https://lookup.usegis.org/#ca-07-PLHL102): Pleasant Hill, near Apollo Way and Madeira Way
 - [PLHL103](https://lookup.usegis.org/#ca-07-PLHL103): Pleasant Hill, near Ellinwood Way and Longbrook Way
@@ -827,6 +824,7 @@ Contra Costa County, California, has 991 precincts:
 - [RICH811](https://lookup.usegis.org/#ca-07-RICH811): Richmond, near Radiant Ave and Parr Blvd
 - [RICH812](https://lookup.usegis.org/#ca-07-RICH812): Richmond, near Chesley Ave
 - [RICH813](https://lookup.usegis.org/#ca-07-RICH813): Richmond, along Chesley Ave
+- [RICH814](https://lookup.usegis.org/#ca-07-RICH814): San Francisco Bay
 - [RICH815](https://lookup.usegis.org/#ca-07-RICH815): Richmond, near Rydin Rd and Isabel St
 - [RICH817](https://lookup.usegis.org/#ca-07-RICH817): Richmond, near Monte Cresta Ave and San Pablo Rdg
 - [RICH903](https://lookup.usegis.org/#ca-07-RICH903): Richmond, near Wildcat Canyon Pkwy and Park Ave
@@ -903,7 +901,6 @@ Contra Costa County, California, has 991 precincts:
 - [SRAM140](https://lookup.usegis.org/#ca-07-SRAM140): San Ramon, near Laurelspur Loop and Sky Jasmine Way
 - [SRAM141](https://lookup.usegis.org/#ca-07-SRAM141): Canyon Side Ave, Canyon Hills Rd and Cortona Dr
 - [SRAM142](https://lookup.usegis.org/#ca-07-SRAM142): Canyon Green Dr, Canyon Green Pl and Canyon Green Ct
-- [SRAM143](https://lookup.usegis.org/#ca-07-SRAM143): Along Santa Rosa Ave
 - [STMY101](https://lookup.usegis.org/#ca-07-STMY101): Sky View Ct and Knoll Dr
 - [STMY102](https://lookup.usegis.org/#ca-07-STMY102): Valley Hill Dr and Bollinger Cyn
 - [STMY103](https://lookup.usegis.org/#ca-07-STMY103): Near Bollinger Creek Loop Trl
@@ -912,7 +909,6 @@ Contra Costa County, California, has 991 precincts:
 - [STMY106](https://lookup.usegis.org/#ca-07-STMY106): Quail Xing and Cam Pablo
 - [STMY107](https://lookup.usegis.org/#ca-07-STMY107): Callahan Rd, Upper San Leandro Reservoir and Kaiser Creek Rd
 - [STMY801](https://lookup.usegis.org/#ca-07-STMY801): Hunsaker Canyon Rd and Las Trampas Ridge Trl
-- [STMY802](https://lookup.usegis.org/#ca-07-STMY802): Near Irvine Dr
 - [STMY803](https://lookup.usegis.org/#ca-07-STMY803): Bollinger Cyn and Las Trampas Ridge Trl
 - [TASJ101](https://lookup.usegis.org/#ca-07-TASJ101): Morgan Territory Rd, Doubletree Ln and Manning Rd
 - [TASJ102](https://lookup.usegis.org/#ca-07-TASJ102): Doolan Rd and Cam Tassajara
@@ -994,6 +990,7 @@ Contra Costa County, California, has 991 precincts:
 - [WLCR136](https://lookup.usegis.org/#ca-07-WLCR136): Walnut Creek, near San Miguel Dr and Oak Knoll Loop
 - [WLCR137](https://lookup.usegis.org/#ca-07-WLCR137): Walnut Creek, near Lakewood Rd and Lakewood Cir
 - [WLCR138](https://lookup.usegis.org/#ca-07-WLCR138): Walnut Creek, near Arbutus Dr and Lilac Dr
+- [WLCR801](https://lookup.usegis.org/#ca-07-WLCR801): Walnut Creek, near Briones To Mt Diablo Regional
 - [WLCR802](https://lookup.usegis.org/#ca-07-WLCR802): Walnut Creek, near Walnut Ave
 - [WLCR803](https://lookup.usegis.org/#ca-07-WLCR803): North Gate, near Castle Rock Rd
 - [WLCR804](https://lookup.usegis.org/#ca-07-WLCR804): Walnut Creek, along Brookdale Ct and Chevy Pl

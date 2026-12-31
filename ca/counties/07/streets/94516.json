@@ -1,12 +1,23 @@
 {
+  "BLUE JAY WAY": [
+    [3, 3, "07CANY101"]
+  ],
   "BLVD OF THE STARS": [
-    [500, 598, "07CANY101"]
+    [500, 598, "07CANY101"],
+    [565, 565, "07CANY101"],
+    [2001, 2001, "07CANY101"]
+  ],
+  "BOMBASTIC BLVD": [
+    [103, 103, "07CANY101"]
   ],
   "BOX CAR RD": [
     [2, 198, "07CANY101"]
   ],
   "BOXCAR LN": [
     [2, 120, "07CANY101"]
+  ],
+  "CJS WAY": [
+    [8, 8, "07CANY101"]
   ],
   "DRIVEWAY 24": [
     [40, 90, "07CANY101"]
@@ -16,19 +27,39 @@
     [700, 898, "07CANY101"]
   ],
   "FLICKER RDG": [
+    [98, 156, "07CANY101"],
     [500, 698, "07CANY101"]
   ],
   "FLICKER RIDGE RD": [
     [590, 650, "07CANY101"]
   ],
+  "FUZZY FROG RAVINE": [
+    [190, 190, "07CANY101"]
+  ],
+  "HENRY WAY": [
+    [2, 2, "07CANY101"]
+  ],
+  "JOHN MC COSKER RANCH RD": [
+    [1, 1, "07CANY101"],
+    [4, 4, "07CANY101"],
+    [174, 174, "07CANY101"]
+  ],
   "JOHN MCCOSKER RANCH RD": [
     [860, 870, "07CANY101"]
   ],
+  "KIRAN WAY": [
+    [160, 160, "07CANY101"]
+  ],
   "LAUREL LN": [
     [1, 99, "07CANY805"],
-    [100, 198, "07CANY101"]
+    [100, 198, "07CANY101"],
+    [135, 135, "07CANY101"]
+  ],
+  "LEE WAY": [
+    [6, 6, "07CANY101"]
   ],
   "MADRONE AVE": [
+    [1, 1, "07CANY101"],
     [490, 490, "07CANY101"],
     [495, 495, "07CANY101"]
   ],
@@ -41,6 +72,8 @@
     [500, 598, "07CANY101"]
   ],
   "MANZANITA WAY": [
+    [2, 2, "07CANY101"],
+    [37, 37, "07CANY101"],
     [400, 598, "07CANY101"]
   ],
   "MARIAN MCCOSKER LOOP": [
@@ -49,44 +82,79 @@
   "MARION MCCOSKER LOOP": [
     [820, 850, "07CANY101"]
   ],
+  "MOONBEAM RDG": [
+    [36, 36, "07CANY101"]
+  ],
   "NORTHERN RAILWAY": [
-    [180, 280, "07CANY101"]
+    [170, 280, "07CANY101"],
+    [805, 805, "07CANY101"],
+    [828, 828, "07CANY101"]
   ],
   "OAK LN": [
     [1, 99, "07CANY101"],
-    [2, 98, "07CANY101"]
+    [2, 98, "07CANY101"],
+    [420, 430, "07CANY101"]
   ],
   "OLD HOME RANCH RD": [
-    [880, 880, "07CANY801"]
+    [880, 880, "07CANY101"]
+  ],
+  "OLD RAILROAD GRADE": [
+    [770, 770, "07CANY101"]
   ],
   "OLD RAILROAD GRADE RD": [
     [770, 810, "07CANY101"]
   ],
+  "OLD REDWOOD HWY": [
+    [7, 31, "07CANY101"],
+    [320, 480, "07CANY101"],
+    [710, 710, "07CANY101"]
+  ],
   "PINEHURST RD": [
-    [1, 199, "07CANY101"],
-    [2, 398, "07CANY101"]
+    [1, 1, "07CANY804"],
+    [2, 510, "07CANY101"],
+    [3, 39, "07CANY101"],
+    [41, 41, "07CANY804"],
+    [43, 199, "07CANY101"],
+    [401, 401, "07CANY101"],
+    [920, 920, "07CANY804"]
+  ],
+  "RANCH RD": [
+    [200, 200, "07CANY101"]
   ],
   "REDWOOD HWY": [
     [1, 99, "07CANY101"],
-    [200, 598, "07CANY101"],
+    [4, 598, "07CANY101"],
     [401, 499, "07CANY101"],
+    [710, 710, "07CANY101"],
     [1000, 1098, "07CANY101"]
   ],
-  "RIDGECREST": [
-    [600, 698, "07CANY101"],
-    [601, 699, "07CANY101"]
+  "REDWOOD VIEW RD": [
+    [15, 15, "07CANY101"],
+    [60, 60, "07CANY101"]
   ],
   "RIDGECREST RD": [
+    [17, 17, "07CANY101"],
+    [50, 50, "07CANY801"],
+    [86, 86, "07CANY101"],
     [600, 798, "07CANY101"],
-    [675, 675, "07CANY101"]
+    [601, 735, "07CANY101"]
   ],
   "SCENIC DR": [
     [890, 900, "07CANY101"]
+  ],
+  "SHADY LN": [
+    [1, 1, "07CANY101"]
+  ],
+  "SKYLINE BLVD": [
+    [10900, 10900, "07CANY807"]
   ],
   "STATE RTE 24": [
     [2, 98, "07ORDA102"]
   ],
   "VICKIS POINT DR": [
     [800, 998, "07CANY101"]
+  ],
+  "WILLOW DISTRICT": [
+    [15, 15, "07CANY101"]
   ]
 }
