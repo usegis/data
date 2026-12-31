@@ -9,4 +9,5 @@ before making decisions based on this information.
 SOURCES
 
 Precinct map is a live layer published by Inyo County. Street file is a live
-layer published by Inyo County.
+layer published by Inyo County. Streets with no address on record use Census
+TIGER address ranges.

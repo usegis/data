@@ -6,8 +6,9 @@ sources:
 - **Precinct shapes:** Monterey County's public [precinct map](https://www.countyofmonterey.gov/government/departments-a-h/elections/candidates/voter-data-and-gis-shape-files/), as of November 2026.
 - **Address points:** the county's public [address points](https://maps.co.monterey.ca.us/server/rest/services/Locations/Addresses/FeatureServer/0), though the lookup uses the attributed list.
 - **Attributed list:** each address with its precinct, from the county's public [extract](https://www.countyofmonterey.gov/government/departments-a-h/elections/candidates/voter-data-and-gis-shape-files/), as of November 2026.
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Monterey County, California, has 457 precincts:
+Monterey County, California, has 466 precincts:
 
 - [1S10011](https://lookup.usegis.org/#ca-27-1S10011): Salinas, near Alamo Way and Gardner Ave
 - [1S10012](https://lookup.usegis.org/#ca-27-1S10012): Salinas, near Acosta Plz and Pacific Ave
@@ -218,8 +219,10 @@ Monterey County, California, has 457 precincts:
 - [3UC0199](https://lookup.usegis.org/#ca-27-3UC0199): Near Iverson Rd
 - [3UC0201](https://lookup.usegis.org/#ca-27-3UC0201): Pine Canyon, near Via Canada and Mesa Verde Rd
 - [3UC0211](https://lookup.usegis.org/#ca-27-3UC0211): Lockwood, near Co Rd G14 and San Antonio Reservoir
+- [3UC9041](https://lookup.usegis.org/#ca-27-3UC9041): Salinas, near Abbott St and Roy Diaz St
 - [3UC9051](https://lookup.usegis.org/#ca-27-3UC9051): Gonzales, near Puma Rd and Lanini Rd
 - [3UC9052](https://lookup.usegis.org/#ca-27-3UC9052): Johnson Canyon Rd, Gloria Rd and Conlon Grade
+- [3UC9053](https://lookup.usegis.org/#ca-27-3UC9053): Co Rd G17, Reservation Rd and Associated Ln
 - [3UC9054](https://lookup.usegis.org/#ca-27-3UC9054): Iverson Rd, Fanoe Rd and Johnson Canyon Rd
 - [3UC9055](https://lookup.usegis.org/#ca-27-3UC9055): Chualar Canyon Rd
 - [3UC9056](https://lookup.usegis.org/#ca-27-3UC9056): 5th St and Johnson Canyon Rd
@@ -269,12 +272,13 @@ Monterey County, California, has 457 precincts:
 - [3UC9191](https://lookup.usegis.org/#ca-27-3UC9191): Spreckels, near Hatton Ave and Llano Ave
 - [3UC9192](https://lookup.usegis.org/#ca-27-3UC9192): Hunter Ln, Spreckels Ln and Spreckels Blvd
 - [3UC9193](https://lookup.usegis.org/#ca-27-3UC9193): Harris Rd, Spreckels Ave and Harkins Rd
+- [3UC9201](https://lookup.usegis.org/#ca-27-3UC9201): Salmon Creek Rd, Plasket Ridge Rd and US Hwy Forest Route 22S01
 - [3Z10171](https://lookup.usegis.org/#ca-27-3Z10171): Gonzales, near Fanoe Rd and Rhone Way
 - [3Z10172](https://lookup.usegis.org/#ca-27-3Z10172): Gonzales, near Zinfandel Dr and Cabernet Dr
 - [3Z20181](https://lookup.usegis.org/#ca-27-3Z20181): Gonzales, near 5th St and Chardonnay Dr
 - [3Z20182](https://lookup.usegis.org/#ca-27-3Z20182): Gonzales, near Longhorn Dr and Ayrshire Way
 - [3Z20183](https://lookup.usegis.org/#ca-27-3Z20183): Gonzales, near S Alta St and Herold Pkwy
-- [3Z30061](https://lookup.usegis.org/#ca-27-3Z30061): Gonzales, near Katherine St and Alta St
+- [3Z30061](https://lookup.usegis.org/#ca-27-3Z30061): Gonzales, near Katherine St and Puenta del Monte Ave
 - [3Z30062](https://lookup.usegis.org/#ca-27-3Z30062): Gonzales, near Fairview Dr and Gabilan Ct
 - [3Z30063](https://lookup.usegis.org/#ca-27-3Z30063): Gonzales, near Freedom Way and Michael Cir
 - [3Z30064](https://lookup.usegis.org/#ca-27-3Z30064): Gonzales, near Old US Hwy 101 and S Alta St
@@ -291,8 +295,9 @@ Monterey County, California, has 457 precincts:
 - [4M30062](https://lookup.usegis.org/#ca-27-4M30062): Marina, near Cosky Dr and Michael Dr
 - [4M30071](https://lookup.usegis.org/#ca-27-4M30071): Marina, along Beach Rd
 - [4M30072](https://lookup.usegis.org/#ca-27-4M30072): Marina, near De Forest Rd and Crescent Ave
+- [4M30073](https://lookup.usegis.org/#ca-27-4M30073): Marina, near Reservation Rd and Neeson Rd
 - [4M30074](https://lookup.usegis.org/#ca-27-4M30074): Marina, near Susan Ave and Vista del Camino Rd
-- [4M40081](https://lookup.usegis.org/#ca-27-4M40081): Marina, near Imjin Pkwy and Imjin Rd
+- [4M40081](https://lookup.usegis.org/#ca-27-4M40081): Marina, near Imjin Pkwy and Russell Way
 - [4M40082](https://lookup.usegis.org/#ca-27-4M40082): Marina, near Preston Dr and Brostrom Dr
 - [4M49011](https://lookup.usegis.org/#ca-27-4M49011): Marina, near 2nd Ave and Hayes Cir
 - [4S30091](https://lookup.usegis.org/#ca-27-4S30091): Salinas, near Nacional St and Via Maria
@@ -315,6 +320,7 @@ Monterey County, California, has 457 precincts:
 - [4SE0153](https://lookup.usegis.org/#ca-27-4SE0153): Seaside, near Okinawa Rd and Noumea Rd
 - [4SE0154](https://lookup.usegis.org/#ca-27-4SE0154): Seaside, near 7th Division Pl and California Rd
 - [4SE0161](https://lookup.usegis.org/#ca-27-4SE0161): Seaside, near Ardennes Cir and General Jim Moore Blvd
+- [4SE0162](https://lookup.usegis.org/#ca-27-4SE0162): Seaside, near Colonel Durham St and Arnhem Rd
 - [4SE0171](https://lookup.usegis.org/#ca-27-4SE0171): Seaside, near Plumas Ave and Kimball Ave
 - [4SE0172](https://lookup.usegis.org/#ca-27-4SE0172): Seaside, near Wanda Ave and Lowell St
 - [4SE0173](https://lookup.usegis.org/#ca-27-4SE0173): Seaside, near Hilby Ave and Mescal St
@@ -342,16 +348,19 @@ Monterey County, California, has 457 precincts:
 - [4UC0251](https://lookup.usegis.org/#ca-27-4UC0251): Inter-Garrison Rd, Schoonover Rd and Bunker Hill Dr
 - [4UC9051](https://lookup.usegis.org/#ca-27-4UC9051): McFadden Rd, Cooper Rd and Highway 183
 - [4UC9052](https://lookup.usegis.org/#ca-27-4UC9052): W Blanco Rd, Blanco Rd and Hitchcock Rd
+- [4UC9053](https://lookup.usegis.org/#ca-27-4UC9053): S Davis Rd
 - [4UC9061](https://lookup.usegis.org/#ca-27-4UC9061): Foster Rd, Panziera Rd and Blanco Ln
 - [4UC9071](https://lookup.usegis.org/#ca-27-4UC9071): Nashua Rd, Charles Benson Rd and Salinas River
 - [4UC9072](https://lookup.usegis.org/#ca-27-4UC9072): Marina, near Cooper Rd
 - [4UC9073](https://lookup.usegis.org/#ca-27-4UC9073): Near McFadden Rd
 - [4UC9074](https://lookup.usegis.org/#ca-27-4UC9074): Near Cooper Rd
+- [4UC9075](https://lookup.usegis.org/#ca-27-4UC9075): Lapis Rd, Neponset Rd and Salinas River
+- [4UC9081](https://lookup.usegis.org/#ca-27-4UC9081): Watkins Gate Rd, Barloy Canyon Rd and Pilarcitos Canyon Rd
 - [4UC9091](https://lookup.usegis.org/#ca-27-4UC9091): S Camp St, Breckinridge Ave and Lee St
 - [4UC9092](https://lookup.usegis.org/#ca-27-4UC9092): McClellan Cir, Ord Ave and Warren Ave
 - [4UC9101](https://lookup.usegis.org/#ca-27-4UC9101): Unknown16, Unknown8 and Unknown14
 - [5CS0011](https://lookup.usegis.org/#ca-27-5CS0011): Carmel-by-the-Sea, near 5th Ave and Third Ave
-- [5CS0021](https://lookup.usegis.org/#ca-27-5CS0021): Carmel-by-the-Sea, near Casanova St and 8th Ave
+- [5CS0021](https://lookup.usegis.org/#ca-27-5CS0021): Carmel-by-the-Sea, near Casanova St and Dolores St
 - [5P10041](https://lookup.usegis.org/#ca-27-5P10041): Pacific Grove, near Ocean View Blvd and Mermaid Ave
 - [5P10042](https://lookup.usegis.org/#ca-27-5P10042): Pacific Grove, near 17th St and 18th St
 - [5P10043](https://lookup.usegis.org/#ca-27-5P10043): Pacific Grove, near Shell Ave and Balboa Ave
@@ -419,6 +428,7 @@ Monterey County, California, has 457 precincts:
 - [5UC9112](https://lookup.usegis.org/#ca-27-5UC9112): Tehama, Este Alomar and Este Madera
 - [5UC9113](https://lookup.usegis.org/#ca-27-5UC9113): Boots Rd, Whip Rd and Hidden Mesa Rd
 - [5UC9115](https://lookup.usegis.org/#ca-27-5UC9115): Near Pso el Cajon
+- [5UC9121](https://lookup.usegis.org/#ca-27-5UC9121): Gran Prix Sports Car Circuit, Laguna Seca International Raceway and B Rd
 - [5UC9122](https://lookup.usegis.org/#ca-27-5UC9122): Estrella D' Oro, Pasadera Dr and York Rd
 - [5UC9123](https://lookup.usegis.org/#ca-27-5UC9123): Seca Pl and Laguna Pl
 - [5UC9131](https://lookup.usegis.org/#ca-27-5UC9131): Hidden Hills Rd, Saddle Rd and Camino Escondido Rd
@@ -430,7 +440,7 @@ Monterey County, California, has 457 precincts:
 - [5UC9146](https://lookup.usegis.org/#ca-27-5UC9146): Corral Run, Holding Field Run and Long Ridge Trl
 - [5UC9151](https://lookup.usegis.org/#ca-27-5UC9151): Rocky Creek
 - [5UC9152](https://lookup.usegis.org/#ca-27-5UC9152): Palo Colorado Rd, Old Coast Rd and Coast Rd
-- [5UC9161](https://lookup.usegis.org/#ca-27-5UC9161): Los Burros Rd, Plaskett Ridge Rd and Nacimiento-Fergusson Rd
+- [5UC9161](https://lookup.usegis.org/#ca-27-5UC9161): Los Burros Rd, Plaskett Ridge Rd and Cone Peak Rd
 - [5UC9171](https://lookup.usegis.org/#ca-27-5UC9171): Carmel Valley Village, near San Clemente Reservoir and San Clemente Rd
 - [5UC9172](https://lookup.usegis.org/#ca-27-5UC9172): Las Gazas Creek, Chamisal Pass and Rancho San Carlos Rd
 - [5UC9174](https://lookup.usegis.org/#ca-27-5UC9174): Near Covey Ct
@@ -449,7 +459,7 @@ Monterey County, California, has 457 precincts:
 - [5Y20272](https://lookup.usegis.org/#ca-27-5Y20272): Monterey, near Abrego St and Van Buren St
 - [5Y20281](https://lookup.usegis.org/#ca-27-5Y20281): Monterey, near Glenwood Cir and El Estero Lake
 - [5Y20282](https://lookup.usegis.org/#ca-27-5Y20282): Monterey, near Littlefield Rd and Mark Thomas Dr
-- [5Y20283](https://lookup.usegis.org/#ca-27-5Y20283): Monterey, near Monterey Bay and Olivier St
+- [5Y20283](https://lookup.usegis.org/#ca-27-5Y20283): Monterey, near Olivier St and Fishermans Wharf
 - [5Y29201](https://lookup.usegis.org/#ca-27-5Y29201): Monterey, near Deer Forest Dr and Via Isola
 - [5Y29202](https://lookup.usegis.org/#ca-27-5Y29202): Monterey, near Upper Ragsdale Dr and Lower Ragsdale Dr
 - [5Y29203](https://lookup.usegis.org/#ca-27-5Y29203): Monterey, near Wagon Wheel Dr and Twin Oaks Rd

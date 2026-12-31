@@ -6,29 +6,31 @@ sources:
 - **Precinct shapes:** Inyo County's public [precinct map](https://gis.inyo.gov/server/rest/services/Election_Precincts/FeatureServer/1).
 - **Address points:** the county's public [address points](https://gis.inyo.gov/server/rest/services/AttributedAddresses/FeatureServer/0).
 - **Attributed list:** the same [address points](https://gis.inyo.gov/server/rest/services/AttributedAddresses/FeatureServer/0), each with its precinct.
+- **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-Inyo County, California, has 100 precincts:
+Inyo County, California, has 104 precincts:
 
-- [1001](https://lookup.usegis.org/#ca-14-1001): Churchill Mine Rd, Silver Canyon Rd and Laws Poleta Rd
+- [1001](https://lookup.usegis.org/#ca-14-1001): Churchill Mine Rd, Laws Poleta Rd and Flynn Rd
 - [1002](https://lookup.usegis.org/#ca-14-1002): Joe Smith Rd, Silver Cyn Rd and Highway 6
 - [1003](https://lookup.usegis.org/#ca-14-1003): Dixon Lane-MeadowCreek, near Lower McNally Canal and Bishop Creek
+- [1004](https://lookup.usegis.org/#ca-14-1004): Owens Canal, Chalk Bluff Rd and Casa Diablo Rd
 - [1005](https://lookup.usegis.org/#ca-14-1005): Mesa and Round Valley, near Owen River and Pleasant Valley Reservoir
 - [1006](https://lookup.usegis.org/#ca-14-1006): Mesa, near Arboles Dr and Houston Dr
-- [1007](https://lookup.usegis.org/#ca-14-1007): Highway 6
-- [1008](https://lookup.usegis.org/#ca-14-1008): Dixon Lane-MeadowCreek, near Dixon Ln
-- [1009](https://lookup.usegis.org/#ca-14-1009): Dixon Lane-MeadowCreek, near Saniger Ln and S Valley View Dr
+- [1007](https://lookup.usegis.org/#ca-14-1007): Along Highway 6
+- [1008](https://lookup.usegis.org/#ca-14-1008): Dixon Lane-MeadowCreek, near Dixon Ln and Highway 6
+- [1009](https://lookup.usegis.org/#ca-14-1009): Dixon Lane-MeadowCreek, near S Valley View Dr and Juniper St
 - [1010](https://lookup.usegis.org/#ca-14-1010): Dixon Lane-MeadowCreek, near Shoshone Dr and Dixon Ln
 - [1011](https://lookup.usegis.org/#ca-14-1011): Dixon Lane-MeadowCreek, near Darby Ave and Baskerville Ave
-- [1012](https://lookup.usegis.org/#ca-14-1012): Dixon Lane-MeadowCreek, near Matlick Ln and Rocking W Dr
+- [1012](https://lookup.usegis.org/#ca-14-1012): Dixon Lane-MeadowCreek, near Matlick Ln and Glenwood Ln
 - [1013](https://lookup.usegis.org/#ca-14-1013): Dixon Lane-MeadowCreek, near Bear Creek Dr and Lazy A Dr
 - [1014](https://lookup.usegis.org/#ca-14-1014): Near Bishop Airport
 - [1015](https://lookup.usegis.org/#ca-14-1015): Bishop, near Wye Rd
-- [1016](https://lookup.usegis.org/#ca-14-1016): Bishop, near Highway 395
+- [1016](https://lookup.usegis.org/#ca-14-1016): Bishop, near N Main St and Highway 395
 - [1017](https://lookup.usegis.org/#ca-14-1017): Dixon Lane-MeadowCreek and Bishop, near Shelly Creek Rd and Galloway Ave
 - [1018](https://lookup.usegis.org/#ca-14-1018): Poleta Rd, Redding Canyon Rd and E Line St
-- [1019](https://lookup.usegis.org/#ca-14-1019): Bishop Airport and Airport Rd
+- [1019](https://lookup.usegis.org/#ca-14-1019): Bishop Airport, Poleta Rd and E Line St
 - [1020](https://lookup.usegis.org/#ca-14-1020): Along Brockman Ln
-- [1021](https://lookup.usegis.org/#ca-14-1021): West Bishop, near Milovich Dr
+- [1021](https://lookup.usegis.org/#ca-14-1021): West Bishop, near Brockman Ln and Milovich Dr
 - [1023](https://lookup.usegis.org/#ca-14-1023): West Bishop, near Shepard Ln and Mountain View Rd
 - [2001](https://lookup.usegis.org/#ca-14-2001): Bishop, near Spruce St and Hanby Ave
 - [2002](https://lookup.usegis.org/#ca-14-2002): Bishop, near W Yaney St and Sierra St
@@ -49,23 +51,26 @@ Inyo County, California, has 100 precincts:
 - [3008](https://lookup.usegis.org/#ca-14-3008): West Bishop, near Meadow Ln and W Birch St
 - [3009](https://lookup.usegis.org/#ca-14-3009): Along W Line St
 - [3010](https://lookup.usegis.org/#ca-14-3010): Along S Barlow Ln
-- [3011](https://lookup.usegis.org/#ca-14-3011): Indian Creek Dr
+- [3011](https://lookup.usegis.org/#ca-14-3011): Along Indian Creek Dr
 - [3012](https://lookup.usegis.org/#ca-14-3012): Highland Dr, Sunset Rd and Sunset Dr
-- [3014](https://lookup.usegis.org/#ca-14-3014): West Bishop, near Sierra Vista Way and Glenbrook Way
-- [3015](https://lookup.usegis.org/#ca-14-3015): West Bishop, near Audrey Ln
+- [3014](https://lookup.usegis.org/#ca-14-3014): West Bishop, near Glenbrook Way and Carol Ln
+- [3015](https://lookup.usegis.org/#ca-14-3015): West Bishop, near Sierra Vista Way and Audrey Ln
+- [3017](https://lookup.usegis.org/#ca-14-3017): West Bishop, near S Barlow Ln and Schober Ln
 - [3018](https://lookup.usegis.org/#ca-14-3018): Sunland Indian Reservation Rd
 - [4001](https://lookup.usegis.org/#ca-14-4001): Bishop, near Klondike Lake and Warren Lake
+- [4002](https://lookup.usegis.org/#ca-14-4002): Wyman Creek Rd, Silver Canyon Rd and White Mountain Rd
 - [4003](https://lookup.usegis.org/#ca-14-4003): Round Valley and West Bishop, near Pine Creek Rd and Gable Lakes
-- [4004](https://lookup.usegis.org/#ca-14-4004): Bishop, near Poleta Rd and Wye Rd
+- [4004](https://lookup.usegis.org/#ca-14-4004): Bishop, near Wye Rd and Van Loon Ln
 - [4005](https://lookup.usegis.org/#ca-14-4005): Bishop
 - [4006](https://lookup.usegis.org/#ca-14-4006): West Bishop, near Bishop Country Club Rd and Sunland Res Rd
 - [4007](https://lookup.usegis.org/#ca-14-4007): West Bishop
 - [4008](https://lookup.usegis.org/#ca-14-4008): Bishop, along W Line St
 - [4009](https://lookup.usegis.org/#ca-14-4009): West Bishop, near Mumy Ln and Mumy Rd
+- [4010](https://lookup.usegis.org/#ca-14-4010): West Bishop, near Red Hill Rd
 - [4011](https://lookup.usegis.org/#ca-14-4011): West Bishop, near Coyote Valley Rd and Wonder Lakes
 - [4012](https://lookup.usegis.org/#ca-14-4012): West Bishop, near Rocking K Rd and Running Iron Rd
 - [4015](https://lookup.usegis.org/#ca-14-4015): Near E Line St
-- [4016](https://lookup.usegis.org/#ca-14-4016): West Bishop, near Sunland Dr and Sunland Ln
+- [4016](https://lookup.usegis.org/#ca-14-4016): West Bishop, near Mandich St
 - [4018](https://lookup.usegis.org/#ca-14-4018): West Bishop, near S Tumbleweed Rd and Indian Creek Dr
 - [4019](https://lookup.usegis.org/#ca-14-4019): West Bishop, near Reata Rd and Watterson Rd
 - [4020](https://lookup.usegis.org/#ca-14-4020): Fairview Cir and Watterson Rd
@@ -81,11 +86,11 @@ Inyo County, California, has 100 precincts:
 - [4037](https://lookup.usegis.org/#ca-14-4037): Big Pine, near School St and W Crocker St
 - [4038](https://lookup.usegis.org/#ca-14-4038): Big Pine, near Baker Creek Rd and Mc Murray Meadows Rd
 - [4039](https://lookup.usegis.org/#ca-14-4039): Arc Rd
-- [4044](https://lookup.usegis.org/#ca-14-4044): Division Creek Rd, Coloseum Rd and Old Hwy 395
+- [4044](https://lookup.usegis.org/#ca-14-4044): Division Creek Rd, Racetrack Valley Rd and Coloseum Rd
 - [4045](https://lookup.usegis.org/#ca-14-4045): Wilkerson and West Bishop, near County Rd and Gerkin Rd
-- [5005](https://lookup.usegis.org/#ca-14-5005): Racetrack Valley Rd, Mesquite Rd and North Hwy
+- [5005](https://lookup.usegis.org/#ca-14-5005): Mesquite Rd, North Hwy and Racetrack Valley Rd
 - [5006](https://lookup.usegis.org/#ca-14-5006): Independence, near Thibaut Ponds and Parker Lakes
-- [5008](https://lookup.usegis.org/#ca-14-5008): Independence, near Schabbell Ln and N Willow Ln
+- [5008](https://lookup.usegis.org/#ca-14-5008): Independence, near Schabbell Ln and Fort Rd
 - [5010](https://lookup.usegis.org/#ca-14-5010): Independence, near Fish Hatchery Rd and Oak Creek Rd
 - [5012](https://lookup.usegis.org/#ca-14-5012): Independence, near Mary Aly and Lily Aly
 - [5013](https://lookup.usegis.org/#ca-14-5013): Independence, near S Rosedale St and Rosedale Dr
@@ -97,7 +102,7 @@ Inyo County, California, has 100 precincts:
 - [5021](https://lookup.usegis.org/#ca-14-5021): Lone Pine, near Diaz Lake and Tuttle Creek Rd
 - [5022](https://lookup.usegis.org/#ca-14-5022): Lone Pine, near E Lubken Ave and C St
 - [5023](https://lookup.usegis.org/#ca-14-5023): Lone Pine, near W Bush St and N Brewery St
-- [5025](https://lookup.usegis.org/#ca-14-5025): Lone Pine, near N Lake View St and N Lone Pine Ave
+- [5025](https://lookup.usegis.org/#ca-14-5025): Lone Pine, near N Lake View St and N Hay St
 - [5026](https://lookup.usegis.org/#ca-14-5026): Lone Pine, near E Muir St and Line St
 - [5027](https://lookup.usegis.org/#ca-14-5027): Lone Pine, near Roy Rogers Rd and S Brewery St
 - [5028](https://lookup.usegis.org/#ca-14-5028): Along S Hwy 395 and E Lubken Canyon Rd
