@@ -1,13 +1,10 @@
 # Publishing a release
 
-The files are built elsewhere and copied in, one folder for each state: California's into `ca/counties/` whole, and
-other states' with `bin/import.sh`. A tag publishes them.
+Once the files under `ca/`, `nv/` or `az/` are refreshed, a tag publishes them.
 
-1. Copy a fresh build in, then read `git diff --stat` to see which counties changed. For a state built by
-   [street-ranges](https://github.com/usegis/street-ranges), `bin/import.sh ../street-ranges/out/nv` copies its
-   counties into `nv/counties/` and their pages into `docs/nv/`; then `bin/index-pages.sh` gives any new folder its
-   page.
-2. Commit the copy on its own.
+1. Read `git diff --stat` to see which counties changed. A new folder under `docs/` needs a page of its own:
+   `bin/index-pages.sh` adds one.
+2. Commit the counties' files and pages together, on `main`.
 3. Tag the next version with a line naming what changed. Versions count up (`v1`, `v2`), never dates:
 
    ```bash
