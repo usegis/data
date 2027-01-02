@@ -13,7 +13,7 @@ The icons on the [California](../ca/index.md) table, drawn as SVG files. The sha
 
 | Color | Data |
 | --- | --- |
-| <img src="swatch-green.svg" alt="" height="12"> | A street index: each address or street range with its precinct, the best data |
+| <img src="swatch-green.svg" alt="" height="12"> | A master street index: each address or street range with its precinct, the best data |
 | <img src="swatch-blue.svg" alt="" height="12"> | Current county precincts or address points |
 | <img src="swatch-orange.svg" alt="" height="12"> | Older or partial data, such as a dated map, a patched map, or parcels in place of address points |
 

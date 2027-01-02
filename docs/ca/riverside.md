@@ -5,7 +5,7 @@ these sources:
 
 - **Precinct shapes:** Riverside County's public [precinct map](https://services1.arcgis.com/pWmBUdSlVpXStHU6/arcgis/rest/services/Regular_Precincts_from_Feb_2/FeatureServer/0), as of June 2026.
 - **Address points:** the county's public [address points](https://gis.countyofriverside.us/arcgis_mapping/rest/services/OpenData/General/MapServer/10).
-- **Street index:** available from the county on request.
+- **Master street index:** available from the county on request.
 - **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Riverside County, California, has 3,955 precincts:
