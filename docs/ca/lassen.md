@@ -1,6 +1,6 @@
 # Lassen County, California
 
-Street ranges are generated for Lassen County, California, to put about 84% of addresses in the right precinct, an
+Street ranges are generated for Lassen County, California, to put about 86% of addresses in the right precinct, an
 estimate, using these sources:
 
 - **Precinct shapes:** the Statewide Database's public [precinct map](https://statewidedatabase.org/pub/data/P26/c035/mprec_035_p26_v01.geojson.zip).
