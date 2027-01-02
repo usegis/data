@@ -5,7 +5,7 @@ sources:
 
 - **Precinct shapes:** Glenn County's public [precinct map](https://services3.arcgis.com/GUHJKBhKMcD5JjTe/arcgis/rest/services/Precincts_2_19_26/FeatureServer/0), as of February 2026.
 - **Address parcels:** the county's public [parcels with site addresses](https://services3.arcgis.com/GUHJKBhKMcD5JjTe/arcgis/rest/services/Zoning_Finder/FeatureServer/0).
-- **Attributed list:** each address with its precinct, from the county's Elections office, December 2026.
+- **Street index:** each address with its precinct, from the county's Elections office, December 2026.
 - **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Glenn County, California, has 112 precincts:

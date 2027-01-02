@@ -5,7 +5,7 @@ using these sources:
 
 - **Precinct shapes:** Contra Costa County's public [precinct map](https://services3.arcgis.com/42Dx6OWonqK9LoEE/arcgis/rest/services/Precinct_Boundary/FeatureServer/0), as of July 2026.
 - **Address points:** the county's public [address points](https://gis.cccounty.us/Downloads/General%20County%20Data/CCC_DOIT_AddressData.zip), as of October 2025.
-- **Attributed list:** available from the county on request.
+- **Street index:** available from the county on request.
 - **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Contra Costa County, California, has 987 precincts:

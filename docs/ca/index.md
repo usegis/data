@@ -2,9 +2,9 @@
 
 Where each county's precincts and addresses come from. Each county links to its page, with its sources and every precinct.
 
-Without **Attributes**, **Addresses** are placed within **Precincts** to create the address-to-precinct mapping. When **Attributes** exist, points and parcels are no longer as important, because this mapping comes directly from the county.
+Without an **Index**, **Addresses** are placed within **Shapes** to create the address-to-precinct mapping. With an **Index**, points and parcels are less important, because this mapping comes directly from the county.
 
-| County | <span role="img" aria-label="Population" title="Population">👥</span> | Precincts | Addresses | Attributes |
+| County | <span role="img" aria-label="Population" title="Population">👥</span> | Shapes | Addresses | Index |
 | --- | ---: | --- | --- | --- |
 | [Alameda](alameda.md) | 1.6M | <img src="../icons/layer-blue.svg" alt="☰" height="22" align="absmiddle"> Live | <img src="../icons/layer-blue.svg" alt="☰" height="22" align="absmiddle"> Points | <img src="../icons/fee.svg" alt="❒" height="22" align="absmiddle"> Fee |
 | [Alpine](alpine.md) | 1.0K | <img src="../icons/layer-blue.svg" alt="☰" height="22" align="absmiddle"> 9/26 | <img src="../icons/layer-orange.svg" alt="☰" height="22" align="absmiddle"> Parcels |  |
@@ -67,7 +67,7 @@ Without **Attributes**, **Addresses** are placed within **Precincts** to create 
 
 In this table, stacked layers <img src="../icons/layer-blue.svg" alt="☰" height="16" align="absmiddle"> mark a live GIS layer, which stays as current as the county keeps it. A download arrow <img src="../icons/download-blue.svg" alt="⤓" height="16" align="absmiddle"> marks a file posted on a county website, and a cube <img src="../icons/file-blue.svg" alt="❒" height="16" align="absmiddle"> marks data sent on request. A gray cylinder <img src="../icons/file-gray.svg" alt="⛁" height="16" align="absmiddle"> marks a stand-in that is not the county's own: the state's precinct map from the [Statewide Database](https://statewidedatabase.org/) (SWDB), or the street ranges in [Census TIGER](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html). A blue cylinder <img src="../icons/swdb-blue.svg" alt="⛁" height="16" align="absmiddle"> marks SWDB's map where its lines are the county's own. An empty box <img src="../icons/fee.svg" alt="❒" height="16" align="absmiddle"> marks data the county charges a fee for; the UseGIS project only uses free public data. See [usegis.org/tools](https://usegis.org/tools/) for details.
 
-<img src="../icons/swatch-green.svg" alt="" height="12"> Attributed lists give each address or street range with its precinct, the best data.<br><img src="../icons/swatch-blue.svg" alt="" height="12"> Current county precincts or address points.<br><img src="../icons/swatch-orange.svg" alt="" height="12"> Any older or partial data, such as a dated map, a patched map, or parcels in place of address points. A composite is address points with parcels filling in.
+<img src="../icons/swatch-green.svg" alt="" height="12"> A street index gives each address or street range with its precinct, the best data.<br><img src="../icons/swatch-blue.svg" alt="" height="12"> Current county precincts or address points.<br><img src="../icons/swatch-orange.svg" alt="" height="12"> Any older or partial data, such as a dated map, a patched map, or parcels in place of address points. A composite is address points with parcels filling in.
 
 ---
 

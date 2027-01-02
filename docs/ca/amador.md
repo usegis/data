@@ -5,7 +5,7 @@ sources:
 
 - **Precinct shapes:** Amador County's public [precinct map](https://services9.arcgis.com/Z65sx307Hunxj6eq/arcgis/rest/services/Elections/FeatureServer/3), as of June 2024.
 - **Address points:** the county's public [address points](https://services9.arcgis.com/Z65sx307Hunxj6eq/arcgis/rest/services/Address_Points/FeatureServer/0).
-- **Attributed list:** each street range with its precinct, from the county's Registrar of Voters office, December 2026.
+- **Street index:** each street range with its precinct, from the county's Registrar of Voters office, December 2026.
 - **Baseline data:** the possible house numbers on each block, from the Census Bureau's street map, [TIGER 2026](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
 Amador County, California, has 107 precincts:
