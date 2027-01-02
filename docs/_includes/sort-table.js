@@ -1,6 +1,6 @@
 // Click a heading to sort the page's table: names A to Z, population largest first, icons by color, best first, and
 // newest first within a color, with composites ahead of parcels, then blanks, then fees.
-// Attributed lists from CURRENT on are equally good until the 2028 election, so they stay A to Z.
+// Attributed lists from CURRENT on are equally good until the 2028 election, so they stay A to Z, after live and posted ones.
 const COLORS = ["green", "blue", "orange", "gray"];
 const UNITS = { K: 1e3, M: 1e6 };
 const ATTRIBUTED = 4;
@@ -25,9 +25,14 @@ function date(cell) {
   return year ? Number(year) * 12 + Number(month) : Infinity;
 }
 
+function posted(cell) {
+  return cell.querySelector("img")?.src.includes("/download-") ?? false;
+}
+
 function age(cell, column) {
-  const months = date(cell);
-  return column === ATTRIBUTED && months !== Infinity ? Math.min(months, CURRENT) : months;
+  if (column !== ATTRIBUTED) return date(cell);
+  const months = posted(cell) ? Infinity : date(cell);
+  return months === Infinity ? months : Math.min(months, CURRENT);
 }
 
 function compare(a, b, column) {
